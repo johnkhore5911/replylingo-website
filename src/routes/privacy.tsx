@@ -1,9 +1,11 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { Sparkles } from "lucide-react";
 import { PageHero, Prose, Section, Bullets } from "../components/site/PageShell";
+import { Reveal } from "../components/site/Reveal";
 
 const title = "Privacy Policy — ReplyLingo";
 const description =
-  "How ReplyLingo collects, processes and protects your data: authentication, voice messages, AI processing, analytics and subscriptions.";
+  "How ReplyLingo collects, processes and protects your data: voice and audio, transcripts, translations, AI processing by OpenAI and ElevenLabs, retention, deletion and consent.";
 
 export const Route = createFileRoute("/privacy")({
   head: () => ({
@@ -25,7 +27,7 @@ function PrivacyPage() {
       <PageHero
         eyebrow="Last updated: August 2026"
         title="Privacy Policy"
-        subtitle="ReplyLingo values your privacy."
+        subtitle="ReplyLingo values your privacy. This policy explains exactly what data we process, who receives it, why, how long it is kept and how you can delete it or withdraw AI-processing consent."
       />
 
       <Prose>
@@ -35,34 +37,262 @@ function PrivacyPage() {
             ReplyLingo helps users translate voice messages using AI while keeping user privacy and
             security a priority.
           </p>
+          <p>
+            ReplyLingo relies on third-party AI providers — <strong className="text-foreground">OpenAI</strong> and{" "}
+            <strong className="text-foreground">ElevenLabs</strong> — to deliver its core translation
+            features. The sections below describe that processing in detail.
+          </p>
         </Section>
 
-        <Section title="Information We Collect — Authentication" delay={0.04}>
+        <Reveal delay={0.04} className="mb-5 rounded-4xl border border-primary/25 bg-primary/5 p-6 sm:p-8">
+          <div className="flex items-start gap-4">
+            <span className="grid h-11 w-11 shrink-0 place-items-center rounded-2xl bg-primary/10 text-primary">
+              <Sparkles className="h-5 w-5" aria-hidden="true" />
+            </span>
+            <div className="min-w-0">
+              <h2 className="text-lg font-semibold sm:text-xl">AI processing in short</h2>
+              <p className="mt-2 text-[0.975rem] leading-relaxed text-muted-foreground">
+                When you use ReplyLingo's translation features, your voice recordings, shared audio,
+                transcripts and translation text may be sent over a secure connection to{" "}
+                <strong className="text-foreground">OpenAI</strong> (speech-to-text and AI
+                translation) and <strong className="text-foreground">ElevenLabs</strong>{" "}
+                (text-to-speech). This data leaves your device only to perform the translation you
+                requested.
+              </p>
+            </div>
+          </div>
+        </Reveal>
+
+        <Section title="1. Information We Collect — Voice and Audio Data" delay={0.04}>
+          <p>
+            ReplyLingo may process the following audio, and only because you explicitly use the
+            app's voice and translation functionality:
+          </p>
+          <Bullets
+            items={[
+              "Voice recordings you make with your device microphone inside ReplyLingo",
+              "Audio files you share into ReplyLingo from another application",
+              "Audio you submit for translation",
+              "Audio used to generate or provide a translated response",
+            ]}
+          />
+          <p>ReplyLingo does not record audio in the background or without your action.</p>
+        </Section>
+
+        <Section title="Transcribed Text" delay={0.04}>
+          <p>
+            Voice recordings and shared audio may be converted into text through speech-to-text
+            processing so that the message can be read and translated.
+          </p>
+        </Section>
+
+        <Section title="Translation Text" delay={0.04}>
+          <p>
+            Transcribed text, or text you type yourself, may be processed to translate the message
+            into the language you select.
+          </p>
+        </Section>
+
+        <Section title="Generated Audio" delay={0.04}>
+          <p>
+            When you request a spoken translation or voice reply, translated text may be converted
+            into spoken audio and returned to you inside the app.
+          </p>
+        </Section>
+
+        <Section title="Account Information" delay={0.04}>
           <p>Users may sign in using:</p>
           <Bullets items={["Apple Sign In", "Google Sign In", "Continue as Guest"]} />
           <p>When signing in with Apple or Google we may receive:</p>
           <Bullets items={["Name", "Email Address", "Authentication Identifier"]} />
-          <p>Guest mode works without creating an account.</p>
-        </Section>
-
-        <Section title="Voice Messages" delay={0.04}>
-          <p>ReplyLingo processes voice messages that users choose to translate.</p>
           <p>
-            Voice recordings are currently stored locally on the user's device using AsyncStorage.
-          </p>
-          <p>
-            Voice recordings are not permanently stored on our servers unless future features
-            require cloud synchronization.
+            An account is not required to use ReplyLingo — Guest mode works without creating one.
           </p>
         </Section>
 
-        <Section title="AI Processing" delay={0.04}>
-          <p>Voice recordings are securely sent to trusted AI providers only for processing.</p>
-          <p>Current providers include:</p>
-          <Bullets items={["OpenAI", "ElevenLabs"]} />
+        <Section title="Conversation History" delay={0.04}>
           <p>
-            These providers process audio only to perform requested translations and speech
-            generation.
+            Conversation history — including your messages, transcripts, translations and related
+            audio references — is stored locally on your own device using AsyncStorage.
+          </p>
+          <p>
+            ReplyLingo does not maintain a server-side copy of your conversation history. Audio,
+            transcripts and translations are transmitted to the AI providers listed below only while
+            a translation request is being performed.
+          </p>
+        </Section>
+
+        <Section title="2. How We Collect Information" delay={0.04}>
+          <p className="font-semibold text-foreground">Microphone recordings</p>
+          <p>
+            When you record your voice in ReplyLingo, the app accesses the microphone and processes
+            that recording to provide speech-to-text, translation and/or spoken output. Microphone
+            access is requested through your operating system and can be revoked in your device
+            settings at any time.
+          </p>
+          <p className="font-semibold text-foreground">Shared audio</p>
+          <p>
+            When you share audio into ReplyLingo from another application, ReplyLingo processes that
+            audio to provide the translation you requested.
+          </p>
+          <p className="font-semibold text-foreground">User-entered information</p>
+          <p>
+            Text you type into ReplyLingo, and the language settings you choose, are processed to
+            provide translation and related functionality.
+          </p>
+          <p className="font-semibold text-foreground">Conversation history</p>
+          <p>
+            History entries are created on your device as you use the app and are written to local
+            device storage (AsyncStorage). They are not uploaded to a ReplyLingo server.
+          </p>
+        </Section>
+
+        <Section title="3. Third-Party AI Processing" delay={0.04}>
+          <p>
+            ReplyLingo uses third-party AI services to provide its voice translation functionality.
+            The providers are named explicitly below.
+          </p>
+          <p className="font-semibold text-foreground">OpenAI</p>
+          <p>
+            ReplyLingo sends voice recordings and/or their transcripts to OpenAI when necessary to
+            provide speech-to-text and AI-powered translation. This processing allows ReplyLingo to
+            convert spoken messages into text and translate them into the language you selected.
+            Data is sent only when you trigger a translation or transcription; no data is sent to
+            OpenAI when the app is idle.
+          </p>
+          <p className="font-semibold text-foreground">ElevenLabs</p>
+          <p>
+            ReplyLingo may send translated text to ElevenLabs to generate spoken audio when you
+            request an audio translation or spoken reply. ElevenLabs receives the text needed to
+            synthesise that speech; it is not used for any other purpose.
+          </p>
+          <p>
+            Each provider processes the data only to return the result of your request. Their own
+            handling of data is governed by their respective privacy policies and the terms under
+            which ReplyLingo accesses their APIs.
+          </p>
+        </Section>
+
+        <Section title="Provider transparency" delay={0.04}>
+          <div className="-mx-2 overflow-x-auto sm:mx-0">
+            <table className="w-full min-w-[34rem] border-collapse text-left text-sm">
+              <thead>
+                <tr className="border-b border-border">
+                  <th className="px-3 py-3 font-semibold text-foreground">Provider</th>
+                  <th className="px-3 py-3 font-semibold text-foreground">Purpose</th>
+                  <th className="px-3 py-3 font-semibold text-foreground">Data that may be sent</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr className="border-b border-border align-top">
+                  <td className="px-3 py-4 font-semibold text-primary">OpenAI</td>
+                  <td className="px-3 py-4">Speech-to-text and AI translation</td>
+                  <td className="px-3 py-4">
+                    Voice recordings and/or transcripts and translation text, as required for the
+                    requested feature
+                  </td>
+                </tr>
+                <tr className="align-top">
+                  <td className="px-3 py-4 font-semibold text-primary">ElevenLabs</td>
+                  <td className="px-3 py-4">Text-to-speech</td>
+                  <td className="px-3 py-4">
+                    Translated text used to generate spoken audio
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </Section>
+
+        <Section title="4. Data Flow" delay={0.04}>
+          <ol className="space-y-3">
+            {[
+              "You record audio with the microphone, share audio into ReplyLingo, or type text.",
+              "The audio is prepared for speech recognition and sent to OpenAI for transcription.",
+              "The resulting text may be sent to OpenAI for translation into your selected language.",
+              "When spoken output is requested, the translated text may be sent to ElevenLabs to generate audio.",
+              "ReplyLingo returns the translated text and/or generated audio to you in the app.",
+              "The result, along with your conversation entry, is stored locally on your device. ReplyLingo does not keep a server-side copy of the audio, transcript, translation or generated audio.",
+            ].map((step, i) => (
+              <li key={step} className="flex items-start gap-3">
+                <span className="mt-0.5 grid h-6 w-6 shrink-0 place-items-center rounded-full bg-primary/10 text-xs font-semibold text-primary">
+                  {i + 1}
+                </span>
+                <span>{step}</span>
+              </li>
+            ))}
+          </ol>
+        </Section>
+
+        <Section title="5. Purpose of Processing" delay={0.04}>
+          <p>Your data is processed only to:</p>
+          <Bullets
+            items={[
+              "Convert spoken language into text",
+              "Translate messages between languages",
+              "Generate spoken translations and replies",
+              "Provide the core ReplyLingo voice translation functionality",
+              "Maintain your conversation history on your device",
+            ]}
+          />
+          <p>
+            Your conversations are never used for advertising, profiling or any unrelated purpose.
+          </p>
+        </Section>
+
+        <Section title="6. Data Retention" delay={0.04}>
+          <Bullets
+            items={[
+              "Original voice recordings and shared audio: kept on your device as part of your conversation history; not retained on a ReplyLingo server.",
+              "Transcripts, translations and generated audio: kept on your device as part of your conversation history; not retained on a ReplyLingo server.",
+              "Data sent to OpenAI and ElevenLabs: transmitted only for the duration of the request needed to return your result, and retained by ReplyLingo only for as long as necessary to provide the requested functionality.",
+              "Account information (name, email, authentication identifier from Apple or Google sign in): retained while your account exists, and deleted when you request account deletion.",
+            ]}
+          />
+          <p>
+            Locally stored data remains on your device until you delete it, clear the app's data, or
+            uninstall the app. ReplyLingo does not apply a fixed expiry period to data stored on
+            your device.
+          </p>
+        </Section>
+
+        <Section title="7. Data Deletion" delay={0.04}>
+          <Bullets
+            items={[
+              "Conversation history, audio, transcripts and translations: delete your history from inside the ReplyLingo app, or clear the app's data / uninstall the app to remove all locally stored content.",
+              "Account information: email johnny90566@gmail.com to request deletion of your account, authentication data and support correspondence.",
+            ]}
+          />
+          <p>
+            Because ReplyLingo does not retain your audio, transcripts or translations on a server,
+            there is no server-side conversation data for us to delete. Data processed by OpenAI or
+            ElevenLabs as part of fulfilling a request is handled under their own policies and is
+            outside ReplyLingo's direct control; we cannot promise deletion of information we do not
+            hold.
+          </p>
+        </Section>
+
+        <Section title="8. AI Processing Consent" delay={0.04}>
+          <p>
+            ReplyLingo's translation features cannot work without AI processing. By using the
+            recording, sharing or translation features you are informed that your voice, audio and
+            text may be sent to OpenAI and ElevenLabs, as described above, for the sole purpose of
+            producing the translation or spoken output you requested.
+          </p>
+          <p>
+            You control this at all times: no audio or text is sent to any AI provider unless you
+            start a translation. You can also revoke ReplyLingo's microphone permission in your
+            device settings, or stop using the AI features, at any time.
+          </p>
+        </Section>
+
+        <Section title="9. Effect of Withdrawing Consent" delay={0.04}>
+          <p>
+            If you withdraw consent for AI processing, ReplyLingo will no longer send your voice,
+            audio or text to the applicable AI providers. Features that depend on AI processing,
+            including transcription, translation and voice generation, will be unavailable until
+            consent is provided again. Conversation history already stored on your device is not
+            affected and can be deleted separately.
           </p>
         </Section>
 
@@ -78,12 +308,10 @@ function PrivacyPage() {
         </Section>
 
         <Section title="Data Security" delay={0.04}>
-          <p>We use industry standard security practices.</p>
-        </Section>
-
-        <Section title="Data Retention" delay={0.04}>
-          <p>Conversation history remains on your device.</p>
-          <p>Users may delete history at any time from inside the app.</p>
+          <p>
+            We use industry standard security practices. Data transmitted to AI providers is sent
+            over encrypted connections.
+          </p>
         </Section>
 
         <Section title="Deleting Your Account" delay={0.04}>
