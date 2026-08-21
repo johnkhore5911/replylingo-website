@@ -1,11 +1,21 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { ShieldCheck, FileText, LifeBuoy, Trash2, ArrowRight } from "lucide-react";
+import {
+  ShieldCheck,
+  FileText,
+  LifeBuoy,
+  Trash2,
+  ArrowRight,
+  Mic,
+  Languages,
+  Send,
+} from "lucide-react";
 import { PageHero } from "../components/site/PageShell";
 import { Reveal } from "../components/site/Reveal";
+import { DownloadButtons } from "../components/site/DownloadButtons";
 
-const title = "ReplyLingo — AI Voice Message Translation";
+const title = "ReplyLingo — Understand Any Voice Message, Reply in Your Language";
 const description =
-  "ReplyLingo translates voice messages instantly with AI. Find our privacy policy, terms, support and account deletion requests.";
+  "Someone sent you a voice message translated with ReplyLingo. Get the app to understand voice messages in any language and reply in your own, instantly.";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -20,6 +30,24 @@ export const Route = createFileRoute("/")({
   }),
   component: Index,
 });
+
+const steps = [
+  {
+    icon: Mic,
+    title: "Receive a voice message",
+    body: "Get a voice note in a language you don't speak — from WhatsApp or anywhere else.",
+  },
+  {
+    icon: Languages,
+    title: "ReplyLingo translates it",
+    body: "AI transcribes, translates and reads it back to you in seconds, in your language.",
+  },
+  {
+    icon: Send,
+    title: "Reply in your own language",
+    body: "Record your reply and ReplyLingo translates your voice back for them to hear.",
+  },
+] as const;
 
 const cards = [
   {
@@ -52,10 +80,33 @@ function Index() {
   return (
     <>
       <PageHero
-        eyebrow="iOS & Android"
-        title="Understand every voice message"
-        subtitle="ReplyLingo uses AI to translate voice messages in seconds — private, accurate and beautifully simple."
+        eyebrow="iOS · Android coming soon"
+        title="Understand any voice message. Reply in your own language."
+        subtitle="ReplyLingo uses AI to translate voice messages in seconds — private, accurate and beautifully simple. If someone just sent you a message translated with ReplyLingo, this is the app that made it happen."
       />
+
+      <Reveal className="mx-auto -mt-2 mb-16 max-w-3xl px-5 sm:mb-20">
+        <DownloadButtons />
+      </Reveal>
+
+      <div className="mx-auto mb-20 max-w-5xl px-5 sm:mb-24">
+        <Reveal>
+          <h2 className="text-center text-2xl font-semibold sm:text-3xl">How it works</h2>
+        </Reveal>
+        <div className="mt-10 grid gap-5 sm:grid-cols-3">
+          {steps.map((step, i) => (
+            <Reveal key={step.title} delay={i * 0.08}>
+              <div className="surface-card flex h-full flex-col p-7">
+                <span className="bg-gradient-primary grid h-12 w-12 place-items-center rounded-2xl text-primary-foreground">
+                  <step.icon className="h-6 w-6" aria-hidden="true" />
+                </span>
+                <h3 className="mt-5 text-lg font-semibold">{step.title}</h3>
+                <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{step.body}</p>
+              </div>
+            </Reveal>
+          ))}
+        </div>
+      </div>
 
       <div className="mx-auto grid max-w-5xl gap-5 px-5 sm:grid-cols-2">
         {cards.map((card, i) => (
