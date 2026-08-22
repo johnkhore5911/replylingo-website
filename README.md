@@ -308,7 +308,7 @@ Generate production-ready code.
 
 This project was built with [Lovable](https://lovable.dev).
 
-**Live app**: https://replylingo-website.lovable.app
+**Live app**: https://www.replylingo.com
 
 ## Build with Lovable
 

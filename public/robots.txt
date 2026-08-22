@@ -13,4 +13,4 @@ Allow: /
 User-agent: *
 Allow: /
 
-Sitemap: https://replylingo.app/sitemap.xml
+Sitemap: https://www.replylingo.com/sitemap.xml
