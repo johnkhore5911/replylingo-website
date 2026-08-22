@@ -14,6 +14,7 @@ import { Route as DeleteAccountRouteImport } from './routes/delete-account'
 import { Route as PrivacyRouteImport } from './routes/privacy'
 import { Route as SupportRouteImport } from './routes/support'
 import { Route as TermsRouteImport } from './routes/terms'
+import { Route as TranslateWhatsappVoiceMessageRouteImport } from './routes/translate-whatsapp-voice-message'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -40,6 +41,12 @@ const TermsRoute = TermsRouteImport.update({
   path: '/terms',
   getParentRoute: () => rootRouteImport,
 } as any)
+const TranslateWhatsappVoiceMessageRoute =
+  TranslateWhatsappVoiceMessageRouteImport.update({
+    id: '/translate-whatsapp-voice-message',
+    path: '/translate-whatsapp-voice-message',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
@@ -47,6 +54,7 @@ export interface FileRoutesByFullPath {
   '/privacy': typeof PrivacyRoute
   '/support': typeof SupportRoute
   '/terms': typeof TermsRoute
+  '/translate-whatsapp-voice-message': typeof TranslateWhatsappVoiceMessageRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
@@ -54,6 +62,7 @@ export interface FileRoutesByTo {
   '/privacy': typeof PrivacyRoute
   '/support': typeof SupportRoute
   '/terms': typeof TermsRoute
+  '/translate-whatsapp-voice-message': typeof TranslateWhatsappVoiceMessageRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
@@ -62,13 +71,33 @@ export interface FileRoutesById {
   '/privacy': typeof PrivacyRoute
   '/support': typeof SupportRoute
   '/terms': typeof TermsRoute
+  '/translate-whatsapp-voice-message': typeof TranslateWhatsappVoiceMessageRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/' | '/delete-account' | '/privacy' | '/support' | '/terms'
+  fullPaths:
+    | '/'
+    | '/delete-account'
+    | '/privacy'
+    | '/support'
+    | '/terms'
+    | '/translate-whatsapp-voice-message'
   fileRoutesByTo: FileRoutesByTo
-  to: '/' | '/delete-account' | '/privacy' | '/support' | '/terms'
-  id: '__root__' | '/' | '/delete-account' | '/privacy' | '/support' | '/terms'
+  to:
+    | '/'
+    | '/delete-account'
+    | '/privacy'
+    | '/support'
+    | '/terms'
+    | '/translate-whatsapp-voice-message'
+  id:
+    | '__root__'
+    | '/'
+    | '/delete-account'
+    | '/privacy'
+    | '/support'
+    | '/terms'
+    | '/translate-whatsapp-voice-message'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
@@ -77,6 +106,7 @@ export interface RootRouteChildren {
   PrivacyRoute: typeof PrivacyRoute
   SupportRoute: typeof SupportRoute
   TermsRoute: typeof TermsRoute
+  TranslateWhatsappVoiceMessageRoute: typeof TranslateWhatsappVoiceMessageRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -116,6 +146,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof TermsRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/translate-whatsapp-voice-message': {
+      id: '/translate-whatsapp-voice-message'
+      path: '/translate-whatsapp-voice-message'
+      fullPath: '/translate-whatsapp-voice-message'
+      preLoaderRoute: typeof TranslateWhatsappVoiceMessageRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
@@ -125,6 +162,7 @@ const rootRouteChildren: RootRouteChildren = {
   PrivacyRoute: PrivacyRoute,
   SupportRoute: SupportRoute,
   TermsRoute: TermsRoute,
+  TranslateWhatsappVoiceMessageRoute: TranslateWhatsappVoiceMessageRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

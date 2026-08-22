@@ -2,6 +2,7 @@ import { Link } from "@tanstack/react-router";
 import { Languages } from "lucide-react";
 
 const links = [
+  { to: "/translate-whatsapp-voice-message", label: "Translate a WhatsApp Voice Message" },
   { to: "/privacy", label: "Privacy Policy" },
   { to: "/terms", label: "Terms" },
   { to: "/support", label: "Support" },

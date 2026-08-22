@@ -1,4 +1,4 @@
-import { createFileRoute } from "@tanstack/react-router";
+import { createFileRoute, Link } from "@tanstack/react-router";
 import { motion } from "motion/react";
 import { Mic, Languages, Send, Lock, Sparkles } from "lucide-react";
 import {
@@ -277,6 +277,12 @@ function Index() {
               </AccordionItem>
             ))}
           </Accordion>
+        </Reveal>
+        <Reveal className="mt-4 text-center text-sm text-muted-foreground">
+          Want the full breakdown?{" "}
+          <Link to="/translate-whatsapp-voice-message" className="font-medium text-primary underline">
+            How to translate a WhatsApp voice message
+          </Link>
         </Reveal>
       </div>
 
