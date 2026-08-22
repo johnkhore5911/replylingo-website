@@ -2,7 +2,7 @@ import { Link } from "@tanstack/react-router";
 import { useState } from "react";
 import { Menu, X, Languages } from "lucide-react";
 import { motion, AnimatePresence } from "motion/react";
-
+import logo from '../../../public/screenshots/logo.webp'
 const nav = [
   { to: "/support", label: "Support" },
   { to: "/privacy", label: "Privacy" },
@@ -18,7 +18,8 @@ export function SiteHeader() {
       <div className="mx-auto grid max-w-6xl grid-cols-[minmax(0,1fr)_auto] items-center gap-4 px-5 py-3.5 sm:flex sm:justify-between">
         <Link to="/" className="flex min-w-0 items-center gap-2.5" onClick={() => setOpen(false)}>
           <span className="bg-gradient-primary grid h-9 w-9 shrink-0 place-items-center rounded-2xl text-primary-foreground shadow-soft">
-            <Languages className="h-5 w-5" aria-hidden="true" />
+            {/* <Languages className="h-5 w-5" aria-hidden="true" /> */}
+            <img src={logo} alt="ReplyLingo" />
           </span>
           <span className="truncate text-lg font-semibold">ReplyLingo</span>
         </Link>

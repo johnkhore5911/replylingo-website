@@ -1,5 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { PageHero, Prose, Section, Bullets } from "../components/site/PageShell";
+import { absoluteUrl } from "../lib/site";
 
 const title = "Terms of Service — ReplyLingo";
 const description =
@@ -12,9 +13,9 @@ export const Route = createFileRoute("/terms")({
       { name: "description", content: description },
       { property: "og:title", content: title },
       { property: "og:description", content: description },
-      { property: "og:url", content: "/terms" },
+      { property: "og:url", content: absoluteUrl("/terms") },
     ],
-    links: [{ rel: "canonical", href: "/terms" }],
+    links: [{ rel: "canonical", href: absoluteUrl("/terms") }],
   }),
   component: TermsPage,
 });

@@ -2,6 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { Sparkles } from "lucide-react";
 import { PageHero, Prose, Section, Bullets } from "../components/site/PageShell";
 import { Reveal } from "../components/site/Reveal";
+import { absoluteUrl } from "../lib/site";
 
 const title = "Privacy Policy — ReplyLingo";
 const description =
@@ -14,9 +15,9 @@ export const Route = createFileRoute("/privacy")({
       { name: "description", content: description },
       { property: "og:title", content: title },
       { property: "og:description", content: description },
-      { property: "og:url", content: "/privacy" },
+      { property: "og:url", content: absoluteUrl("/privacy") },
     ],
-    links: [{ rel: "canonical", href: "/privacy" }],
+    links: [{ rel: "canonical", href: absoluteUrl("/privacy") }],
   }),
   component: PrivacyPage,
 });

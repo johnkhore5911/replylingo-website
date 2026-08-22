@@ -13,6 +13,7 @@ import appCss from "../styles.css?url";
 import { reportLovableError } from "../lib/lovable-error-reporting";
 import { SiteHeader } from "../components/site/SiteHeader";
 import { SiteFooter } from "../components/site/SiteFooter";
+import { SITE_URL, absoluteUrl } from "../lib/site";
 
 function NotFoundComponent() {
   return (
@@ -88,7 +89,11 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { name: "author", content: "John Khore" },
       { property: "og:site_name", content: "ReplyLingo" },
       { property: "og:type", content: "website" },
+      { property: "og:image", content: absoluteUrl("/og-image.png") },
+      { property: "og:image:width", content: "1200" },
+      { property: "og:image:height", content: "630" },
       { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:image", content: absoluteUrl("/og-image.png") },
     ],
     links: [
       {
@@ -110,8 +115,29 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
           "@context": "https://schema.org",
           "@type": "Organization",
           name: "ReplyLingo",
+          url: SITE_URL,
           email: "johnny90566@gmail.com",
           telephone: "+91 9056653906",
+        }),
+      },
+      {
+        type: "application/ld+json",
+        children: JSON.stringify({
+          "@context": "https://schema.org",
+          "@type": "MobileApplication",
+          name: "ReplyLingo",
+          operatingSystem: "iOS, Android",
+          applicationCategory: "UtilitiesApplication",
+          description:
+            "ReplyLingo translates voice messages with AI, so you can understand any voice message and reply in your own language — built for WhatsApp voice notes.",
+          url: SITE_URL,
+          offers: {
+            "@type": "Offer",
+            price: "0",
+            priceCurrency: "USD",
+            category: "Freemium",
+          },
+          downloadUrl: "https://apps.apple.com/ph/app/replylingo/id6796236720",
         }),
       },
     ],

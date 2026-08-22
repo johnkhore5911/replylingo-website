@@ -1,17 +1,15 @@
-import { createFileRoute, Link } from "@tanstack/react-router";
+import { createFileRoute } from "@tanstack/react-router";
+import { motion } from "motion/react";
+import { Mic, Languages, Send, Lock, Sparkles } from "lucide-react";
 import {
-  ShieldCheck,
-  FileText,
-  LifeBuoy,
-  Trash2,
-  ArrowRight,
-  Mic,
-  Languages,
-  Send,
-} from "lucide-react";
-import { PageHero } from "../components/site/PageShell";
+  Accordion,
+  AccordionContent,
+  AccordionItem,
+  AccordionTrigger,
+} from "@/components/ui/accordion";
 import { Reveal } from "../components/site/Reveal";
 import { DownloadButtons } from "../components/site/DownloadButtons";
+import { absoluteUrl } from "../lib/site";
 
 const title = "ReplyLingo — Understand Any Voice Message, Reply in Your Language";
 const description =
@@ -24,9 +22,9 @@ export const Route = createFileRoute("/")({
       { name: "description", content: description },
       { property: "og:title", content: title },
       { property: "og:description", content: description },
-      { property: "og:url", content: "/" },
+      { property: "og:url", content: absoluteUrl("/") },
     ],
-    links: [{ rel: "canonical", href: "/" }],
+    links: [{ rel: "canonical", href: absoluteUrl("/") }],
   }),
   component: Index,
 });
@@ -49,46 +47,160 @@ const steps = [
   },
 ] as const;
 
-const cards = [
+const gallery = [
   {
-    to: "/privacy",
-    icon: ShieldCheck,
-    title: "Privacy Policy",
-    body: "How we handle voice messages, authentication and analytics.",
+    src: "/screenshots/translate-voice-messages.webp",
+    alt: "ReplyLingo translating a WhatsApp voice message step by step",
+    caption: "Share a voice note from WhatsApp — ReplyLingo takes it from there.",
   },
   {
-    to: "/terms",
-    icon: FileText,
-    title: "Terms of Service",
-    body: "The rules for using ReplyLingo and its subscriptions.",
+    src: "/screenshots/share-directly-from-whatsapp.webp",
+    alt: "Sharing a voice message directly into ReplyLingo from WhatsApp's share sheet",
+    caption: "Three taps: open, share, translated.",
   },
   {
-    to: "/support",
-    icon: LifeBuoy,
-    title: "Support",
-    body: "Report a bug, request a feature or ask us anything.",
+    src: "/screenshots/reply-in-your-own-language.webp",
+    alt: "Recording a reply in ReplyLingo that gets translated back automatically",
+    caption: "Say your reply once — it arrives in their language.",
   },
   {
-    to: "/delete-account",
-    icon: Trash2,
-    title: "Delete Account",
-    body: "Request deletion of your account and associated data.",
+    src: "/screenshots/speak-without-limit.webp",
+    alt: "ReplyLingo natural AI voice speaking a translated message",
+    caption: "Natural, human-like voice — not robotic text-to-speech.",
+  },
+  {
+    src: "/screenshots/stay-close-to-family-anywhere.webp",
+    alt: "ReplyLingo used to stay in touch with family across a language gap",
+    caption: "Built for the voice notes families actually send.",
+  },
+  {
+    src: "/screenshots/100plus-languages.webp",
+    alt: "ReplyLingo supporting over 100 languages",
+    caption: "100+ languages, and growing every update.",
+  },
+] as const;
+
+const faqs = [
+  {
+    q: "Is my voice data private?",
+    a: "Your conversation history stays on your device — ReplyLingo doesn't keep a server-side copy of your audio, transcripts or translations. Voice is sent to our AI providers (OpenAI and ElevenLabs) only for the moment it takes to process the translation you asked for. Full details are in the Privacy Policy.",
+  },
+  {
+    q: "How is this different from just using Google Translate?",
+    a: "Google Translate has no way to translate a voice note someone sent you — you'd have to transcribe it yourself first. ReplyLingo is built specifically for that moment: share the voice message in, get it translated and spoken back, record your reply, and send it back — no copy-pasting, no typing.",
+  },
+  {
+    q: "Is ReplyLingo free?",
+    a: "Yes — ReplyLingo works free with a daily allowance of translations. A Pro subscription removes the daily limit for people who use it often. Current pricing is shown in the app.",
+  },
+  {
+    q: "Can I reply back through WhatsApp too?",
+    a: "Yes. After ReplyLingo translates your reply, it hands off straight to your phone's share sheet so you can send it back through WhatsApp — or wherever the conversation is happening.",
+  },
+  {
+    q: "When is Android launching?",
+    a: "ReplyLingo is live on iOS today. The Android version is in closed testing now and launching soon.",
   },
 ] as const;
 
 function Index() {
   return (
     <>
-      <PageHero
-        eyebrow="iOS · Android coming soon"
-        title="Understand any voice message. Reply in your own language."
-        subtitle="ReplyLingo uses AI to translate voice messages in seconds — private, accurate and beautifully simple. If someone just sent you a message translated with ReplyLingo, this is the app that made it happen."
-      />
+      {/* ---------------------------------------------------------- */}
+      {/*  Hero                                                       */}
+      {/* ---------------------------------------------------------- */}
+      <section className="relative overflow-hidden">
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute inset-x-0 -top-40 h-96 opacity-70 blur-3xl"
+          style={{
+            background:
+              "radial-gradient(closest-side, color-mix(in oklab, var(--primary) 28%, transparent), transparent)",
+          }}
+        />
+        <div className="relative mx-auto grid max-w-6xl items-center gap-10 px-5 pt-14 pb-16 sm:pt-20 sm:pb-20 lg:grid-cols-[1.05fr_0.95fr] lg:gap-6">
+          <div className="text-center lg:text-left">
+            <motion.p
+              initial={{ opacity: 0, y: 10 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.5 }}
+              className="mb-4 inline-flex rounded-full border border-border bg-card px-3.5 py-1.5 text-xs font-semibold tracking-wide text-primary uppercase"
+            >
+              iOS · Android coming soon
+            </motion.p>
+            <motion.h1
+              initial={{ opacity: 0, y: 16 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
+              className="text-4xl font-bold text-balance sm:text-6xl"
+            >
+              Understand any voice message.{" "}
+              <span className="text-gradient">Reply in your own language.</span>
+            </motion.h1>
+            <motion.p
+              initial={{ opacity: 0, y: 16 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.6, delay: 0.08, ease: [0.22, 1, 0.36, 1] }}
+              className="mx-auto mt-5 max-w-xl text-base leading-relaxed text-pretty text-muted-foreground sm:text-lg lg:mx-0"
+            >
+              ReplyLingo uses AI to translate voice messages in seconds — private, accurate and
+              beautifully simple. If someone just sent you a message translated with ReplyLingo,
+              this is the app that made it happen.
+            </motion.p>
 
-      <Reveal className="mx-auto -mt-2 mb-16 max-w-3xl px-5 sm:mb-20">
-        <DownloadButtons />
-      </Reveal>
+            <motion.div
+              initial={{ opacity: 0, y: 16 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.6, delay: 0.14, ease: [0.22, 1, 0.36, 1] }}
+              className="mt-8 flex justify-center lg:justify-start"
+            >
+              <DownloadButtons />
+            </motion.div>
 
+            <motion.div
+              initial={{ opacity: 0 }}
+              animate={{ opacity: 1 }}
+              transition={{ duration: 0.6, delay: 0.2 }}
+              className="mt-6 flex flex-wrap items-center justify-center gap-x-5 gap-y-2 text-xs font-medium text-muted-foreground lg:justify-start"
+            >
+              <span className="inline-flex items-center gap-1.5">
+                <Lock className="h-3.5 w-3.5 text-primary" aria-hidden="true" />
+                No server-side copy of your conversations
+              </span>
+              <span className="inline-flex items-center gap-1.5">
+                <Sparkles className="h-3.5 w-3.5 text-primary" aria-hidden="true" />
+                100+ languages
+              </span>
+            </motion.div>
+          </div>
+
+          <motion.div
+            initial={{ opacity: 0, y: 24, scale: 0.97 }}
+            animate={{ opacity: 1, y: 0, scale: 1 }}
+            transition={{ duration: 0.7, delay: 0.1, ease: [0.22, 1, 0.36, 1] }}
+            className="relative mx-auto w-full max-w-[320px] lg:max-w-[360px]"
+          >
+            <div
+              aria-hidden="true"
+              className="pointer-events-none absolute inset-0 -z-10 rounded-[3rem] opacity-60 blur-3xl"
+              style={{ background: "var(--gradient-primary)" }}
+            />
+            <img
+              src="/screenshots/hero-app-preview2.webp"
+              alt="ReplyLingo translating a voice message from Amma in Punjabi and preparing a spoken reply"
+              width={760}
+              height={1061}
+              className="w-full rounded-[2rem] shadow-lift"
+              loading="eager"
+              fetchPriority="high"
+            />
+          </motion.div>
+        </div>
+      </section>
+
+      {/* ---------------------------------------------------------- */}
+      {/*  How it works                                               */}
+      {/* ---------------------------------------------------------- */}
       <div className="mx-auto mb-20 max-w-5xl px-5 sm:mb-24">
         <Reveal>
           <h2 className="text-center text-2xl font-semibold sm:text-3xl">How it works</h2>
@@ -108,26 +220,80 @@ function Index() {
         </div>
       </div>
 
-      <div className="mx-auto grid max-w-5xl gap-5 px-5 sm:grid-cols-2">
-        {cards.map((card, i) => (
-          <Reveal key={card.to} delay={i * 0.06}>
-            <Link
-              to={card.to}
-              className="surface-card group flex h-full flex-col p-7 transition-all duration-300 hover:-translate-y-1 hover:shadow-lift"
-            >
-              <span className="bg-gradient-primary grid h-12 w-12 place-items-center rounded-2xl text-primary-foreground">
-                <card.icon className="h-6 w-6" aria-hidden="true" />
-              </span>
-              <h2 className="mt-5 text-xl font-semibold">{card.title}</h2>
-              <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{card.body}</p>
-              <span className="mt-6 inline-flex items-center gap-1.5 text-sm font-semibold text-primary">
-                Open
-                <ArrowRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1" />
-              </span>
-            </Link>
-          </Reveal>
-        ))}
+      {/* ---------------------------------------------------------- */}
+      {/*  See it in action                                           */}
+      {/* ---------------------------------------------------------- */}
+      <div className="mb-20 sm:mb-24">
+        <Reveal className="mx-auto mb-10 max-w-2xl px-5 text-center">
+          <h2 className="text-2xl font-semibold sm:text-3xl">See ReplyLingo in action</h2>
+          <p className="mt-3 text-sm leading-relaxed text-muted-foreground sm:text-base">
+            Every screen, exactly as it looks on your phone.
+          </p>
+        </Reveal>
+        <div className="mx-auto max-w-6xl px-5">
+          <div className="flex snap-x snap-mandatory gap-5 overflow-x-auto pb-4 [-ms-overflow-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden sm:grid sm:grid-cols-2 sm:overflow-visible lg:grid-cols-3">
+            {gallery.map((shot, i) => (
+              <Reveal
+                key={shot.src}
+                delay={(i % 3) * 0.06}
+                className="w-[78vw] shrink-0 snap-center sm:w-auto"
+              >
+                <figure className="surface-card overflow-hidden p-3">
+                  <img
+                    src={shot.src}
+                    alt={shot.alt}
+                    width={900}
+                    height={1957}
+                    loading="lazy"
+                    className="aspect-[9/17] w-full rounded-[1.4rem] object-cover object-top"
+                  />
+                  <figcaption className="px-2 pt-3 pb-1 text-center text-sm text-muted-foreground">
+                    {shot.caption}
+                  </figcaption>
+                </figure>
+              </Reveal>
+            ))}
+          </div>
+        </div>
       </div>
+
+      {/* ---------------------------------------------------------- */}
+      {/*  FAQ                                                        */}
+      {/* ---------------------------------------------------------- */}
+      <div className="mx-auto mb-20 max-w-3xl px-5 sm:mb-24">
+        <Reveal className="mb-6 text-center">
+          <h2 className="text-2xl font-semibold sm:text-3xl">Questions people ask before downloading</h2>
+        </Reveal>
+        <Reveal className="surface-card px-6 py-2 sm:px-8">
+          <Accordion type="single" collapsible className="w-full">
+            {faqs.map((faq, i) => (
+              <AccordionItem key={faq.q} value={`item-${i}`} className="border-border/70">
+                <AccordionTrigger className="text-left text-base font-semibold hover:no-underline">
+                  {faq.q}
+                </AccordionTrigger>
+                <AccordionContent className="text-[0.975rem] leading-relaxed text-muted-foreground">
+                  {faq.a}
+                </AccordionContent>
+              </AccordionItem>
+            ))}
+          </Accordion>
+        </Reveal>
+      </div>
+
+      {/* ---------------------------------------------------------- */}
+      {/*  Final CTA                                                  */}
+      {/* ---------------------------------------------------------- */}
+      <Reveal className="mx-auto mb-24 max-w-4xl px-5">
+        <div className="surface-card bg-gradient-primary flex flex-col items-center gap-5 p-10 text-center text-primary-foreground sm:p-14">
+          <h2 className="text-2xl font-bold sm:text-3xl">
+            Say it once. It arrives in their language.
+          </h2>
+          <p className="max-w-md text-sm text-primary-foreground/90 sm:text-base">
+            Free to start. No account required.
+          </p>
+          <DownloadButtons className="[&_a]:bg-white [&_a]:text-primary [&_span]:bg-white/15 [&_span]:text-white" />
+        </div>
+      </Reveal>
     </>
   );
 }

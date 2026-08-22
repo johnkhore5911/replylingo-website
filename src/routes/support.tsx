@@ -8,6 +8,7 @@ import {
 } from "@/components/ui/accordion";
 import { PageHero, Prose } from "../components/site/PageShell";
 import { Reveal } from "../components/site/Reveal";
+import { absoluteUrl } from "../lib/site";
 
 const title = "Support — ReplyLingo";
 const description =
@@ -20,9 +21,9 @@ export const Route = createFileRoute("/support")({
       { name: "description", content: description },
       { property: "og:title", content: title },
       { property: "og:description", content: description },
-      { property: "og:url", content: "/support" },
+      { property: "og:url", content: absoluteUrl("/support") },
     ],
-    links: [{ rel: "canonical", href: "/support" }],
+    links: [{ rel: "canonical", href: absoluteUrl("/support") }],
   }),
   component: SupportPage,
 });

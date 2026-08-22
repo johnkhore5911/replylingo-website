@@ -2,6 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { AlertTriangle, Check, Mail, Phone, Smartphone } from "lucide-react";
 import { PageHero, Prose, Section, Bullets } from "../components/site/PageShell";
 import { Reveal } from "../components/site/Reveal";
+import { absoluteUrl } from "../lib/site";
 
 const title = "Delete Your Account — ReplyLingo";
 const description =
@@ -14,9 +15,9 @@ export const Route = createFileRoute("/delete-account")({
       { name: "description", content: description },
       { property: "og:title", content: title },
       { property: "og:description", content: description },
-      { property: "og:url", content: "/delete-account" },
+      { property: "og:url", content: absoluteUrl("/delete-account") },
     ],
-    links: [{ rel: "canonical", href: "/delete-account" }],
+    links: [{ rel: "canonical", href: absoluteUrl("/delete-account") }],
   }),
   component: DeleteAccountPage,
 });
