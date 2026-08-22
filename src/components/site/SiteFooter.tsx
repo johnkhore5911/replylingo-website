@@ -3,6 +3,8 @@ import { Languages } from "lucide-react";
 
 const links = [
   { to: "/translate-whatsapp-voice-message", label: "Translate a WhatsApp Voice Message" },
+  { to: "/translate-voice-messages-any-app", label: "Translate Voice Messages from Any App" },
+  { to: "/voice-message-translator-for-couples", label: "Translator for Long-Distance Couples" },
   { to: "/privacy", label: "Privacy Policy" },
   { to: "/terms", label: "Terms" },
   { to: "/support", label: "Support" },

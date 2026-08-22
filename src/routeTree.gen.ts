@@ -14,7 +14,9 @@ import { Route as DeleteAccountRouteImport } from './routes/delete-account'
 import { Route as PrivacyRouteImport } from './routes/privacy'
 import { Route as SupportRouteImport } from './routes/support'
 import { Route as TermsRouteImport } from './routes/terms'
+import { Route as TranslateVoiceMessagesAnyAppRouteImport } from './routes/translate-voice-messages-any-app'
 import { Route as TranslateWhatsappVoiceMessageRouteImport } from './routes/translate-whatsapp-voice-message'
+import { Route as VoiceMessageTranslatorForCouplesRouteImport } from './routes/voice-message-translator-for-couples'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -41,10 +43,22 @@ const TermsRoute = TermsRouteImport.update({
   path: '/terms',
   getParentRoute: () => rootRouteImport,
 } as any)
+const TranslateVoiceMessagesAnyAppRoute =
+  TranslateVoiceMessagesAnyAppRouteImport.update({
+    id: '/translate-voice-messages-any-app',
+    path: '/translate-voice-messages-any-app',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const TranslateWhatsappVoiceMessageRoute =
   TranslateWhatsappVoiceMessageRouteImport.update({
     id: '/translate-whatsapp-voice-message',
     path: '/translate-whatsapp-voice-message',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const VoiceMessageTranslatorForCouplesRoute =
+  VoiceMessageTranslatorForCouplesRouteImport.update({
+    id: '/voice-message-translator-for-couples',
+    path: '/voice-message-translator-for-couples',
     getParentRoute: () => rootRouteImport,
   } as any)
 
@@ -54,7 +68,9 @@ export interface FileRoutesByFullPath {
   '/privacy': typeof PrivacyRoute
   '/support': typeof SupportRoute
   '/terms': typeof TermsRoute
+  '/translate-voice-messages-any-app': typeof TranslateVoiceMessagesAnyAppRoute
   '/translate-whatsapp-voice-message': typeof TranslateWhatsappVoiceMessageRoute
+  '/voice-message-translator-for-couples': typeof VoiceMessageTranslatorForCouplesRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
@@ -62,7 +78,9 @@ export interface FileRoutesByTo {
   '/privacy': typeof PrivacyRoute
   '/support': typeof SupportRoute
   '/terms': typeof TermsRoute
+  '/translate-voice-messages-any-app': typeof TranslateVoiceMessagesAnyAppRoute
   '/translate-whatsapp-voice-message': typeof TranslateWhatsappVoiceMessageRoute
+  '/voice-message-translator-for-couples': typeof VoiceMessageTranslatorForCouplesRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
@@ -71,7 +89,9 @@ export interface FileRoutesById {
   '/privacy': typeof PrivacyRoute
   '/support': typeof SupportRoute
   '/terms': typeof TermsRoute
+  '/translate-voice-messages-any-app': typeof TranslateVoiceMessagesAnyAppRoute
   '/translate-whatsapp-voice-message': typeof TranslateWhatsappVoiceMessageRoute
+  '/voice-message-translator-for-couples': typeof VoiceMessageTranslatorForCouplesRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
@@ -81,7 +101,9 @@ export interface FileRouteTypes {
     | '/privacy'
     | '/support'
     | '/terms'
+    | '/translate-voice-messages-any-app'
     | '/translate-whatsapp-voice-message'
+    | '/voice-message-translator-for-couples'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
@@ -89,7 +111,9 @@ export interface FileRouteTypes {
     | '/privacy'
     | '/support'
     | '/terms'
+    | '/translate-voice-messages-any-app'
     | '/translate-whatsapp-voice-message'
+    | '/voice-message-translator-for-couples'
   id:
     | '__root__'
     | '/'
@@ -97,7 +121,9 @@ export interface FileRouteTypes {
     | '/privacy'
     | '/support'
     | '/terms'
+    | '/translate-voice-messages-any-app'
     | '/translate-whatsapp-voice-message'
+    | '/voice-message-translator-for-couples'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
@@ -106,7 +132,9 @@ export interface RootRouteChildren {
   PrivacyRoute: typeof PrivacyRoute
   SupportRoute: typeof SupportRoute
   TermsRoute: typeof TermsRoute
+  TranslateVoiceMessagesAnyAppRoute: typeof TranslateVoiceMessagesAnyAppRoute
   TranslateWhatsappVoiceMessageRoute: typeof TranslateWhatsappVoiceMessageRoute
+  VoiceMessageTranslatorForCouplesRoute: typeof VoiceMessageTranslatorForCouplesRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -146,11 +174,25 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof TermsRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/translate-voice-messages-any-app': {
+      id: '/translate-voice-messages-any-app'
+      path: '/translate-voice-messages-any-app'
+      fullPath: '/translate-voice-messages-any-app'
+      preLoaderRoute: typeof TranslateVoiceMessagesAnyAppRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/translate-whatsapp-voice-message': {
       id: '/translate-whatsapp-voice-message'
       path: '/translate-whatsapp-voice-message'
       fullPath: '/translate-whatsapp-voice-message'
       preLoaderRoute: typeof TranslateWhatsappVoiceMessageRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/voice-message-translator-for-couples': {
+      id: '/voice-message-translator-for-couples'
+      path: '/voice-message-translator-for-couples'
+      fullPath: '/voice-message-translator-for-couples'
+      preLoaderRoute: typeof VoiceMessageTranslatorForCouplesRouteImport
       parentRoute: typeof rootRouteImport
     }
   }
@@ -162,7 +204,9 @@ const rootRouteChildren: RootRouteChildren = {
   PrivacyRoute: PrivacyRoute,
   SupportRoute: SupportRoute,
   TermsRoute: TermsRoute,
+  TranslateVoiceMessagesAnyAppRoute: TranslateVoiceMessagesAnyAppRoute,
   TranslateWhatsappVoiceMessageRoute: TranslateWhatsappVoiceMessageRoute,
+  VoiceMessageTranslatorForCouplesRoute: VoiceMessageTranslatorForCouplesRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
