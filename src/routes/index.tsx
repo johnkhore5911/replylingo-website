@@ -13,7 +13,7 @@ import { absoluteUrl } from "../lib/site";
 
 const title = "ReplyLingo — Understand Any Voice Message, Reply in Your Language";
 const description =
-  "Someone sent you a voice message translated with ReplyLingo. Get the app to understand voice messages in any language and reply in your own, instantly.";
+  "ReplyLingo translates voice messages with AI so you can understand any language and reply in your own, instantly — built for WhatsApp, Telegram and every messaging app.";
 
 export const Route = createFileRoute("/")({
   head: () => ({
