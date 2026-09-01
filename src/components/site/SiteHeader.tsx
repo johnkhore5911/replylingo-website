@@ -2,12 +2,10 @@ import { Link } from "@tanstack/react-router";
 import { useState } from "react";
 import { Menu, X, Languages } from "lucide-react";
 import { motion, AnimatePresence } from "motion/react";
-import logo from '../../../public/screenshots/logo.webp'
+import logo from "../../../public/screenshots/logo.webp";
 const nav = [
+  { to: "/guides", label: "Guides" },
   { to: "/support", label: "Support" },
-  { to: "/privacy", label: "Privacy" },
-  { to: "/terms", label: "Terms" },
-  { to: "/delete-account", label: "Delete Account" },
 ] as const;
 
 export function SiteHeader() {

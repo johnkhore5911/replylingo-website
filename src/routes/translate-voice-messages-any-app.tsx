@@ -60,6 +60,23 @@ export const Route = createFileRoute("/translate-voice-messages-any-app")({
           })),
         }),
       },
+      {
+        type: "application/ld+json",
+        children: JSON.stringify({
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          itemListElement: [
+            { "@type": "ListItem", position: 1, name: "Home", item: absoluteUrl("/") },
+            { "@type": "ListItem", position: 2, name: "Guides", item: absoluteUrl("/guides") },
+            {
+              "@type": "ListItem",
+              position: 3,
+              name: "Translate a Voice Message from Any App",
+              item: absoluteUrl("/translate-voice-messages-any-app"),
+            },
+          ],
+        }),
+      },
     ],
   }),
   component: AnyAppGuide,
@@ -83,14 +100,14 @@ function AnyAppGuide() {
           <p>
             Search for a voice message translator and most of what you'll find is built for one
             platform — a WhatsApp Web extension, a Telegram bot, an Instagram-only tool. If the
-            voice note that stumped you came from a different app, you're stuck looking for
-            another tool.
+            voice note that stumped you came from a different app, you're stuck looking for another
+            tool.
           </p>
           <p>
             ReplyLingo works differently: it's a phone app that plugs into your operating system's
             share sheet — the same "Share" menu every messaging app already uses to send a file
-            elsewhere. That means it isn't tied to WhatsApp, or any single app. If you can share
-            the audio file, ReplyLingo can translate it.
+            elsewhere. That means it isn't tied to WhatsApp, or any single app. If you can share the
+            audio file, ReplyLingo can translate it.
           </p>
         </Section>
 
@@ -113,7 +130,9 @@ function AnyAppGuide() {
             ]}
           />
 
-          <h3 className="mt-6 text-lg font-semibold text-foreground">Messenger, iMessage &amp; voice memos</h3>
+          <h3 className="mt-6 text-lg font-semibold text-foreground">
+            Messenger, iMessage &amp; voice memos
+          </h3>
           <Bullets
             items={[
               "Use the built-in Share option on the voice message or audio file.",
@@ -162,6 +181,13 @@ function AnyAppGuide() {
               className="font-medium text-primary underline"
             >
               How to translate a WhatsApp voice message
+            </Link>
+            . Comparing your options first? See{" "}
+            <Link
+              to="/best-whatsapp-voice-message-translator"
+              className="font-medium text-primary underline"
+            >
+              how to choose the best voice translator
             </Link>
             .
           </p>

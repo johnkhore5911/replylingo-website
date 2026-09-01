@@ -10,22 +10,37 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as BestWhatsappVoiceMessageTranslatorRouteImport } from './routes/best-whatsapp-voice-message-translator'
 import { Route as DeleteAccountRouteImport } from './routes/delete-account'
+import { Route as GuidesRouteImport } from './routes/guides'
 import { Route as PrivacyRouteImport } from './routes/privacy'
 import { Route as SupportRouteImport } from './routes/support'
 import { Route as TermsRouteImport } from './routes/terms'
 import { Route as TranslateVoiceMessagesAnyAppRouteImport } from './routes/translate-voice-messages-any-app'
 import { Route as TranslateWhatsappVoiceMessageRouteImport } from './routes/translate-whatsapp-voice-message'
+import { Route as TranslateWhatsappVoiceMessageToEnglishRouteImport } from './routes/translate-whatsapp-voice-message-to-english'
 import { Route as VoiceMessageTranslatorForCouplesRouteImport } from './routes/voice-message-translator-for-couples'
+import { Route as VoiceMessageTranslatorForFamilyRouteImport } from './routes/voice-message-translator-for-family'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const BestWhatsappVoiceMessageTranslatorRoute =
+  BestWhatsappVoiceMessageTranslatorRouteImport.update({
+    id: '/best-whatsapp-voice-message-translator',
+    path: '/best-whatsapp-voice-message-translator',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const DeleteAccountRoute = DeleteAccountRouteImport.update({
   id: '/delete-account',
   path: '/delete-account',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const GuidesRoute = GuidesRouteImport.update({
+  id: '/guides',
+  path: '/guides',
   getParentRoute: () => rootRouteImport,
 } as any)
 const PrivacyRoute = PrivacyRouteImport.update({
@@ -55,86 +70,126 @@ const TranslateWhatsappVoiceMessageRoute =
     path: '/translate-whatsapp-voice-message',
     getParentRoute: () => rootRouteImport,
   } as any)
+const TranslateWhatsappVoiceMessageToEnglishRoute =
+  TranslateWhatsappVoiceMessageToEnglishRouteImport.update({
+    id: '/translate-whatsapp-voice-message-to-english',
+    path: '/translate-whatsapp-voice-message-to-english',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const VoiceMessageTranslatorForCouplesRoute =
   VoiceMessageTranslatorForCouplesRouteImport.update({
     id: '/voice-message-translator-for-couples',
     path: '/voice-message-translator-for-couples',
     getParentRoute: () => rootRouteImport,
   } as any)
+const VoiceMessageTranslatorForFamilyRoute =
+  VoiceMessageTranslatorForFamilyRouteImport.update({
+    id: '/voice-message-translator-for-family',
+    path: '/voice-message-translator-for-family',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/best-whatsapp-voice-message-translator': typeof BestWhatsappVoiceMessageTranslatorRoute
   '/delete-account': typeof DeleteAccountRoute
+  '/guides': typeof GuidesRoute
   '/privacy': typeof PrivacyRoute
   '/support': typeof SupportRoute
   '/terms': typeof TermsRoute
   '/translate-voice-messages-any-app': typeof TranslateVoiceMessagesAnyAppRoute
   '/translate-whatsapp-voice-message': typeof TranslateWhatsappVoiceMessageRoute
+  '/translate-whatsapp-voice-message-to-english': typeof TranslateWhatsappVoiceMessageToEnglishRoute
   '/voice-message-translator-for-couples': typeof VoiceMessageTranslatorForCouplesRoute
+  '/voice-message-translator-for-family': typeof VoiceMessageTranslatorForFamilyRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/best-whatsapp-voice-message-translator': typeof BestWhatsappVoiceMessageTranslatorRoute
   '/delete-account': typeof DeleteAccountRoute
+  '/guides': typeof GuidesRoute
   '/privacy': typeof PrivacyRoute
   '/support': typeof SupportRoute
   '/terms': typeof TermsRoute
   '/translate-voice-messages-any-app': typeof TranslateVoiceMessagesAnyAppRoute
   '/translate-whatsapp-voice-message': typeof TranslateWhatsappVoiceMessageRoute
+  '/translate-whatsapp-voice-message-to-english': typeof TranslateWhatsappVoiceMessageToEnglishRoute
   '/voice-message-translator-for-couples': typeof VoiceMessageTranslatorForCouplesRoute
+  '/voice-message-translator-for-family': typeof VoiceMessageTranslatorForFamilyRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/best-whatsapp-voice-message-translator': typeof BestWhatsappVoiceMessageTranslatorRoute
   '/delete-account': typeof DeleteAccountRoute
+  '/guides': typeof GuidesRoute
   '/privacy': typeof PrivacyRoute
   '/support': typeof SupportRoute
   '/terms': typeof TermsRoute
   '/translate-voice-messages-any-app': typeof TranslateVoiceMessagesAnyAppRoute
   '/translate-whatsapp-voice-message': typeof TranslateWhatsappVoiceMessageRoute
+  '/translate-whatsapp-voice-message-to-english': typeof TranslateWhatsappVoiceMessageToEnglishRoute
   '/voice-message-translator-for-couples': typeof VoiceMessageTranslatorForCouplesRoute
+  '/voice-message-translator-for-family': typeof VoiceMessageTranslatorForFamilyRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
   fullPaths:
     | '/'
+    | '/best-whatsapp-voice-message-translator'
     | '/delete-account'
+    | '/guides'
     | '/privacy'
     | '/support'
     | '/terms'
     | '/translate-voice-messages-any-app'
     | '/translate-whatsapp-voice-message'
+    | '/translate-whatsapp-voice-message-to-english'
     | '/voice-message-translator-for-couples'
+    | '/voice-message-translator-for-family'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
+    | '/best-whatsapp-voice-message-translator'
     | '/delete-account'
+    | '/guides'
     | '/privacy'
     | '/support'
     | '/terms'
     | '/translate-voice-messages-any-app'
     | '/translate-whatsapp-voice-message'
+    | '/translate-whatsapp-voice-message-to-english'
     | '/voice-message-translator-for-couples'
+    | '/voice-message-translator-for-family'
   id:
     | '__root__'
     | '/'
+    | '/best-whatsapp-voice-message-translator'
     | '/delete-account'
+    | '/guides'
     | '/privacy'
     | '/support'
     | '/terms'
     | '/translate-voice-messages-any-app'
     | '/translate-whatsapp-voice-message'
+    | '/translate-whatsapp-voice-message-to-english'
     | '/voice-message-translator-for-couples'
+    | '/voice-message-translator-for-family'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  BestWhatsappVoiceMessageTranslatorRoute: typeof BestWhatsappVoiceMessageTranslatorRoute
   DeleteAccountRoute: typeof DeleteAccountRoute
+  GuidesRoute: typeof GuidesRoute
   PrivacyRoute: typeof PrivacyRoute
   SupportRoute: typeof SupportRoute
   TermsRoute: typeof TermsRoute
   TranslateVoiceMessagesAnyAppRoute: typeof TranslateVoiceMessagesAnyAppRoute
   TranslateWhatsappVoiceMessageRoute: typeof TranslateWhatsappVoiceMessageRoute
+  TranslateWhatsappVoiceMessageToEnglishRoute: typeof TranslateWhatsappVoiceMessageToEnglishRoute
   VoiceMessageTranslatorForCouplesRoute: typeof VoiceMessageTranslatorForCouplesRoute
+  VoiceMessageTranslatorForFamilyRoute: typeof VoiceMessageTranslatorForFamilyRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -146,11 +201,25 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/best-whatsapp-voice-message-translator': {
+      id: '/best-whatsapp-voice-message-translator'
+      path: '/best-whatsapp-voice-message-translator'
+      fullPath: '/best-whatsapp-voice-message-translator'
+      preLoaderRoute: typeof BestWhatsappVoiceMessageTranslatorRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/delete-account': {
       id: '/delete-account'
       path: '/delete-account'
       fullPath: '/delete-account'
       preLoaderRoute: typeof DeleteAccountRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/guides': {
+      id: '/guides'
+      path: '/guides'
+      fullPath: '/guides'
+      preLoaderRoute: typeof GuidesRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/privacy': {
@@ -188,6 +257,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof TranslateWhatsappVoiceMessageRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/translate-whatsapp-voice-message-to-english': {
+      id: '/translate-whatsapp-voice-message-to-english'
+      path: '/translate-whatsapp-voice-message-to-english'
+      fullPath: '/translate-whatsapp-voice-message-to-english'
+      preLoaderRoute: typeof TranslateWhatsappVoiceMessageToEnglishRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/voice-message-translator-for-couples': {
       id: '/voice-message-translator-for-couples'
       path: '/voice-message-translator-for-couples'
@@ -195,18 +271,31 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof VoiceMessageTranslatorForCouplesRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/voice-message-translator-for-family': {
+      id: '/voice-message-translator-for-family'
+      path: '/voice-message-translator-for-family'
+      fullPath: '/voice-message-translator-for-family'
+      preLoaderRoute: typeof VoiceMessageTranslatorForFamilyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  BestWhatsappVoiceMessageTranslatorRoute:
+    BestWhatsappVoiceMessageTranslatorRoute,
   DeleteAccountRoute: DeleteAccountRoute,
+  GuidesRoute: GuidesRoute,
   PrivacyRoute: PrivacyRoute,
   SupportRoute: SupportRoute,
   TermsRoute: TermsRoute,
   TranslateVoiceMessagesAnyAppRoute: TranslateVoiceMessagesAnyAppRoute,
   TranslateWhatsappVoiceMessageRoute: TranslateWhatsappVoiceMessageRoute,
+  TranslateWhatsappVoiceMessageToEnglishRoute:
+    TranslateWhatsappVoiceMessageToEnglishRoute,
   VoiceMessageTranslatorForCouplesRoute: VoiceMessageTranslatorForCouplesRoute,
+  VoiceMessageTranslatorForFamilyRoute: VoiceMessageTranslatorForFamilyRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

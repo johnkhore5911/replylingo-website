@@ -1,4 +1,4 @@
-import { createFileRoute } from "@tanstack/react-router";
+import { createFileRoute, Link } from "@tanstack/react-router";
 import {
   Accordion,
   AccordionContent,
@@ -60,6 +60,23 @@ export const Route = createFileRoute("/translate-whatsapp-voice-message")({
           })),
         }),
       },
+      {
+        type: "application/ld+json",
+        children: JSON.stringify({
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          itemListElement: [
+            { "@type": "ListItem", position: 1, name: "Home", item: absoluteUrl("/") },
+            { "@type": "ListItem", position: 2, name: "Guides", item: absoluteUrl("/guides") },
+            {
+              "@type": "ListItem",
+              position: 3,
+              name: "How to Translate a WhatsApp Voice Message",
+              item: absoluteUrl("/translate-whatsapp-voice-message"),
+            },
+          ],
+        }),
+      },
     ],
   }),
   component: GuidePage,
@@ -82,17 +99,20 @@ function GuidePage() {
         <Section title="Does WhatsApp translate voice messages?">
           <p>
             <strong className="text-foreground">No — not yet.</strong> WhatsApp rolled out message
-            translation in September 2025, and as of today it only covers typed text: long-press
-            any text message and choose "Translate," in one-to-one chats, groups and channels.
+            translation in September 2025, and as of today it only covers typed text: long-press any
+            text message and choose "Translate," in one-to-one chats, groups and channels.
           </p>
           <p>
             WhatsApp can also transcribe some voice messages into text, in a limited set of
             languages, if you turn it on under Settings → Chats → Voice Message Transcripts. But
-            transcription isn't translation — it converts speech to text in the{" "}
-            <em>same</em> language it was spoken in. If the voice note is in a language you don't
-            speak, a transcript in that same language doesn't help you.
+            transcription isn't translation — it converts speech to text in the <em>same</em>{" "}
+            language it was spoken in. If the voice note is in a language you don't speak, a
+            transcript in that same language doesn't help you.
           </p>
-          <p>So for an actual voice note, in a language you don't understand, you need something else.</p>
+          <p>
+            So for an actual voice note, in a language you don't understand, you need something
+            else.
+          </p>
         </Section>
 
         <Section title="3 ways to translate a WhatsApp voice message" delay={0.04}>
@@ -107,8 +127,8 @@ function GuidePage() {
             ]}
           />
           <p>
-            Works with zero extra apps, but it only works if you can already make out enough of
-            the spoken words to transcribe them — which defeats the purpose if you don't speak the
+            Works with zero extra apps, but it only works if you can already make out enough of the
+            spoken words to transcribe them — which defeats the purpose if you don't speak the
             language at all.
           </p>
 
@@ -123,9 +143,9 @@ function GuidePage() {
             ]}
           />
           <p>
-            Only useful if the transcript language matches the language the voice note was
-            recorded in — it does not translate. You'd still need to copy the transcript into a
-            translator yourself, and only some languages are supported at all.
+            Only useful if the transcript language matches the language the voice note was recorded
+            in — it does not translate. You'd still need to copy the transcript into a translator
+            yourself, and only some languages are supported at all.
           </p>
 
           <h3 className="mt-6 text-lg font-semibold text-foreground">
@@ -171,11 +191,11 @@ function GuidePage() {
 
         <Section title="Why not just use Google Translate's app?" delay={0.04}>
           <p>
-            Google Translate is excellent for text and live conversations held around one phone,
-            but it has no way to accept a voice note file someone already sent you — you'd still
-            have to transcribe it manually first, which is method 1 above. ReplyLingo is built
-            specifically for the file-sharing moment: the voice note comes in as a file, and that
-            file is what gets translated, spoken back, and replied to.
+            Google Translate is excellent for text and live conversations held around one phone, but
+            it has no way to accept a voice note file someone already sent you — you'd still have to
+            transcribe it manually first, which is method 1 above. ReplyLingo is built specifically
+            for the file-sharing moment: the voice note comes in as a file, and that file is what
+            gets translated, spoken back, and replied to.
           </p>
         </Section>
 
@@ -195,6 +215,24 @@ function GuidePage() {
               </AccordionItem>
             ))}
           </Accordion>
+        </Reveal>
+
+        <Reveal className="mt-4 flex flex-col items-center gap-1 text-center text-sm text-muted-foreground">
+          <span>Related guides:</span>
+          <span className="flex flex-wrap justify-center gap-x-4 gap-y-1">
+            <Link
+              to="/translate-whatsapp-voice-message-to-english"
+              className="font-medium text-primary underline"
+            >
+              Translate to English specifically
+            </Link>
+            <Link
+              to="/best-whatsapp-voice-message-translator"
+              className="font-medium text-primary underline"
+            >
+              How to pick the best translator
+            </Link>
+          </span>
         </Reveal>
 
         <Reveal className="surface-card bg-gradient-primary mt-10 flex flex-col items-center gap-4 p-8 text-center text-primary-foreground sm:p-10">

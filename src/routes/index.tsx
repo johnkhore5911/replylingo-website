@@ -11,9 +11,9 @@ import { Reveal } from "../components/site/Reveal";
 import { DownloadButtons } from "../components/site/DownloadButtons";
 import { absoluteUrl } from "../lib/site";
 
-const title = "ReplyLingo — Understand Any Voice Message, Reply in Your Language";
+const title = "WhatsApp Voice Message Translator — ReplyLingo";
 const description =
-  "ReplyLingo translates voice messages with AI so you can understand any language and reply in your own, instantly — built for WhatsApp, Telegram and every messaging app.";
+  "ReplyLingo is the AI voice message translator for WhatsApp. Understand any voice note in 100+ languages and reply back in your own, instantly — free to start.";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -25,6 +25,20 @@ export const Route = createFileRoute("/")({
       { property: "og:url", content: absoluteUrl("/") },
     ],
     links: [{ rel: "canonical", href: absoluteUrl("/") }],
+    scripts: [
+      {
+        type: "application/ld+json",
+        children: JSON.stringify({
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          mainEntity: faqs.map((f) => ({
+            "@type": "Question",
+            name: f.q,
+            acceptedAnswer: { "@type": "Answer", text: f.a },
+          })),
+        }),
+      },
+    ],
   }),
   component: Index,
 });
@@ -134,8 +148,8 @@ function Index() {
               transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
               className="text-4xl font-bold text-balance sm:text-6xl"
             >
-              Understand any voice message.{" "}
-              <span className="text-gradient">Reply in your own language.</span>
+              The WhatsApp voice message translator{" "}
+              <span className="text-gradient">that replies for you.</span>
             </motion.h1>
             <motion.p
               initial={{ opacity: 0, y: 16 }}
@@ -144,8 +158,8 @@ function Index() {
               className="mx-auto mt-5 max-w-xl text-base leading-relaxed text-pretty text-muted-foreground sm:text-lg lg:mx-0"
             >
               ReplyLingo uses AI to translate voice messages in seconds — private, accurate and
-              beautifully simple. If someone just sent you a message translated with ReplyLingo,
-              this is the app that made it happen.
+              beautifully simple. If someone just sent you a WhatsApp voice note translated with
+              ReplyLingo, this is the app that made it happen.
             </motion.p>
 
             <motion.div
@@ -188,8 +202,8 @@ function Index() {
             <img
               src="/screenshots/hero-app-preview2.webp"
               alt="ReplyLingo translating a voice message from Amma in Punjabi and preparing a spoken reply"
-              width={760}
-              height={1061}
+              width={1024}
+              height={1536}
               className="w-full rounded-[2rem] shadow-lift"
               loading="eager"
               fetchPriority="high"
@@ -262,7 +276,9 @@ function Index() {
       {/* ---------------------------------------------------------- */}
       <div className="mx-auto mb-20 max-w-3xl px-5 sm:mb-24">
         <Reveal className="mb-6 text-center">
-          <h2 className="text-2xl font-semibold sm:text-3xl">Questions people ask before downloading</h2>
+          <h2 className="text-2xl font-semibold sm:text-3xl">
+            Questions people ask before downloading
+          </h2>
         </Reveal>
         <Reveal className="surface-card px-6 py-2 sm:px-8">
           <Accordion type="single" collapsible className="w-full">
@@ -280,9 +296,17 @@ function Index() {
         </Reveal>
         <Reveal className="mt-4 text-center text-sm text-muted-foreground">
           Want the full breakdown?{" "}
-          <Link to="/translate-whatsapp-voice-message" className="font-medium text-primary underline">
+          <Link
+            to="/translate-whatsapp-voice-message"
+            className="font-medium text-primary underline"
+          >
             How to translate a WhatsApp voice message
+          </Link>{" "}
+          or see{" "}
+          <Link to="/guides" className="font-medium text-primary underline">
+            every guide
           </Link>
+          .
         </Reveal>
       </div>
 

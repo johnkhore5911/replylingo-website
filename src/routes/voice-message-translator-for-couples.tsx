@@ -60,6 +60,23 @@ export const Route = createFileRoute("/voice-message-translator-for-couples")({
           })),
         }),
       },
+      {
+        type: "application/ld+json",
+        children: JSON.stringify({
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          itemListElement: [
+            { "@type": "ListItem", position: 1, name: "Home", item: absoluteUrl("/") },
+            { "@type": "ListItem", position: 2, name: "Guides", item: absoluteUrl("/guides") },
+            {
+              "@type": "ListItem",
+              position: 3,
+              name: "Voice Message Translator for Couples",
+              item: absoluteUrl("/voice-message-translator-for-couples"),
+            },
+          ],
+        }),
+      },
     ],
   }),
   component: CouplesGuide,
@@ -81,14 +98,14 @@ function CouplesGuide() {
 
         <Section title="Why text translation isn't quite enough">
           <p>
-            Typing into a translator works for logistics — "call me at 8," "did you eat." But a
-            lot of what makes a relationship feel close isn't the words alone, it's hearing them:
-            tone, warmth, the little pause before someone says something they mean. Voice notes
-            carry that. A translated wall of text doesn't.
+            Typing into a translator works for logistics — "call me at 8," "did you eat." But a lot
+            of what makes a relationship feel close isn't the words alone, it's hearing them: tone,
+            warmth, the little pause before someone says something they mean. Voice notes carry
+            that. A translated wall of text doesn't.
           </p>
           <p>
-            That's the specific gap ReplyLingo is built for — not replacing how you already talk
-            to each other, just removing the language barrier from it.
+            That's the specific gap ReplyLingo is built for — not replacing how you already talk to
+            each other, just removing the language barrier from it.
           </p>
         </Section>
 
@@ -102,8 +119,8 @@ function CouplesGuide() {
             ]}
           />
           <p>
-            Nobody has to switch languages, type a message they're not comfortable writing, or
-            wait for the other person to be free for a video call. It fits into the exact rhythm a
+            Nobody has to switch languages, type a message they're not comfortable writing, or wait
+            for the other person to be free for a video call. It fits into the exact rhythm a
             long-distance or cross-language relationship already runs on.
           </p>
         </Section>
@@ -136,8 +153,8 @@ function CouplesGuide() {
             To be upfront: ReplyLingo translates voice <em>messages</em>, not live phone or video
             calls in real time. If your relationship runs mostly on scheduled video calls, a
             live-conversation translator is a better fit for that specific moment. If it runs on
-            voice notes sent throughout the day — which is how most messaging apps actually get
-            used — this is built for exactly that.
+            voice notes sent throughout the day — which is how most messaging apps actually get used
+            — this is built for exactly that.
           </p>
         </Section>
 
@@ -159,15 +176,28 @@ function CouplesGuide() {
           </Accordion>
         </Reveal>
 
-        <Reveal className="mt-4 text-center text-sm text-muted-foreground">
-          Voice note from a different app entirely?{" "}
-          <Link to="/translate-voice-messages-any-app" className="font-medium text-primary underline">
-            Translate a voice message from any app
-          </Link>
+        <Reveal className="mt-4 flex flex-col items-center gap-1 text-center text-sm text-muted-foreground">
+          <span>Related guides:</span>
+          <span className="flex flex-wrap justify-center gap-x-4 gap-y-1">
+            <Link
+              to="/translate-voice-messages-any-app"
+              className="font-medium text-primary underline"
+            >
+              Translate a voice message from any app
+            </Link>
+            <Link
+              to="/voice-message-translator-for-family"
+              className="font-medium text-primary underline"
+            >
+              Translator for family across languages
+            </Link>
+          </span>
         </Reveal>
 
         <Reveal className="surface-card bg-gradient-primary mt-10 flex flex-col items-center gap-4 p-8 text-center text-primary-foreground sm:p-10">
-          <h2 className="text-2xl font-bold sm:text-3xl">Say it once. It arrives in their language.</h2>
+          <h2 className="text-2xl font-bold sm:text-3xl">
+            Say it once. It arrives in their language.
+          </h2>
           <p className="max-w-md text-sm text-primary-foreground/90">
             Free to start. No account required.
           </p>
