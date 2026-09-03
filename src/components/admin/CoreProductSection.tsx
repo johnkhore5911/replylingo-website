@@ -1,6 +1,7 @@
 import { buildCoreProductFunnel } from "@/lib/analytics-derive";
 import type { FunnelReport } from "@/lib/analytics-types";
 import { FunnelStages } from "./FunnelStages";
+import { StatBar } from "./AdminPrimitives";
 
 const SCREEN_LABELS: Record<string, string> = {
   translate: "Translate",
@@ -25,6 +26,35 @@ export function CoreProductSection({ report }: { report: FunnelReport }) {
               <div className="text-xs text-muted-foreground">{SCREEN_LABELS[screen] ?? screen}</div>
             </div>
           ))}
+        </div>
+      </div>
+
+      <div>
+        <h3 className="mb-3 text-sm font-semibold text-foreground">Record screen usage</h3>
+        <div className="rounded-xl border border-border/70 p-4">
+          <div className="flex flex-col gap-3">
+            <StatBar
+              label="Reached Record tab"
+              count={report.recordUsage.reached}
+              pct={report.recordUsage.reachedPct}
+              barColorClassName="bg-chart-2"
+              detail="of app opens"
+            />
+            <StatBar
+              label="Actually used it (selected audio)"
+              count={report.recordUsage.audioSelected}
+              pct={report.recordUsage.audioSelectedPct}
+              barColorClassName="bg-primary"
+              detail="of Record reachers"
+            />
+            <StatBar
+              label="Translation succeeded"
+              count={report.recordUsage.translationSucceeded}
+              pct={report.recordUsage.successRate}
+              barColorClassName="bg-emerald-500"
+              detail="success rate of attempts"
+            />
+          </div>
         </div>
       </div>
 

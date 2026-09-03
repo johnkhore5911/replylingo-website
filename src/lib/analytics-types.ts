@@ -33,6 +33,30 @@ export type CoreFunnelStep = {
   pctOfAppOpens: number;
 };
 
+export type RecordUsage = {
+  reached: number;
+  reachedPct: number;
+  audioSelected: number;
+  audioSelectedPct: number;
+  translationStarted: number;
+  translationSucceeded: number;
+  successRate: number;
+};
+
+export type SegmentStats = {
+  appOpens: number;
+  translationsAttempted: number;
+  translationsSucceeded: number;
+  successRate: number;
+};
+
+export type DailyTrendPoint = {
+  date: string; // YYYY-MM-DD
+  appOpens: number;
+  signups: number;
+  translationsSucceeded: number;
+};
+
 export type FunnelReport = {
   success: boolean;
   range: { from: string; to: string };
@@ -65,6 +89,10 @@ export type FunnelReport = {
   };
   failureBreakdown: Record<string, number>;
   coreSuccessFunnel: CoreFunnelStep[];
+  recordUsage: RecordUsage;
+  platformBreakdown: Record<string, SegmentStats>;
+  versionBreakdown: Record<string, SegmentStats>;
+  dailyTrend: DailyTrendPoint[];
   retention: Record<string, RetentionBucket>;
 };
 

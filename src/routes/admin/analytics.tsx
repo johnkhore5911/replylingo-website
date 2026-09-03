@@ -20,6 +20,8 @@ import { SignupBreakdown } from "@/components/admin/SignupBreakdown";
 import { PermissionsBreakdown } from "@/components/admin/PermissionsBreakdown";
 import { CoreProductSection } from "@/components/admin/CoreProductSection";
 import { FailureBreakdown } from "@/components/admin/FailureBreakdown";
+import { DailyTrendChart } from "@/components/admin/DailyTrendChart";
+import { PlatformVersionBreakdown } from "@/components/admin/PlatformVersionBreakdown";
 import { RetentionChart } from "@/components/admin/RetentionChart";
 import { UserJourneyExplorer } from "@/components/admin/UserJourneyExplorer";
 
@@ -41,12 +43,14 @@ export const Route = createFileRoute("/admin/analytics")({
 
 const SECTIONS = [
   { id: "overview", label: "Overview" },
+  { id: "trend", label: "Daily Trend" },
   { id: "funnel", label: "User Funnel" },
   { id: "onboarding", label: "Onboarding" },
   { id: "signup", label: "Signup" },
   { id: "permissions", label: "Permissions" },
   { id: "core-product", label: "Core Product" },
   { id: "failures", label: "Failures" },
+  { id: "devices", label: "Platform & Version" },
   { id: "retention", label: "Retention" },
   { id: "journey", label: "User Journey" },
 ] as const;
@@ -188,6 +192,15 @@ function AnalyticsDashboard() {
             </section>
 
             <AdminSection
+              title="Daily Trend"
+              description="App opens, signups, and successful translations, day by day."
+              className="scroll-mt-24"
+            >
+              <div id="trend" />
+              <DailyTrendChart trend={data.dailyTrend} />
+            </AdminSection>
+
+            <AdminSection
               title="User Funnel"
               description="App open through first successful translation — every drop-off along the way."
               className="scroll-mt-24"
@@ -239,6 +252,18 @@ function AnalyticsDashboard() {
             >
               <div id="failures" />
               <FailureBreakdown report={data} />
+            </AdminSection>
+
+            <AdminSection
+              title="Platform & Version"
+              description="Is one platform or app version behaving worse than the others?"
+              className="scroll-mt-24"
+            >
+              <div id="devices" />
+              <PlatformVersionBreakdown
+                platformBreakdown={data.platformBreakdown}
+                versionBreakdown={data.versionBreakdown}
+              />
             </AdminSection>
 
             <AdminSection
