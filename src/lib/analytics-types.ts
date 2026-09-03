@@ -1,0 +1,103 @@
+// Mirrors the JSON shape returned by ReplyLingo_Backend's
+// GET /api/admin/funnel and GET /api/admin/user-journey (see
+// ReplyLingo_Backend/src/controllers/admin.controller.js). Kept in one
+// place so the dashboard never guesses at field names.
+
+export type CountPct = { count: number; pct: number };
+
+export type SlideStats = {
+  reached: number;
+  reachedPct: number;
+  completed: number;
+  completedPct: number;
+};
+
+export type PermissionStats = {
+  shown: number;
+  granted: number;
+  grantedPct: number;
+  denied: number;
+  deniedPct: number;
+};
+
+export type RetentionBucket = {
+  eligible: number;
+  returned: number;
+  pct: number;
+};
+
+export type CoreFunnelStep = {
+  key: string;
+  label: string;
+  count: number;
+  pctOfAppOpens: number;
+};
+
+export type FunnelReport = {
+  success: boolean;
+  range: { from: string; to: string };
+  totals: {
+    appOpened: number;
+    appOpensTotal: number;
+    firstTimeOpens: number;
+    returningOpens: number;
+    onboardingStarted: number;
+    onboardingCompleted: number;
+    signupStarted: number;
+    signupCompleted: number;
+  };
+  onboardingDropOff: Record<string, SlideStats>;
+  onboardingCompletionRate: number;
+  signup: {
+    reached: number;
+    completed: number;
+    completionRate: number;
+    byMethod: Record<string, CountPct>;
+  };
+  permissions: Record<string, PermissionStats>;
+  coreProduct: {
+    translateScreenReached: number;
+    audioSelected: number;
+    translationAttempted: number;
+    translationSucceeded: number;
+    translationFailed: number;
+    screensReached: Record<string, number>;
+  };
+  failureBreakdown: Record<string, number>;
+  coreSuccessFunnel: CoreFunnelStep[];
+  retention: Record<string, RetentionBucket>;
+};
+
+// Backend privacy rule guarantees params only ever hold safe primitives
+// (never raw objects/arrays) — typed narrowly here so the value is provably
+// JSON-serializable across the server-function RPC boundary.
+export type JourneyEventParams = Record<string, string | number | boolean | null>;
+
+export type JourneyEvent = {
+  name: string;
+  params: JourneyEventParams;
+  platform: string | null;
+  uid: string | null;
+  at: string;
+};
+
+export type JourneySummary = {
+  distinctId: string;
+  uid: string | null;
+  firstSeenAt: string;
+  lastSeenAt: string;
+  appOpens: number;
+  translationAttempts: number;
+  translationSuccesses: number;
+  lastSuccessfulTranslationAt: string | null;
+};
+
+export type UserJourneyReport = {
+  success: boolean;
+  summary: JourneySummary | null;
+  events: JourneyEvent[];
+};
+
+export const RETENTION_DAY_ORDER = ["d1", "d3", "d7", "d14", "d30"] as const;
+
+export const ONBOARDING_SLIDE_COUNT = 4;
