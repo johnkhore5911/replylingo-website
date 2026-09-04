@@ -29,7 +29,7 @@ const faqs = [
   },
   {
     q: "Does ReplyLingo work on Android?",
-    a: "ReplyLingo is live on iOS today. The Android version is in closed testing and launching soon.",
+    a: "Yes — ReplyLingo is live on both the App Store and Google Play.",
   },
   {
     q: "Is my data safe with a voice translator app?",
@@ -171,9 +171,8 @@ function BestTranslatorGuide() {
           </p>
           <p>
             To be upfront about what it isn't: ReplyLingo translates voice <em>messages</em>, not
-            live phone or video calls, and it's iOS-only today with Android in closed testing. If
-            your use case is real-time call translation, or you need Android right now, look
-            elsewhere for those specific needs.
+            live phone or video calls. If your use case is real-time call translation, look
+            elsewhere for that specific need.
           </p>
         </Section>
 

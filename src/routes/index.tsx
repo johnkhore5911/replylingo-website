@@ -112,8 +112,8 @@ const faqs = [
     a: "Yes. After ReplyLingo translates your reply, it hands off straight to your phone's share sheet so you can send it back through WhatsApp — or wherever the conversation is happening.",
   },
   {
-    q: "When is Android launching?",
-    a: "ReplyLingo is live on iOS today. The Android version is in closed testing now and launching soon.",
+    q: "Is ReplyLingo available on Android?",
+    a: "Yes — ReplyLingo is live on both the App Store and Google Play.",
   },
 ] as const;
 
@@ -140,7 +140,7 @@ function Index() {
               transition={{ duration: 0.5 }}
               className="mb-4 inline-flex rounded-full border border-border bg-card px-3.5 py-1.5 text-xs font-semibold tracking-wide text-primary uppercase"
             >
-              iOS · Android coming soon
+              iOS · Android
             </motion.p>
             <motion.h1
               initial={{ opacity: 0, y: 16 }}

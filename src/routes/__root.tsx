@@ -138,7 +138,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
             priceCurrency: "USD",
             category: "Freemium",
           },
-          downloadUrl: "https://apps.apple.com/ph/app/replylingo/id6796236720",
+          downloadUrl: "https://apps.apple.com/kz/app/replylingo-voice-translator/id6796236720",
         }),
       },
     ],
