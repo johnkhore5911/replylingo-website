@@ -12,6 +12,15 @@ type AdminSessionData = {
   isAdmin?: boolean;
 };
 
+/** True once ADMIN_SESSION_SECRET is set to a usable value. Callers should
+ * check this before touching the session so a missing production env var
+ * degrades to "not authenticated" instead of throwing and crashing the
+ * whole SSR response (see getAdminSessionConfig). */
+export function isAdminSessionConfigured(): boolean {
+  const password = process.env["ADMIN_SESSION_SECRET"];
+  return Boolean(password && password.length >= 32);
+}
+
 // Read env vars inside the function, not at module scope — module-level
 // reads happen before any request exists and are unsafe on edge runtimes.
 export function getAdminSessionConfig() {
