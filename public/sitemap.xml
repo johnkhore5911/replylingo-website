@@ -43,8 +43,14 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://www.replylingo.com/whatsapp-voice-message-transcripts</loc>
+    <lastmod>2026-09-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://www.replylingo.com/guides</loc>
-    <lastmod>2026-09-01</lastmod>
+    <lastmod>2026-09-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>

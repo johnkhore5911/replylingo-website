@@ -104,8 +104,14 @@ function GuidePage() {
           </p>
           <p>
             WhatsApp can also transcribe some voice messages into text, in a limited set of
-            languages, if you turn it on under Settings → Chats → Voice Message Transcripts. But
-            transcription isn't translation — it converts speech to text in the <em>same</em>{" "}
+            languages, if you turn it on under Settings → Chats → Voice Message Transcripts (see{" "}
+            <Link
+              to="/whatsapp-voice-message-transcripts"
+              className="font-medium text-primary underline"
+            >
+              how Voice Message Transcripts works
+            </Link>
+            ). But transcription isn't translation — it converts speech to text in the <em>same</em>{" "}
             language it was spoken in. If the voice note is in a language you don't speak, a
             transcript in that same language doesn't help you.
           </p>

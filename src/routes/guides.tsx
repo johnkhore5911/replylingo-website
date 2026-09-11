@@ -38,6 +38,11 @@ const guides = [
     title: "Best WhatsApp Voice Message Translator",
     body: "What actually separates a real voice translator from a transcription tool, and 5 questions to ask before choosing one.",
   },
+  {
+    to: "/whatsapp-voice-message-transcripts",
+    title: "WhatsApp Voice Message Transcripts, Explained",
+    body: "How WhatsApp's built-in transcript feature works, why it isn't translation, and what to do when it doesn't show up.",
+  },
 ] as const;
 
 export const Route = createFileRoute("/guides")({
