@@ -94,6 +94,18 @@ export type FunnelReport = {
     tutorialTapped: number;
     tutorialTappedPct: number;
   };
+  monetization: {
+    paywallViewed: number;
+    purchaseStarted: number;
+    purchaseCompleted: number;
+    purchaseFailed: number;
+    restorePurchase: number;
+    clickThroughRate: number;
+    conversionRate: number;
+    purchaseSuccessRate: number;
+    viewsBySource: Record<string, CountPct>;
+    failuresByType: Record<string, CountPct>;
+  };
   failureBreakdown: Record<string, number>;
   coreSuccessFunnel: CoreFunnelStep[];
   recordUsage: RecordUsage;

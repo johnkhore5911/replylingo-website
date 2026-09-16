@@ -101,6 +101,22 @@ export function buildCoreProductFunnel(report: FunnelReport): FunnelStage[] {
   );
 }
 
+/** Paywall funnel: viewed -> tapped into a purchase -> actually bought.
+ * Denominator is paywall views, not app opens, since the interesting
+ * question here is "of people who saw the paywall, how many converted." */
+export function buildMonetizationFunnel(report: FunnelReport): FunnelStage[] {
+  const total = report.monetization.paywallViewed;
+  return toStages(total, [
+    { key: "paywall_viewed", label: "Paywall viewed", count: report.monetization.paywallViewed },
+    { key: "purchase_started", label: "Tapped a plan", count: report.monetization.purchaseStarted },
+    {
+      key: "purchase_completed",
+      label: "Purchase completed",
+      count: report.monetization.purchaseCompleted,
+    },
+  ]);
+}
+
 export function onboardingSlideNumbers(report: FunnelReport): number[] {
   return Object.keys(report.onboardingDropOff)
     .map((key) => Number(key.replace("slide_", "")))

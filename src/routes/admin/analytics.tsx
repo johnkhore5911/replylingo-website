@@ -19,6 +19,7 @@ import { OnboardingBreakdown } from "@/components/admin/OnboardingBreakdown";
 import { SignupBreakdown } from "@/components/admin/SignupBreakdown";
 import { PermissionsBreakdown } from "@/components/admin/PermissionsBreakdown";
 import { CoreProductSection } from "@/components/admin/CoreProductSection";
+import { MonetizationSection } from "@/components/admin/MonetizationSection";
 import { FailureBreakdown } from "@/components/admin/FailureBreakdown";
 import { DailyTrendChart } from "@/components/admin/DailyTrendChart";
 import { PlatformVersionBreakdown } from "@/components/admin/PlatformVersionBreakdown";
@@ -49,6 +50,7 @@ const SECTIONS = [
   { id: "signup", label: "Signup" },
   { id: "permissions", label: "Permissions" },
   { id: "core-product", label: "Core Product" },
+  { id: "monetization", label: "Monetization" },
   { id: "failures", label: "Failures" },
   { id: "devices", label: "Platform & Version" },
   { id: "retention", label: "Retention" },
@@ -243,6 +245,15 @@ function AnalyticsDashboard() {
             >
               <div id="core-product" />
               <CoreProductSection report={data} />
+            </AdminSection>
+
+            <AdminSection
+              title="Monetization"
+              description="Paywall views, how many tap into a plan, and how many actually buy."
+              className="scroll-mt-24"
+            >
+              <div id="monetization" />
+              <MonetizationSection report={data} />
             </AdminSection>
 
             <AdminSection
