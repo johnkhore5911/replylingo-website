@@ -30,6 +30,28 @@ export function CoreProductSection({ report }: { report: FunnelReport }) {
       </div>
 
       <div>
+        <h3 className="mb-3 text-sm font-semibold text-foreground">Translate screen engagement</h3>
+        <div className="rounded-xl border border-border/70 p-4">
+          <div className="flex flex-col gap-3">
+            <StatBar
+              label="Tried the sample voice note"
+              count={report.translateScreenEngagement.sampleTapped}
+              pct={report.translateScreenEngagement.sampleTappedPct}
+              barColorClassName="bg-primary"
+              detail="of Translate reachers"
+            />
+            <StatBar
+              label="Opened the WhatsApp tutorial"
+              count={report.translateScreenEngagement.tutorialTapped}
+              pct={report.translateScreenEngagement.tutorialTappedPct}
+              barColorClassName="bg-chart-2"
+              detail="of Translate reachers"
+            />
+          </div>
+        </div>
+      </div>
+
+      <div>
         <h3 className="mb-3 text-sm font-semibold text-foreground">Record screen usage</h3>
         <div className="rounded-xl border border-border/70 p-4">
           <div className="flex flex-col gap-3">

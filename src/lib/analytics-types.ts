@@ -87,6 +87,13 @@ export type FunnelReport = {
     translationFailed: number;
     screensReached: Record<string, number>;
   };
+  translateScreenEngagement: {
+    screenReached: number;
+    sampleTapped: number;
+    sampleTappedPct: number;
+    tutorialTapped: number;
+    tutorialTappedPct: number;
+  };
   failureBreakdown: Record<string, number>;
   coreSuccessFunnel: CoreFunnelStep[];
   recordUsage: RecordUsage;
