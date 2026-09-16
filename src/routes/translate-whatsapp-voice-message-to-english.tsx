@@ -188,14 +188,22 @@ function ToEnglishGuide() {
           </Accordion>
         </Reveal>
 
-        <Reveal className="mt-4 text-center text-sm text-muted-foreground">
-          Translating voice notes from family abroad?{" "}
-          <Link
-            to="/voice-message-translator-for-family"
-            className="font-medium text-primary underline"
-          >
-            Voice message translator for family
-          </Link>
+        <Reveal className="mt-4 flex flex-col items-center gap-1 text-center text-sm text-muted-foreground">
+          <span>Related guides:</span>
+          <span className="flex flex-wrap justify-center gap-x-4 gap-y-1">
+            <Link
+              to="/translate-whatsapp-voice-message"
+              className="font-medium text-primary underline"
+            >
+              Full guide: translate a WhatsApp voice message
+            </Link>
+            <Link
+              to="/voice-message-translator-for-family"
+              className="font-medium text-primary underline"
+            >
+              Translating voice notes from family abroad
+            </Link>
+          </span>
         </Reveal>
 
         <Reveal className="surface-card bg-gradient-primary mt-10 flex flex-col items-center gap-4 p-8 text-center text-primary-foreground sm:p-10">

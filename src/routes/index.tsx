@@ -94,6 +94,39 @@ const gallery = [
   },
 ] as const;
 
+const homeGuides = [
+  {
+    to: "/translate-whatsapp-voice-message",
+    title: "How to Translate a WhatsApp Voice Message",
+    body: "What WhatsApp's own translation does and doesn't cover, and the 3 real ways to translate a voice note.",
+  },
+  {
+    to: "/voice-message-translator-for-couples",
+    title: "For Long-Distance Couples",
+    body: "Dating or married across a language gap? Keep voice notes flowing naturally, in both your languages.",
+  },
+  {
+    to: "/voice-message-translator-for-family",
+    title: "For Family Across Languages",
+    body: "Parents, grandparents or relatives abroad who send voice notes you don't fully understand.",
+  },
+  {
+    to: "/translate-voice-messages-any-app",
+    title: "Translate Voice Messages From Any App",
+    body: "Telegram, Instagram, Messenger, iMessage — translate a voice note no matter where it came from.",
+  },
+  {
+    to: "/translate-whatsapp-voice-message-to-english",
+    title: "Translate a Voice Message to English",
+    body: "Spanish, Hindi, Punjabi, Arabic or another language — here's how to get it in English.",
+  },
+  {
+    to: "/best-whatsapp-voice-message-translator",
+    title: "How to Pick the Best Voice Translator",
+    body: "What separates a real translator from a transcription tool, and 5 questions to ask before choosing one.",
+  },
+] as const;
+
 const faqs = [
   {
     q: "Is my voice data private?",
@@ -308,6 +341,34 @@ function Index() {
           </Link>
           .
         </Reveal>
+      </div>
+
+      {/* ---------------------------------------------------------- */}
+      {/*  Explore guides                                             */}
+      {/* ---------------------------------------------------------- */}
+      <div className="mx-auto mb-20 max-w-5xl px-5 sm:mb-24">
+        <Reveal className="mx-auto mb-10 max-w-2xl text-center">
+          <h2 className="text-2xl font-semibold sm:text-3xl">
+            Whatever's bringing you here, there's a guide for it
+          </h2>
+          <p className="mt-3 text-sm leading-relaxed text-muted-foreground sm:text-base">
+            Specific situation, specific answer — every guide links back here too.
+          </p>
+        </Reveal>
+        <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+          {homeGuides.map((guide, i) => (
+            <Reveal key={guide.to} delay={(i % 3) * 0.06}>
+              <Link
+                to={guide.to}
+                className="surface-card flex h-full flex-col p-6 transition-transform duration-300 hover:-translate-y-0.5 hover:shadow-lift"
+              >
+                <h3 className="text-lg font-semibold text-foreground">{guide.title}</h3>
+                <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{guide.body}</p>
+                <span className="mt-4 text-sm font-medium text-primary">Read the guide →</span>
+              </Link>
+            </Reveal>
+          ))}
+        </div>
       </div>
 
       {/* ---------------------------------------------------------- */}

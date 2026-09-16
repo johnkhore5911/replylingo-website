@@ -180,6 +180,12 @@ function CouplesGuide() {
           <span>Related guides:</span>
           <span className="flex flex-wrap justify-center gap-x-4 gap-y-1">
             <Link
+              to="/translate-whatsapp-voice-message"
+              className="font-medium text-primary underline"
+            >
+              How to translate a WhatsApp voice message
+            </Link>
+            <Link
               to="/translate-voice-messages-any-app"
               className="font-medium text-primary underline"
             >

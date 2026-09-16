@@ -35,6 +35,10 @@ const faqs = [
     q: "Does this work for voice notes in group chats?",
     a: "Yes — the method is the same regardless of where the voice note came from. Share the audio file into ReplyLingo from any chat, individual or group.",
   },
+  {
+    q: "Can I translate a WhatsApp audio message the same way?",
+    a: "Yes — \"voice note\" and \"audio message\" mean the same thing on WhatsApp, and ReplyLingo handles both the same way: share the audio message in, get it transcribed, translated and read back to you.",
+  },
 ] as const;
 
 export const Route = createFileRoute("/translate-whatsapp-voice-message")({
@@ -231,6 +235,30 @@ function GuidePage() {
               className="font-medium text-primary underline"
             >
               Translate to English specifically
+            </Link>
+            <Link
+              to="/translate-voice-messages-any-app"
+              className="font-medium text-primary underline"
+            >
+              Translate voice messages from any app
+            </Link>
+            <Link
+              to="/voice-message-translator-for-couples"
+              className="font-medium text-primary underline"
+            >
+              For long-distance couples
+            </Link>
+            <Link
+              to="/voice-message-translator-for-family"
+              className="font-medium text-primary underline"
+            >
+              For family across languages
+            </Link>
+            <Link
+              to="/whatsapp-voice-message-transcripts"
+              className="font-medium text-primary underline"
+            >
+              How Voice Message Transcripts differs
             </Link>
             <Link
               to="/best-whatsapp-voice-message-translator"
