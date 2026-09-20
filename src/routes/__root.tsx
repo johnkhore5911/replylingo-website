@@ -125,7 +125,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         type: "application/ld+json",
         children: JSON.stringify({
           "@context": "https://schema.org",
-          "@type": "MobileApplication",
+          "@type": "SoftwareApplication",
           name: "ReplyLingo",
           operatingSystem: "iOS, Android",
           applicationCategory: "UtilitiesApplication",

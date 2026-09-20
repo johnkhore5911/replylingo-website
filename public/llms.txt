@@ -1,0 +1,27 @@
+# ReplyLingo
+
+> ReplyLingo is an AI voice-message translator app for WhatsApp and other messaging apps. Share a voice note into ReplyLingo and it transcribes, translates and speaks it back in your own language in seconds — then translates and speaks your recorded reply back in the sender's language too. Free to start with a daily translation allowance; Pro subscription removes the limit. 100+ languages. No server-side copy of conversations. Live on iOS App Store and Google Play.
+
+## Product
+
+- [Homepage](https://www.replylingo.com/): What ReplyLingo does, how it works in 3 steps, screenshots and FAQ.
+- [App Store](https://apps.apple.com/kz/app/replylingo-voice-translator/id6796236720): iOS download.
+- [Google Play](https://play.google.com/store/apps/details?id=com.johnnykhore.replylingo): Android download.
+
+## Guides
+
+- [How to Translate a WhatsApp Voice Message](https://www.replylingo.com/translate-whatsapp-voice-message): WhatsApp only translates typed text, not voice notes — the 3 real ways to translate one, step by step.
+- [Translate a WhatsApp Voice Message to English](https://www.replylingo.com/translate-whatsapp-voice-message-to-english): Getting a voice note from Spanish, Hindi, Punjabi, Arabic or 100+ other languages into English text and speech.
+- [Translate a Voice Message from Any App](https://www.replylingo.com/translate-voice-messages-any-app): Telegram, Instagram, Messenger, iMessage and any app that can share an audio file, not just WhatsApp.
+- [Best WhatsApp Voice Message Translator: What to Look For](https://www.replylingo.com/best-whatsapp-voice-message-translator): What separates a real translator from a transcription-only tool, and 5 questions to ask before choosing one.
+- [WhatsApp Voice Message Transcripts, Explained](https://www.replylingo.com/whatsapp-voice-message-transcripts): Why WhatsApp's built-in transcript feature converts speech to same-language text and is not translation.
+- [Voice Message Translator for Long-Distance Couples](https://www.replylingo.com/voice-message-translator-for-couples): For couples across a language gap who talk mainly through voice notes, not live calls.
+- [Voice Message Translator for Family Across Languages](https://www.replylingo.com/voice-message-translator-for-family): For parents, grandparents or relatives abroad whose voice notes you don't fully understand.
+- [All guides](https://www.replylingo.com/guides): Index of every guide above.
+
+## Optional
+
+- [Support / FAQ](https://www.replylingo.com/support): How translation works, subscription billing and cancellation, supported languages, data deletion, contact.
+- [Privacy Policy](https://www.replylingo.com/privacy): Data handling — voice, transcripts and translations are processed transiently via OpenAI and ElevenLabs, not stored server-side.
+- [Terms of Service](https://www.replylingo.com/terms): Subscription terms, acceptable use.
+- [Delete Account](https://www.replylingo.com/delete-account): How to request account and data deletion.

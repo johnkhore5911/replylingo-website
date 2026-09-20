@@ -1,0 +1,124 @@
+# ReplyLingo
+
+> ReplyLingo is an AI voice-message translator app for WhatsApp and other messaging apps. Share a voice note into ReplyLingo and it transcribes, translates and speaks it back in your own language in seconds — then translates and speaks your recorded reply back in the sender's language too. Free to start with a daily translation allowance; Pro subscription removes the limit. 100+ languages. No server-side copy of conversations (audio is processed transiently via OpenAI and ElevenLabs). Live on iOS App Store and Google Play as com.johnnykhore.replylingo.
+
+## Homepage — https://www.replylingo.com/
+
+The WhatsApp voice message translator that replies for you. ReplyLingo uses AI to translate voice messages in seconds — private, accurate and beautifully simple. If someone just sent you a WhatsApp voice note translated with ReplyLingo, this is the app that made it happen.
+
+How it works:
+1. Receive a voice message — get a voice note in a language you don't speak, from WhatsApp or anywhere else.
+2. ReplyLingo translates it — AI transcribes, translates and reads it back to you in seconds, in your language.
+3. Reply in your own language — record your reply and ReplyLingo translates your voice back for them to hear.
+
+FAQ:
+- Is my voice data private? Your conversation history stays on your device — ReplyLingo doesn't keep a server-side copy of your audio, transcripts or translations. Voice is sent to AI providers (OpenAI and ElevenLabs) only for the moment it takes to process the translation you asked for.
+- How is this different from just using Google Translate? Google Translate has no way to translate a voice note someone sent you — you'd have to transcribe it yourself first. ReplyLingo is built specifically for that moment: share the voice message in, get it translated and spoken back, record your reply, and send it back — no copy-pasting, no typing.
+- Is ReplyLingo free? Yes — ReplyLingo works free with a daily allowance of translations. A Pro subscription removes the daily limit for people who use it often.
+- Can I reply back through WhatsApp too? Yes. After ReplyLingo translates your reply, it hands off straight to your phone's share sheet so you can send it back through WhatsApp — or wherever the conversation is happening.
+- Is ReplyLingo available on Android? Yes — ReplyLingo is live on both the App Store and Google Play.
+
+## How to Translate a WhatsApp Voice Message — https://www.replylingo.com/translate-whatsapp-voice-message
+
+WhatsApp doesn't translate voice messages — only text. WhatsApp rolled out message translation in September 2025, but it only covers typed text (long-press a text message and choose "Translate") in one-to-one chats, groups and channels. WhatsApp can also transcribe some voice messages into text, in a limited set of languages, but transcription converts speech to text in the *same* language it was spoken — it is not translation.
+
+3 ways to translate a WhatsApp voice message:
+1. Transcribe it yourself, then translate the text (free, slow) — play the note, type out what you hear, paste into a text translator. Only works if you can already make out enough of the language to transcribe it.
+2. WhatsApp's built-in Voice Message Transcripts (free, limited) — enable it in Settings, but it only produces same-language text, not translation, and coverage is limited.
+3. Share it into ReplyLingo (fastest, and it can reply back too) — open the voice message, tap Share, select ReplyLingo. It transcribes, translates and reads the translation back in seconds, and can translate a spoken reply back to the sender's language before sending it through WhatsApp's share sheet.
+
+FAQ:
+- Can WhatsApp translate voice messages? No — voice notes are not covered by WhatsApp's translation feature, only typed text.
+- What's the fastest way to translate a WhatsApp voice note? Share it into ReplyLingo — transcribes, translates and reads it back in seconds.
+- Can I reply back in my own language and have it translate automatically? Yes, with ReplyLingo — record your reply, it's translated and spoken back in the sender's language before you send it.
+- Is translating a WhatsApp voice message free? The manual method is free but slow. ReplyLingo works free for a daily allowance, with Pro for frequent use.
+- Does this work for voice notes in group chats? Yes — share the audio from any chat, individual or group.
+- Can I translate a WhatsApp audio message the same way? Yes — "voice note" and "audio message" mean the same thing on WhatsApp.
+
+## Translate a WhatsApp Voice Message to English — https://www.replylingo.com/translate-whatsapp-voice-message-to-english
+
+Got a voice note in Spanish, Hindi, Punjabi, Arabic or another language and need it in English? WhatsApp's Voice Message Transcripts converts speech to text only in the language it was spoken — a Spanish note becomes Spanish text, not English — and doesn't cover every language (Punjabi is a notable gap). ReplyLingo auto-detects the spoken language and translates it into English, giving both an English transcript and a natural AI voice reading the translation aloud. You can also reply in English and have it translated and spoken back in the sender's language.
+
+FAQ:
+- Can WhatsApp translate a voice note into English automatically? No — its transcription feature only produces same-language text and has uneven language coverage (e.g. no Punjabi).
+- Does it matter what language the original voice note is in? No — ReplyLingo auto-detects the spoken language among 100+ supported languages.
+- Do I get English text, English audio, or both? Both — an English transcript plus a natural AI voice reading it aloud.
+- How accurate is the English translation? Built on modern AI speech/translation models; handles natural conversational speech well, though heavy background noise can reduce accuracy like any speech-to-text system.
+- Can I reply in English and have it sent in their language? Yes — record in English, ReplyLingo translates and speaks it back in the sender's language.
+- Is translating a voice note to English free? Free for a daily allowance; Pro subscription for frequent use.
+
+## Translate a Voice Message from Any App — https://www.replylingo.com/translate-voice-messages-any-app
+
+Most voice translators only work with WhatsApp Web. ReplyLingo is a phone app that plugs into your operating system's native share sheet, so it works with Telegram, Instagram DMs, Messenger, iMessage, Discord, Slack, email, or any app that can share an audio file — one app, one share action, regardless of source.
+
+FAQ:
+- Does this work with Telegram voice messages? Yes — tap and hold the voice message, choose Forward/Share, select ReplyLingo.
+- Can I translate an Instagram DM voice note? Yes, if Instagram lets you save/forward the audio file to your share sheet.
+- What about iMessage voice memos or Messenger? Same mechanism — use the share option and select ReplyLingo.
+- Why do most voice translator apps only support WhatsApp? Many are WhatsApp Web browser extensions. ReplyLingo uses the OS-level share sheet instead, so it isn't tied to one platform.
+- Do I need a different app for each platform? No — one app handles all of them.
+
+## Best WhatsApp Voice Message Translator: What to Look For — https://www.replylingo.com/best-whatsapp-voice-message-translator
+
+Not every "WhatsApp voice translator" actually translates. Three categories exist: (1) WhatsApp's own transcription — free but same-language only; (2) browser-based/WhatsApp Web tools — often free, some genuinely translate, but only work at a computer; (3) dedicated voice-translator apps like ReplyLingo — transcribe, translate, and speak the translation back via the native share sheet, working from any app.
+
+5 questions to ask before choosing a translator: Does it actually translate or only transcribe? Can it speak the translation aloud? Can you reply back in your own language with automatic translation? Does it keep a server-side copy of your voice messages? Does it work with every app you use, or only WhatsApp Web?
+
+Where ReplyLingo fits: transcribes, translates and speaks the translation back in a natural AI voice, lets you record a reply that's translated and spoken back, works from any app via the OS share sheet, and doesn't keep a server-side copy of conversations. It translates voice *messages*, not live phone or video calls — for real-time call translation, look elsewhere.
+
+FAQ:
+- Is a free WhatsApp voice translator good enough? Depends whether it actually translates or only transcribes — check for translation specifically.
+- Do I need a browser extension, or a dedicated app? A phone app using the native share sheet works anywhere, not just at a computer with WhatsApp Web open.
+- What actually makes ReplyLingo different from a plain transcription tool? It translates and speaks the translation aloud, and can translate a spoken reply back too — transcription-only tools stop at step one.
+- Does ReplyLingo work on Android? Yes — live on both the App Store and Google Play.
+- Is my data safe with a voice translator app? ReplyLingo doesn't keep a server-side copy of conversations; audio is processed transiently. Worth checking any translator's privacy policy.
+
+## WhatsApp Voice Message Transcripts, Explained — https://www.replylingo.com/whatsapp-voice-message-transcripts
+
+WhatsApp Voice Message Transcripts (Settings → Chats → Voice Message Transcripts) turns voice notes into text — but only in whatever language they were spoken in. A Punjabi voice note stays Punjabi text; it is not translated to English or any other language. Coverage is limited and differs between iPhone and Android. For an actual translation, use ReplyLingo instead, which transcribes and translates in one step into 100+ languages.
+
+FAQ:
+- What is WhatsApp Voice Message Transcripts? A built-in feature that converts voice notes to same-language text transcripts.
+- Does Voice Message Transcripts translate the voice note? No — same language only.
+- Why is my WhatsApp voice message transcript not showing up? Only new notes after enabling, only in the chosen transcript language, only for WhatsApp's supported languages.
+- What languages does WhatsApp Voice Message Transcripts support? Limited and expanding gradually; check Settings for the current list.
+- How do I turn off Voice Message Transcripts? Settings → Chats → Voice Message Transcripts → toggle off.
+- What should I use if I need an actual translation, not a transcript? Share the voice note into ReplyLingo instead.
+
+## Voice Message Translator for Long-Distance Couples — https://www.replylingo.com/voice-message-translator-for-couples
+
+For couples dating or married across a language gap who communicate mainly through daily voice notes rather than live calls. Typing into a translator loses tone and warmth; ReplyLingo keeps voice notes flowing: they send a note in their language, you share it into ReplyLingo (transcribed, translated, read back in seconds), you record your reply in your own language, and ReplyLingo translates and speaks it back in their language before handing it to your share sheet to send via WhatsApp, Telegram or whatever you use. Not a live call translator — built specifically for asynchronous voice notes. Your partner doesn't need the app.
+
+FAQ:
+- Is this a live call translator? No — voice messages, not real-time calls.
+- Will it still sound like me, not a robot? Replies are read in a natural AI voice, not flat text-to-speech.
+- Does my partner need the app too? No — only you need ReplyLingo.
+- Is it private? These are personal conversations. Conversation history stays on-device; no server-side copy is kept.
+- What languages does it support? 100+ languages, with more added regularly.
+
+## Voice Message Translator for Family Across Languages — https://www.replylingo.com/voice-message-translator-for-family
+
+For parents, grandparents or relatives abroad who send voice notes in a language you don't fully speak — common in immigrant and diaspora families. Only you need ReplyLingo; relatives keep sending voice notes exactly as they always have. Handles long voice notes fully, and covers 100+ languages including ones WhatsApp's own transcription feature doesn't support at all (e.g. Punjabi). Asynchronous — no live call to schedule.
+
+FAQ:
+- My parents or grandparents aren't tech-savvy — do they need to install anything? No — only you need ReplyLingo.
+- Does it handle long voice notes from relatives who like to talk? Yes — transcribes and translates the full note, any length.
+- What about languages WhatsApp doesn't even transcribe, like Punjabi? ReplyLingo supports 100+ languages regardless of WhatsApp's built-in transcription coverage.
+- Is it private? These are personal family conversations. Conversation history stays on-device; audio is processed transiently, not stored server-side.
+- Does this work across time zones, or does someone need to be free at the same time? It's asynchronous, like voice notes themselves.
+- What languages are supported? 100+ languages, with more added regularly.
+
+## Support / FAQ — https://www.replylingo.com/support
+
+- How do I translate voice messages? Open ReplyLingo, import or record the voice message, pick your target language and tap translate.
+- How do subscriptions work? Premium is a recurring subscription billed through the App Store or Google Play, renewing automatically unless cancelled.
+- How do I cancel Premium? Cancel anytime from your Apple App Store or Google Play subscription settings; stays active until the end of the billing period.
+- How many languages are supported? A wide range of major world languages, with more added each update.
+- Does ReplyLingo work with WhatsApp? Yes — share or import a voice message from WhatsApp or other messaging apps into ReplyLingo.
+- How do I delete my data? Conversation history is stored locally and can be deleted in-app anytime. To delete account information, email johnny90566@gmail.com.
+
+## Other pages
+
+- [Privacy Policy](https://www.replylingo.com/privacy) — data handling for voice, transcripts and translations.
+- [Terms of Service](https://www.replylingo.com/terms) — subscription terms and acceptable use.
+- [Delete Account](https://www.replylingo.com/delete-account) — how to request account and data deletion.
