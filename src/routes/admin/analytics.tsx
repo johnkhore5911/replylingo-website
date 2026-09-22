@@ -14,6 +14,7 @@ import {
   KpiGridSkeleton,
 } from "@/components/admin/AdminPrimitives";
 import { DateRangePicker } from "@/components/admin/DateRangePicker";
+import { ExportReportButton } from "@/components/admin/ExportReportButton";
 import { FunnelStages } from "@/components/admin/FunnelStages";
 import { OnboardingBreakdown } from "@/components/admin/OnboardingBreakdown";
 import { SignupBreakdown } from "@/components/admin/SignupBreakdown";
@@ -101,6 +102,7 @@ function AnalyticsDashboard() {
                 )}
                 Refresh data
               </Button>
+              <ExportReportButton />
               <Button variant="ghost" size="sm" onClick={handleLogout}>
                 <LogOut className="h-4 w-4" />
                 Log out
