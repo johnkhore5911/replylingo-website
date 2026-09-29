@@ -85,7 +85,7 @@ export function buildActivationFunnel(report: FunnelReport): FunnelStage[] {
 
 /** Section 6: the core-product usage funnel from the report's own
  * coreSuccessFunnel array (already computed server-side against the same
- * app-opened denominator). Whisper/Translation/ElevenLabs are NOT shown as
+ * app-opened denominator). Whisper/Translation/Google Cloud TTS are NOT shown as
  * funnel steps here because the backend only records those as failure
  * error_types, not as separate success counts — see FailureBreakdown for
  * where the pipeline is actually breaking. */
@@ -133,7 +133,8 @@ export const KNOWN_FAILURE_LABELS: Record<string, string> = {
   timeout: "Timeout",
   whisper_error: "Whisper (transcription)",
   translation_error: "Translation (GPT)",
-  elevenlabs_error: "ElevenLabs (voice)",
+  google_tts_error: "Google Cloud TTS (voice)",
+  elevenlabs_error: "ElevenLabs (voice fallback)",
   unknown_error: "Unknown error",
 };
 

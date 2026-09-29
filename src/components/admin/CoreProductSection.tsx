@@ -81,7 +81,7 @@ export function CoreProductSection({ report }: { report: FunnelReport }) {
       </div>
 
       <p className="text-xs text-muted-foreground">
-        Whisper transcription, GPT translation, and ElevenLabs voice generation happen inside a
+        Whisper transcription, GPT translation, and Google Cloud voice generation happen inside a
         single backend request, so they aren't tracked as separate success steps — but a failure in
         any one of them <em>is</em> tagged with which stage broke. See Translation Failures below.
       </p>

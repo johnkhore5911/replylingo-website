@@ -62,7 +62,7 @@ function buildAppContextBlock(): string {
       "translates and speaks the user's recorded reply back in the sender's language too.",
       "Supports 100+ languages. Free to start with a daily translation allowance; a Pro",
       "subscription removes the limit. Voice notes and transcripts are processed",
-      "transiently (via OpenAI and ElevenLabs) and not stored server-side.",
+      "transiently (via OpenAI and Google Cloud) and not stored server-side.",
     ].join("\n"),
   ].join("\n\n");
 }

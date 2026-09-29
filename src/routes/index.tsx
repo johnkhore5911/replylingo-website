@@ -130,7 +130,7 @@ const homeGuides = [
 const faqs = [
   {
     q: "Is my voice data private?",
-    a: "Your conversation history stays on your device — ReplyLingo doesn't keep a server-side copy of your audio, transcripts or translations. Voice is sent to our AI providers (OpenAI and ElevenLabs) only for the moment it takes to process the translation you asked for. Full details are in the Privacy Policy.",
+    a: "Your conversation history stays on your device — ReplyLingo doesn't keep a server-side copy of your audio, transcripts or translations. Voice is sent to our AI providers (OpenAI and Google Cloud) only for the moment it takes to process the translation you asked for. Full details are in the Privacy Policy.",
   },
   {
     q: "How is this different from just using Google Translate?",

@@ -6,7 +6,7 @@ import { absoluteUrl } from "../lib/site";
 
 const title = "Privacy Policy — ReplyLingo";
 const description =
-  "How ReplyLingo collects, processes and protects your data: voice and audio, transcripts, translations, AI processing by OpenAI and ElevenLabs, retention, deletion and consent.";
+  "How ReplyLingo collects, processes and protects your data: voice and audio, transcripts, translations, AI processing by OpenAI and Google Cloud, retention, deletion and consent.";
 
 export const Route = createFileRoute("/privacy")({
   head: () => ({
@@ -40,8 +40,11 @@ function PrivacyPage() {
           </p>
           <p>
             ReplyLingo relies on third-party AI providers — <strong className="text-foreground">OpenAI</strong> and{" "}
-            <strong className="text-foreground">ElevenLabs</strong> — to deliver its core translation
-            features. The sections below describe that processing in detail.
+            <strong className="text-foreground">Google Cloud</strong> — to deliver its core translation
+            features. For a small number of languages Google Cloud does not support, ReplyLingo uses{" "}
+            <strong className="text-foreground">ElevenLabs</strong> as an alternate voice-generation
+            provider instead; the same protections described below apply. The sections below describe
+            that processing in detail.
           </p>
         </Section>
 
@@ -56,8 +59,9 @@ function PrivacyPage() {
                 When you use ReplyLingo's translation features, your voice recordings, shared audio,
                 transcripts and translation text may be sent over a secure connection to{" "}
                 <strong className="text-foreground">OpenAI</strong> (speech-to-text and AI
-                translation) and <strong className="text-foreground">ElevenLabs</strong>{" "}
-                (text-to-speech). This data leaves your device only to perform the translation you
+                translation) and <strong className="text-foreground">Google Cloud</strong>{" "}
+                (text-to-speech, or ElevenLabs for a small number of languages Google Cloud does not
+                support). This data leaves your device only to perform the translation you
                 requested.
               </p>
             </div>
@@ -161,11 +165,13 @@ function PrivacyPage() {
             Data is sent only when you trigger a translation or transcription; no data is sent to
             OpenAI when the app is idle.
           </p>
-          <p className="font-semibold text-foreground">ElevenLabs</p>
+          <p className="font-semibold text-foreground">Google Cloud</p>
           <p>
-            ReplyLingo may send translated text to ElevenLabs to generate spoken audio when you
-            request an audio translation or spoken reply. ElevenLabs receives the text needed to
-            synthesise that speech; it is not used for any other purpose.
+            ReplyLingo sends translated text to Google Cloud to generate spoken audio when you
+            request an audio translation or spoken reply. Google Cloud receives the text needed to
+            synthesise that speech; it is not used for any other purpose. For a small number of
+            languages Google Cloud does not support, ReplyLingo sends the text to ElevenLabs instead,
+            under the same conditions.
           </p>
           <p>
             Each provider processes the data only to return the result of your request. Their own
@@ -193,11 +199,19 @@ function PrivacyPage() {
                     requested feature
                   </td>
                 </tr>
-                <tr className="align-top">
-                  <td className="px-3 py-4 font-semibold text-primary">ElevenLabs</td>
+                <tr className="border-b border-border align-top">
+                  <td className="px-3 py-4 font-semibold text-primary">Google Cloud</td>
                   <td className="px-3 py-4">Text-to-speech</td>
                   <td className="px-3 py-4">
                     Translated text used to generate spoken audio
+                  </td>
+                </tr>
+                <tr className="align-top">
+                  <td className="px-3 py-4 font-semibold text-primary">ElevenLabs</td>
+                  <td className="px-3 py-4">Text-to-speech (fallback for a small number of languages)</td>
+                  <td className="px-3 py-4">
+                    Translated text used to generate spoken audio, only when Google Cloud does not
+                    support the selected language
                   </td>
                 </tr>
               </tbody>
@@ -211,7 +225,7 @@ function PrivacyPage() {
               "You record audio with the microphone, share audio into ReplyLingo, or type text.",
               "The audio is prepared for speech recognition and sent to OpenAI for transcription.",
               "The resulting text may be sent to OpenAI for translation into your selected language.",
-              "When spoken output is requested, the translated text may be sent to ElevenLabs to generate audio.",
+              "When spoken output is requested, the translated text may be sent to Google Cloud to generate audio (or, for a small number of languages Google Cloud does not support, to ElevenLabs).",
               "ReplyLingo returns the translated text and/or generated audio to you in the app.",
               "The result, along with your conversation entry, is stored locally on your device. ReplyLingo does not keep a server-side copy of the audio, transcript, translation or generated audio.",
             ].map((step, i) => (
@@ -246,7 +260,7 @@ function PrivacyPage() {
             items={[
               "Original voice recordings and shared audio: kept on your device as part of your conversation history; not retained on a ReplyLingo server.",
               "Transcripts, translations and generated audio: kept on your device as part of your conversation history; not retained on a ReplyLingo server.",
-              "Data sent to OpenAI and ElevenLabs: transmitted only for the duration of the request needed to return your result, and retained by ReplyLingo only for as long as necessary to provide the requested functionality.",
+              "Data sent to OpenAI, Google Cloud, or (for a small number of languages) ElevenLabs: transmitted only for the duration of the request needed to return your result, and retained by ReplyLingo only for as long as necessary to provide the requested functionality.",
               "Account information (name, email, authentication identifier from Apple or Google sign in): retained while your account exists, and deleted when you request account deletion.",
             ]}
           />
@@ -266,10 +280,10 @@ function PrivacyPage() {
           />
           <p>
             Because ReplyLingo does not retain your audio, transcripts or translations on a server,
-            there is no server-side conversation data for us to delete. Data processed by OpenAI or
-            ElevenLabs as part of fulfilling a request is handled under their own policies and is
-            outside ReplyLingo's direct control; we cannot promise deletion of information we do not
-            hold.
+            there is no server-side conversation data for us to delete. Data processed by OpenAI,
+            Google Cloud, or ElevenLabs as part of fulfilling a request is handled under their own
+            policies and is outside ReplyLingo's direct control; we cannot promise deletion of
+            information we do not hold.
           </p>
         </Section>
 
@@ -277,8 +291,9 @@ function PrivacyPage() {
           <p>
             ReplyLingo's translation features cannot work without AI processing. By using the
             recording, sharing or translation features you are informed that your voice, audio and
-            text may be sent to OpenAI and ElevenLabs, as described above, for the sole purpose of
-            producing the translation or spoken output you requested.
+            text may be sent to OpenAI, Google Cloud, and (for a small number of languages) ElevenLabs,
+            as described above, for the sole purpose of producing the translation or spoken output you
+            requested.
           </p>
           <p>
             You control this at all times: no audio or text is sent to any AI provider unless you
