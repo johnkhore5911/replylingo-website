@@ -26,6 +26,7 @@ import { DailyTrendChart } from "@/components/admin/DailyTrendChart";
 import { PlatformVersionBreakdown } from "@/components/admin/PlatformVersionBreakdown";
 import { RetentionChart } from "@/components/admin/RetentionChart";
 import { UserJourneyExplorer } from "@/components/admin/UserJourneyExplorer";
+import { AiUsageSection } from "@/components/admin/AiUsageSection";
 
 export const Route = createFileRoute("/admin/analytics")({
   head: () => ({
@@ -44,6 +45,7 @@ export const Route = createFileRoute("/admin/analytics")({
 });
 
 const SECTIONS = [
+  { id: "ai-usage", label: "AI Usage" },
   { id: "overview", label: "Overview" },
   { id: "trend", label: "Daily Trend" },
   { id: "funnel", label: "User Funnel" },
@@ -137,6 +139,39 @@ function AnalyticsDashboard() {
 
         {data && (
           <>
+            <section id="paywall-top" className="scroll-mt-24">
+              <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
+                <KpiCard
+                  label="Paywall viewed"
+                  value={data.monetization.paywallViewed.toLocaleString()}
+                />
+                <KpiCard
+                  label="Tapped a plan"
+                  value={data.monetization.purchaseStarted.toLocaleString()}
+                  subValue={`${data.monetization.clickThroughRate.toFixed(1)}%`}
+                />
+                <KpiCard
+                  label="Purchased"
+                  value={data.monetization.purchaseCompleted.toLocaleString()}
+                  subValue={`${data.monetization.conversionRate.toFixed(1)}%`}
+                  trend="up"
+                />
+                <KpiCard
+                  label="Plan tap -> purchase"
+                  value={`${data.monetization.purchaseSuccessRate.toFixed(1)}%`}
+                />
+              </div>
+            </section>
+
+            <AdminSection
+              title="AI Usage"
+              description="How many times Whisper, OpenAI translation, Google TTS and ElevenLabs were called."
+              className="scroll-mt-24"
+            >
+              <div id="ai-usage" />
+              <AiUsageSection />
+            </AdminSection>
+
             <section id="overview" className="scroll-mt-24">
               <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-4">
                 <KpiCard label="Total users" value={data.totals.appOpened.toLocaleString()} />

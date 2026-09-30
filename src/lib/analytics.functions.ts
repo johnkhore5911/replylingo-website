@@ -1,6 +1,6 @@
 import { createServerFn } from "@tanstack/react-start";
 import { requireAdminSession } from "./adminAuth.server";
-import { fetchFunnelReport, fetchUserJourney } from "./analyticsApi.server";
+import { fetchAiUsage, fetchFunnelReport, fetchUserJourney } from "./analyticsApi.server";
 
 export const getFunnelReport = createServerFn({ method: "GET" })
   .validator((data: unknown) => {
@@ -27,4 +27,14 @@ export const getUserJourney = createServerFn({ method: "GET" })
   .handler(async ({ data }) => {
     await requireAdminSession();
     return fetchUserJourney(data.distinctId);
+  });
+
+export const getAiUsage = createServerFn({ method: "GET" })
+  .validator((data: unknown) => {
+    const input = (data ?? {}) as { tz?: unknown };
+    return { tz: typeof input.tz === "string" ? input.tz : undefined };
+  })
+  .handler(async ({ data }) => {
+    await requireAdminSession();
+    return fetchAiUsage(data.tz, "14");
   });
