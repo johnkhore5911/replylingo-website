@@ -15,6 +15,7 @@ import { reportLovableError } from "../lib/lovable-error-reporting";
 import { SiteHeader } from "../components/site/SiteHeader";
 import { SiteFooter } from "../components/site/SiteFooter";
 import { SITE_URL, absoluteUrl } from "../lib/site";
+import { trackLanding } from "../lib/webTracking";
 
 function NotFoundComponent() {
   return (
@@ -165,6 +166,9 @@ function RootShell({ children }: { children: ReactNode }) {
 
 function RootComponent() {
   const { queryClient } = Route.useRouteContext();
+  useEffect(() => {
+    trackLanding();
+  }, []);
   // The admin dashboard is an internal tool, not a marketing page — it gets
   // its own header/footer-free chrome (see routes/admin/*) rather than the
   // public site's nav and footer.

@@ -28,6 +28,7 @@ import { PlatformVersionBreakdown } from "@/components/admin/PlatformVersionBrea
 import { RetentionChart } from "@/components/admin/RetentionChart";
 import { UserJourneyExplorer } from "@/components/admin/UserJourneyExplorer";
 import { AiUsageSection } from "@/components/admin/AiUsageSection";
+import { TrafficSourcesSection } from "@/components/admin/TrafficSourcesSection";
 
 export const Route = createFileRoute("/admin/analytics")({
   head: () => ({
@@ -47,6 +48,7 @@ export const Route = createFileRoute("/admin/analytics")({
 
 const SECTIONS = [
   { id: "ai-usage", label: "AI Usage" },
+  { id: "traffic", label: "Traffic Sources" },
   { id: "overview", label: "Overview" },
   { id: "trend", label: "Daily Trend" },
   { id: "funnel", label: "User Funnel" },
@@ -171,6 +173,15 @@ function AnalyticsDashboard() {
             >
               <div id="ai-usage" />
               <AiUsageSection />
+            </AdminSection>
+
+            <AdminSection
+              title="Traffic Sources"
+              description="Where website visitors come from (ChatGPT, search, direct…) and how many click through to an app store."
+              className="scroll-mt-24"
+            >
+              <div id="traffic" />
+              <TrafficSourcesSection dateRange={dateRange} />
             </AdminSection>
 
             <section id="overview" className="scroll-mt-24">

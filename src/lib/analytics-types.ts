@@ -179,3 +179,30 @@ export type AiUsageReport = {
   last7Days: AiCounts;
   daily: { date: string; counts: AiCounts; failed: AiCounts }[]; // newest first
 };
+
+// GET /api/admin/traffic — website visits by acquisition channel, and how
+// many of those visitors clicked through to an app store.
+export type TrafficChannelStats = {
+  visitors: number;
+  visits: number;
+  storeClickers: number;
+  storeClicks: number;
+  clickRate: number;
+  visitorsPct: number;
+};
+
+export type TrafficReport = {
+  success: boolean;
+  range: { from: string; to: string };
+  totals: {
+    visitors: number;
+    visits: number;
+    storeClickers: number;
+    storeClicks: number;
+    clickRate: number;
+  };
+  channels: Record<string, TrafficChannelStats>;
+  landingPages: Record<string, CountPct>;
+  sources: Record<string, number>;
+  storeClicksByStore: Record<string, number>;
+};

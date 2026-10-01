@@ -1,4 +1,4 @@
-import type { AiUsageReport, FunnelReport, UserJourneyReport } from "../lib/analytics-types";
+import type { AiUsageReport, FunnelReport, TrafficReport, UserJourneyReport } from "../lib/analytics-types";
 
 // Server-only: calls ReplyLingo_Backend's shared-secret-protected admin API.
 // The secret is read from process.env here and never sent to the browser —
@@ -58,4 +58,8 @@ export function fetchUserJourney(distinctId: string) {
 
 export function fetchAiUsage(tz: string | undefined, days: string | undefined) {
   return callBackendAdmin<AiUsageReport>("/api/admin/ai-usage", { tz, days });
+}
+
+export function fetchTrafficReport(from: string | undefined, to: string | undefined) {
+  return callBackendAdmin<TrafficReport>("/api/admin/traffic", { from, to });
 }
