@@ -312,6 +312,40 @@ export function buildAnalyticsTextReport(
     );
   }
 
+  // Monetization by platform
+  {
+    const rows = Object.entries(report.monetizationByPlatform).map(([key, s]) => [
+      key,
+      num(s.users),
+      `${num(s.paywallViewedUsers)} users / ${num(s.paywallViewedEvents)} views`,
+      num(s.purchaseStartedUsers),
+      num(s.purchaseCompletedUsers),
+      num(s.purchaseFailedUsers),
+      num(s.cancelledUsers),
+      pct(s.conversionRate),
+    ]);
+    sections.push(
+      [
+        heading("MONETIZATION BY PLATFORM"),
+        rows.length > 0
+          ? table(rows, [
+              "Platform",
+              "Users",
+              "Paywall Views",
+              "Plan Tap/Checkout Start",
+              "Purchases",
+              "Purchase Failed",
+              "Cancellations",
+              "Conversion Rate",
+            ])
+          : "No platform-tagged monetization data.",
+        'Note: "Plan tap / checkout start" is one merged metric — the app fires a single',
+        "purchase_started event when the buy button is tapped, with no separate plan-card-selection",
+        "event. All counts are unique users except paywall views, which also show raw view-event counts.",
+      ].join("\n\n"),
+    );
+  }
+
   // Failure breakdown
   {
     const total = Object.values(report.failureBreakdown).reduce((a, b) => a + b, 0);

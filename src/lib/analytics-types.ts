@@ -50,6 +50,23 @@ export type SegmentStats = {
   successRate: number;
 };
 
+// "purchaseStartedUsers" covers BOTH "tapped a plan" and "checkout
+// started" — with current mobile instrumentation these are the same
+// purchase_started event (fired the instant the buy button is tapped,
+// which is also the instant the native purchase sheet opens). There is no
+// separate "selected a plan card" event, so they can't be split further
+// without a mobile-app change.
+export type PlatformMonetizationStats = {
+  users: number;
+  paywallViewedUsers: number;
+  paywallViewedEvents: number;
+  purchaseStartedUsers: number;
+  purchaseCompletedUsers: number;
+  purchaseFailedUsers: number;
+  cancelledUsers: number;
+  conversionRate: number;
+};
+
 export type DailyTrendPoint = {
   date: string; // YYYY-MM-DD
   appOpens: number;
@@ -111,6 +128,7 @@ export type FunnelReport = {
   recordUsage: RecordUsage;
   platformBreakdown: Record<string, SegmentStats>;
   versionBreakdown: Record<string, SegmentStats>;
+  monetizationByPlatform: Record<string, PlatformMonetizationStats>;
   dailyTrend: DailyTrendPoint[];
   retention: Record<string, RetentionBucket>;
 };

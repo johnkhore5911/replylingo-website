@@ -21,6 +21,7 @@ import { SignupBreakdown } from "@/components/admin/SignupBreakdown";
 import { PermissionsBreakdown } from "@/components/admin/PermissionsBreakdown";
 import { CoreProductSection } from "@/components/admin/CoreProductSection";
 import { MonetizationSection } from "@/components/admin/MonetizationSection";
+import { MonetizationByPlatformSection } from "@/components/admin/MonetizationByPlatformSection";
 import { FailureBreakdown } from "@/components/admin/FailureBreakdown";
 import { DailyTrendChart } from "@/components/admin/DailyTrendChart";
 import { PlatformVersionBreakdown } from "@/components/admin/PlatformVersionBreakdown";
@@ -291,6 +292,10 @@ function AnalyticsDashboard() {
             >
               <div id="monetization" />
               <MonetizationSection report={data} />
+              <div className="mt-6">
+                <h3 className="mb-3 text-sm font-semibold text-foreground">By platform</h3>
+                <MonetizationByPlatformSection monetizationByPlatform={data.monetizationByPlatform} />
+              </div>
             </AdminSection>
 
             <AdminSection
