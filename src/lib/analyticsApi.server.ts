@@ -1,4 +1,11 @@
-import type { AiUsageReport, FunnelReport, TrafficReport, UserJourneyReport } from "../lib/analytics-types";
+import type {
+  AiUsageReport,
+  FunnelReport,
+  NotificationAudience,
+  SendNotificationResult,
+  TrafficReport,
+  UserJourneyReport,
+} from "../lib/analytics-types";
 
 // Server-only: calls ReplyLingo_Backend's shared-secret-protected admin API.
 // The secret is read from process.env here and never sent to the browser —
@@ -7,6 +14,7 @@ import type { AiUsageReport, FunnelReport, TrafficReport, UserJourneyReport } fr
 async function callBackendAdmin<T>(
   path: string,
   params: Record<string, string | undefined>,
+  jsonBody?: unknown,
 ): Promise<T> {
   const baseUrl = process.env["REPLYLINGO_API_BASE_URL"];
   const secret = process.env["REPLYLINGO_ADMIN_SECRET"];
@@ -28,7 +36,14 @@ async function callBackendAdmin<T>(
 
   let response: Response;
   try {
-    response = await fetch(url.toString(), { method: "GET" });
+    response =
+      jsonBody === undefined
+        ? await fetch(url.toString(), { method: "GET" })
+        : await fetch(url.toString(), {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify(jsonBody),
+          });
   } catch (error) {
     throw new Error(
       `Could not reach the ReplyLingo backend: ${error instanceof Error ? error.message : "network error"}`,
@@ -62,4 +77,16 @@ export function fetchAiUsage(tz: string | undefined, days: string | undefined) {
 
 export function fetchTrafficReport(from: string | undefined, to: string | undefined) {
   return callBackendAdmin<TrafficReport>("/api/admin/traffic", { from, to });
+}
+
+export function fetchNotificationAudience() {
+  return callBackendAdmin<NotificationAudience>("/api/admin/notification-audience", {});
+}
+
+export function postNotification(input: {
+  platform: "android" | "ios" | "all";
+  title: string;
+  body: string;
+}) {
+  return callBackendAdmin<SendNotificationResult>("/api/admin/send-notification", {}, input);
 }

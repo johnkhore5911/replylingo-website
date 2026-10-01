@@ -206,3 +206,22 @@ export type TrafficReport = {
   sources: Record<string, number>;
   storeClicksByStore: Record<string, number>;
 };
+
+// POST /api/admin/send-notification and GET /api/admin/notification-audience.
+export type NotificationPlatform = "android" | "ios" | "all";
+
+export type NotificationAudience = {
+  success: boolean;
+  counts: { android: number; ios: number; unknown: number; all: number };
+};
+
+export type SendNotificationResult = {
+  success: boolean;
+  platform: NotificationPlatform;
+  sent: boolean;
+  totalTargetUsers: number;
+  invalidTokenCount: number;
+  totalValidTokens: number;
+  totalTickets: number;
+  totalTicketErrors: number;
+};

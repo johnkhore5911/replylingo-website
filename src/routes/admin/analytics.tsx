@@ -28,6 +28,7 @@ import { PlatformVersionBreakdown } from "@/components/admin/PlatformVersionBrea
 import { RetentionChart } from "@/components/admin/RetentionChart";
 import { UserJourneyExplorer } from "@/components/admin/UserJourneyExplorer";
 import { AiUsageSection } from "@/components/admin/AiUsageSection";
+import { NotificationSender } from "@/components/admin/NotificationSender";
 import { TrafficSourcesSection } from "@/components/admin/TrafficSourcesSection";
 
 export const Route = createFileRoute("/admin/analytics")({
@@ -48,6 +49,7 @@ export const Route = createFileRoute("/admin/analytics")({
 
 const SECTIONS = [
   { id: "ai-usage", label: "AI Usage" },
+  { id: "notify", label: "Send Notification" },
   { id: "traffic", label: "Traffic Sources" },
   { id: "overview", label: "Overview" },
   { id: "trend", label: "Daily Trend" },
@@ -173,6 +175,15 @@ function AnalyticsDashboard() {
             >
               <div id="ai-usage" />
               <AiUsageSection />
+            </AdminSection>
+
+            <AdminSection
+              title="Send Push Notification"
+              description="Broadcast a sale or announcement to Android users, iOS users, or both."
+              className="scroll-mt-24"
+            >
+              <div id="notify" />
+              <NotificationSender />
             </AdminSection>
 
             <AdminSection

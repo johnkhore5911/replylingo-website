@@ -1,6 +1,14 @@
 import { createServerFn } from "@tanstack/react-start";
+import type { NotificationPlatform } from "./analytics-types";
 import { requireAdminSession } from "./adminAuth.server";
-import { fetchAiUsage, fetchFunnelReport, fetchTrafficReport, fetchUserJourney } from "./analyticsApi.server";
+import {
+  fetchAiUsage,
+  fetchFunnelReport,
+  fetchNotificationAudience,
+  fetchTrafficReport,
+  fetchUserJourney,
+  postNotification,
+} from "./analyticsApi.server";
 
 export const getFunnelReport = createServerFn({ method: "GET" })
   .validator((data: unknown) => {
@@ -50,4 +58,28 @@ export const getTrafficReport = createServerFn({ method: "GET" })
   .handler(async ({ data }) => {
     await requireAdminSession();
     return fetchTrafficReport(data.from, data.to);
+  });
+
+export const getNotificationAudience = createServerFn({ method: "GET" }).handler(async () => {
+  await requireAdminSession();
+  return fetchNotificationAudience();
+});
+
+export const sendNotification = createServerFn({ method: "POST" })
+  .validator((data: unknown) => {
+    const input = (data ?? {}) as { platform?: unknown; title?: unknown; body?: unknown };
+    if (input.platform !== "android" && input.platform !== "ios" && input.platform !== "all") {
+      throw new Error("Choose Android, iOS or both.");
+    }
+    const title = typeof input.title === "string" ? input.title.trim() : "";
+    const body = typeof input.body === "string" ? input.body.trim() : "";
+    if (!title || !body) throw new Error("Title and message are required.");
+    if (title.length > 65) throw new Error("Title must be 65 characters or fewer.");
+    if (body.length > 240) throw new Error("Message must be 240 characters or fewer.");
+    const platform: NotificationPlatform = input.platform;
+    return { platform, title, body };
+  })
+  .handler(async ({ data }) => {
+    await requireAdminSession();
+    return postNotification(data);
   });
