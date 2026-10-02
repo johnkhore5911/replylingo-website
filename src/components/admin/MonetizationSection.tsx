@@ -6,6 +6,7 @@ import { EmptyState, KpiCard, StatBar } from "./AdminPrimitives";
 const SOURCE_LABELS: Record<string, string> = {
   free_limit: "Hit free limit",
   second_translation: "2nd translation nudge",
+  value_nudge: "Value nudge (after a real result)",
   credits_chip: "Tapped credits chip",
   header_icon: "Tapped header icon",
   unknown: "Unknown",
