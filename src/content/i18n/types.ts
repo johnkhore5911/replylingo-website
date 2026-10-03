@@ -1,0 +1,53 @@
+export type LocalizedSection = {
+  title: string;
+  paragraphs?: string[];
+  bullets?: string[];
+};
+
+export type LocalizedFaq = { q: string; a: string };
+
+export type LocalizedPage = {
+  slug: string;
+  // Path of the equivalent English page, used for hreflang alternates and the
+  // "read in English" link. Pages with the same enPath are hreflang siblings.
+  enPath: string;
+  title: string;
+  description: string;
+  h1: string;
+  subtitle: string;
+  sections: LocalizedSection[];
+  faqs: LocalizedFaq[];
+  // Slugs of other pages in the same language.
+  related: string[];
+  // Label used in the hub list and related links.
+  navLabel: string;
+};
+
+export type LocalizedUi = {
+  guideEyebrow: string;
+  breadcrumbHome: string;
+  faqHeading: string;
+  relatedHeading: string;
+  ctaTitle: string;
+  ctaSubtitle: string;
+  hubTitle: string;
+  hubSubtitle: string;
+  hubDescription: string;
+  hubGuidesHeading: string;
+  languageName: string; // native name, e.g. "Português"
+  appStore: string;
+  googlePlay: string;
+  englishVersion: string; // e.g. "Read this guide in English"
+};
+
+export type LocalizedLanguage = {
+  lang: string; // URL prefix, e.g. "pt"
+  locale: string; // BCP 47, e.g. "pt-BR"
+  ogLocale: string; // e.g. "pt_BR"
+  dir: "ltr" | "rtl";
+  ui: LocalizedUi;
+  // Extra hub content so the hub is not just a list of links.
+  hubSections: LocalizedSection[];
+  hubFaqs: LocalizedFaq[];
+  pages: LocalizedPage[];
+};

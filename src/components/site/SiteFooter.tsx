@@ -1,5 +1,6 @@
 import { Link } from "@tanstack/react-router";
 import { Languages } from "lucide-react";
+import { LANGUAGE_LINKS } from "@/content/i18n/codes";
 
 const links = [
   { to: "/guides", label: "All Guides" },
@@ -43,6 +44,18 @@ export function SiteFooter() {
                 className="text-sm font-medium text-muted-foreground transition-colors hover:text-primary"
               >
                 {l.label}
+              </Link>
+            ))}
+            {LANGUAGE_LINKS.map((l) => (
+              <Link
+                key={l.lang}
+                to="/$lang"
+                params={{ lang: l.lang }}
+                hrefLang={l.locale}
+                lang={l.locale}
+                className="text-sm font-medium text-muted-foreground transition-colors hover:text-primary"
+              >
+                {l.name}
               </Link>
             ))}
           </nav>

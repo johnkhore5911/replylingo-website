@@ -139,7 +139,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
             priceCurrency: "USD",
             category: "Freemium",
           },
-          downloadUrl: "https://apps.apple.com/kz/app/replylingo-voice-translator/id6796236720",
+          downloadUrl: "https://apps.apple.com/app/id6796236720",
         }),
       },
     ],
@@ -151,8 +151,16 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
 });
 
 function RootShell({ children }: { children: ReactNode }) {
+  // Localized routes ($lang/*) return { lang, dir } from their loaders.
+  const localized = useRouterState({
+    select: (s) =>
+      s.matches.find((m) => {
+        const d = m.loaderData as { lang?: string } | undefined;
+        return typeof d?.lang === "string";
+      })?.loaderData as { lang: string; dir: "ltr" | "rtl" } | undefined,
+  });
   return (
-    <html lang="en">
+    <html lang={localized?.lang ?? "en"} dir={localized?.dir ?? "ltr"}>
       <head>
         <HeadContent />
       </head>

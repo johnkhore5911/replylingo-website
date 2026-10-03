@@ -9,6 +9,7 @@ import { PageHero, Prose, Section, Bullets } from "../components/site/PageShell"
 import { Reveal } from "../components/site/Reveal";
 import { DownloadButtons } from "../components/site/DownloadButtons";
 import { absoluteUrl } from "../lib/site";
+import { hreflangSet } from "../content/i18n";
 
 const title = "How to Translate a WhatsApp Voice Message — ReplyLingo";
 const description =
@@ -37,7 +38,7 @@ const faqs = [
   },
   {
     q: "Can I translate a WhatsApp audio message the same way?",
-    a: "Yes — \"voice note\" and \"audio message\" mean the same thing on WhatsApp, and ReplyLingo handles both the same way: share the audio message in, get it transcribed, translated and read back to you.",
+    a: 'Yes — "voice note" and "audio message" mean the same thing on WhatsApp, and ReplyLingo handles both the same way: share the audio message in, get it transcribed, translated and read back to you.',
   },
 ] as const;
 
@@ -50,7 +51,10 @@ export const Route = createFileRoute("/translate-whatsapp-voice-message")({
       { property: "og:description", content: description },
       { property: "og:url", content: absoluteUrl("/translate-whatsapp-voice-message") },
     ],
-    links: [{ rel: "canonical", href: absoluteUrl("/translate-whatsapp-voice-message") }],
+    links: [
+      { rel: "canonical", href: absoluteUrl("/translate-whatsapp-voice-message") },
+      ...hreflangSet(absoluteUrl, "/translate-whatsapp-voice-message"),
+    ],
     scripts: [
       {
         type: "application/ld+json",
@@ -241,6 +245,12 @@ function GuidePage() {
               className="font-medium text-primary underline"
             >
               Translate voice messages from any app
+            </Link>
+            <Link
+              to="/understand-voice-message-in-another-language"
+              className="font-medium text-primary underline"
+            >
+              Understand a voice message in another language
             </Link>
             <Link
               to="/voice-message-translator-for-couples"

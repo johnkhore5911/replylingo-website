@@ -24,6 +24,11 @@ const guides = [
     body: "Telegram, Instagram, Messenger, iMessage — how to translate a voice note no matter where it came from.",
   },
   {
+    to: "/understand-voice-message-in-another-language",
+    title: "Understand a Voice Message in Another Language",
+    body: "Friends or family sending voice messages in a language you don't speak? Understand them and reply by voice, in your own language.",
+  },
+  {
     to: "/voice-message-translator-for-family",
     title: "Voice Message Translator for Family",
     body: "For parents, grandparents or relatives abroad who send voice notes in a language you don't fully speak.",

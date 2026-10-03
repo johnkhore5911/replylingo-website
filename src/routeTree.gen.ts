@@ -19,9 +19,12 @@ import { Route as TermsRouteImport } from './routes/terms'
 import { Route as TranslateVoiceMessagesAnyAppRouteImport } from './routes/translate-voice-messages-any-app'
 import { Route as TranslateWhatsappVoiceMessageRouteImport } from './routes/translate-whatsapp-voice-message'
 import { Route as TranslateWhatsappVoiceMessageToEnglishRouteImport } from './routes/translate-whatsapp-voice-message-to-english'
+import { Route as UnderstandVoiceMessageInAnotherLanguageRouteImport } from './routes/understand-voice-message-in-another-language'
 import { Route as VoiceMessageTranslatorForCouplesRouteImport } from './routes/voice-message-translator-for-couples'
 import { Route as VoiceMessageTranslatorForFamilyRouteImport } from './routes/voice-message-translator-for-family'
 import { Route as WhatsappVoiceMessageTranscriptsRouteImport } from './routes/whatsapp-voice-message-transcripts'
+import { Route as LangIndexRouteImport } from './routes/$lang.index'
+import { Route as LangSlugRouteImport } from './routes/$lang.$slug'
 import { Route as AdminIndexRouteImport } from './routes/admin/index'
 import { Route as AdminAnalyticsRouteImport } from './routes/admin/analytics'
 
@@ -79,6 +82,12 @@ const TranslateWhatsappVoiceMessageToEnglishRoute =
     path: '/translate-whatsapp-voice-message-to-english',
     getParentRoute: () => rootRouteImport,
   } as any)
+const UnderstandVoiceMessageInAnotherLanguageRoute =
+  UnderstandVoiceMessageInAnotherLanguageRouteImport.update({
+    id: '/understand-voice-message-in-another-language',
+    path: '/understand-voice-message-in-another-language',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const VoiceMessageTranslatorForCouplesRoute =
   VoiceMessageTranslatorForCouplesRouteImport.update({
     id: '/voice-message-translator-for-couples',
@@ -97,6 +106,16 @@ const WhatsappVoiceMessageTranscriptsRoute =
     path: '/whatsapp-voice-message-transcripts',
     getParentRoute: () => rootRouteImport,
   } as any)
+const LangIndexRoute = LangIndexRouteImport.update({
+  id: '/$lang/',
+  path: '/$lang/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const LangSlugRoute = LangSlugRouteImport.update({
+  id: '/$lang/$slug',
+  path: '/$lang/$slug',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const AdminIndexRoute = AdminIndexRouteImport.update({
   id: '/admin/',
   path: '/admin/',
@@ -119,10 +138,13 @@ export interface FileRoutesByFullPath {
   '/translate-voice-messages-any-app': typeof TranslateVoiceMessagesAnyAppRoute
   '/translate-whatsapp-voice-message': typeof TranslateWhatsappVoiceMessageRoute
   '/translate-whatsapp-voice-message-to-english': typeof TranslateWhatsappVoiceMessageToEnglishRoute
+  '/understand-voice-message-in-another-language': typeof UnderstandVoiceMessageInAnotherLanguageRoute
   '/voice-message-translator-for-couples': typeof VoiceMessageTranslatorForCouplesRoute
   '/voice-message-translator-for-family': typeof VoiceMessageTranslatorForFamilyRoute
   '/whatsapp-voice-message-transcripts': typeof WhatsappVoiceMessageTranscriptsRoute
+  '/$lang/$slug': typeof LangSlugRoute
   '/admin/analytics': typeof AdminAnalyticsRoute
+  '/$lang/': typeof LangIndexRoute
   '/admin/': typeof AdminIndexRoute
 }
 export interface FileRoutesByTo {
@@ -136,10 +158,13 @@ export interface FileRoutesByTo {
   '/translate-voice-messages-any-app': typeof TranslateVoiceMessagesAnyAppRoute
   '/translate-whatsapp-voice-message': typeof TranslateWhatsappVoiceMessageRoute
   '/translate-whatsapp-voice-message-to-english': typeof TranslateWhatsappVoiceMessageToEnglishRoute
+  '/understand-voice-message-in-another-language': typeof UnderstandVoiceMessageInAnotherLanguageRoute
   '/voice-message-translator-for-couples': typeof VoiceMessageTranslatorForCouplesRoute
   '/voice-message-translator-for-family': typeof VoiceMessageTranslatorForFamilyRoute
   '/whatsapp-voice-message-transcripts': typeof WhatsappVoiceMessageTranscriptsRoute
+  '/$lang/$slug': typeof LangSlugRoute
   '/admin/analytics': typeof AdminAnalyticsRoute
+  '/$lang': typeof LangIndexRoute
   '/admin': typeof AdminIndexRoute
 }
 export interface FileRoutesById {
@@ -154,10 +179,13 @@ export interface FileRoutesById {
   '/translate-voice-messages-any-app': typeof TranslateVoiceMessagesAnyAppRoute
   '/translate-whatsapp-voice-message': typeof TranslateWhatsappVoiceMessageRoute
   '/translate-whatsapp-voice-message-to-english': typeof TranslateWhatsappVoiceMessageToEnglishRoute
+  '/understand-voice-message-in-another-language': typeof UnderstandVoiceMessageInAnotherLanguageRoute
   '/voice-message-translator-for-couples': typeof VoiceMessageTranslatorForCouplesRoute
   '/voice-message-translator-for-family': typeof VoiceMessageTranslatorForFamilyRoute
   '/whatsapp-voice-message-transcripts': typeof WhatsappVoiceMessageTranscriptsRoute
+  '/$lang/$slug': typeof LangSlugRoute
   '/admin/analytics': typeof AdminAnalyticsRoute
+  '/$lang/': typeof LangIndexRoute
   '/admin/': typeof AdminIndexRoute
 }
 export interface FileRouteTypes {
@@ -173,10 +201,13 @@ export interface FileRouteTypes {
     | '/translate-voice-messages-any-app'
     | '/translate-whatsapp-voice-message'
     | '/translate-whatsapp-voice-message-to-english'
+    | '/understand-voice-message-in-another-language'
     | '/voice-message-translator-for-couples'
     | '/voice-message-translator-for-family'
     | '/whatsapp-voice-message-transcripts'
+    | '/$lang/$slug'
     | '/admin/analytics'
+    | '/$lang/'
     | '/admin/'
   fileRoutesByTo: FileRoutesByTo
   to:
@@ -190,10 +221,13 @@ export interface FileRouteTypes {
     | '/translate-voice-messages-any-app'
     | '/translate-whatsapp-voice-message'
     | '/translate-whatsapp-voice-message-to-english'
+    | '/understand-voice-message-in-another-language'
     | '/voice-message-translator-for-couples'
     | '/voice-message-translator-for-family'
     | '/whatsapp-voice-message-transcripts'
+    | '/$lang/$slug'
     | '/admin/analytics'
+    | '/$lang'
     | '/admin'
   id:
     | '__root__'
@@ -207,10 +241,13 @@ export interface FileRouteTypes {
     | '/translate-voice-messages-any-app'
     | '/translate-whatsapp-voice-message'
     | '/translate-whatsapp-voice-message-to-english'
+    | '/understand-voice-message-in-another-language'
     | '/voice-message-translator-for-couples'
     | '/voice-message-translator-for-family'
     | '/whatsapp-voice-message-transcripts'
+    | '/$lang/$slug'
     | '/admin/analytics'
+    | '/$lang/'
     | '/admin/'
   fileRoutesById: FileRoutesById
 }
@@ -225,10 +262,13 @@ export interface RootRouteChildren {
   TranslateVoiceMessagesAnyAppRoute: typeof TranslateVoiceMessagesAnyAppRoute
   TranslateWhatsappVoiceMessageRoute: typeof TranslateWhatsappVoiceMessageRoute
   TranslateWhatsappVoiceMessageToEnglishRoute: typeof TranslateWhatsappVoiceMessageToEnglishRoute
+  UnderstandVoiceMessageInAnotherLanguageRoute: typeof UnderstandVoiceMessageInAnotherLanguageRoute
   VoiceMessageTranslatorForCouplesRoute: typeof VoiceMessageTranslatorForCouplesRoute
   VoiceMessageTranslatorForFamilyRoute: typeof VoiceMessageTranslatorForFamilyRoute
   WhatsappVoiceMessageTranscriptsRoute: typeof WhatsappVoiceMessageTranscriptsRoute
+  LangSlugRoute: typeof LangSlugRoute
   AdminAnalyticsRoute: typeof AdminAnalyticsRoute
+  LangIndexRoute: typeof LangIndexRoute
   AdminIndexRoute: typeof AdminIndexRoute
 }
 
@@ -304,6 +344,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof TranslateWhatsappVoiceMessageToEnglishRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/understand-voice-message-in-another-language': {
+      id: '/understand-voice-message-in-another-language'
+      path: '/understand-voice-message-in-another-language'
+      fullPath: '/understand-voice-message-in-another-language'
+      preLoaderRoute: typeof UnderstandVoiceMessageInAnotherLanguageRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/voice-message-translator-for-couples': {
       id: '/voice-message-translator-for-couples'
       path: '/voice-message-translator-for-couples'
@@ -323,6 +370,20 @@ declare module '@tanstack/react-router' {
       path: '/whatsapp-voice-message-transcripts'
       fullPath: '/whatsapp-voice-message-transcripts'
       preLoaderRoute: typeof WhatsappVoiceMessageTranscriptsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/$lang/': {
+      id: '/$lang/'
+      path: '/$lang'
+      fullPath: '/$lang/'
+      preLoaderRoute: typeof LangIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/$lang/$slug': {
+      id: '/$lang/$slug'
+      path: '/$lang/$slug'
+      fullPath: '/$lang/$slug'
+      preLoaderRoute: typeof LangSlugRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/admin/': {
@@ -355,10 +416,14 @@ const rootRouteChildren: RootRouteChildren = {
   TranslateWhatsappVoiceMessageRoute: TranslateWhatsappVoiceMessageRoute,
   TranslateWhatsappVoiceMessageToEnglishRoute:
     TranslateWhatsappVoiceMessageToEnglishRoute,
+  UnderstandVoiceMessageInAnotherLanguageRoute:
+    UnderstandVoiceMessageInAnotherLanguageRoute,
   VoiceMessageTranslatorForCouplesRoute: VoiceMessageTranslatorForCouplesRoute,
   VoiceMessageTranslatorForFamilyRoute: VoiceMessageTranslatorForFamilyRoute,
   WhatsappVoiceMessageTranscriptsRoute: WhatsappVoiceMessageTranscriptsRoute,
+  LangSlugRoute: LangSlugRoute,
   AdminAnalyticsRoute: AdminAnalyticsRoute,
+  LangIndexRoute: LangIndexRoute,
   AdminIndexRoute: AdminIndexRoute,
 }
 export const routeTree = rootRouteImport

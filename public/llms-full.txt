@@ -96,6 +96,16 @@ FAQ:
 - Is it private? These are personal conversations. Conversation history stays on-device; no server-side copy is kept.
 - What languages does it support? 100+ languages, with more added regularly.
 
+## Understand a Voice Message in Another Language — https://www.replylingo.com/understand-voice-message-in-another-language
+
+For anyone who receives voice messages in a language they don't speak, from either side of the conversation: the receiver understands the message in their own language, and the person replying speaks their own language and is understood in the other's. Share the voice message into ReplyLingo, hear the translation, record a reply in your language and send it back through WhatsApp. 100+ languages (some return text only, without voice). Works with any app that can share an audio file.
+
+FAQ:
+- Do I need an account? No — you can start as a guest, or sign in with Google or Apple.
+- How many languages does ReplyLingo understand? More than 100; for some you may get only translated text.
+- Does it work with apps other than WhatsApp? Yes — any app that can share an audio file.
+- Is it free? Free to start with a daily limit; Pro removes the limit, billed through the App Store or Google Play.
+
 ## Voice Message Translator for Family Across Languages — https://www.replylingo.com/voice-message-translator-for-family
 
 For parents, grandparents or relatives abroad who send voice notes in a language you don't fully speak — common in immigrant and diaspora families. Only you need ReplyLingo; relatives keep sending voice notes exactly as they always have. Handles long voice notes fully, and covers 100+ languages including ones WhatsApp's own transcription feature doesn't support at all (e.g. Punjabi). Asynchronous — no live call to schedule.

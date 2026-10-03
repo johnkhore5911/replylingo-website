@@ -5,6 +5,8 @@
 // sessionStorage so a store_click on page 3 is still credited to the
 // ChatGPT link the visitor originally arrived from.
 
+import { isLocalizedPrefix } from "../content/i18n/codes";
+
 const API_BASE_URL: string =
   import.meta.env["VITE_REPLYLINGO_API_BASE_URL"] ?? "https://replylingo.vercel.app";
 
@@ -81,7 +83,10 @@ function referrerHost(): string | null {
 }
 
 function isLikelyBot(): boolean {
-  return navigator.webdriver === true || /bot|crawl|spider|headless|lighthouse/i.test(navigator.userAgent);
+  return (
+    navigator.webdriver === true ||
+    /bot|crawl|spider|headless|lighthouse/i.test(navigator.userAgent)
+  );
 }
 
 function readAttribution(): Attribution | null {
@@ -94,13 +99,20 @@ function readAttribution(): Attribution | null {
   }
 }
 
+// Language of the page being viewed: first path segment for localized pages
+// (/pt/...), "en" for the English site.
+function pageLang(): string {
+  const first = window.location.pathname.split("/")[1] ?? "";
+  return isLocalizedPrefix(first) ? first : "en";
+}
+
 function send(name: string, params: Record<string, string | null>): void {
   const payload = JSON.stringify({
     name,
     distinctId: getVisitorId(),
     platform: "web",
     clientTimestamp: Date.now(),
-    params,
+    params: { ...params, lang: pageLang() },
   });
   try {
     // keepalive lets the request survive the page unloading — important for

@@ -10,6 +10,7 @@ import {
 import { Reveal } from "../components/site/Reveal";
 import { DownloadButtons } from "../components/site/DownloadButtons";
 import { absoluteUrl } from "../lib/site";
+import { hreflangSet } from "../content/i18n";
 
 const title = "WhatsApp Voice Message Translator — ReplyLingo";
 const description =
@@ -24,7 +25,7 @@ export const Route = createFileRoute("/")({
       { property: "og:description", content: description },
       { property: "og:url", content: absoluteUrl("/") },
     ],
-    links: [{ rel: "canonical", href: absoluteUrl("/") }],
+    links: [{ rel: "canonical", href: absoluteUrl("/") }, ...hreflangSet(absoluteUrl, "/")],
     scripts: [
       {
         type: "application/ld+json",

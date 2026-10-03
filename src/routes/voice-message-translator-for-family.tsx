@@ -9,6 +9,7 @@ import { PageHero, Prose, Section, Bullets } from "../components/site/PageShell"
 import { Reveal } from "../components/site/Reveal";
 import { DownloadButtons } from "../components/site/DownloadButtons";
 import { absoluteUrl } from "../lib/site";
+import { hreflangSet } from "../content/i18n";
 
 const title = "Voice Message Translator for Family Across Languages — ReplyLingo";
 const description =
@@ -50,7 +51,10 @@ export const Route = createFileRoute("/voice-message-translator-for-family")({
       { property: "og:description", content: description },
       { property: "og:url", content: absoluteUrl("/voice-message-translator-for-family") },
     ],
-    links: [{ rel: "canonical", href: absoluteUrl("/voice-message-translator-for-family") }],
+    links: [
+      { rel: "canonical", href: absoluteUrl("/voice-message-translator-for-family") },
+      ...hreflangSet(absoluteUrl, "/voice-message-translator-for-family"),
+    ],
     scripts: [
       {
         type: "application/ld+json",
@@ -200,6 +204,12 @@ function FamilyGuide() {
               className="font-medium text-primary underline"
             >
               Translate to English specifically
+            </Link>
+            <Link
+              to="/understand-voice-message-in-another-language"
+              className="font-medium text-primary underline"
+            >
+              Understanding voice messages in another language
             </Link>
             <Link
               to="/voice-message-translator-for-couples"
