@@ -44,6 +44,31 @@ const guides = [
     body: "What actually separates a real voice translator from a transcription tool, and 5 questions to ask before choosing one.",
   },
   {
+    to: "/translate-telegram-voice-message",
+    title: "Translate Telegram Voice Messages",
+    body: "Hold, share to ReplyLingo, and hear a Telegram voice message in your language — then reply by voice.",
+  },
+  {
+    to: "/free-voice-message-translator-app",
+    title: "Free Voice Message Translator App",
+    body: "What you get free, when Pro makes sense, and how the free options compare.",
+  },
+  {
+    to: "/voice-message-translator-app-iphone-android",
+    title: "Voice Message Translator for iPhone & Android",
+    body: "Step-by-step on both platforms, using your phone's normal share menu.",
+  },
+  {
+    to: "/translate-hindi-punjabi-voice-message-to-english",
+    title: "Translate Hindi & Punjabi Voice Messages to English",
+    body: "Get an English transcript and spoken translation of a Hindi or Punjabi voice note.",
+  },
+  {
+    to: "/voice-message-translator-for-business",
+    title: "Voice Message Translator for Work & Business",
+    body: "Understand and answer voice notes from clients, suppliers and coworkers in another language.",
+  },
+  {
     to: "/whatsapp-voice-message-transcripts",
     title: "WhatsApp Voice Message Transcripts, Explained",
     body: "How WhatsApp's built-in transcript feature works, why it isn't translation, and what to do when it doesn't show up.",

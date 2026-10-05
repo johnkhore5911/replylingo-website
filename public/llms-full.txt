@@ -118,6 +118,51 @@ FAQ:
 - Does this work across time zones, or does someone need to be free at the same time? It's asynchronous, like voice notes themselves.
 - What languages are supported? 100+ languages, with more added regularly.
 
+## Translate Telegram Voice Messages — https://www.replylingo.com/translate-telegram-voice-message
+
+ReplyLingo is an iPhone and Android app that translates Telegram voice messages. Tap and hold the voice message in Telegram, choose Forward or Share, and select ReplyLingo. It transcribes the audio, translates it into your language and reads it back in seconds; you can then record a reply in your own language and ReplyLingo translates and speaks it in the other person's language. Works for private chats, groups and channels, since it only needs the audio file. 100+ languages, free to start.
+
+FAQ:
+- Is there an app to translate Telegram voice messages? Yes — ReplyLingo, on iPhone and Android.
+- Can Telegram translate a voice message by itself? Telegram's translation tools are built around typed text; a voice message must be transcribed first and then translated. ReplyLingo does both plus spoken playback in one step.
+- Can I reply in my own language? Yes — record your reply and it is translated and spoken in the other person's language.
+- Is it free? Free to start with a daily allowance; Pro removes the limit.
+
+## Free Voice Message Translator App — https://www.replylingo.com/free-voice-message-translator-app
+
+ReplyLingo is free to start on iPhone and Android: a daily allowance of voice message translations, automatic language detection across 100+ languages, a transcript, spoken playback of the translation and voice replies. No account required to start. A Pro subscription removes the daily limit for frequent users. Fully manual free alternatives exist (transcribe by hand, paste into a text translator) but are slow; WhatsApp's Voice Message Transcripts is free but only produces same-language text, not translation.
+
+FAQ:
+- Is there a free app to translate voice messages? Yes — ReplyLingo is free to start with a daily allowance of translations.
+- Do I need an account? No account is required to start.
+- What happens when I use up the free allowance? Wait for the daily reset or upgrade to Pro; nothing is charged unless you subscribe.
+
+## Voice Message Translator for iPhone and Android — https://www.replylingo.com/voice-message-translator-app-iphone-android
+
+ReplyLingo translates voice messages on both iPhone (App Store) and Android (Google Play). It works through the native share sheet: open a voice message in WhatsApp, Telegram, Instagram, Messenger or any app, tap Share/Forward, choose ReplyLingo, and get a transcript plus spoken translation. You can reply by voice in your own language and it is translated and spoken in the sender's language. Requires an internet connection. Free to start.
+
+FAQ:
+- What is the best app to translate voice messages on iPhone? ReplyLingo — share a voice message into it and it transcribes, translates and reads it back.
+- Is there an Android app that translates voice messages? Yes — ReplyLingo is on Google Play.
+- Does it work offline? No — processing is online.
+
+## Translate Hindi and Punjabi Voice Messages to English — https://www.replylingo.com/translate-hindi-punjabi-voice-message-to-english
+
+ReplyLingo detects Hindi or Punjabi voice notes automatically and gives an English transcript plus a spoken English translation; you can reply in English and have it translated and spoken in Hindi or Punjabi. WhatsApp's built-in Voice Message Transcripts only produces same-language text and does not cover Punjabi. Accuracy can drop with heavy background noise, strong dialects or code-switching; confirm important details with the person. 100+ languages, free to start.
+
+FAQ:
+- Can I translate a Punjabi voice message to English? Yes — share it into ReplyLingo.
+- Is there an app to translate Hindi voice messages to English? Yes — ReplyLingo on iPhone and Android.
+- Do I have to say which language it is? No — the spoken language is detected automatically.
+
+## Voice Message Translator for Work and Business — https://www.replylingo.com/voice-message-translator-for-business
+
+For clients, suppliers, freelancers and coworkers who send voice notes in a language you don't speak: share the voice note into ReplyLingo for a transcript and spoken translation, then reply by voice in your own language. Works for WhatsApp, WhatsApp Business voice notes (if the audio can be shared) and other apps. For contracts, prices or payments, confirm key details in writing. Audio is processed transiently via OpenAI and ElevenLabs with no server-side copy. 100+ languages, free to start.
+
+FAQ:
+- Can I use ReplyLingo to translate voice messages from clients? Yes — share the voice message into ReplyLingo and reply by voice.
+- Is it accurate enough for work? Good for natural speech; noise and accents can reduce accuracy, so confirm critical details in writing.
+
 ## Support / FAQ — https://www.replylingo.com/support
 
 - How do I translate voice messages? Open ReplyLingo, import or record the voice message, pick your target language and tap translate.

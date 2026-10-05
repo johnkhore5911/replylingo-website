@@ -12,14 +12,19 @@ import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as BestWhatsappVoiceMessageTranslatorRouteImport } from './routes/best-whatsapp-voice-message-translator'
 import { Route as DeleteAccountRouteImport } from './routes/delete-account'
+import { Route as FreeVoiceMessageTranslatorAppRouteImport } from './routes/free-voice-message-translator-app'
 import { Route as GuidesRouteImport } from './routes/guides'
 import { Route as PrivacyRouteImport } from './routes/privacy'
 import { Route as SupportRouteImport } from './routes/support'
 import { Route as TermsRouteImport } from './routes/terms'
+import { Route as TranslateHindiPunjabiVoiceMessageToEnglishRouteImport } from './routes/translate-hindi-punjabi-voice-message-to-english'
+import { Route as TranslateTelegramVoiceMessageRouteImport } from './routes/translate-telegram-voice-message'
 import { Route as TranslateVoiceMessagesAnyAppRouteImport } from './routes/translate-voice-messages-any-app'
 import { Route as TranslateWhatsappVoiceMessageRouteImport } from './routes/translate-whatsapp-voice-message'
 import { Route as TranslateWhatsappVoiceMessageToEnglishRouteImport } from './routes/translate-whatsapp-voice-message-to-english'
 import { Route as UnderstandVoiceMessageInAnotherLanguageRouteImport } from './routes/understand-voice-message-in-another-language'
+import { Route as VoiceMessageTranslatorAppIphoneAndroidRouteImport } from './routes/voice-message-translator-app-iphone-android'
+import { Route as VoiceMessageTranslatorForBusinessRouteImport } from './routes/voice-message-translator-for-business'
 import { Route as VoiceMessageTranslatorForCouplesRouteImport } from './routes/voice-message-translator-for-couples'
 import { Route as VoiceMessageTranslatorForFamilyRouteImport } from './routes/voice-message-translator-for-family'
 import { Route as WhatsappVoiceMessageTranscriptsRouteImport } from './routes/whatsapp-voice-message-transcripts'
@@ -44,6 +49,12 @@ const DeleteAccountRoute = DeleteAccountRouteImport.update({
   path: '/delete-account',
   getParentRoute: () => rootRouteImport,
 } as any)
+const FreeVoiceMessageTranslatorAppRoute =
+  FreeVoiceMessageTranslatorAppRouteImport.update({
+    id: '/free-voice-message-translator-app',
+    path: '/free-voice-message-translator-app',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const GuidesRoute = GuidesRouteImport.update({
   id: '/guides',
   path: '/guides',
@@ -64,6 +75,18 @@ const TermsRoute = TermsRouteImport.update({
   path: '/terms',
   getParentRoute: () => rootRouteImport,
 } as any)
+const TranslateHindiPunjabiVoiceMessageToEnglishRoute =
+  TranslateHindiPunjabiVoiceMessageToEnglishRouteImport.update({
+    id: '/translate-hindi-punjabi-voice-message-to-english',
+    path: '/translate-hindi-punjabi-voice-message-to-english',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const TranslateTelegramVoiceMessageRoute =
+  TranslateTelegramVoiceMessageRouteImport.update({
+    id: '/translate-telegram-voice-message',
+    path: '/translate-telegram-voice-message',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const TranslateVoiceMessagesAnyAppRoute =
   TranslateVoiceMessagesAnyAppRouteImport.update({
     id: '/translate-voice-messages-any-app',
@@ -86,6 +109,18 @@ const UnderstandVoiceMessageInAnotherLanguageRoute =
   UnderstandVoiceMessageInAnotherLanguageRouteImport.update({
     id: '/understand-voice-message-in-another-language',
     path: '/understand-voice-message-in-another-language',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const VoiceMessageTranslatorAppIphoneAndroidRoute =
+  VoiceMessageTranslatorAppIphoneAndroidRouteImport.update({
+    id: '/voice-message-translator-app-iphone-android',
+    path: '/voice-message-translator-app-iphone-android',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const VoiceMessageTranslatorForBusinessRoute =
+  VoiceMessageTranslatorForBusinessRouteImport.update({
+    id: '/voice-message-translator-for-business',
+    path: '/voice-message-translator-for-business',
     getParentRoute: () => rootRouteImport,
   } as any)
 const VoiceMessageTranslatorForCouplesRoute =
@@ -131,14 +166,19 @@ export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/best-whatsapp-voice-message-translator': typeof BestWhatsappVoiceMessageTranslatorRoute
   '/delete-account': typeof DeleteAccountRoute
+  '/free-voice-message-translator-app': typeof FreeVoiceMessageTranslatorAppRoute
   '/guides': typeof GuidesRoute
   '/privacy': typeof PrivacyRoute
   '/support': typeof SupportRoute
   '/terms': typeof TermsRoute
+  '/translate-hindi-punjabi-voice-message-to-english': typeof TranslateHindiPunjabiVoiceMessageToEnglishRoute
+  '/translate-telegram-voice-message': typeof TranslateTelegramVoiceMessageRoute
   '/translate-voice-messages-any-app': typeof TranslateVoiceMessagesAnyAppRoute
   '/translate-whatsapp-voice-message': typeof TranslateWhatsappVoiceMessageRoute
   '/translate-whatsapp-voice-message-to-english': typeof TranslateWhatsappVoiceMessageToEnglishRoute
   '/understand-voice-message-in-another-language': typeof UnderstandVoiceMessageInAnotherLanguageRoute
+  '/voice-message-translator-app-iphone-android': typeof VoiceMessageTranslatorAppIphoneAndroidRoute
+  '/voice-message-translator-for-business': typeof VoiceMessageTranslatorForBusinessRoute
   '/voice-message-translator-for-couples': typeof VoiceMessageTranslatorForCouplesRoute
   '/voice-message-translator-for-family': typeof VoiceMessageTranslatorForFamilyRoute
   '/whatsapp-voice-message-transcripts': typeof WhatsappVoiceMessageTranscriptsRoute
@@ -151,14 +191,19 @@ export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/best-whatsapp-voice-message-translator': typeof BestWhatsappVoiceMessageTranslatorRoute
   '/delete-account': typeof DeleteAccountRoute
+  '/free-voice-message-translator-app': typeof FreeVoiceMessageTranslatorAppRoute
   '/guides': typeof GuidesRoute
   '/privacy': typeof PrivacyRoute
   '/support': typeof SupportRoute
   '/terms': typeof TermsRoute
+  '/translate-hindi-punjabi-voice-message-to-english': typeof TranslateHindiPunjabiVoiceMessageToEnglishRoute
+  '/translate-telegram-voice-message': typeof TranslateTelegramVoiceMessageRoute
   '/translate-voice-messages-any-app': typeof TranslateVoiceMessagesAnyAppRoute
   '/translate-whatsapp-voice-message': typeof TranslateWhatsappVoiceMessageRoute
   '/translate-whatsapp-voice-message-to-english': typeof TranslateWhatsappVoiceMessageToEnglishRoute
   '/understand-voice-message-in-another-language': typeof UnderstandVoiceMessageInAnotherLanguageRoute
+  '/voice-message-translator-app-iphone-android': typeof VoiceMessageTranslatorAppIphoneAndroidRoute
+  '/voice-message-translator-for-business': typeof VoiceMessageTranslatorForBusinessRoute
   '/voice-message-translator-for-couples': typeof VoiceMessageTranslatorForCouplesRoute
   '/voice-message-translator-for-family': typeof VoiceMessageTranslatorForFamilyRoute
   '/whatsapp-voice-message-transcripts': typeof WhatsappVoiceMessageTranscriptsRoute
@@ -172,14 +217,19 @@ export interface FileRoutesById {
   '/': typeof IndexRoute
   '/best-whatsapp-voice-message-translator': typeof BestWhatsappVoiceMessageTranslatorRoute
   '/delete-account': typeof DeleteAccountRoute
+  '/free-voice-message-translator-app': typeof FreeVoiceMessageTranslatorAppRoute
   '/guides': typeof GuidesRoute
   '/privacy': typeof PrivacyRoute
   '/support': typeof SupportRoute
   '/terms': typeof TermsRoute
+  '/translate-hindi-punjabi-voice-message-to-english': typeof TranslateHindiPunjabiVoiceMessageToEnglishRoute
+  '/translate-telegram-voice-message': typeof TranslateTelegramVoiceMessageRoute
   '/translate-voice-messages-any-app': typeof TranslateVoiceMessagesAnyAppRoute
   '/translate-whatsapp-voice-message': typeof TranslateWhatsappVoiceMessageRoute
   '/translate-whatsapp-voice-message-to-english': typeof TranslateWhatsappVoiceMessageToEnglishRoute
   '/understand-voice-message-in-another-language': typeof UnderstandVoiceMessageInAnotherLanguageRoute
+  '/voice-message-translator-app-iphone-android': typeof VoiceMessageTranslatorAppIphoneAndroidRoute
+  '/voice-message-translator-for-business': typeof VoiceMessageTranslatorForBusinessRoute
   '/voice-message-translator-for-couples': typeof VoiceMessageTranslatorForCouplesRoute
   '/voice-message-translator-for-family': typeof VoiceMessageTranslatorForFamilyRoute
   '/whatsapp-voice-message-transcripts': typeof WhatsappVoiceMessageTranscriptsRoute
@@ -194,14 +244,19 @@ export interface FileRouteTypes {
     | '/'
     | '/best-whatsapp-voice-message-translator'
     | '/delete-account'
+    | '/free-voice-message-translator-app'
     | '/guides'
     | '/privacy'
     | '/support'
     | '/terms'
+    | '/translate-hindi-punjabi-voice-message-to-english'
+    | '/translate-telegram-voice-message'
     | '/translate-voice-messages-any-app'
     | '/translate-whatsapp-voice-message'
     | '/translate-whatsapp-voice-message-to-english'
     | '/understand-voice-message-in-another-language'
+    | '/voice-message-translator-app-iphone-android'
+    | '/voice-message-translator-for-business'
     | '/voice-message-translator-for-couples'
     | '/voice-message-translator-for-family'
     | '/whatsapp-voice-message-transcripts'
@@ -214,14 +269,19 @@ export interface FileRouteTypes {
     | '/'
     | '/best-whatsapp-voice-message-translator'
     | '/delete-account'
+    | '/free-voice-message-translator-app'
     | '/guides'
     | '/privacy'
     | '/support'
     | '/terms'
+    | '/translate-hindi-punjabi-voice-message-to-english'
+    | '/translate-telegram-voice-message'
     | '/translate-voice-messages-any-app'
     | '/translate-whatsapp-voice-message'
     | '/translate-whatsapp-voice-message-to-english'
     | '/understand-voice-message-in-another-language'
+    | '/voice-message-translator-app-iphone-android'
+    | '/voice-message-translator-for-business'
     | '/voice-message-translator-for-couples'
     | '/voice-message-translator-for-family'
     | '/whatsapp-voice-message-transcripts'
@@ -234,14 +294,19 @@ export interface FileRouteTypes {
     | '/'
     | '/best-whatsapp-voice-message-translator'
     | '/delete-account'
+    | '/free-voice-message-translator-app'
     | '/guides'
     | '/privacy'
     | '/support'
     | '/terms'
+    | '/translate-hindi-punjabi-voice-message-to-english'
+    | '/translate-telegram-voice-message'
     | '/translate-voice-messages-any-app'
     | '/translate-whatsapp-voice-message'
     | '/translate-whatsapp-voice-message-to-english'
     | '/understand-voice-message-in-another-language'
+    | '/voice-message-translator-app-iphone-android'
+    | '/voice-message-translator-for-business'
     | '/voice-message-translator-for-couples'
     | '/voice-message-translator-for-family'
     | '/whatsapp-voice-message-transcripts'
@@ -255,14 +320,19 @@ export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   BestWhatsappVoiceMessageTranslatorRoute: typeof BestWhatsappVoiceMessageTranslatorRoute
   DeleteAccountRoute: typeof DeleteAccountRoute
+  FreeVoiceMessageTranslatorAppRoute: typeof FreeVoiceMessageTranslatorAppRoute
   GuidesRoute: typeof GuidesRoute
   PrivacyRoute: typeof PrivacyRoute
   SupportRoute: typeof SupportRoute
   TermsRoute: typeof TermsRoute
+  TranslateHindiPunjabiVoiceMessageToEnglishRoute: typeof TranslateHindiPunjabiVoiceMessageToEnglishRoute
+  TranslateTelegramVoiceMessageRoute: typeof TranslateTelegramVoiceMessageRoute
   TranslateVoiceMessagesAnyAppRoute: typeof TranslateVoiceMessagesAnyAppRoute
   TranslateWhatsappVoiceMessageRoute: typeof TranslateWhatsappVoiceMessageRoute
   TranslateWhatsappVoiceMessageToEnglishRoute: typeof TranslateWhatsappVoiceMessageToEnglishRoute
   UnderstandVoiceMessageInAnotherLanguageRoute: typeof UnderstandVoiceMessageInAnotherLanguageRoute
+  VoiceMessageTranslatorAppIphoneAndroidRoute: typeof VoiceMessageTranslatorAppIphoneAndroidRoute
+  VoiceMessageTranslatorForBusinessRoute: typeof VoiceMessageTranslatorForBusinessRoute
   VoiceMessageTranslatorForCouplesRoute: typeof VoiceMessageTranslatorForCouplesRoute
   VoiceMessageTranslatorForFamilyRoute: typeof VoiceMessageTranslatorForFamilyRoute
   WhatsappVoiceMessageTranscriptsRoute: typeof WhatsappVoiceMessageTranscriptsRoute
@@ -295,6 +365,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof DeleteAccountRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/free-voice-message-translator-app': {
+      id: '/free-voice-message-translator-app'
+      path: '/free-voice-message-translator-app'
+      fullPath: '/free-voice-message-translator-app'
+      preLoaderRoute: typeof FreeVoiceMessageTranslatorAppRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/guides': {
       id: '/guides'
       path: '/guides'
@@ -323,6 +400,20 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof TermsRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/translate-hindi-punjabi-voice-message-to-english': {
+      id: '/translate-hindi-punjabi-voice-message-to-english'
+      path: '/translate-hindi-punjabi-voice-message-to-english'
+      fullPath: '/translate-hindi-punjabi-voice-message-to-english'
+      preLoaderRoute: typeof TranslateHindiPunjabiVoiceMessageToEnglishRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/translate-telegram-voice-message': {
+      id: '/translate-telegram-voice-message'
+      path: '/translate-telegram-voice-message'
+      fullPath: '/translate-telegram-voice-message'
+      preLoaderRoute: typeof TranslateTelegramVoiceMessageRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/translate-voice-messages-any-app': {
       id: '/translate-voice-messages-any-app'
       path: '/translate-voice-messages-any-app'
@@ -349,6 +440,20 @@ declare module '@tanstack/react-router' {
       path: '/understand-voice-message-in-another-language'
       fullPath: '/understand-voice-message-in-another-language'
       preLoaderRoute: typeof UnderstandVoiceMessageInAnotherLanguageRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/voice-message-translator-app-iphone-android': {
+      id: '/voice-message-translator-app-iphone-android'
+      path: '/voice-message-translator-app-iphone-android'
+      fullPath: '/voice-message-translator-app-iphone-android'
+      preLoaderRoute: typeof VoiceMessageTranslatorAppIphoneAndroidRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/voice-message-translator-for-business': {
+      id: '/voice-message-translator-for-business'
+      path: '/voice-message-translator-for-business'
+      fullPath: '/voice-message-translator-for-business'
+      preLoaderRoute: typeof VoiceMessageTranslatorForBusinessRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/voice-message-translator-for-couples': {
@@ -408,16 +513,24 @@ const rootRouteChildren: RootRouteChildren = {
   BestWhatsappVoiceMessageTranslatorRoute:
     BestWhatsappVoiceMessageTranslatorRoute,
   DeleteAccountRoute: DeleteAccountRoute,
+  FreeVoiceMessageTranslatorAppRoute: FreeVoiceMessageTranslatorAppRoute,
   GuidesRoute: GuidesRoute,
   PrivacyRoute: PrivacyRoute,
   SupportRoute: SupportRoute,
   TermsRoute: TermsRoute,
+  TranslateHindiPunjabiVoiceMessageToEnglishRoute:
+    TranslateHindiPunjabiVoiceMessageToEnglishRoute,
+  TranslateTelegramVoiceMessageRoute: TranslateTelegramVoiceMessageRoute,
   TranslateVoiceMessagesAnyAppRoute: TranslateVoiceMessagesAnyAppRoute,
   TranslateWhatsappVoiceMessageRoute: TranslateWhatsappVoiceMessageRoute,
   TranslateWhatsappVoiceMessageToEnglishRoute:
     TranslateWhatsappVoiceMessageToEnglishRoute,
   UnderstandVoiceMessageInAnotherLanguageRoute:
     UnderstandVoiceMessageInAnotherLanguageRoute,
+  VoiceMessageTranslatorAppIphoneAndroidRoute:
+    VoiceMessageTranslatorAppIphoneAndroidRoute,
+  VoiceMessageTranslatorForBusinessRoute:
+    VoiceMessageTranslatorForBusinessRoute,
   VoiceMessageTranslatorForCouplesRoute: VoiceMessageTranslatorForCouplesRoute,
   VoiceMessageTranslatorForFamilyRoute: VoiceMessageTranslatorForFamilyRoute,
   WhatsappVoiceMessageTranscriptsRoute: WhatsappVoiceMessageTranscriptsRoute,
