@@ -119,8 +119,25 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
           "@type": "Organization",
           name: "ReplyLingo",
           url: SITE_URL,
+          logo: `${SITE_URL}/play_Store_icon.jpg`,
           email: "johnny90566@gmail.com",
           telephone: "+91 9056653906",
+          sameAs: [
+            "https://play.google.com/store/apps/details?id=com.johnnykhore.replylingo",
+            "https://apps.apple.com/app/id6796236720",
+            "https://www.instagram.com/replylingo/",
+            "https://devpost.com/software/replylingo",
+          ],
+        }),
+      },
+      {
+        type: "application/ld+json",
+        children: JSON.stringify({
+          "@context": "https://schema.org",
+          "@type": "WebSite",
+          name: "ReplyLingo",
+          alternateName: ["Reply Lingo", "ReplyLingo App", "ReplyLingo Voice Translator"],
+          url: SITE_URL,
         }),
       },
       {

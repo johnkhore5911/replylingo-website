@@ -12,7 +12,7 @@ import { DownloadButtons } from "../components/site/DownloadButtons";
 import { absoluteUrl } from "../lib/site";
 import { hreflangSet } from "../content/i18n";
 
-const title = "WhatsApp Voice Message Translator — ReplyLingo";
+const title = "ReplyLingo: WhatsApp Voice Message Translator App";
 const description =
   "ReplyLingo is the AI voice message translator for WhatsApp. Understand any voice note in 100+ languages and reply back in your own, instantly — free to start.";
 
