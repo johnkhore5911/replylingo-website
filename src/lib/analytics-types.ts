@@ -67,6 +67,36 @@ export type PlatformMonetizationStats = {
   conversionRate: number;
 };
 
+// One platform / plan / platform x plan slice of the trial + subscription funnel
+// (from the RevenueCat webhook's sub_* events). All sub_* values are unique users.
+export type SubscriptionSlice = {
+  sub_trial_started: number;
+  sub_trial_cancelled: number;
+  sub_trial_expired: number;
+  sub_trial_converted: number;
+  sub_paid_started: number;
+  sub_renewed: number;
+  sub_cancelled: number;
+  sub_expired: number;
+  activeTrials: number;
+  activeTrialsWillConvert: number;
+  trialToPaidRate: number;
+  revenueUsd: number;
+};
+
+export type SubscriptionsReport = {
+  includesSandbox: boolean;
+  activeTrials: number;
+  activeTrialsWillConvert: number;
+  activeTrialsCancelled: number;
+  totals: Record<string, { users: number; events: number }>;
+  rates: { trialToPaid: number; trialToPaidResolved: number };
+  revenueUsd: number;
+  byPlatform: Record<string, SubscriptionSlice>;
+  byPlan: Record<string, SubscriptionSlice>;
+  byPlatformPlan: Record<string, SubscriptionSlice>;
+};
+
 export type DailyTrendPoint = {
   date: string; // YYYY-MM-DD
   appOpens: number;
@@ -117,6 +147,10 @@ export type FunnelReport = {
     purchaseCompleted: number;
     purchaseFailed: number;
     restorePurchase: number;
+    // Client-side trial starts. NOT included in purchaseCompleted (paid only).
+    trialStarted?: number;
+    planSelected?: number;
+    paywallDismissed?: number;
     clickThroughRate: number;
     conversionRate: number;
     purchaseSuccessRate: number;
@@ -129,6 +163,7 @@ export type FunnelReport = {
   platformBreakdown: Record<string, SegmentStats>;
   versionBreakdown: Record<string, SegmentStats>;
   monetizationByPlatform: Record<string, PlatformMonetizationStats>;
+  subscriptions?: SubscriptionsReport;
   dailyTrend: DailyTrendPoint[];
   retention: Record<string, RetentionBucket>;
 };

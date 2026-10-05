@@ -312,6 +312,54 @@ export function buildAnalyticsTextReport(
     );
   }
 
+  // Trials & subscriptions (RevenueCat webhook events)
+  {
+    const sub = report.subscriptions;
+    if (sub) {
+      const rows = Object.entries(sub.byPlatformPlan).map(([key, s]) => [
+        key,
+        num(s.sub_trial_started),
+        num(s.activeTrials),
+        num(s.sub_trial_cancelled),
+        num(s.sub_trial_expired),
+        num(s.sub_trial_converted),
+        pct(s.trialToPaidRate),
+        num(s.sub_paid_started),
+        num(s.sub_renewed),
+        "$" + s.revenueUsd.toFixed(2),
+      ]);
+      sections.push(
+        [
+          heading("TRIALS & SUBSCRIPTIONS"),
+          table(
+            [
+              ["Trials started", num(sub.totals["sub_trial_started"]?.users ?? 0)],
+              ["Active trials now", num(sub.activeTrials) + " (" + num(sub.activeTrialsWillConvert) + " will convert)"],
+              ["Trial -> paid", pct(sub.rates.trialToPaid) + " (" + pct(sub.rates.trialToPaidResolved) + " of finished trials)"],
+              ["Revenue (paid only, USD)", "$" + sub.revenueUsd.toFixed(2)],
+            ],
+            ["Metric", "Value"],
+          ),
+          rows.length > 0
+            ? table(rows, [
+                "Platform:Plan",
+                "Trials Started",
+                "Active Trials",
+                "Trial Cancelled",
+                "Trial Expired",
+                "Trial Converted",
+                "Trial->Paid",
+                "Paid Starts",
+                "Renewals",
+                "Revenue",
+              ])
+            : "No trial or subscription events in this range.",
+          "Note: a free trial is never counted as a purchase or revenue. Source: RevenueCat webhook.",
+        ].join("\n\n"),
+      );
+    }
+  }
+
   // Monetization by platform
   {
     const rows = Object.entries(report.monetizationByPlatform).map(([key, s]) => [

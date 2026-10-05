@@ -4,7 +4,12 @@ import { FunnelStages } from "./FunnelStages";
 import { EmptyState, KpiCard, StatBar } from "./AdminPrimitives";
 
 const SOURCE_LABELS: Record<string, string> = {
-  free_limit: "Hit free limit",
+  free_limit: "Hit free limit (automatic)",
+  free_limit_banner: "Tapped free-limit banner",
+  settings: "Settings",
+  post_auth_welcome: "Welcome screen upgrade",
+  home_pro_pill: "Home Pro pill",
+  home_plan_banner: "Home plan banner",
   second_translation: "2nd translation nudge",
   value_nudge: "Value nudge (after a real result)",
   credits_chip: "Tapped credits chip",
@@ -37,10 +42,24 @@ export function MonetizationSection({ report }: { report: FunnelReport }) {
           subValue={`${monetization.clickThroughRate.toFixed(1)}%`}
         />
         <KpiCard
-          label="Purchased"
+          label="Free trials started"
+          value={(monetization.trialStarted ?? 0).toLocaleString()}
+          subValue={`${(
+            monetization.paywallViewed
+              ? ((monetization.trialStarted ?? 0) / monetization.paywallViewed) * 100
+              : 0
+          ).toFixed(1)}% of views`}
+          trend="up"
+        />
+        <KpiCard
+          label="Paid purchases (no trial)"
           value={monetization.purchaseCompleted.toLocaleString()}
           subValue={`${monetization.conversionRate.toFixed(1)}%`}
-          trend="up"
+        />
+        <KpiCard
+          label="Left without buying"
+          value={(monetization.paywallDismissed ?? 0).toLocaleString()}
+          subValue={`${(monetization.planSelected ?? 0).toLocaleString()} picked a plan`}
         />
         <KpiCard
           label="Plan tap -> purchase"

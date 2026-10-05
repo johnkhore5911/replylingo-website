@@ -22,6 +22,7 @@ import { PermissionsBreakdown } from "@/components/admin/PermissionsBreakdown";
 import { CoreProductSection } from "@/components/admin/CoreProductSection";
 import { MonetizationSection } from "@/components/admin/MonetizationSection";
 import { MonetizationByPlatformSection } from "@/components/admin/MonetizationByPlatformSection";
+import { SubscriptionsSection } from "@/components/admin/SubscriptionsSection";
 import { FailureBreakdown } from "@/components/admin/FailureBreakdown";
 import { DailyTrendChart } from "@/components/admin/DailyTrendChart";
 import { PlatformVersionBreakdown } from "@/components/admin/PlatformVersionBreakdown";
@@ -59,6 +60,7 @@ const SECTIONS = [
   { id: "permissions", label: "Permissions" },
   { id: "core-product", label: "Core Product" },
   { id: "monetization", label: "Monetization" },
+  { id: "subscriptions", label: "Trials & Subs" },
   { id: "failures", label: "Failures" },
   { id: "devices", label: "Platform & Version" },
   { id: "retention", label: "Retention" },
@@ -318,6 +320,15 @@ function AnalyticsDashboard() {
                 <h3 className="mb-3 text-sm font-semibold text-foreground">By platform</h3>
                 <MonetizationByPlatformSection monetizationByPlatform={data.monetizationByPlatform} />
               </div>
+            </AdminSection>
+
+            <AdminSection
+              title="Trials & Subscriptions"
+              description="Free trials, trial-to-paid conversion and revenue, by platform and plan."
+              className="scroll-mt-24"
+            >
+              <div id="subscriptions" />
+              <SubscriptionsSection subscriptions={data.subscriptions} />
             </AdminSection>
 
             <AdminSection

@@ -110,9 +110,11 @@ export function buildMonetizationFunnel(report: FunnelReport): FunnelStage[] {
     { key: "paywall_viewed", label: "Paywall viewed", count: report.monetization.paywallViewed },
     { key: "purchase_started", label: "Tapped a plan", count: report.monetization.purchaseStarted },
     {
-      key: "purchase_completed",
-      label: "Purchase completed",
-      count: report.monetization.purchaseCompleted,
+      // A free trial start is a conversion step but NOT a paid purchase, so
+      // it is shown here as its own stage and never merged into revenue.
+      key: "trial_or_purchase",
+      label: "Started free trial or bought",
+      count: (report.monetization.trialStarted ?? 0) + report.monetization.purchaseCompleted,
     },
   ]);
 }
