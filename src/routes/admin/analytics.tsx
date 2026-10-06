@@ -31,6 +31,7 @@ import { UserJourneyExplorer } from "@/components/admin/UserJourneyExplorer";
 import { AiUsageSection } from "@/components/admin/AiUsageSection";
 import { NotificationSender } from "@/components/admin/NotificationSender";
 import { TrafficSourcesSection } from "@/components/admin/TrafficSourcesSection";
+import { PurchaseSurveySection } from "@/components/admin/PurchaseSurveySection";
 
 export const Route = createFileRoute("/admin/analytics")({
   head: () => ({
@@ -61,6 +62,7 @@ const SECTIONS = [
   { id: "core-product", label: "Core Product" },
   { id: "monetization", label: "Monetization" },
   { id: "subscriptions", label: "Trials & Subs" },
+  { id: "checkout-survey", label: "Checkout Survey" },
   { id: "failures", label: "Failures" },
   { id: "devices", label: "Platform & Version" },
   { id: "retention", label: "Retention" },
@@ -224,21 +226,30 @@ function AnalyticsDashboard() {
                 />
                 <KpiCard
                   label="Translation attempts"
-                  value={data.coreProduct.translationAttempted.toLocaleString()}
+                  value={data.coreProduct.translationEvents.attempts.toLocaleString()}
+                  subValue={`${data.coreProduct.translationAttempted.toLocaleString()} users`}
                 />
                 <KpiCard
                   label="Successful translations"
-                  value={data.coreProduct.translationSucceeded.toLocaleString()}
+                  value={data.coreProduct.translationEvents.succeeded.toLocaleString()}
+                  subValue={`${data.coreProduct.translationSucceeded.toLocaleString()} users`}
                   trend="up"
                 />
                 <KpiCard
                   label="Failed translations"
-                  value={data.coreProduct.translationFailed.toLocaleString()}
-                  trend={data.coreProduct.translationFailed > 0 ? "down" : "neutral"}
+                  value={data.coreProduct.translationEvents.failed.toLocaleString()}
+                  subValue={`${data.coreProduct.translationFailed.toLocaleString()} users`}
+                  trend={data.coreProduct.translationEvents.failed > 0 ? "down" : "neutral"}
                 />
                 <KpiCard
                   label="Translation success"
-                  value={`${pct(data.coreProduct.translationSucceeded, data.coreProduct.translationAttempted)}%`}
+                  value={`${data.coreProduct.translationEvents.successRate.toFixed(1)}%`}
+                  subValue="of finished attempts"
+                />
+                <KpiCard
+                  label="Sample demo runs"
+                  value={data.coreProduct.translationEvents.sampleRuns.toLocaleString()}
+                  subValue={`${data.coreProduct.translationEvents.sampleUsers.toLocaleString()} users · not counted above`}
                 />
                 <KpiCard
                   label="D1 retention"
@@ -329,6 +340,15 @@ function AnalyticsDashboard() {
             >
               <div id="subscriptions" />
               <SubscriptionsSection subscriptions={data.subscriptions} />
+            </AdminSection>
+
+            <AdminSection
+              title="Why people don't subscribe"
+              description="Answers from users who started checkout and then cancelled. Not mixed with translation metrics."
+              className="scroll-mt-24"
+            >
+              <div id="checkout-survey" />
+              <PurchaseSurveySection dateRange={dateRange} />
             </AdminSection>
 
             <AdminSection

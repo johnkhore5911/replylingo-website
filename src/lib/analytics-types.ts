@@ -132,6 +132,17 @@ export type FunnelReport = {
     translationAttempted: number;
     translationSucceeded: number;
     translationFailed: number;
+    // Real translations as event counts (sample demo excluded). The fields
+    // above are unique users, which is what the funnel stages use.
+    translationEvents: {
+      attempts: number;
+      succeeded: number;
+      failed: number;
+      noOutcome: number;
+      successRate: number;
+      sampleRuns: number;
+      sampleUsers: number;
+    };
     screensReached: Record<string, number>;
   };
   translateScreenEngagement: {
@@ -240,6 +251,39 @@ export type TrafficReport = {
   landingPages: Record<string, CountPct>;
   sources: Record<string, number>;
   storeClicksByStore: Record<string, number>;
+};
+
+// GET /api/admin/purchase-survey — answers to the post-purchase-abandonment
+// survey ("what stopped you from subscribing?"), shown only after a user
+// cancels checkout. Separate from the funnel/translation report.
+export type PurchaseSurveyCount = { count: number; pct: number };
+
+export type PurchaseSurveyReport = {
+  success: boolean;
+  range: { from: string; to: string };
+  totals: {
+    responses: number;
+    withFeedback: number;
+    shown: number;
+    submitted: number;
+    skipped: number;
+    responseRate: number;
+  };
+  byReason: Record<string, PurchaseSurveyCount>;
+  byPlatform: Record<string, PurchaseSurveyCount>;
+  byPlan: Record<string, PurchaseSurveyCount>;
+  byUseCase: Record<string, PurchaseSurveyCount>;
+  useCaseAnswered: number;
+  reasonByPlatform: Record<string, Record<string, number>>;
+  recentFeedback: {
+    text: string;
+    reason: string;
+    useCase: string | null;
+    platform: string;
+    plan: string | null;
+    appVersion: string | null;
+    at: string;
+  }[];
 };
 
 // POST /api/admin/send-notification and GET /api/admin/notification-audience.

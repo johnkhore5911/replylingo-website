@@ -118,15 +118,29 @@ export function buildAnalyticsTextReport(
           "Signed up",
           `${num(report.signup.completed)}  (${pct(report.signup.completionRate)} of signup page)`,
         ],
-        ["Translation attempts", num(report.coreProduct.translationAttempted)],
-        ["Successful translations", num(report.coreProduct.translationSucceeded)],
         [
-          "Failed translations",
-          `${num(report.coreProduct.translationFailed)}  (${ratio(report.coreProduct.translationFailed, report.coreProduct.translationAttempted)} of attempts)`,
+          "Translation attempts",
+          `${num(report.coreProduct.translationEvents.attempts)}  (${num(report.coreProduct.translationAttempted)} users)`,
         ],
         [
-          "Translation success rate",
-          ratio(report.coreProduct.translationSucceeded, report.coreProduct.translationAttempted),
+          "Successful translations",
+          `${num(report.coreProduct.translationEvents.succeeded)}  (${num(report.coreProduct.translationSucceeded)} users)`,
+        ],
+        [
+          "Failed translations",
+          `${num(report.coreProduct.translationEvents.failed)}  (${num(report.coreProduct.translationFailed)} users)`,
+        ],
+        [
+          "Attempts with no outcome (limit reached / app closed)",
+          num(report.coreProduct.translationEvents.noOutcome),
+        ],
+        [
+          "Translation success rate (of finished attempts)",
+          pct(report.coreProduct.translationEvents.successRate),
+        ],
+        [
+          "Sample demo runs (excluded from the above)",
+          `${num(report.coreProduct.translationEvents.sampleRuns)}  (${num(report.coreProduct.translationEvents.sampleUsers)} users)`,
         ],
       ]),
     ].join("\n\n"),
