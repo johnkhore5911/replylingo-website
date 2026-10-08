@@ -12,25 +12,28 @@ const config: GuideConfig = {
   subtitle:
     "For when a relative, friend or partner sends a voice note in Hindi or Punjabi and you need to know what it says.",
   shortAnswer:
-    "ReplyLingo translates Hindi and Punjabi voice messages into English on iPhone and Android. Share the voice note from WhatsApp or any app, and ReplyLingo detects the language, gives you an English transcript and reads the translation aloud. You can then record a reply in English and have it translated and spoken back in Hindi or Punjabi. It's free to start.",
+    "To translate Hindi and Punjabi voice messages to English, share the voice note from WhatsApp or any app into ReplyLingo on iPhone or Android. ReplyLingo detects the language, gives you an English transcript and reads the translation aloud. You can then record a reply in English and have it translated and spoken back in Hindi or Punjabi. It is free to start.",
   sections: [
     {
       title: "Why Hindi and Punjabi voice notes are tricky",
       paragraphs: [
-        "A lot of family communication in Hindi and Punjabi happens through WhatsApp voice notes, often mixing in English words or regional phrasing. If you're a second-generation speaker, a partner learning the language, or simply someone who can follow some but not all of it, a voice note can be hard to pin down.",
-        "WhatsApp's built-in Voice Message Transcripts feature doesn't solve it. It only turns speech into text in the same language, so a Hindi note becomes Hindi text, and its language coverage is limited — Punjabi is a notable gap. And even where it works, it isn't translation.",
+        "A lot of family communication in Hindi and Punjabi happens through WhatsApp voice notes, often mixing in English words or regional phrasing. If you are a second-generation speaker, a partner learning the language, or simply someone who can follow some but not all of it, a voice note can be hard to pin down.",
+        "WhatsApp's built-in Voice Message Transcripts feature doesn't solve it. It only turns speech into text in the same language, so a Hindi note becomes Hindi text, and its language coverage is limited. Even where it works, it isn't translation, and a transcript in a script you can't read doesn't help much.",
+        "What helps is going straight from the audio to English, with both a written transcript and a spoken version, so you can read it or listen to it, whichever suits the moment.",
       ],
     },
     {
       title: "How to translate a Hindi or Punjabi voice message to English",
+      numbered: true,
       steps: [
         {
-          heading: "Step by step",
+          heading: "Understand the voice note",
           items: [
             "Download ReplyLingo from the App Store or Google Play.",
             "Open the voice message in WhatsApp (or any app) and tap Share, then choose ReplyLingo.",
-            "ReplyLingo detects whether it's Hindi, Punjabi or another language — you don't have to pick.",
-            "Read the English transcript and listen to the spoken English translation.",
+            "ReplyLingo detects whether it is Hindi, Punjabi or another language, so you don't have to pick.",
+            "Read the English transcript.",
+            "Listen to the spoken English translation.",
           ],
         },
         {
@@ -42,20 +45,65 @@ const config: GuideConfig = {
           ],
         },
       ],
+      // TODO(screenshot): add /screenshots/hindi-punjabi-to-english.webp (a Hindi or Punjabi voice note with
+      // its English transcript; use a made-up message, not a real chat) and set `src` below.
+      // Nothing is shown on the page until `src` exists.
+      screenshot: {
+        alt: "ReplyLingo showing the English transcript of a Punjabi voice message",
+        caption: "A Punjabi voice note, transcribed and translated to English.",
+      },
     },
     {
-      title: "A note on accuracy",
+      title: "What to expect from the translation",
       paragraphs: [
-        "ReplyLingo is built on modern AI speech and translation models, and it handles natural conversational speech well. Heavy background noise, strong regional dialects and code-switching between languages can all reduce accuracy, as they do for any speech-to-text system. For anything important — money, health, legal matters — confirm the details with the person.",
+        "ReplyLingo is built on modern AI speech and translation models, and it handles natural conversational speech well. Everyday family chat, greetings, plans and questions are the sweet spot.",
+        "Heavy background noise, strong regional dialects and code-switching between languages can all reduce accuracy, as they do for any speech-to-text system. For anything important, such as money, health or legal matters, confirm the details with the person.",
+      ],
+      bullets: [
+        "Mixed Hindi and English (or Punjabi and English) in one sentence is common, and is something to double-check when a detail matters.",
+        "Names of people and places can be spelled differently in the transcript than you expect.",
+        "Shorter voice notes usually come out cleaner than very long ones.",
+      ],
+    },
+    {
+      title: "Replying in Hindi or Punjabi when you only speak English",
+      paragraphs: [
+        "If you can understand a little but don't feel confident replying in Hindi or Punjabi, you don't have to. Record your answer in English and ReplyLingo speaks it in the other person's language. They hear a reply in the language they are comfortable with, and you never have to type in a script you don't know.",
       ],
     },
     {
       title: "Other languages",
       paragraphs: [
-        "ReplyLingo supports 100+ languages and detects the spoken language automatically. The same steps work for Spanish, Arabic, French, Portuguese and many others.",
+        "ReplyLingo supports 100+ languages and detects the spoken language automatically. The same steps work for Spanish, Arabic, French, Portuguese and many others. Your conversation history stays on your device, and voice data goes to OpenAI and Google Cloud only while a translation is being processed.",
       ],
     },
   ],
+  table: {
+    title: "Ways to understand a Hindi or Punjabi voice message in English",
+    intro: "Here is how the usual options compare when the voice note is in Hindi or Punjabi.",
+    headers: ["Option", "Gives you English?", "Spoken version?", "Reply in Hindi or Punjabi?"],
+    rows: [
+      [
+        "ReplyLingo",
+        "Yes, transcript and translation",
+        "Yes, read aloud",
+        "Yes, record in English and share it back",
+      ],
+      ["WhatsApp Voice Message Transcripts", "No, same-language text only", "No", "No"],
+      [
+        "Typing it out, then a text translator",
+        "Only if you can type what you hear",
+        "No",
+        "Typed text only",
+      ],
+      [
+        "Asking a family member",
+        "Yes, if they are around",
+        "Only by calling them",
+        "If they help you",
+      ],
+    ],
+  },
   images: [
     {
       src: "/screenshots/understand-every-voice-message.webp",
@@ -69,7 +117,7 @@ const config: GuideConfig = {
   faqs: [
     {
       q: "Can I translate a Punjabi voice message to English?",
-      a: "Yes. Share the voice message into ReplyLingo and it detects the language, then provides an English transcript and a spoken English translation. WhatsApp's own transcript feature does not cover Punjabi, so this is a common reason people use ReplyLingo.",
+      a: "Yes. Share the voice message into ReplyLingo and it detects the language, then provides an English transcript and a spoken English translation.",
     },
     {
       q: "Is there an app to translate Hindi voice messages to English?",
@@ -84,8 +132,12 @@ const config: GuideConfig = {
       a: "Yes. Record your reply in English and ReplyLingo translates it and speaks it in the other person's language, ready to send through WhatsApp.",
     },
     {
-      q: "Is it free?",
-      a: "Free to start with a daily allowance of translations. A Pro subscription removes the limit.",
+      q: "Is it free, and does it work offline?",
+      a: "It is free to start with a daily allowance of translations, and a Pro subscription removes the limit. It does not work offline, because voice data is processed online while a translation is made.",
+    },
+    {
+      q: "Is my voice data private?",
+      a: "Your conversation history stays on your device. Voice data is sent to OpenAI and Google Cloud only while a translation is processing, and ReplyLingo keeps no server-side copy of your audio, transcripts or translations.",
     },
   ],
   related: [

@@ -12,10 +12,13 @@ const config: GuideConfig = {
   subtitle:
     "When clients, suppliers or teammates send voice notes in a language you don't speak, here's how to keep up without a translator.",
   shortAnswer:
-    "ReplyLingo is a voice message translator app for iPhone and Android that works for business conversations on WhatsApp and other messaging apps. Share a voice note from a client, supplier or colleague, and ReplyLingo transcribes it, translates it into your language and reads it back. You can record your reply in your own language and have it translated and spoken in theirs. It supports 100+ languages and is free to start.",
+    "ReplyLingo is a voice message translator for work and business, on iPhone and Android. Share a voice note from a client, supplier or colleague on WhatsApp or another messaging app, and ReplyLingo transcribes it, translates it into your language and reads it back. You can record your reply in your own language and have it translated and spoken in theirs. It supports 100+ languages and is free to start.",
   sections: [
     {
       title: "Where voice notes show up at work",
+      paragraphs: [
+        "In a lot of the world, business runs on voice notes. A supplier confirms an order by recording a message instead of typing it, and a client explains a problem faster by talking than by writing in a second language. When you don't speak that language, a one-minute voice note can stall a whole day.",
+      ],
       bullets: [
         "Suppliers and manufacturers who run orders over WhatsApp voice notes.",
         "International clients who prefer to talk rather than type.",
@@ -25,13 +28,15 @@ const config: GuideConfig = {
       ],
     },
     {
-      title: "How to handle a voice note from a client or supplier",
+      title: "How to translate a voice note from a client or supplier",
+      numbered: true,
       steps: [
         {
           heading: "Understand it",
           items: [
             "Open the voice message in WhatsApp, Telegram or any messaging app and tap Share.",
-            "Choose ReplyLingo.",
+            "Choose ReplyLingo from the share sheet.",
+            "ReplyLingo detects the spoken language, so you don't need to ask what language it is.",
             "Read the transcript and listen to the translation in your language.",
           ],
         },
@@ -44,20 +49,68 @@ const config: GuideConfig = {
           ],
         },
       ],
+      // TODO(screenshot): add /screenshots/business-voice-note.webp (a transcript of a supplier or client
+      // voice note, with no real names or numbers visible) and set `src` below. Nothing is shown until `src` exists.
+      screenshot: {
+        alt: "ReplyLingo showing the transcript and translation of a voice note from a business contact",
+        caption: "A transcript and translation of a client voice note.",
+      },
     },
     {
       title: "Keep the written record",
       paragraphs: [
-        "Because ReplyLingo gives you a transcript as well as audio, you can copy key details — quantities, dates, prices — into your own notes or follow-up message. For anything with real consequences, such as a contract term or a payment amount, confirm it in writing with the other person rather than relying on any machine translation alone.",
+        "Because ReplyLingo gives you a transcript as well as audio, you can copy key details such as quantities, dates and prices into your own notes or a follow-up message. Having the words on screen also makes it easier to share a request with a colleague who wasn't in the chat.",
+        "For anything with real consequences, such as a contract term or a payment amount, confirm it in writing with the other person rather than relying on any machine translation alone.",
+      ],
+    },
+    {
+      title: "Good habits for using voice translation at work",
+      bullets: [
+        "Translate first, then reply. Read the transcript before you answer so you respond to what was actually said.",
+        "Repeat numbers back. Quote the quantity, date or price in your reply so the other person can correct you if something was misheard.",
+        "Keep replies short and single-topic. Short voice messages translate more cleanly than long ones.",
+        "Move formal commitments to writing. Use the voice note to understand and the written follow-up to agree.",
       ],
     },
     {
       title: "Privacy for business conversations",
       paragraphs: [
-        "ReplyLingo doesn't keep a server-side copy of your audio, transcripts or translations. Audio is sent to AI providers (OpenAI and ElevenLabs) only for the moment it takes to process the translation you asked for. Read the privacy policy before using it with sensitive material.",
+        "Your conversation history stays on your device. ReplyLingo doesn't keep a server-side copy of your audio, transcripts or translations. Audio is sent to AI providers (OpenAI and Google Cloud) only for the moment it takes to process the translation you asked for.",
+        "Read the privacy policy before using ReplyLingo with sensitive or confidential material, and follow your own company's rules about sharing business conversations with third-party tools.",
       ],
     },
   ],
+  table: {
+    title: "Ways to handle foreign-language voice notes at work",
+    intro: "Here is how common approaches compare for a voice note from a client or supplier.",
+    headers: ["Option", "Speed", "Handles voice notes?", "Reply in their language?"],
+    rows: [
+      [
+        "ReplyLingo",
+        "A few seconds after sharing",
+        "Yes, from WhatsApp and other apps",
+        "Yes, record in yours, it is translated and spoken in theirs",
+      ],
+      [
+        "Asking a bilingual colleague",
+        "Depends on who is free",
+        "Yes, if they have time",
+        "Yes, if they write it for you",
+      ],
+      [
+        "Typing it out, then a text translator",
+        "Slow",
+        "Only if you can transcribe it",
+        "Typed text only",
+      ],
+      [
+        "WhatsApp Voice Message Transcripts",
+        "Fast",
+        "Same-language text only, limited languages",
+        "No",
+      ],
+    ],
+  },
   images: [
     {
       src: "/screenshots/translate-voice-messages.webp",
@@ -88,6 +141,10 @@ const config: GuideConfig = {
     {
       q: "Is it free for business use?",
       a: "ReplyLingo is free to start with a daily allowance of translations. If you handle voice messages all day, a Pro subscription removes the daily limit.",
+    },
+    {
+      q: "Is my customers' voice data private?",
+      a: "Your conversation history stays on your device and ReplyLingo keeps no server-side copy of audio, transcripts or translations. Voice data goes to OpenAI and Google Cloud only while a translation is being processed. Read the privacy policy before using it with sensitive material.",
     },
   ],
   related: [

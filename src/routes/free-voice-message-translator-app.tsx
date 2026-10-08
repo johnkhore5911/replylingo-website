@@ -12,8 +12,15 @@ const config: GuideConfig = {
   subtitle:
     "What you can translate for free, what costs money, and the honest trade-offs between the free options.",
   shortAnswer:
-    "ReplyLingo is a voice message translator app for iPhone and Android that is free to start. You get a daily allowance of translations at no cost, with 100+ languages, a transcript, spoken playback of the translation, and the ability to reply by voice. A Pro subscription removes the daily limit for people who use it often. No account is required to start.",
+    "Yes, there is a free voice message translator app: ReplyLingo is free to start on iPhone and Android, with a daily allowance of translations at no cost and no payment details needed. It covers 100+ languages and gives you a transcript, a spoken translation and the ability to reply by voice. A Pro subscription removes the daily limit for people who use it every day.",
   sections: [
+    {
+      title: "Is there a free voice message translator app?",
+      paragraphs: [
+        "There are several ways to translate a voice message for free, but they are not equal. Some only transcribe, some only translate typed text, and some need you to do half the work by hand. A voice message translator has to do three things in a row: turn speech into text, translate that text, and give it back to you in a way you can use.",
+        "ReplyLingo does all three in one step and is free to start. It is aimed at the everyday case: a relative, friend or partner who sends voice notes in a language you don't speak, and you want to understand them and answer without typing.",
+      ],
+    },
     {
       title: "What you get for free",
       bullets: [
@@ -22,36 +29,86 @@ const config: GuideConfig = {
         "A written transcript plus a natural voice reading the translation aloud.",
         "The ability to record a reply in your own language and have it translated and spoken in theirs.",
         "Works with WhatsApp, Telegram, Instagram, Messenger, iMessage and any app that can share an audio file.",
+        "Conversation history that stays on your device.",
       ],
+    },
+    {
+      title: "How to start for free, step by step",
+      numbered: true,
+      steps: [
+        {
+          heading: "Your first translation",
+          items: [
+            "Download ReplyLingo from the App Store or Google Play. No account is required to start.",
+            "Open a voice message in WhatsApp or any messaging app and tap Share or Forward.",
+            "Choose ReplyLingo from your phone's share sheet.",
+            "Read the transcript and listen to the translation in your language.",
+            "Record a reply in your own language if you want to answer back. ReplyLingo translates it and speaks it in the other person's language.",
+            "Send the translated reply through the same chat from the share sheet.",
+          ],
+        },
+      ],
+      // TODO(screenshot): add /screenshots/free-first-translation.webp (the result screen after sharing a
+      // voice message) and set `src` below. Nothing is shown on the page until `src` exists.
+      screenshot: {
+        alt: "ReplyLingo showing the transcript and translation of a voice message on the free plan",
+        caption: "Your first translation takes a few seconds.",
+      },
     },
     {
       title: "When Pro makes sense",
       paragraphs: [
-        "The free allowance covers occasional voice notes — a message from a relative now and then. If you talk to someone in another language every day, the daily limit is the thing you'll hit, and Pro removes it. You can keep using the app for free and upgrade only if you find you need to.",
+        "The free allowance covers occasional voice notes, such as a message from a relative now and then. If you talk to someone in another language every day, the daily limit is the thing you will hit, and Pro removes it.",
+        "You can keep using the app for free and upgrade only if you find you need to. Nothing is charged unless you choose to subscribe, and the current Pro price is shown in the app.",
       ],
     },
     {
       title: "Other free ways to translate a voice message",
       paragraphs: [
-        "There is a fully free manual method: play the voice message, type out what you hear, and paste the text into a text translator. It costs nothing but it's slow, and it only works if you can already pick out enough of the language to transcribe it.",
-        "WhatsApp's own Voice Message Transcripts feature is also free, but it converts speech to text in the same language it was spoken, so a Spanish voice note becomes Spanish text. It's transcription, not translation, and its language coverage is limited.",
+        "There is a fully free manual method: play the voice message, type out what you hear and paste the text into a text translator. It costs nothing, but it is slow, and it only works if you can already pick out enough of the language to transcribe it.",
+        "WhatsApp's own Voice Message Transcripts feature is also free, but it converts speech to text in the same language it was spoken, so a Spanish voice note becomes Spanish text. It is transcription, not translation, and its language coverage is limited.",
         "ReplyLingo sits between these: it automates the transcribing and translating so it takes seconds, and it is free for everyday, light use.",
       ],
     },
     {
-      title: "How to start",
-      steps: [
-        {
-          heading: "Three steps",
-          items: [
-            "Download ReplyLingo from the App Store or Google Play.",
-            "Open a voice message in any messaging app and tap Share, then choose ReplyLingo.",
-            "Listen to or read the translation, then record a reply if you want to answer back.",
-          ],
-        },
+      title: "Is a free translator accurate and private?",
+      paragraphs: [
+        "ReplyLingo uses modern AI speech recognition and translation, and it handles natural conversational speech well. Heavy background noise can lower accuracy, as it does for any speech-to-text system, so for anything important it is worth double-checking key details.",
+        "On privacy, your conversation history stays on your device. ReplyLingo doesn't keep a server-side copy of your audio, transcripts or translations. Voice data is sent to OpenAI and Google Cloud only while a translation is being processed.",
       ],
     },
   ],
+  table: {
+    title: "Free options compared",
+    intro: "Here is how the free ways to deal with a foreign-language voice message stack up.",
+    headers: ["Option", "Cost", "Translates a voice message?", "Effort"],
+    rows: [
+      [
+        "ReplyLingo",
+        "Free to start, daily allowance; Pro removes the limit",
+        "Yes, 100+ languages, with spoken playback and voice replies",
+        "Share the audio, a few seconds",
+      ],
+      [
+        "Typing it out, then a text translator",
+        "Free",
+        "Only if you can transcribe it yourself",
+        "Slow and manual",
+      ],
+      [
+        "WhatsApp Voice Message Transcripts",
+        "Free",
+        "No, same-language text only, limited languages",
+        "Switch it on in WhatsApp",
+      ],
+      [
+        "Google Translate",
+        "Free",
+        "Not directly, it needs a transcript first",
+        "Type or paste the text",
+      ],
+    ],
+  },
   images: [
     {
       src: "/screenshots/translate-voice-messages.webp",
@@ -76,8 +133,12 @@ const config: GuideConfig = {
       a: "You can wait for the daily allowance to reset or upgrade to Pro, which removes the limit. Nothing is charged unless you choose to subscribe.",
     },
     {
-      q: "Is a free voice translator accurate?",
-      a: "ReplyLingo uses modern AI speech recognition and translation, and it handles natural conversational speech well. Heavy background noise can reduce accuracy, as with any speech-to-text system, so for anything important it's worth double-checking key details.",
+      q: "Which languages are supported for free?",
+      a: "ReplyLingo supports 100+ languages and detects the spoken language automatically. You don't need to pick the language yourself.",
+    },
+    {
+      q: "Does it work offline?",
+      a: "No. Voice data is processed online by AI providers while a translation is made, so you need an internet connection.",
     },
     {
       q: "Is it free on both iPhone and Android?",

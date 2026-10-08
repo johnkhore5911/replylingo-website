@@ -15,6 +15,19 @@ export type GuideSection = {
   paragraphs?: readonly string[];
   bullets?: readonly string[];
   steps?: readonly { heading: string; items: readonly string[] }[];
+  // Show the step lists as 1, 2, 3… instead of bullets.
+  numbered?: boolean;
+  // A screenshot shown under this section. While `src` is missing nothing is
+  // rendered, so unfinished slots never show up on the live page — search the
+  // route files for TODO(screenshot) to find the ones still waiting for an image.
+  screenshot?: { src?: string; alt: string; caption?: string };
+};
+
+export type GuideTable = {
+  title: string;
+  intro?: string;
+  headers: readonly string[];
+  rows: readonly (readonly string[])[];
 };
 
 export type GuideFaq = { readonly q: string; readonly a: string };
@@ -32,6 +45,7 @@ export type GuideConfig = {
   shortAnswer: string;
   sections: readonly GuideSection[];
   images: readonly { src: string; alt: string }[];
+  table?: GuideTable;
   faqs: readonly GuideFaq[];
   related: readonly { to: NonNullable<LinkProps["to"]>; label: string }[];
   ctaTitle: string;
@@ -76,6 +90,21 @@ export function guideHead(c: GuideConfig) {
   };
 }
 
+function NumberedSteps({ items }: { items: readonly string[] }) {
+  return (
+    <ol className="space-y-3">
+      {items.map((item, i) => (
+        <li key={item} className="flex items-start gap-3">
+          <span className="bg-gradient-primary mt-0.5 grid h-6 w-6 shrink-0 place-items-center rounded-full text-xs font-semibold text-primary-foreground">
+            {i + 1}
+          </span>
+          <span>{item}</span>
+        </li>
+      ))}
+    </ol>
+  );
+}
+
 export function GuideTemplate({ config: c }: { config: GuideConfig }) {
   return (
     <>
@@ -100,10 +129,31 @@ export function GuideTemplate({ config: c }: { config: GuideConfig }) {
                 <h3 className={`text-lg font-semibold text-foreground ${j > 0 ? "mt-6" : ""}`}>
                   {st.heading}
                 </h3>
-                <Bullets items={[...st.items]} />
+                {s.numbered ? (
+                  <NumberedSteps items={st.items} />
+                ) : (
+                  <Bullets items={[...st.items]} />
+                )}
               </div>
             ))}
             {s.bullets ? <Bullets items={[...s.bullets]} /> : null}
+            {s.screenshot?.src ? (
+              <figure className="surface-card mx-auto my-6 max-w-xs overflow-hidden p-3">
+                <img
+                  src={s.screenshot.src}
+                  alt={s.screenshot.alt}
+                  width={900}
+                  height={1957}
+                  loading="lazy"
+                  className="aspect-[9/17] w-full rounded-[1.4rem] object-cover object-top"
+                />
+                {s.screenshot.caption ? (
+                  <figcaption className="px-2 pt-3 pb-1 text-center text-sm text-muted-foreground">
+                    {s.screenshot.caption}
+                  </figcaption>
+                ) : null}
+              </figure>
+            ) : null}
             {i === 0 && c.images.length ? (
               <div className="my-8 grid gap-5 sm:grid-cols-2">
                 {c.images.map((img) => (
@@ -122,6 +172,46 @@ export function GuideTemplate({ config: c }: { config: GuideConfig }) {
             ) : null}
           </Section>
         ))}
+
+        {c.table ? (
+          <Section title={c.table.title} delay={0.04}>
+            {c.table.intro ? <p>{c.table.intro}</p> : null}
+            <div className="-mx-2 overflow-x-auto px-2">
+              <table className="w-full min-w-[34rem] border-collapse text-left text-sm">
+                <thead>
+                  <tr className="border-b border-border">
+                    {c.table.headers.map((h) => (
+                      <th key={h} scope="col" className="px-3 py-2.5 font-semibold text-foreground">
+                        {h}
+                      </th>
+                    ))}
+                  </tr>
+                </thead>
+                <tbody>
+                  {c.table.rows.map((row) => (
+                    <tr key={row[0]} className="border-b border-border/70 align-top">
+                      {row.map((cell, k) =>
+                        k === 0 ? (
+                          <th
+                            key={k}
+                            scope="row"
+                            className="px-3 py-2.5 font-medium text-foreground"
+                          >
+                            {cell}
+                          </th>
+                        ) : (
+                          <td key={k} className="px-3 py-2.5">
+                            {cell}
+                          </td>
+                        ),
+                      )}
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </Section>
+        ) : null}
 
         <Section title="Related guides" delay={0.04}>
           <ul className="space-y-2">

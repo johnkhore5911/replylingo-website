@@ -12,10 +12,11 @@ const config: GuideConfig = {
   subtitle:
     "One app, both platforms. How to translate a voice message on your phone, step by step.",
   shortAnswer:
-    "ReplyLingo translates voice messages on both iPhone and Android. It's available on the App Store and Google Play, and it works through your phone's normal Share menu, so it handles voice notes from WhatsApp, Telegram, Instagram, Messenger and more. Share the voice message, and ReplyLingo transcribes it, translates it into your language and reads it back. It's free to start and supports 100+ languages.",
+    "ReplyLingo is a voice message translator for iPhone and Android, available on the App Store and Google Play. It works through your phone's normal Share menu, so it handles voice notes from WhatsApp, Telegram, Instagram, Messenger and more. Share the voice message and ReplyLingo transcribes it, translates it into your language and reads it back. It is free to start and supports 100+ languages.",
   sections: [
     {
-      title: "How to translate a voice message on your phone",
+      title: "How to use a voice message translator on iPhone",
+      numbered: true,
       steps: [
         {
           heading: "On iPhone",
@@ -23,39 +24,86 @@ const config: GuideConfig = {
             "Download ReplyLingo from the App Store.",
             "Open the voice message in WhatsApp or any other messaging app and tap Share or Forward.",
             "Choose ReplyLingo from the iOS share sheet.",
-            "Read the transcript and listen to the translation in your language.",
-          ],
-        },
-        {
-          heading: "On Android",
-          items: [
-            "Download ReplyLingo from Google Play.",
-            "Open the voice message and tap Share or Forward.",
-            "Choose ReplyLingo from the Android share menu.",
+            "Wait a few seconds while ReplyLingo detects the language, transcribes and translates.",
             "Read the transcript and listen to the translation in your language.",
           ],
         },
       ],
+      // TODO(screenshot): add /screenshots/iphone-share-sheet.webp (iOS share sheet showing ReplyLingo)
+      // and set `src` below. Nothing is shown on the page until `src` exists.
+      screenshot: {
+        alt: "The iPhone share sheet with ReplyLingo selected to translate a voice message",
+        caption: "On iPhone, ReplyLingo appears in the iOS share sheet.",
+      },
+    },
+    {
+      title: "How to use a voice message translator on Android",
+      numbered: true,
+      steps: [
+        {
+          heading: "On Android",
+          items: [
+            "Download ReplyLingo from Google Play.",
+            "Open the voice message in WhatsApp or any messaging app and tap Share or Forward.",
+            "Choose ReplyLingo from the Android share menu.",
+            "Wait a few seconds while ReplyLingo detects the language, transcribes and translates.",
+            "Read the transcript and listen to the translation in your language.",
+          ],
+        },
+      ],
+      // TODO(screenshot): add /screenshots/android-share-menu.webp (Android share menu showing ReplyLingo)
+      // and set `src` below. Nothing is shown on the page until `src` exists.
+      screenshot: {
+        alt: "The Android share menu with ReplyLingo selected to translate a voice message",
+        caption: "On Android, ReplyLingo appears in the share menu.",
+      },
     },
     {
       title: "Why the share menu matters",
       paragraphs: [
-        "Many voice translators are browser extensions or tools that only work inside WhatsApp Web, so they can't help on a phone. ReplyLingo is a real phone app built on the share menu that iOS and Android both use to send files between apps. If an app can share an audio file, ReplyLingo can translate it — you don't need a different tool for each messaging app.",
+        "Many voice translators are browser extensions or tools that only work inside WhatsApp Web, so they can't help on a phone. ReplyLingo is a real phone app built on the share menu that iOS and Android both use to send files between apps.",
+        "If an app can share an audio file, ReplyLingo can translate it. You don't need a different tool for each messaging app, and you don't have to copy and paste anything between apps.",
       ],
     },
     {
       title: "Replying in the other person's language",
       paragraphs: [
-        "Understanding the message is half the job. After the translation, record your answer in your own language. ReplyLingo translates it and speaks it in the sender's language, and then hands the audio straight back to your share sheet so you can send it through WhatsApp or whichever app the conversation is in.",
+        "Understanding the message is half the job. After the translation, record your answer in your own language. ReplyLingo translates it and speaks it in the sender's language, then hands the audio straight back to your share sheet so you can send it through WhatsApp or whichever app the conversation is in.",
+        "That means the whole exchange, listening and answering, happens by voice. Nobody has to type, and each person stays in the language they are comfortable with.",
       ],
     },
     {
-      title: "What it costs",
+      title: "What it costs and what it uses",
       paragraphs: [
-        "ReplyLingo is free to start on both platforms, with a daily allowance of translations. A Pro subscription removes the daily limit if you translate voice messages every day.",
+        "ReplyLingo is free to start on both platforms, with a daily allowance of translations. A Pro subscription removes the daily limit if you translate voice messages every day. The current price is shown in the app.",
+        "Your conversation history stays on your device, and ReplyLingo doesn't keep a server-side copy of your audio, transcripts or translations. Voice data goes to OpenAI and Google Cloud only while a translation is being processed, which is also why you need an internet connection.",
       ],
     },
   ],
+  table: {
+    title: "iPhone vs Android at a glance",
+    intro: "The experience is the same on both platforms. The differences are small.",
+    headers: ["Feature", "iPhone", "Android"],
+    rows: [
+      ["Where to download", "App Store", "Google Play"],
+      [
+        "How to start a translation",
+        "Share or Forward, then pick ReplyLingo",
+        "Share or Forward, then pick ReplyLingo",
+      ],
+      [
+        "What you get",
+        "Transcript, spoken translation, voice reply",
+        "Transcript, spoken translation, voice reply",
+      ],
+      ["Languages", "100+", "100+"],
+      [
+        "Cost",
+        "Free to start, Pro removes the daily limit",
+        "Free to start, Pro removes the daily limit",
+      ],
+    ],
+  },
   images: [
     {
       src: "/screenshots/share-directly-from-whatsapp.webp",
@@ -77,15 +125,19 @@ const config: GuideConfig = {
     },
     {
       q: "Do I need a different app for iPhone and Android?",
-      a: "No. It's the same app and the same flow on both — the share menu is what connects it to your messaging apps.",
+      a: "No. It's the same app and the same flow on both. The share menu is what connects it to your messaging apps.",
     },
     {
       q: "Does it work offline?",
       a: "No. The transcription, translation and voice are processed online, so you need an internet connection.",
     },
     {
-      q: "Is it free?",
-      a: "Free to start with a daily allowance of translations. Pro removes the daily limit.",
+      q: "Which languages are supported?",
+      a: "ReplyLingo supports 100+ languages on both iPhone and Android and detects the spoken language automatically.",
+    },
+    {
+      q: "Is my voice data private?",
+      a: "Your conversation history stays on your device. Voice data is sent to OpenAI and Google Cloud only while a translation is processing, and ReplyLingo keeps no server-side copy of it.",
     },
   ],
   related: [

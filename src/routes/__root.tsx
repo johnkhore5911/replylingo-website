@@ -95,11 +95,12 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { name: "author", content: "John Khore" },
       { property: "og:site_name", content: "ReplyLingo" },
       { property: "og:type", content: "website" },
-      { property: "og:image", content: absoluteUrl("/og-image.png") },
+      { property: "og:image", content: absoluteUrl("/og-image.jpg") },
       { property: "og:image:width", content: "1200" },
       { property: "og:image:height", content: "630" },
+      { property: "og:image:type", content: "image/jpeg" },
       { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:image", content: absoluteUrl("/og-image.png") },
+      { name: "twitter:image", content: absoluteUrl("/og-image.jpg") },
     ],
     links: [
       {
@@ -111,7 +112,9 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       // Preload the font CSS so it doesn't block first paint; the inline script
       // below (plus the <noscript> fallback) turns it into a normal stylesheet.
       { rel: "preload", as: "style", href: FONT_CSS },
-      { rel: "icon", href: "/favicon.ico", type: "image/x-icon" },
+      { rel: "icon", href: "/favicon.ico", sizes: "16x16 32x32 48x48" },
+      { rel: "icon", href: "/favicon-32x32.png", type: "image/png", sizes: "32x32" },
+      { rel: "apple-touch-icon", href: "/apple-touch-icon.png", sizes: "180x180" },
     ],
     scripts: [
       {

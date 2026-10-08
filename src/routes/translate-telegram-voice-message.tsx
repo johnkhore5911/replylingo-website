@@ -12,50 +12,98 @@ const config: GuideConfig = {
   subtitle:
     "Someone sent you a Telegram voice message in a language you don't speak. Here's the quickest way to understand it and answer back.",
   shortAnswer:
-    "ReplyLingo is an app for iPhone and Android that translates Telegram voice messages. Hold the voice message in Telegram, choose Forward or Share, and pick ReplyLingo. It transcribes the audio, translates it into your language, and reads it back to you in seconds. You can then record a reply in your own language and ReplyLingo translates it back for the other person. It supports 100+ languages and is free to start.",
+    "To translate Telegram voice messages, share the voice message from Telegram into ReplyLingo, an app for iPhone and Android that is free to start. ReplyLingo transcribes the audio, translates it into your language and reads the translation aloud, usually in a few seconds. You can then record a reply in your own language and send it back, translated, through your phone's share sheet.",
   sections: [
     {
       title: "Why Telegram voice messages are hard to translate",
       paragraphs: [
-        "Telegram can translate typed messages, but a voice message is just an audio file. There is no text to translate until the speech has been transcribed, and the transcript still has to be translated. Done by hand that means playing the clip, typing out what you hear, and pasting it into a text translator — which only works if you can already make out most of the words.",
-        "Transcription is also not the same thing as translation. Converting speech to text in the original language still leaves you with a message you can't read. What you actually need is the speech transcribed, translated and spoken back, in one step.",
+        "Telegram can translate typed messages, but a voice message is just an audio file. There is no text to translate until the speech has been transcribed, and then the transcript still has to be translated. Done by hand, that means playing the clip, typing out what you hear and pasting it into a text translator, which only works if you can already make out most of the words.",
+        "Transcription is also not the same thing as translation. Converting speech to text in the original language still leaves you with a message you can't read. What you actually need is the speech transcribed, translated and spoken back in one step, in a language you understand.",
+        "That is the gap ReplyLingo fills. It is built around voice messages rather than typed text, so the whole path from audio to understanding happens in one place.",
       ],
     },
     {
-      title: "How to translate a Telegram voice message with ReplyLingo",
+      title: "How to translate Telegram voice messages, step by step",
+      numbered: true,
       steps: [
         {
           heading: "Understand the message",
           items: [
             "Install ReplyLingo from the App Store or Google Play.",
-            "In Telegram, tap and hold the voice message.",
-            "Choose Forward or Share, then select ReplyLingo from the share sheet.",
-            "ReplyLingo detects the spoken language, then shows you a transcript and reads the translation aloud in your language.",
+            "Open the Telegram chat that contains the voice message.",
+            "Tap and hold the voice message, then choose Forward or Share.",
+            "Select ReplyLingo from your phone's share sheet.",
+            "ReplyLingo detects the spoken language automatically, so you don't have to know what it is.",
+            "Read the transcript and listen to the translation read aloud in your language.",
           ],
         },
         {
           heading: "Reply in your own language",
           items: [
             "Record your answer in ReplyLingo, speaking your own language naturally.",
-            "ReplyLingo translates it and speaks it in the other person's language.",
+            "ReplyLingo translates your reply and speaks it in the other person's language.",
             "Send the translated audio back through Telegram from your phone's share sheet.",
           ],
         },
+      ],
+      // TODO(screenshot): add /screenshots/telegram-share-sheet.webp (Telegram's Share menu with ReplyLingo
+      // in the list) and set `src` below. Nothing is shown on the page until `src` exists.
+      screenshot: {
+        alt: "Telegram's share sheet on a phone with ReplyLingo selected for a voice message",
+        caption: "Choose ReplyLingo from the share sheet.",
+      },
+    },
+    {
+      title: "What you get after sharing",
+      paragraphs: [
+        "Within a few seconds you see a written transcript of what was said and hear the translation spoken in a natural voice. Having both is useful: you can listen while your hands are busy, and you can read back over a detail such as a time, a name or an address.",
+        "Your conversation history stays on your device. ReplyLingo doesn't keep a server-side copy of your audio, transcripts or translations.",
       ],
     },
     {
       title: "Does it work for group chats and channels?",
       paragraphs: [
-        "Yes. ReplyLingo only needs the audio file, so a voice message from a private chat, a group, or a channel works the same way. If Telegram lets you forward or share the voice message, you can translate it.",
+        "Yes. ReplyLingo only needs the audio file, so a voice message from a private chat, a group or a channel works the same way. If Telegram lets you forward or share the voice message, you can translate it.",
+        "In a busy group where several people send voice messages, translate only the ones you need. Each shared message is translated on its own, and counts toward your daily allowance on the free plan.",
+      ],
+    },
+    {
+      title: "Tips for clearer translations",
+      bullets: [
+        "Short, single-topic voice messages translate more cleanly than long ramblers, so ask people to split long thoughts into two clips if you can.",
+        "Heavy background noise can reduce accuracy, as it does for any speech-to-text system. A clip recorded somewhere quiet gives better results.",
+        "For anything important, such as money, health or legal matters, double-check the key details with the sender.",
+        "When you record your reply, speak naturally and at a normal pace. There is no need to talk slowly or use simple words.",
       ],
     },
     {
       title: "Is it private?",
       paragraphs: [
-        "ReplyLingo doesn't keep a server-side copy of your audio, transcripts or translations. The audio is sent to AI providers (OpenAI and ElevenLabs) only for the moment it takes to process the translation you asked for. Details are in the privacy policy.",
+        "ReplyLingo doesn't keep a server-side copy of your audio, transcripts or translations. The audio goes to AI providers (OpenAI and Google Cloud) only for the moment it takes to process the translation you asked for. The full details are in the privacy policy.",
       ],
     },
   ],
+  table: {
+    title: "ReplyLingo vs other ways to translate Telegram voice messages",
+    intro: "Here is how the common options compare for a voice message you received on Telegram.",
+    headers: ["Option", "Works on voice messages?", "Translates it?", "Spoken reply?"],
+    rows: [
+      [
+        "ReplyLingo",
+        "Yes, share the audio in",
+        "Yes, 100+ languages",
+        "Yes, record and share back",
+      ],
+      [
+        "Typing it out, then a text translator",
+        "Only by transcribing it yourself",
+        "Yes, once it is typed",
+        "No",
+      ],
+      ["Telegram's built-in text translation", "No, typed text only", "Text only", "No"],
+      ["Google Translate", "Needs a transcript first", "Yes, for text", "No"],
+    ],
+  },
   images: [
     {
       src: "/screenshots/share-directly-from-whatsapp.webp",
@@ -73,11 +121,7 @@ const config: GuideConfig = {
     },
     {
       q: "Can Telegram translate a voice message by itself?",
-      a: "Telegram's translation tools are built around typed text. A voice message has to be transcribed first, and the transcript translated second. ReplyLingo does the transcription, translation and spoken playback in a single step.",
-    },
-    {
-      q: "Can I reply to a Telegram voice message in my own language?",
-      a: "Yes. Record your reply in your own language and ReplyLingo translates it and speaks it in the other person's language, ready to send back through Telegram.",
+      a: "Telegram's translation tools are built around typed text. A voice message has to be transcribed first and the transcript translated second. ReplyLingo does the transcription, translation and spoken playback in a single step.",
     },
     {
       q: "Which languages does it support?",
@@ -86,6 +130,14 @@ const config: GuideConfig = {
     {
       q: "Is translating Telegram voice messages free?",
       a: "ReplyLingo is free to start with a daily allowance of translations. A Pro subscription removes the daily limit for people who translate voice messages often.",
+    },
+    {
+      q: "Does it work offline?",
+      a: "No. The audio is processed by AI providers while the translation is being made, so you need an internet connection to translate a voice message.",
+    },
+    {
+      q: "Is my voice data private?",
+      a: "Your conversation history stays on your device and ReplyLingo keeps no server-side copy of your audio, transcripts or translations. Voice data is sent to OpenAI and Google Cloud only while a translation is being processed.",
     },
   ],
   related: [

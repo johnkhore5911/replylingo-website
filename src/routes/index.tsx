@@ -40,7 +40,7 @@ export const Route = createFileRoute("/")({
           description:
             "ReplyLingo translates WhatsApp voice messages with AI, so you can understand any voice message and reply in your own language.",
           url: absoluteUrl("/"),
-          image: absoluteUrl("/og-image.png"),
+          image: absoluteUrl("/og-image.jpg"),
           screenshot: absoluteUrl("/screenshots/hero-app-preview2.webp"),
           inLanguage: ["en", ...LANGUAGES.map((l) => l.locale)],
           offers: { "@type": "Offer", price: "0", priceCurrency: "USD", category: "Freemium" },
