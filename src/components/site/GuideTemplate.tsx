@@ -10,6 +10,14 @@ import { Reveal } from "./Reveal";
 import { DownloadButtons } from "./DownloadButtons";
 import { absoluteUrl } from "../../lib/site";
 
+export type GuideShot = {
+  src: string;
+  width: number;
+  height: number;
+  alt: string;
+  caption?: string;
+};
+
 export type GuideSection = {
   title: string;
   paragraphs?: readonly string[];
@@ -17,10 +25,8 @@ export type GuideSection = {
   steps?: readonly { heading: string; items: readonly string[] }[];
   // Show the step lists as 1, 2, 3… instead of bullets.
   numbered?: boolean;
-  // A screenshot shown under this section. While `src` is missing nothing is
-  // rendered, so unfinished slots never show up on the live page — search the
-  // route files for TODO(screenshot) to find the ones still waiting for an image.
-  screenshot?: { src?: string; alt: string; caption?: string };
+  // One or more real app screenshots shown under this section (see content/appScreens.ts).
+  screenshot?: GuideShot | readonly GuideShot[];
 };
 
 export type GuideTable = {
@@ -137,22 +143,30 @@ export function GuideTemplate({ config: c }: { config: GuideConfig }) {
               </div>
             ))}
             {s.bullets ? <Bullets items={[...s.bullets]} /> : null}
-            {s.screenshot?.src ? (
-              <figure className="surface-card mx-auto my-6 max-w-xs overflow-hidden p-3">
-                <img
-                  src={s.screenshot.src}
-                  alt={s.screenshot.alt}
-                  width={900}
-                  height={1957}
-                  loading="lazy"
-                  className="aspect-[9/17] w-full rounded-[1.4rem] object-cover object-top"
-                />
-                {s.screenshot.caption ? (
-                  <figcaption className="px-2 pt-3 pb-1 text-center text-sm text-muted-foreground">
-                    {s.screenshot.caption}
-                  </figcaption>
-                ) : null}
-              </figure>
+            {s.screenshot ? (
+              <div className="my-6 flex flex-wrap justify-center gap-5">
+                {([] as GuideShot[]).concat(s.screenshot as GuideShot | GuideShot[]).map((shot) => (
+                  <figure
+                    key={shot.src}
+                    className="surface-card w-full max-w-[14.5rem] overflow-hidden p-3"
+                  >
+                    <img
+                      src={shot.src}
+                      alt={shot.alt}
+                      width={shot.width}
+                      height={shot.height}
+                      loading="lazy"
+                      decoding="async"
+                      className="h-auto w-full rounded-[1.2rem]"
+                    />
+                    {shot.caption ? (
+                      <figcaption className="px-1 pt-3 pb-1 text-center text-sm text-muted-foreground">
+                        {shot.caption}
+                      </figcaption>
+                    ) : null}
+                  </figure>
+                ))}
+              </div>
             ) : null}
             {i === 0 && c.images.length ? (
               <div className="my-8 grid gap-5 sm:grid-cols-2">
@@ -251,7 +265,7 @@ export function GuideTemplate({ config: c }: { config: GuideConfig }) {
         <Reveal className="surface-card bg-gradient-primary mt-10 flex flex-col items-center gap-4 p-8 text-center text-primary-foreground sm:p-10">
           <h2 className="text-2xl font-bold sm:text-3xl">{c.ctaTitle}</h2>
           <p className="max-w-md text-sm text-primary-foreground/90">
-            Free to start. No account required.
+            Free to start. No sign-up needed. Continue as a guest.
           </p>
           <DownloadButtons className="[&_a]:bg-white [&_a]:text-primary [&_span]:bg-white/15 [&_span]:text-white" />
         </Reveal>

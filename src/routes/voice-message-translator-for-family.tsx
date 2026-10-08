@@ -225,7 +225,7 @@ function FamilyGuide() {
             Say it once. It arrives in their language.
           </h2>
           <p className="max-w-md text-sm text-primary-foreground/90">
-            Free to start. No account required.
+            Free to start. No sign-up needed. Continue as a guest.
           </p>
           <DownloadButtons className="[&_a]:bg-white [&_a]:text-primary [&_span]:bg-white/15 [&_span]:text-white" />
         </Reveal>

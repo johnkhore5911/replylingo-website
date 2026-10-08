@@ -1,5 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { GuideTemplate, guideHead, type GuideConfig } from "../components/site/GuideTemplate";
+import { APP_SCREEN } from "../content/appScreens";
 
 const config: GuideConfig = {
   path: "/voice-message-translator-app-iphone-android",
@@ -29,11 +30,10 @@ const config: GuideConfig = {
           ],
         },
       ],
-      // TODO(screenshot): add /screenshots/iphone-share-sheet.webp (iOS share sheet showing ReplyLingo)
-      // and set `src` below. Nothing is shown on the page until `src` exists.
       screenshot: {
-        alt: "The iPhone share sheet with ReplyLingo selected to translate a voice message",
-        caption: "On iPhone, ReplyLingo appears in the iOS share sheet.",
+        ...APP_SCREEN.translate,
+        alt: "Voice message translator for iPhone and Android: ReplyLingo showing the detected language, Translation Complete and a Play Translation button",
+        caption: "The same screen on iPhone and Android.",
       },
     },
     {
@@ -51,12 +51,6 @@ const config: GuideConfig = {
           ],
         },
       ],
-      // TODO(screenshot): add /screenshots/android-share-menu.webp (Android share menu showing ReplyLingo)
-      // and set `src` below. Nothing is shown on the page until `src` exists.
-      screenshot: {
-        alt: "The Android share menu with ReplyLingo selected to translate a voice message",
-        caption: "On Android, ReplyLingo appears in the share menu.",
-      },
     },
     {
       title: "Why the share menu matters",
@@ -67,6 +61,11 @@ const config: GuideConfig = {
     },
     {
       title: "Replying in the other person's language",
+      screenshot: {
+        ...APP_SCREEN.record,
+        alt: "Reply by voice with ReplyLingo on iPhone or Android: choose the target language, record, preview the translated voice and send it on WhatsApp",
+        caption: "Record in your language and send it translated.",
+      },
       paragraphs: [
         "Understanding the message is half the job. After the translation, record your answer in your own language. ReplyLingo translates it and speaks it in the sender's language, then hands the audio straight back to your share sheet so you can send it through WhatsApp or whichever app the conversation is in.",
         "That means the whole exchange, listening and answering, happens by voice. Nobody has to type, and each person stays in the language they are comfortable with.",
@@ -129,7 +128,7 @@ const config: GuideConfig = {
     },
     {
       q: "Does it work offline?",
-      a: "No. The transcription, translation and voice are processed online, so you need an internet connection.",
+      a: "Not for translating. Translating and recording need an internet connection, because the processing happens online. You can open the History screen offline and listen to past translations, because the audio is cached on your device.",
     },
     {
       q: "Which languages are supported?",

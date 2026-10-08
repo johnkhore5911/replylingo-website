@@ -1,6 +1,6 @@
 # ReplyLingo
 
-> ReplyLingo is an AI voice-message translator app for WhatsApp and other messaging apps. Share a voice note into ReplyLingo and it transcribes, translates and speaks it back in your own language in seconds — then translates and speaks your recorded reply back in the sender's language too. Free to start with a daily translation allowance; Pro subscription removes the limit. 100+ languages. No server-side copy of conversations. Live on iOS App Store and Google Play.
+> ReplyLingo is an AI voice-message translator app for WhatsApp and other messaging apps. Share a voice note into ReplyLingo and it transcribes, translates and speaks it back in your own language in seconds — then translates and speaks your recorded reply back in the sender's language too. Free to start with a daily limit; Pro removes the limit (see the current price in the app). No sign-up needed: there is a guest login. 100+ languages. No server-side copy of conversations. Live on iOS App Store and Google Play.
 
 ## Product
 
@@ -74,6 +74,6 @@ The same guides, written natively for each language (English equivalents are lin
 ## Optional
 
 - [Support / FAQ](https://www.replylingo.com/support): How translation works, subscription billing and cancellation, supported languages, data deletion, contact.
-- [Privacy Policy](https://www.replylingo.com/privacy): Data handling — voice, transcripts and translations are processed transiently via OpenAI and ElevenLabs, not stored server-side.
+- [Privacy Policy](https://www.replylingo.com/privacy): Data handling — voice, transcripts and translations are processed transiently via OpenAI and Google Cloud, not stored server-side.
 - [Terms of Service](https://www.replylingo.com/terms): Subscription terms, acceptable use.
 - [Delete Account](https://www.replylingo.com/delete-account): How to request account and data deletion.

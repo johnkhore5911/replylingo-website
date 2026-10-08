@@ -1,5 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { GuideTemplate, guideHead, type GuideConfig } from "../components/site/GuideTemplate";
+import { APP_SCREEN } from "../content/appScreens";
 
 const config: GuideConfig = {
   path: "/free-voice-message-translator-app",
@@ -29,7 +30,7 @@ const config: GuideConfig = {
         "A written transcript plus a natural voice reading the translation aloud.",
         "The ability to record a reply in your own language and have it translated and spoken in theirs.",
         "Works with WhatsApp, Telegram, Instagram, Messenger, iMessage and any app that can share an audio file.",
-        "Conversation history that stays on your device.",
+        "A History screen with your past translations, which you can open offline and play back.",
       ],
     },
     {
@@ -39,7 +40,7 @@ const config: GuideConfig = {
         {
           heading: "Your first translation",
           items: [
-            "Download ReplyLingo from the App Store or Google Play. No account is required to start.",
+            "Download ReplyLingo from the App Store or Google Play. No sign-up is needed: continue as a guest.",
             "Open a voice message in WhatsApp or any messaging app and tap Share or Forward.",
             "Choose ReplyLingo from your phone's share sheet.",
             "Read the transcript and listen to the translation in your language.",
@@ -48,10 +49,9 @@ const config: GuideConfig = {
           ],
         },
       ],
-      // TODO(screenshot): add /screenshots/free-first-translation.webp (the result screen after sharing a
-      // voice message) and set `src` below. Nothing is shown on the page until `src` exists.
       screenshot: {
-        alt: "ReplyLingo showing the transcript and translation of a voice message on the free plan",
+        ...APP_SCREEN.translate,
+        alt: "Free voice message translator app: ReplyLingo showing a detected language, Translation Complete and a Play Translation button",
         caption: "Your first translation takes a few seconds.",
       },
     },
@@ -59,7 +59,7 @@ const config: GuideConfig = {
       title: "When Pro makes sense",
       paragraphs: [
         "The free allowance covers occasional voice notes, such as a message from a relative now and then. If you talk to someone in another language every day, the daily limit is the thing you will hit, and Pro removes it.",
-        "You can keep using the app for free and upgrade only if you find you need to. Nothing is charged unless you choose to subscribe, and the current Pro price is shown in the app.",
+        "You can keep using the app for free and upgrade only if you find you need to. Free with a daily limit; Pro removes the limit. See the current price in the app. Nothing is charged unless you choose to subscribe.",
       ],
     },
     {
@@ -72,6 +72,11 @@ const config: GuideConfig = {
     },
     {
       title: "Is a free translator accurate and private?",
+      screenshot: {
+        ...APP_SCREEN.history,
+        alt: "ReplyLingo history screen on a free voice message translator app, with saved translations you can replay in the original and translated voice",
+        caption: "Your history stays on your device.",
+      },
       paragraphs: [
         "ReplyLingo uses modern AI speech recognition and translation, and it handles natural conversational speech well. Heavy background noise can lower accuracy, as it does for any speech-to-text system, so for anything important it is worth double-checking key details.",
         "On privacy, your conversation history stays on your device. ReplyLingo doesn't keep a server-side copy of your audio, transcripts or translations. Voice data is sent to OpenAI and Google Cloud only while a translation is being processed.",
@@ -126,7 +131,7 @@ const config: GuideConfig = {
     },
     {
       q: "Do I need to create an account?",
-      a: "No account is required to start translating.",
+      a: "No. You can start right away with the guest login, with no sign-up. You can sign in with Apple or Google if you want to.",
     },
     {
       q: "What happens when I use up the free allowance?",
@@ -138,7 +143,7 @@ const config: GuideConfig = {
     },
     {
       q: "Does it work offline?",
-      a: "No. Voice data is processed online by AI providers while a translation is made, so you need an internet connection.",
+      a: "Not for translating. Translating and recording need an internet connection, because the processing happens online. You can open the History screen offline and listen to past translations, because the audio is cached on your device.",
     },
     {
       q: "Is it free on both iPhone and Android?",

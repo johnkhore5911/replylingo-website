@@ -1,5 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { GuideTemplate, guideHead, type GuideConfig } from "../components/site/GuideTemplate";
+import { APP_SCREEN } from "../content/appScreens";
 
 const config: GuideConfig = {
   path: "/translate-hindi-punjabi-voice-message-to-english",
@@ -45,12 +46,10 @@ const config: GuideConfig = {
           ],
         },
       ],
-      // TODO(screenshot): add /screenshots/hindi-punjabi-to-english.webp (a Hindi or Punjabi voice note with
-      // its English transcript; use a made-up message, not a real chat) and set `src` below.
-      // Nothing is shown on the page until `src` exists.
       screenshot: {
-        alt: "ReplyLingo showing the English transcript of a Punjabi voice message",
-        caption: "A Punjabi voice note, transcribed and translated to English.",
+        ...APP_SCREEN.translate,
+        alt: "Translate a voice message to English with ReplyLingo: the app detects the spoken language and shows Translation Complete with a Play Translation button",
+        caption: "The spoken language is detected automatically.",
       },
     },
     {
@@ -67,6 +66,11 @@ const config: GuideConfig = {
     },
     {
       title: "Replying in Hindi or Punjabi when you only speak English",
+      screenshot: {
+        ...APP_SCREEN.record,
+        alt: "Reply in your own language with ReplyLingo: pick the target language, record, preview the translated voice and send it on WhatsApp",
+        caption: "Pick the language, record, and send.",
+      },
       paragraphs: [
         "If you can understand a little but don't feel confident replying in Hindi or Punjabi, you don't have to. Record your answer in English and ReplyLingo speaks it in the other person's language. They hear a reply in the language they are comfortable with, and you never have to type in a script you don't know.",
       ],
@@ -133,7 +137,7 @@ const config: GuideConfig = {
     },
     {
       q: "Is it free, and does it work offline?",
-      a: "It is free to start with a daily allowance of translations, and a Pro subscription removes the limit. It does not work offline, because voice data is processed online while a translation is made.",
+      a: "It is free to start with a daily allowance of translations, and a Pro subscription removes the limit. Translating and recording need an internet connection, but you can open the History screen offline and listen to past translations, because the audio is cached on your device.",
     },
     {
       q: "Is my voice data private?",

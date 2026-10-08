@@ -5,6 +5,9 @@
 //   scripts/assets/logo-source.webp  ->  favicon.ico (16/32/48), favicon-32x32.png,
 //                                         apple-touch-icon.png (180), screenshots/logo.webp (header logo)
 //   scripts/assets/og-source.png     ->  og-image.jpg (1200x630, < 150 KB)
+//   scripts/assets/app-screenshots/*.png -> public/app-screenshots/*.webp (max 720 px wide, never enlarged)
+//     To sharpen them, replace the PNGs with full-size phone screenshots (e.g. 1170x2532)
+//     keeping the same file names, then run this script again.
 import fs from "node:fs";
 import path from "node:path";
 import sharp from "sharp";
@@ -61,12 +64,27 @@ await sharp(src("og-source.png"))
   .jpeg({ quality: 82, mozjpeg: true, chromaSubsampling: "4:4:4" })
   .toFile(out("og-image.jpg"));
 
+// --- real app screenshots ---
+const shots = {
+  "Translate.png": "translate-screen.webp",
+  "NewVoiceMessage.png": "record-screen.webp",
+  "History.png": "history-screen.webp",
+};
+fs.mkdirSync(out("app-screenshots"), { recursive: true });
+for (const [from, to] of Object.entries(shots)) {
+  await sharp(src(`app-screenshots/${from}`))
+    .resize({ width: 720, withoutEnlargement: true })
+    .webp({ quality: 85, effort: 6 })
+    .toFile(out(`app-screenshots/${to}`));
+}
+
 for (const f of [
   "favicon.ico",
   "favicon-32x32.png",
   "apple-touch-icon.png",
   "screenshots/logo.webp",
   "og-image.jpg",
+  ...Object.values(shots).map((n) => `app-screenshots/${n}`),
 ]) {
   console.log(f.padEnd(26), kb(f));
 }

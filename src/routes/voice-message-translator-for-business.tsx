@@ -1,5 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { GuideTemplate, guideHead, type GuideConfig } from "../components/site/GuideTemplate";
+import { APP_SCREEN } from "../content/appScreens";
 
 const config: GuideConfig = {
   path: "/voice-message-translator-for-business",
@@ -49,15 +50,19 @@ const config: GuideConfig = {
           ],
         },
       ],
-      // TODO(screenshot): add /screenshots/business-voice-note.webp (a transcript of a supplier or client
-      // voice note, with no real names or numbers visible) and set `src` below. Nothing is shown until `src` exists.
       screenshot: {
-        alt: "ReplyLingo showing the transcript and translation of a voice note from a business contact",
-        caption: "A transcript and translation of a client voice note.",
+        ...APP_SCREEN.translate,
+        alt: "Voice message translator for work: ReplyLingo transcribing and translating a received voice note, with Translation Complete and Play Translation",
+        caption: "The same flow works for a client or supplier voice note.",
       },
     },
     {
       title: "Keep the written record",
+      screenshot: {
+        ...APP_SCREEN.history,
+        alt: "ReplyLingo history of translated conversations, useful for keeping a record of work voice messages, with Original and Translation play buttons",
+        caption: "Saved conversations stay in your History.",
+      },
       paragraphs: [
         "Because ReplyLingo gives you a transcript as well as audio, you can copy key details such as quantities, dates and prices into your own notes or a follow-up message. Having the words on screen also makes it easier to share a request with a colleague who wasn't in the chat.",
         "For anything with real consequences, such as a contract term or a payment amount, confirm it in writing with the other person rather than relying on any machine translation alone.",

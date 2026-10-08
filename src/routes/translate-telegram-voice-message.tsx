@@ -1,5 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { GuideTemplate, guideHead, type GuideConfig } from "../components/site/GuideTemplate";
+import { APP_SCREEN } from "../content/appScreens";
 
 const config: GuideConfig = {
   path: "/translate-telegram-voice-message",
@@ -46,12 +47,18 @@ const config: GuideConfig = {
           ],
         },
       ],
-      // TODO(screenshot): add /screenshots/telegram-share-sheet.webp (Telegram's Share menu with ReplyLingo
-      // in the list) and set `src` below. Nothing is shown on the page until `src` exists.
-      screenshot: {
-        alt: "Telegram's share sheet on a phone with ReplyLingo selected for a voice message",
-        caption: "Choose ReplyLingo from the share sheet.",
-      },
+      screenshot: [
+        {
+          ...APP_SCREEN.translate,
+          alt: "Translate Telegram voice messages in ReplyLingo: the app detects the language and shows Translation Complete with a Play Translation button",
+          caption: "Share the voice message in and the language is detected for you.",
+        },
+        {
+          ...APP_SCREEN.record,
+          alt: "Reply to a Telegram voice message in ReplyLingo: record in your language, preview the translated voice and send it back",
+          caption: "Record your reply, then send it back.",
+        },
+      ],
     },
     {
       title: "What you get after sharing",
@@ -133,7 +140,7 @@ const config: GuideConfig = {
     },
     {
       q: "Does it work offline?",
-      a: "No. The audio is processed by AI providers while the translation is being made, so you need an internet connection to translate a voice message.",
+      a: "Not for translating. Translating and recording need an internet connection, because the processing happens online. You can open the History screen offline and listen to past translations, because the audio is cached on your device.",
     },
     {
       q: "Is my voice data private?",

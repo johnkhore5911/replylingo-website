@@ -7,8 +7,22 @@
 
 import { isLocalizedPrefix } from "../content/i18n/codes";
 
-const API_BASE_URL: string =
-  import.meta.env["VITE_REPLYLINGO_API_BASE_URL"] ?? "https://replylingo.vercel.app";
+const PRODUCTION_API_BASE_URL = "https://replylingo.vercel.app";
+
+// A dev tunnel (ngrok) or localhost URL committed in .env once silently sent
+// every production visit to a dead address and tracking stopped. Never let a
+// production build use one — fall back to the real API instead. For local
+// testing put the tunnel URL in .env.local (it is gitignored).
+function resolveApiBaseUrl(): string {
+  const configured = import.meta.env["VITE_REPLYLINGO_API_BASE_URL"];
+  if (!configured) return PRODUCTION_API_BASE_URL;
+  if (import.meta.env.PROD && /ngrok|localhost|127\.0\.0\.1|\.local\b/i.test(configured)) {
+    return PRODUCTION_API_BASE_URL;
+  }
+  return configured.replace(/\/+$/, "");
+}
+
+const API_BASE_URL: string = resolveApiBaseUrl();
 
 const VISITOR_KEY = "rl_web_id";
 const ATTRIBUTION_KEY = "rl_web_attribution";

@@ -12,6 +12,7 @@ import { DownloadButtons } from "../components/site/DownloadButtons";
 import { absoluteUrl } from "../lib/site";
 import { LANGUAGES, hreflangSet } from "../content/i18n";
 import { GUIDE_LINKS } from "../content/guides";
+import { APP_SCREEN } from "../content/appScreens";
 
 const title = "WhatsApp Voice Message Translator App — ReplyLingo";
 const description =
@@ -82,6 +83,24 @@ const steps = [
     icon: Send,
     title: "Reply in your own language",
     body: "Record your reply and ReplyLingo translates your voice back for them to hear.",
+  },
+] as const;
+
+const realScreens = [
+  {
+    ...APP_SCREEN.translate,
+    alt: "ReplyLingo Translate screen: a received WhatsApp voice message with the language detected, Translation Complete and a Play Translation button",
+    caption: "1. Translate it",
+  },
+  {
+    ...APP_SCREEN.record,
+    alt: "ReplyLingo Record screen: choose the target language, record your reply and send the translated voice message on WhatsApp",
+    caption: "2. Record your reply",
+  },
+  {
+    ...APP_SCREEN.history,
+    alt: "ReplyLingo History screen with saved translated conversations and Original and Translation play buttons",
+    caption: "3. Replay from History",
   },
 ] as const;
 
@@ -289,6 +308,25 @@ function Index() {
             </Reveal>
           ))}
         </div>
+
+        <Reveal className="mx-auto mt-10 grid max-w-3xl grid-cols-3 gap-3 sm:gap-6">
+          {realScreens.map((shot) => (
+            <figure key={shot.src} className="surface-card overflow-hidden p-2 sm:p-3">
+              <img
+                src={shot.src}
+                alt={shot.alt}
+                width={shot.width}
+                height={shot.height}
+                loading="lazy"
+                decoding="async"
+                className="h-auto w-full rounded-xl sm:rounded-2xl"
+              />
+              <figcaption className="px-1 pt-2 pb-1 text-center text-xs text-muted-foreground sm:text-sm">
+                {shot.caption}
+              </figcaption>
+            </figure>
+          ))}
+        </Reveal>
       </div>
 
       {/* ---------------------------------------------------------- */}
@@ -458,7 +496,7 @@ function Index() {
             Say it once. It arrives in their language.
           </h2>
           <p className="max-w-md text-sm text-primary-foreground/90 sm:text-base">
-            Free to start. No account required.
+            Free to start. No sign-up needed. Continue as a guest.
           </p>
           <DownloadButtons className="[&_a]:bg-white [&_a]:text-primary [&_span]:bg-white/15 [&_span]:text-white" />
         </div>
