@@ -1,0 +1,26 @@
+# Submits the sitemap to IndexNow (Bing etc.) after every push to main.
+# Lovable/your host deploys on push; the script waits (up to 15 min) until the
+# new deploy is serving the key file before it submits. Run it by hand from the
+# Actions tab too ("Run workflow").
+name: IndexNow
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "public/sitemap.xml"
+      - "src/**"
+  workflow_dispatch:
+
+jobs:
+  submit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      # seo-lib.mjs imports jiti, so install dependencies first.
+      - run: npm install --no-audit --no-fund --ignore-scripts
+      - run: npm run indexnow
