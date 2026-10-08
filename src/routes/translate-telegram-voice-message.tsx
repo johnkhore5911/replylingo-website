@@ -5,7 +5,7 @@ const config: GuideConfig = {
   path: "/translate-telegram-voice-message",
   title: "Translate Telegram Voice Messages — ReplyLingo",
   description:
-    "Need to translate a Telegram voice message? Share it into ReplyLingo on iPhone or Android to hear and read it in your language, then reply by voice. Free to start.",
+    "Translate Telegram voice messages on iPhone or Android. Share them into ReplyLingo to hear and read them in your language, then reply by voice.",
   breadcrumb: "Translate Telegram Voice Messages",
   eyebrow: "Guide",
   heading: "Translate Telegram voice messages",

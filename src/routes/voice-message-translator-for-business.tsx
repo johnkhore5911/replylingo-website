@@ -5,7 +5,7 @@ const config: GuideConfig = {
   path: "/voice-message-translator-for-business",
   title: "Voice Message Translator for Work & Business — ReplyLingo",
   description:
-    "Translate voice messages from clients, suppliers and coworkers. ReplyLingo turns WhatsApp and other voice notes into your language and lets you reply by voice. Free to start.",
+    "Voice message translator for work: turn client, supplier and coworker voice notes into your language and reply by voice. Free to start.",
   breadcrumb: "Voice Message Translator for Work and Business",
   eyebrow: "Guide",
   heading: "Voice message translator for work and business",

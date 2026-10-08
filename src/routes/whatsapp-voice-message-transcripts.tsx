@@ -10,9 +10,9 @@ import { Reveal } from "../components/site/Reveal";
 import { DownloadButtons } from "../components/site/DownloadButtons";
 import { absoluteUrl } from "../lib/site";
 
-const title = "WhatsApp Voice Message Transcripts: How It Works — ReplyLingo";
+const title = "WhatsApp Voice Message Transcripts Explained — ReplyLingo";
 const description =
-  "WhatsApp Voice Message Transcripts turns voice notes into text — but only in the language they were spoken. Here's how to turn it on, why it isn't translation, and what to use instead.";
+  "WhatsApp voice message transcripts turn voice notes into text, not translation. How to turn them on and what to use to translate.";
 
 const faqs = [
   {
@@ -103,12 +103,14 @@ function TranscriptsGuide() {
         <Section title="What Voice Message Transcripts actually does">
           <p>
             Voice Message Transcripts is WhatsApp's built-in speech-to-text feature for voice notes.
-            Once it's on, new voice messages get an automatic text transcript underneath them — handy
-            for reading a note in a quiet room, or catching what someone said without replaying the
-            audio.
+            Once it's on, new voice messages get an automatic text transcript underneath them —
+            handy for reading a note in a quiet room, or catching what someone said without
+            replaying the audio.
           </p>
           <p>
-            <strong className="text-foreground">It transcribes in the original language only.</strong>{" "}
+            <strong className="text-foreground">
+              It transcribes in the original language only.
+            </strong>{" "}
             A voice note recorded in Portuguese gets a Portuguese transcript. It does not become
             English, or whatever language you speak — the words are just typed out, not translated.
           </p>
@@ -128,9 +130,9 @@ function TranscriptsGuide() {
         <Section title="Why the transcript isn't a translation" delay={0.04}>
           <p>
             This is the mix-up almost everyone runs into: they turn on transcripts expecting to
-            finally understand voice notes from family or friends abroad, then find the transcript is
-            in the same language the note was already in. If you don't read that language either, a
-            transcript doesn't solve anything on its own.
+            finally understand voice notes from family or friends abroad, then find the transcript
+            is in the same language the note was already in. If you don't read that language either,
+            a transcript doesn't solve anything on its own.
           </p>
           <p>
             To actually understand a voice note in a language you don't speak, you need translation,
@@ -141,7 +143,8 @@ function TranscriptsGuide() {
             >
               how to translate a WhatsApp voice message
             </Link>{" "}
-            for the real options, including ReplyLingo, which transcribes and translates in one step.
+            for the real options, including ReplyLingo, which transcribes and translates in one
+            step.
           </p>
         </Section>
 
@@ -193,7 +196,9 @@ function TranscriptsGuide() {
         </Reveal>
 
         <Reveal className="surface-card bg-gradient-primary mt-10 flex flex-col items-center gap-4 p-8 text-center text-primary-foreground sm:p-10">
-          <h2 className="text-2xl font-bold sm:text-3xl">Need translation, not just a transcript?</h2>
+          <h2 className="text-2xl font-bold sm:text-3xl">
+            Need translation, not just a transcript?
+          </h2>
           <p className="max-w-md text-sm text-primary-foreground/90">
             Free to start. No account required.
           </p>

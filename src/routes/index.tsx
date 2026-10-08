@@ -10,11 +10,12 @@ import {
 import { Reveal } from "../components/site/Reveal";
 import { DownloadButtons } from "../components/site/DownloadButtons";
 import { absoluteUrl } from "../lib/site";
-import { hreflangSet } from "../content/i18n";
+import { LANGUAGES, hreflangSet } from "../content/i18n";
+import { GUIDE_LINKS } from "../content/guides";
 
-const title = "ReplyLingo: WhatsApp Voice Message Translator App";
+const title = "WhatsApp Voice Message Translator App — ReplyLingo";
 const description =
-  "ReplyLingo is the AI voice message translator for WhatsApp. Understand any voice note in 100+ languages and reply back in your own, instantly — free to start.";
+  "WhatsApp voice message translator: understand any voice note in 100+ languages and reply in your own. ReplyLingo for iPhone and Android — free to start.";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -27,6 +28,28 @@ export const Route = createFileRoute("/")({
     ],
     links: [{ rel: "canonical", href: absoluteUrl("/") }, ...hreflangSet(absoluteUrl, "/")],
     scripts: [
+      {
+        type: "application/ld+json",
+        children: JSON.stringify({
+          "@context": "https://schema.org",
+          "@type": ["MobileApplication", "SoftwareApplication"],
+          name: "ReplyLingo",
+          alternateName: "ReplyLingo WhatsApp Voice Message Translator",
+          operatingSystem: "iOS, Android",
+          applicationCategory: "UtilitiesApplication",
+          description:
+            "ReplyLingo translates WhatsApp voice messages with AI, so you can understand any voice message and reply in your own language.",
+          url: absoluteUrl("/"),
+          image: absoluteUrl("/og-image.png"),
+          screenshot: absoluteUrl("/screenshots/hero-app-preview2.webp"),
+          inLanguage: ["en", ...LANGUAGES.map((l) => l.locale)],
+          offers: { "@type": "Offer", price: "0", priceCurrency: "USD", category: "Freemium" },
+          downloadUrl: [
+            "https://apps.apple.com/app/id6796236720",
+            "https://play.google.com/store/apps/details?id=com.johnnykhore.replylingo",
+          ],
+        }),
+      },
       {
         type: "application/ld+json",
         children: JSON.stringify({
@@ -370,6 +393,60 @@ function Index() {
             </Reveal>
           ))}
         </div>
+      </div>
+
+      {/* ---------------------------------------------------------- */}
+      {/*  Every guide + every language (internal links for crawlers)  */}
+      {/* ---------------------------------------------------------- */}
+      <div className="mx-auto mb-20 max-w-5xl px-5 sm:mb-24">
+        <Reveal>
+          <h2 className="text-center text-2xl font-semibold sm:text-3xl">
+            All voice translator guides
+          </h2>
+          <ul className="mx-auto mt-6 grid max-w-3xl gap-x-8 gap-y-2 text-sm sm:grid-cols-2">
+            {GUIDE_LINKS.map((g) => (
+              <li key={g.to}>
+                <Link to={g.to} className="font-medium text-primary underline">
+                  {g.label}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </Reveal>
+
+        <Reveal className="mt-14">
+          <h2 className="text-center text-2xl font-semibold sm:text-3xl">
+            ReplyLingo in your language
+          </h2>
+          <div className="mx-auto mt-6 grid max-w-4xl gap-6 text-sm sm:grid-cols-2 lg:grid-cols-4">
+            {LANGUAGES.map((l) => (
+              <div key={l.lang} lang={l.locale} dir={l.dir}>
+                <Link
+                  to="/$lang"
+                  params={{ lang: l.lang }}
+                  hrefLang={l.locale}
+                  className="font-semibold text-foreground underline"
+                >
+                  {l.ui.languageName}
+                </Link>
+                <ul className="mt-2 space-y-1">
+                  {l.pages.map((p) => (
+                    <li key={p.slug}>
+                      <Link
+                        to="/$lang/$slug"
+                        params={{ lang: l.lang, slug: p.slug }}
+                        hrefLang={l.locale}
+                        className="text-muted-foreground hover:text-primary"
+                      >
+                        {p.navLabel}
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ))}
+          </div>
+        </Reveal>
       </div>
 
       {/* ---------------------------------------------------------- */}

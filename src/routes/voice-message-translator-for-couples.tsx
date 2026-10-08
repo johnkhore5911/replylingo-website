@@ -10,9 +10,9 @@ import { Reveal } from "../components/site/Reveal";
 import { DownloadButtons } from "../components/site/DownloadButtons";
 import { absoluteUrl } from "../lib/site";
 
-const title = "Voice Message Translator for Long-Distance Couples — ReplyLingo";
+const title = "Voice Message Translator for Couples — ReplyLingo";
 const description =
-  "Dating or married to someone who speaks a different language? Here's how to keep sending voice messages back and forth — in your own voices, each in your own language.";
+  "Voice message translator for couples who speak different languages. Keep sending voice notes back and forth, each in your own language.";
 
 const faqs = [
   {

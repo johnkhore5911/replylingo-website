@@ -6,7 +6,7 @@ import { absoluteUrl } from "../lib/site";
 
 const title = "Privacy Policy — ReplyLingo";
 const description =
-  "How ReplyLingo collects, processes and protects your data: voice and audio, transcripts, translations, AI processing by OpenAI and Google Cloud, retention, deletion and consent.";
+  "How ReplyLingo handles your data: voice and audio, transcripts, translations, AI processing, retention, deletion and your consent choices.";
 
 export const Route = createFileRoute("/privacy")({
   head: () => ({

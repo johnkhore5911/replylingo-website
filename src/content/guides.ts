@@ -1,0 +1,27 @@
+// Every English guide page, in one place, so the footer and homepage can link
+// to all of them (Google only discovers pages that other pages link to).
+// When you add a guide route, add it here and in public/sitemap.xml.
+export const GUIDE_LINKS = [
+  { to: "/translate-whatsapp-voice-message", label: "Translate a WhatsApp Voice Message" },
+  {
+    to: "/translate-whatsapp-voice-message-to-english",
+    label: "Translate a Voice Message to English",
+  },
+  { to: "/translate-voice-messages-any-app", label: "Translate Voice Messages from Any App" },
+  {
+    to: "/understand-voice-message-in-another-language",
+    label: "Understand a Voice Message in Another Language",
+  },
+  { to: "/best-whatsapp-voice-message-translator", label: "Best WhatsApp Voice Translator" },
+  { to: "/voice-message-translator-for-family", label: "Translator for Family" },
+  { to: "/voice-message-translator-for-couples", label: "Translator for Long-Distance Couples" },
+  { to: "/voice-message-translator-for-business", label: "Translator for Work & Business" },
+  { to: "/voice-message-translator-app-iphone-android", label: "Translator for iPhone & Android" },
+  { to: "/free-voice-message-translator-app", label: "Free Voice Message Translator App" },
+  { to: "/translate-telegram-voice-message", label: "Translate Telegram Voice Messages" },
+  {
+    to: "/translate-hindi-punjabi-voice-message-to-english",
+    label: "Hindi & Punjabi Voice Messages to English",
+  },
+  { to: "/whatsapp-voice-message-transcripts", label: "WhatsApp Voice Message Transcripts" },
+] as const;

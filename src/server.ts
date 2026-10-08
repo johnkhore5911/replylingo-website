@@ -44,8 +44,23 @@ function isH3SwallowedErrorBody(body: string): boolean {
   }
 }
 
+// Canonical host is www (see lib/site.ts). If a request arrives on the bare
+// domain, send a permanent 301 to the same path on www so Google only ever
+// indexes one version of each URL. (The host/DNS redirect is still the first
+// line of defence; this is the safety net.)
+function redirectToWww(request: Request): Response | null {
+  const url = new URL(request.url);
+  if (url.hostname !== "replylingo.com") return null;
+  url.protocol = "https:";
+  url.hostname = "www.replylingo.com";
+  url.port = "";
+  return Response.redirect(url.toString(), 301);
+}
+
 export default {
   async fetch(request: Request, env: unknown, ctx: unknown) {
+    const redirect = redirectToWww(request);
+    if (redirect) return redirect;
     try {
       const handler = await getServerEntry();
       const response = await handler.fetch(request, env, ctx);

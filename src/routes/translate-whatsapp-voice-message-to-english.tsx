@@ -12,7 +12,7 @@ import { absoluteUrl } from "../lib/site";
 
 const title = "Translate a WhatsApp Voice Message to English — ReplyLingo";
 const description =
-  "Got a WhatsApp voice note in Spanish, Hindi, Punjabi, Arabic or another language and need it in English? Here's how to translate it accurately — and reply back too.";
+  "Translate a WhatsApp voice message to English, whether it's Spanish, Hindi, Punjabi or Arabic. Here's how to do it accurately and reply back.";
 
 const faqs = [
   {

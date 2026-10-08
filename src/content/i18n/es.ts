@@ -16,7 +16,7 @@ export const es: LocalizedLanguage = {
     hubSubtitle:
       "Entiende cualquier audio en otro idioma y responde con tu voz en el tuyo. Comparte el audio con ReplyLingo y te lo transcribe, traduce y lee en voz alta en segundos.",
     hubDescription:
-      "ReplyLingo traduce los audios de WhatsApp con IA en iPhone y Android. Recibe el audio, escucha la traducción y responde por voz en el idioma de la otra persona.",
+      "ReplyLingo traduce los audios de WhatsApp con IA en iPhone y Android. Recibe el audio, escucha la traducción y responde por voz.",
     hubGuidesHeading: "Guías en español",
     languageName: "Español",
     appStore: "Descargar en App Store",

@@ -136,7 +136,7 @@ export const pt: LocalizedLanguage = {
       slug: "entender-audio-em-outro-idioma",
       enPath: "/understand-voice-message-in-another-language",
       navLabel: "Entender o áudio de um familiar em outro idioma e responder",
-      title: "Entender áudios em outro idioma e responder por voz — ReplyLingo",
+      title: "Entender áudios em outro idioma — ReplyLingo",
       description:
         "Tem família ou amigos que falam outro idioma e mandam áudios? Veja como entender cada áudio e responder por voz, na sua língua, sem digitar nada.",
       h1: "Entender áudios em outro idioma e responder por voz",

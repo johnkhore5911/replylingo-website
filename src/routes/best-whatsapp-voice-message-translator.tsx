@@ -10,9 +10,9 @@ import { Reveal } from "../components/site/Reveal";
 import { DownloadButtons } from "../components/site/DownloadButtons";
 import { absoluteUrl } from "../lib/site";
 
-const title = "Best WhatsApp Voice Message Translator: What to Look For — ReplyLingo";
+const title = "Best WhatsApp Voice Message Translator — ReplyLingo";
 const description =
-  "Not every 'WhatsApp voice translator' actually translates. Here's what separates a real one from a transcription tool, 5 questions to ask, and how ReplyLingo compares.";
+  "Not every WhatsApp voice translator really translates. Learn how to spot a real one, 5 questions to ask, and how ReplyLingo compares.";
 
 const faqs = [
   {

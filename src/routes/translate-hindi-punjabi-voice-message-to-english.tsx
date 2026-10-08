@@ -3,9 +3,9 @@ import { GuideTemplate, guideHead, type GuideConfig } from "../components/site/G
 
 const config: GuideConfig = {
   path: "/translate-hindi-punjabi-voice-message-to-english",
-  title: "Translate Hindi & Punjabi Voice Messages to English — ReplyLingo",
+  title: "Translate Hindi & Punjabi Voice Messages to English",
   description:
-    "Got a Hindi or Punjabi voice message you can't understand? Share it into ReplyLingo for an English transcript and spoken translation, then reply back by voice. Free to start.",
+    "Translate a Hindi or Punjabi voice message to English. Share it into ReplyLingo for a transcript and spoken translation, then reply by voice.",
   breadcrumb: "Translate Hindi and Punjabi Voice Messages to English",
   eyebrow: "Guide",
   heading: "Translate Hindi and Punjabi voice messages to English",

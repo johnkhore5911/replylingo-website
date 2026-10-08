@@ -13,7 +13,7 @@ import { hreflangSet } from "../content/i18n";
 
 const title = "How to Translate a WhatsApp Voice Message — ReplyLingo";
 const description =
-  "WhatsApp doesn't translate voice messages — only text. Here are the 3 real ways to understand a voice note in another language and reply back in your own, step by step.";
+  "WhatsApp can't translate voice messages, only text. Here are 3 real ways to understand a voice note in another language and reply back.";
 
 const faqs = [
   {

@@ -5,7 +5,7 @@ const config: GuideConfig = {
   path: "/free-voice-message-translator-app",
   title: "Free Voice Message Translator App — ReplyLingo",
   description:
-    "Looking for a free app to translate voice messages? ReplyLingo is free to start on iPhone and Android: a daily allowance of translations, 100+ languages, and spoken replies.",
+    "Free voice message translator app for iPhone and Android: ReplyLingo gives a daily allowance of translations in 100+ languages.",
   breadcrumb: "Free Voice Message Translator App",
   eyebrow: "Guide",
   heading: "A free voice message translator app",

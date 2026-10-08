@@ -18,6 +18,9 @@ import { SiteFooter } from "../components/site/SiteFooter";
 import { SITE_URL, absoluteUrl } from "../lib/site";
 import { trackLanding } from "../lib/webTracking";
 
+const FONT_CSS =
+  "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap";
+
 function NotFoundComponent() {
   return (
     <div className="flex min-h-screen items-center justify-center bg-background px-4">
@@ -105,13 +108,15 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       },
       { rel: "preconnect", href: "https://fonts.googleapis.com" },
       { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "anonymous" },
-      {
-        rel: "stylesheet",
-        href: "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap",
-      },
+      // Preload the font CSS so it doesn't block first paint; the inline script
+      // below (plus the <noscript> fallback) turns it into a normal stylesheet.
+      { rel: "preload", as: "style", href: FONT_CSS },
       { rel: "icon", href: "/favicon.ico", type: "image/x-icon" },
     ],
     scripts: [
+      {
+        children: `(function(){var l=document.createElement("link");l.rel="stylesheet";l.href=${JSON.stringify(FONT_CSS)};document.head.appendChild(l);})();`,
+      },
       {
         type: "application/ld+json",
         children: JSON.stringify({
@@ -140,26 +145,6 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
           url: SITE_URL,
         }),
       },
-      {
-        type: "application/ld+json",
-        children: JSON.stringify({
-          "@context": "https://schema.org",
-          "@type": "SoftwareApplication",
-          name: "ReplyLingo",
-          operatingSystem: "iOS, Android",
-          applicationCategory: "UtilitiesApplication",
-          description:
-            "ReplyLingo translates voice messages with AI, so you can understand any voice message and reply in your own language — built for WhatsApp voice notes.",
-          url: SITE_URL,
-          offers: {
-            "@type": "Offer",
-            price: "0",
-            priceCurrency: "USD",
-            category: "Freemium",
-          },
-          downloadUrl: "https://apps.apple.com/app/id6796236720",
-        }),
-      },
     ],
   }),
   shellComponent: RootShell,
@@ -181,6 +166,9 @@ function RootShell({ children }: { children: ReactNode }) {
     <html lang={localized?.lang ?? "en"} dir={localized?.dir ?? "ltr"}>
       <head>
         <HeadContent />
+        <noscript>
+          <link rel="stylesheet" href={FONT_CSS} />
+        </noscript>
       </head>
       <body>
         {children}

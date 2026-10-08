@@ -12,11 +12,11 @@ export const de: LocalizedLanguage = {
     relatedHeading: "Weitere Ratgeber:",
     ctaTitle: "Probieren Sie es mit der nächsten Sprachnachricht aus",
     ctaSubtitle: "Kostenlos starten. Kein Konto nötig.",
-    hubTitle: "ReplyLingo auf Deutsch: WhatsApp-Sprachnachrichten übersetzen",
+    hubTitle: "ReplyLingo: WhatsApp-Sprachnachrichten übersetzen",
     hubSubtitle:
       "Verstehen Sie jede Sprachnachricht in einer anderen Sprache und antworten Sie per Stimme in Ihrer eigenen. Teilen Sie die Sprachnachricht mit ReplyLingo – die App transkribiert, übersetzt und liest sie in Sekunden vor.",
     hubDescription:
-      "ReplyLingo übersetzt WhatsApp-Sprachnachrichten per KI auf iPhone und Android. Nachricht empfangen, Übersetzung anhören und per Sprache in der Sprache des anderen antworten.",
+      "ReplyLingo übersetzt WhatsApp-Sprachnachrichten per KI auf iPhone und Android. Anhören, verstehen und per Sprache antworten.",
     hubGuidesHeading: "Ratgeber auf Deutsch",
     languageName: "Deutsch",
     appStore: "Laden im App Store",
@@ -55,7 +55,7 @@ export const de: LocalizedLanguage = {
       navLabel: "WhatsApp-Sprachnachricht übersetzen: 3 Wege",
       title: "WhatsApp-Sprachnachricht übersetzen: 3 Wege — ReplyLingo",
       description:
-        "WhatsApp übersetzt Textnachrichten, aber keine Sprachnachrichten. Diese 3 Wege helfen Ihnen, eine Sprachnachricht in einer anderen Sprache zu verstehen und zu beantworten.",
+        "WhatsApp übersetzt Texte, aber keine Sprachnachrichten. 3 Wege, eine Sprachnachricht in einer anderen Sprache zu verstehen und zu beantworten.",
       h1: "WhatsApp-Sprachnachricht übersetzen",
       subtitle:
         "Sie haben eine Sprachnachricht in einer Sprache bekommen, die Sie nicht sprechen? So verstehen Sie sie und antworten in Ihrer eigenen Sprache – mit oder ohne ReplyLingo.",
@@ -133,7 +133,7 @@ export const de: LocalizedLanguage = {
       navLabel: "Sprachnachrichten von Familie und Freunden in anderer Sprache verstehen",
       title: "Sprachnachricht in anderer Sprache verstehen — ReplyLingo",
       description:
-        "Familie oder Freunde schicken Ihnen Sprachnachrichten in einer anderen Sprache? Verstehen Sie jede Nachricht und antworten Sie per Sprache in Ihrer eigenen – ohne zu tippen.",
+        "Sprachnachrichten in einer anderen Sprache? Verstehen Sie jede Nachricht und antworten Sie per Sprache in Ihrer eigenen – ohne zu tippen.",
       h1: "Sprachnachrichten in einer anderen Sprache verstehen und beantworten",
       subtitle:
         "Eltern, Großeltern, Partner oder Freunde in einem anderen Land schicken Ihnen Sprachnachrichten, die Sie nur teilweise verstehen. Oder umgekehrt: Sie selbst sprechen eine andere Sprache und möchten verstanden werden.",

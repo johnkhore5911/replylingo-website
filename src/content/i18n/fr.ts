@@ -16,7 +16,7 @@ export const fr: LocalizedLanguage = {
     hubSubtitle:
       "Comprenez n’importe quel message vocal dans une autre langue et répondez à voix haute dans la vôtre. Partagez le vocal avec ReplyLingo : il le transcrit, le traduit et le lit en quelques secondes.",
     hubDescription:
-      "ReplyLingo traduit les messages vocaux WhatsApp grâce à l’IA, sur iPhone et Android. Recevez le vocal, écoutez la traduction et répondez par la voix dans la langue de votre correspondant.",
+      "ReplyLingo traduit les vocaux WhatsApp avec l’IA sur iPhone et Android. Écoutez la traduction et répondez par la voix dans votre langue.",
     hubGuidesHeading: "Guides en français",
     languageName: "Français",
     appStore: "Télécharger sur l’App Store",
@@ -53,9 +53,9 @@ export const fr: LocalizedLanguage = {
       slug: "traduire-message-vocal-whatsapp",
       enPath: "/translate-whatsapp-voice-message",
       navLabel: "Comment traduire un message vocal WhatsApp",
-      title: "Traduire un message vocal WhatsApp : 3 méthodes — ReplyLingo",
+      title: "Traduire un vocal WhatsApp : 3 méthodes — ReplyLingo",
       description:
-        "WhatsApp traduit les messages écrits, pas les vocaux. Voici 3 façons concrètes de comprendre un message vocal dans une autre langue et d’y répondre dans la vôtre.",
+        "WhatsApp traduit les messages écrits, pas les vocaux. Voici 3 façons de comprendre un vocal dans une autre langue et d’y répondre.",
       h1: "Comment traduire un message vocal WhatsApp",
       subtitle:
         "Vous avez reçu un vocal dans une langue que vous ne parlez pas. Voici comment le comprendre et répondre dans votre langue, avec ou sans ReplyLingo.",
@@ -131,9 +131,9 @@ export const fr: LocalizedLanguage = {
       slug: "comprendre-message-vocal-autre-langue",
       enPath: "/understand-voice-message-in-another-language",
       navLabel: "Comprendre les vocaux de vos proches dans une autre langue",
-      title: "Comprendre un message vocal dans une autre langue — ReplyLingo",
+      title: "Comprendre un vocal dans une autre langue — ReplyLingo",
       description:
-        "Votre famille ou vos amis vous envoient des vocaux dans une autre langue ? Comprenez chaque message et répondez en parlant dans votre langue, sans rien taper.",
+        "Des vocaux dans une autre langue ? Comprenez chaque message et répondez en parlant dans votre langue, sans rien taper.",
       h1: "Comprendre un message vocal dans une autre langue et y répondre",
       subtitle:
         "Parents, grands-parents, conjoint ou amis installés dans un autre pays, dont les vocaux vous échappent en partie. Ou l’inverse : c’est vous qui parlez une autre langue et voulez être compris.",

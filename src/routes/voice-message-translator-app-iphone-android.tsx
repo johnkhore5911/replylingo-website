@@ -5,7 +5,7 @@ const config: GuideConfig = {
   path: "/voice-message-translator-app-iphone-android",
   title: "Voice Message Translator for iPhone & Android — ReplyLingo",
   description:
-    "Translate voice messages on iPhone or Android with ReplyLingo. Share a voice note from WhatsApp or any app, hear it in your language, and reply by voice. Free to start.",
+    "Voice message translator for iPhone and Android. Share a WhatsApp or other voice note into ReplyLingo, hear it in your language, reply by voice.",
   breadcrumb: "Voice Message Translator for iPhone and Android",
   eyebrow: "Guide",
   heading: "Voice message translator for iPhone and Android",

@@ -12,11 +12,11 @@ export const pl: LocalizedLanguage = {
     relatedHeading: "Powiązane poradniki:",
     ctaTitle: "Wypróbuj na następnej wiadomości głosowej",
     ctaSubtitle: "Bezpłatnie na start. Konto nie jest potrzebne.",
-    hubTitle: "ReplyLingo po polsku: tłumaczenie wiadomości głosowych WhatsApp",
+    hubTitle: "ReplyLingo: tłumaczenie wiadomości głosowych WhatsApp",
     hubSubtitle:
       "Zrozum każdą wiadomość głosową w obcym języku i odpowiedz głosem w swoim. Udostępnij wiadomość w ReplyLingo, a w kilka sekund zostanie zapisana, przetłumaczona i odczytana na głos.",
     hubDescription:
-      "ReplyLingo tłumaczy wiadomości głosowe WhatsApp z pomocą AI na iPhone’ie i Androidzie. Odbierz wiadomość, posłuchaj tłumaczenia i odpowiedz głosem w języku rozmówcy.",
+      "ReplyLingo tłumaczy wiadomości głosowe WhatsApp z pomocą AI na iPhone’ie i Androidzie. Posłuchaj tłumaczenia i odpowiedz głosem.",
     hubGuidesHeading: "Poradniki po polsku",
     languageName: "Polski",
     appStore: "Pobierz z App Store",
@@ -53,7 +53,7 @@ export const pl: LocalizedLanguage = {
       slug: "tlumaczenie-wiadomosci-glosowej-whatsapp",
       enPath: "/translate-whatsapp-voice-message",
       navLabel: "Jak przetłumaczyć wiadomość głosową na WhatsAppie",
-      title: "Tłumaczenie wiadomości głosowej WhatsApp: 3 sposoby — ReplyLingo",
+      title: "Tłumaczenie wiadomości głosowej WhatsApp — ReplyLingo",
       description:
         "WhatsApp tłumaczy wiadomości tekstowe, ale nie głosowe. Oto 3 realne sposoby, by zrozumieć wiadomość głosową w obcym języku i odpowiedzieć w swoim.",
       h1: "Jak przetłumaczyć wiadomość głosową na WhatsAppie",

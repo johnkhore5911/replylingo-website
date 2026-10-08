@@ -36,9 +36,9 @@ for (const l of LANGUAGES) {
       if (!l.pages.some((x) => x.slug === r)) err(`${urlPath}: related "${r}" does not exist`);
     if (p.faqs.length < 3) err(`${urlPath}: fewer than 3 FAQs`);
     if (p.sections.length < 3) err(`${urlPath}: thin content (<3 sections)`);
-    if (p.title.length > 65) warns.push(`${urlPath}: title ${p.title.length} chars (>65)`);
-    if (p.description.length > 175)
-      warns.push(`${urlPath}: description ${p.description.length} chars (>175)`);
+    if (p.title.length > 60) warns.push(`${urlPath}: title ${p.title.length} chars (>60)`);
+    if (p.description.length > 155)
+      warns.push(`${urlPath}: description ${p.description.length} chars (>155)`);
     if (titles.has(p.title)) err(`${urlPath}: duplicate title`);
     if (descs.has(p.description)) err(`${urlPath}: duplicate description`);
     titles.add(p.title);

@@ -12,11 +12,11 @@ export const nl: LocalizedLanguage = {
     relatedHeading: "Gerelateerde gidsen:",
     ctaTitle: "Probeer het met het volgende spraakbericht dat je krijgt",
     ctaSubtitle: "Gratis om te starten. Geen account nodig.",
-    hubTitle: "ReplyLingo in het Nederlands: WhatsApp-spraakberichten vertalen",
+    hubTitle: "ReplyLingo: WhatsApp-spraakberichten vertalen",
     hubSubtitle:
       "Begrijp elk spraakbericht in een andere taal en antwoord met je eigen stem in je eigen taal. Deel het spraakbericht met ReplyLingo en het wordt in seconden getranscribeerd, vertaald en voorgelezen.",
     hubDescription:
-      "ReplyLingo vertaalt WhatsApp-spraakberichten met AI op iPhone en Android. Ontvang het bericht, luister naar de vertaling en antwoord met je stem in de taal van de ander.",
+      "ReplyLingo vertaalt WhatsApp-spraakberichten met AI op iPhone en Android. Luister naar de vertaling en antwoord met je stem.",
     hubGuidesHeading: "Gidsen in het Nederlands",
     languageName: "Nederlands",
     appStore: "Download in de App Store",
@@ -55,7 +55,7 @@ export const nl: LocalizedLanguage = {
       navLabel: "Een WhatsApp-spraakbericht vertalen: 3 manieren",
       title: "WhatsApp-spraakbericht vertalen: 3 manieren — ReplyLingo",
       description:
-        "WhatsApp vertaalt tekstberichten, maar geen spraakberichten. Dit zijn 3 manieren om een spraakbericht in een andere taal te begrijpen en in je eigen taal te antwoorden.",
+        "WhatsApp vertaalt tekstberichten, maar geen spraakberichten. 3 manieren om een spraakbericht in een andere taal te begrijpen en te beantwoorden.",
       h1: "Een WhatsApp-spraakbericht vertalen",
       subtitle:
         "Je kreeg een spraakbericht in een taal die je niet spreekt. Zo begrijp je het en antwoord je in je eigen taal, met of zonder ReplyLingo.",

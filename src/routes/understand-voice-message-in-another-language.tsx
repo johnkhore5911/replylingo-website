@@ -14,7 +14,7 @@ import { hreflangSet } from "../content/i18n";
 const path = "/understand-voice-message-in-another-language";
 const title = "Understand a Voice Message in Another Language — ReplyLingo";
 const description =
-  "Friends or family sending you voice messages in a language you don't speak? Understand each one and reply by speaking your own language, without typing anything.";
+  "Understand a voice message in another language and reply by speaking your own, without typing. A simple guide for friends and family chats.";
 
 const faqs = [
   {

@@ -16,7 +16,7 @@ export const it: LocalizedLanguage = {
     hubSubtitle:
       "Capisci qualsiasi messaggio vocale in un’altra lingua e rispondi con la tua voce nella tua lingua. Condividi il vocale con ReplyLingo: lo trascrive, lo traduce e lo legge ad alta voce in pochi secondi.",
     hubDescription:
-      "ReplyLingo traduce i messaggi vocali di WhatsApp con l’IA su iPhone e Android. Ricevi il vocale, ascolta la traduzione e rispondi a voce nella lingua dell’altra persona.",
+      "ReplyLingo traduce i vocali di WhatsApp con l’IA su iPhone e Android. Ascolta la traduzione e rispondi a voce nella lingua dell’altra persona.",
     hubGuidesHeading: "Guide in italiano",
     languageName: "Italiano",
     appStore: "Scarica su App Store",
@@ -131,7 +131,7 @@ export const it: LocalizedLanguage = {
       slug: "capire-messaggio-vocale-in-altra-lingua",
       enPath: "/understand-voice-message-in-another-language",
       navLabel: "Capire i vocali di familiari e amici in un’altra lingua",
-      title: "Capire un vocale in un’altra lingua e rispondere — ReplyLingo",
+      title: "Capire un vocale in un’altra lingua — ReplyLingo",
       description:
         "Parenti o amici ti mandano vocali in un’altra lingua? Capisci ogni messaggio e rispondi parlando nella tua lingua, senza scrivere nulla.",
       h1: "Capire un messaggio vocale in un’altra lingua e rispondere a voce",

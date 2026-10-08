@@ -11,9 +11,9 @@ import { DownloadButtons } from "../components/site/DownloadButtons";
 import { absoluteUrl } from "../lib/site";
 import { hreflangSet } from "../content/i18n";
 
-const title = "Voice Message Translator for Family Across Languages — ReplyLingo";
+const title = "Voice Message Translator for Family — ReplyLingo";
 const description =
-  "Parents, grandparents or relatives who send WhatsApp voice notes in a language you don't fully speak? Translate every message instantly and reply back in your own.";
+  "Voice message translator for family: translate WhatsApp voice notes from parents and relatives instantly, and reply back in your own language.";
 
 const faqs = [
   {

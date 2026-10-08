@@ -16,7 +16,7 @@ export const tr: LocalizedLanguage = {
     hubSubtitle:
       "Başka bir dildeki sesli mesajı anlayın, kendi dilinizde sesinizle yanıt verin. Sesli mesajı ReplyLingo ile paylaşın; saniyeler içinde yazıya döker, çevirir ve sesli okur.",
     hubDescription:
-      "ReplyLingo, WhatsApp sesli mesajlarını yapay zekayla iPhone ve Android’de çevirir. Mesajı alın, çeviriyi dinleyin ve karşınızdakinin dilinde sesli yanıt verin.",
+      "ReplyLingo, WhatsApp sesli mesajlarını yapay zekayla iPhone ve Android’de çevirir. Çeviriyi dinleyin, karşınızdakinin dilinde sesli yanıt verin.",
     hubGuidesHeading: "Türkçe rehberler",
     languageName: "Türkçe",
     appStore: "App Store’dan indirin",

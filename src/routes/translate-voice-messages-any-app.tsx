@@ -12,7 +12,7 @@ import { absoluteUrl } from "../lib/site";
 
 const title = "Translate a Voice Message from Any App — ReplyLingo";
 const description =
-  "Most voice translators only work with WhatsApp. Here's how to translate a voice message from Telegram, Instagram, Messenger, iMessage or any other app that can share audio.";
+  "Translate a voice message from any app: Telegram, Instagram, Messenger, iMessage and more. Most translators only support WhatsApp. Here's how.";
 
 const faqs = [
   {
@@ -191,6 +191,36 @@ function AnyAppGuide() {
             </Link>
             .
           </p>
+        </Section>
+
+        <Section title="Related guides" delay={0.04}>
+          <ul className="space-y-2">
+            {[
+              {
+                to: "/translate-telegram-voice-message",
+                label: "Translate Telegram voice messages",
+              },
+              {
+                to: "/voice-message-translator-app-iphone-android",
+                label: "Voice message translator for iPhone and Android",
+              },
+              {
+                to: "/translate-whatsapp-voice-message-to-english",
+                label: "Translate a WhatsApp voice message to English",
+              },
+              {
+                to: "/free-voice-message-translator-app",
+                label: "Free voice message translator app",
+              },
+              { to: "/guides", label: "All ReplyLingo guides" },
+            ].map((r) => (
+              <li key={r.to}>
+                <Link to={r.to} className="font-medium text-primary underline">
+                  {r.label}
+                </Link>
+              </li>
+            ))}
+          </ul>
         </Section>
 
         <Reveal className="mb-6 text-center">
