@@ -73,7 +73,28 @@ export function SiteFooter() {
           </div>
         </div>
 
-        <div className="mt-12 flex flex-col gap-1 border-t border-border/70 pt-6 text-xs text-muted-foreground">
+        <div className="mt-10 flex flex-wrap items-center gap-x-4 gap-y-3">
+          <span className="text-xs font-semibold uppercase tracking-wide text-muted-foreground">
+            Featured on
+          </span>
+          <a
+            href="https://alternativeto.net/software/replylingo/about/?utm_source=badge&utm_medium=referral"
+            target="_blank"
+            rel="noopener"
+            className="inline-block max-w-full"
+          >
+            <img
+              src="https://alternativeto.net/static/badges/badge-compact-color.svg"
+              alt="ReplyLingo on AlternativeTo"
+              width="244"
+              height="79"
+              loading="lazy"
+              className="h-auto w-[180px] max-w-full sm:w-[244px]"
+            />
+          </a>
+        </div>
+
+        <div className="mt-8 flex flex-col gap-1 border-t border-border/70 pt-6 text-xs text-muted-foreground">
           <p>Copyright © 2026 ReplyLingo</p>
           <p>Designed with the same visual identity as the mobile app.</p>
         </div>
