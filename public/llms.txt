@@ -77,3 +77,13 @@ The same guides, written natively for each language (English equivalents are lin
 - [Privacy Policy](https://www.replylingo.com/privacy): Data handling — voice, transcripts and translations are processed transiently via OpenAI and Google Cloud, not stored server-side.
 - [Terms of Service](https://www.replylingo.com/terms): Subscription terms, acceptable use.
 - [Delete Account](https://www.replylingo.com/delete-account): How to request account and data deletion.
+
+## Official profiles
+
+- [App Store](https://apps.apple.com/app/id6796236720)
+- [Google Play](https://play.google.com/store/apps/details?id=com.johnnykhore.replylingo)
+- [LinkedIn](https://www.linkedin.com/company/replylingo)
+- [Product Hunt](https://www.producthunt.com/products/replylingo)
+- [AlternativeTo](https://alternativeto.net/software/replylingo/about/)
+- [YouTube](https://www.youtube.com/channel/UC9wNoQybaiDYeAr_Et3uLlg)
+- [TikTok](https://www.tiktok.com/@replylingo)

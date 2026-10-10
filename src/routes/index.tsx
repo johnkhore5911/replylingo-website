@@ -9,6 +9,7 @@ import {
 } from "@/components/ui/accordion";
 import { Reveal } from "../components/site/Reveal";
 import { DownloadButtons } from "../components/site/DownloadButtons";
+import { HeroVideo } from "../components/site/HeroVideo";
 import { absoluteUrl } from "../lib/site";
 import { LANGUAGES, hreflangSet } from "../content/i18n";
 import { GUIDE_LINKS } from "../content/guides";
@@ -49,6 +50,20 @@ export const Route = createFileRoute("/")({
             "https://apps.apple.com/app/id6796236720",
             "https://play.google.com/store/apps/details?id=com.johnnykhore.replylingo",
           ],
+        }),
+      },
+      {
+        type: "application/ld+json",
+        children: JSON.stringify({
+          "@context": "https://schema.org",
+          "@type": "VideoObject",
+          name: "ReplyLingo demo: translate a WhatsApp voice message and reply by voice",
+          description:
+            "A 38-second demo of ReplyLingo translating a WhatsApp voice message into your language and turning your spoken reply into the sender's language.",
+          thumbnailUrl: absoluteUrl("/screenshots/hero-app-preview2.webp"),
+          contentUrl: "https://www.replylingo.com/videos/replylingo-demo.mp4",
+          uploadDate: "2026-10-08",
+          duration: "PT38S",
         }),
       },
       {
@@ -275,15 +290,7 @@ function Index() {
               className="pointer-events-none absolute inset-0 -z-10 rounded-[3rem] opacity-60 blur-3xl"
               style={{ background: "var(--gradient-primary)" }}
             />
-            <img
-              src="/screenshots/hero-app-preview2.webp"
-              alt="ReplyLingo translating a voice message from Amma in Punjabi and preparing a spoken reply"
-              width={1024}
-              height={1536}
-              className="w-full rounded-[2rem] shadow-lift"
-              loading="eager"
-              fetchPriority="high"
-            />
+            <HeroVideo />
           </motion.div>
         </div>
       </section>
