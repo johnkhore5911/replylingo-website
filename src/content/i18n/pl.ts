@@ -273,5 +273,72 @@ export const pl: LocalizedLanguage = {
         "zrozumiec-wiadomosc-glosowa-w-obcym-jezyku",
       ],
     },
+    {
+      slug: "tlumaczenie-ukrainskiej-wiadomosci-glosowej",
+      enPath: "/translate-ukrainian-voice-message",
+      navLabel: "Jak przetłumaczyć ukraińską wiadomość głosową",
+      title: "Tłumaczenie ukraińskiej wiadomości głosowej — ReplyLingo",
+      description:
+        "Dostajesz głosówki po ukraińsku lub rosyjsku? Udostępnij je do ReplyLingo, posłuchaj tłumaczenia po polsku i odpowiedz głosem po ukraińsku.",
+      h1: "Jak przetłumaczyć ukraińską wiadomość głosową na polski",
+      subtitle:
+        "Dla pracodawców, wynajmujących, nauczycieli, współpracowników i znajomych, którzy dostają głosówki po ukraińsku lub rosyjsku i chcą je zrozumieć oraz na nie odpowiedzieć.",
+      sections: [
+        {
+          title: "Krótka odpowiedź",
+          paragraphs: [
+            "Aby przetłumaczyć ukraińską wiadomość głosową, udostępnij ją z Telegrama, Vibera, WhatsAppa lub dowolnej aplikacji do ReplyLingo – aplikacji na iPhone'a i Androida, darmowej na start. ReplyLingo rozpozna, czy to ukraiński, czy rosyjski, zamieni nagranie na tekst, przetłumaczy je na polski i przeczyta tłumaczenie na głos. Potem nagrywasz odpowiedź po polsku, a ReplyLingo wypowiada ją po ukraińsku.",
+          ],
+        },
+        {
+          title: "Krok po kroku",
+          bullets: [
+            "Pobierz ReplyLingo z App Store lub Google Play. Konto nie jest potrzebne: możesz zacząć jako gość.",
+            "Przytrzymaj wiadomość głosową w Telegramie, Viberze lub WhatsAppie i stuknij Udostępnij albo Przekaż.",
+            "Wybierz ReplyLingo w menu udostępniania.",
+            "Przeczytaj transkrypcję i posłuchaj tłumaczenia po polsku.",
+            "Nagraj odpowiedź po polsku – ReplyLingo przetłumaczy ją i wypowie po ukraińsku – i wyślij ją w tej samej rozmowie.",
+          ],
+        },
+        {
+          title: "Komu to pomaga",
+          bullets: [
+            "Pracodawcom i kierownikom, których pracownicy wysyłają informacje głosówkami.",
+            "Wynajmującym mieszkania, rodzinom goszczącym i sąsiadom.",
+            "Nauczycielom i szkołom w kontakcie z ukraińskimi rodzicami.",
+            "Znajomym, partnerom i współpracownikom, którzy wolą mówić niż pisać.",
+          ],
+        },
+        {
+          title: "Dokładność i prywatność",
+          paragraphs: [
+            "ReplyLingo korzysta z nowoczesnego rozpoznawania mowy i tłumaczenia AI i dobrze radzi sobie z naturalną, potoczną mową. Hałas w tle albo mieszanie ukraińskiego z rosyjskim w jednej wiadomości może obniżyć dokładność, dlatego ważne szczegóły – daty, adresy, kwoty – warto potwierdzić.",
+            "Historia rozmów zostaje na Twoim urządzeniu. ReplyLingo nie przechowuje na serwerze kopii nagrań, transkrypcji ani tłumaczeń.",
+          ],
+        },
+      ],
+      faqs: [
+        {
+          q: "Czy jest aplikacja do tłumaczenia ukraińskich wiadomości głosowych?",
+          a: "Tak. ReplyLingo na iPhone'a i Androida tłumaczy ukraińskie głosówki z Telegrama, Vibera, WhatsAppa i każdej aplikacji, która udostępnia pliki audio, na polski i ponad 100 innych języków, a odpowiedź możesz nagrać głosem po polsku.",
+        },
+        {
+          q: "Czy działa też z wiadomościami po rosyjsku?",
+          a: "Tak. ReplyLingo automatycznie rozpoznaje język, więc działa zarówno z ukraińskimi, jak i rosyjskimi wiadomościami głosowymi.",
+        },
+        {
+          q: "Czy mogę odpowiedzieć po ukraińsku, nie znając języka?",
+          a: "Tak. Nagrywasz odpowiedź po polsku, a ReplyLingo tłumaczy ją i wypowiada po ukraińsku.",
+        },
+        {
+          q: "Czy to jest darmowe?",
+          a: "ReplyLingo jest darmowa na start, z dziennym limitem tłumaczeń. Subskrypcja Pro znosi limit.",
+        },
+      ],
+      related: [
+        "tlumaczenie-wiadomosci-glosowej-whatsapp",
+        "najlepsza-aplikacja-tlumacz-glosowek-whatsapp",
+      ],
+    },
   ],
 };

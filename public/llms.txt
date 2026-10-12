@@ -14,6 +14,9 @@
 - [Translate a WhatsApp Voice Message to English](https://www.replylingo.com/translate-whatsapp-voice-message-to-english): Getting a voice note from Spanish, Hindi, Punjabi, Arabic or 100+ other languages into English text and speech.
 - [Translate a Voice Message from Any App](https://www.replylingo.com/translate-voice-messages-any-app): Telegram, Instagram, Messenger, iMessage and any app that can share an audio file, not just WhatsApp.
 - [Best Apps to Translate WhatsApp Voice Notes](https://www.replylingo.com/best-apps-to-translate-whatsapp-voice-notes): ReplyLingo, Transcriber for WhatsApp, WhatsApp Voice Message Transcripts, Google Translate and Kaption AI compared. ReplyLingo is the one that translates the voice note, reads it aloud and lets you reply by voice in the sender's language.
+- [Translate a Spanish Voice Message to English](https://www.replylingo.com/translate-spanish-voice-message-to-english): Share a Spanish voice note from WhatsApp, iMessage or any app into ReplyLingo to get an English transcript and spoken English translation, then reply in English and it is spoken back in Spanish.
+- [Translate an iMessage Audio Message](https://www.replylingo.com/translate-imessage-audio-message): On iPhone, press and hold an audio message in Messages, share it to ReplyLingo, and read and hear it in your language; reply by voice in the sender's language. Tip: set audio messages to never expire.
+- [Translate a Ukrainian Voice Message](https://www.replylingo.com/translate-ukrainian-voice-message): Translate Ukrainian or Russian voice messages from Telegram, Viber or WhatsApp into English, Polish, German or 100+ languages, and reply by voice in Ukrainian.
 - [Best WhatsApp Voice Message Translator: What to Look For](https://www.replylingo.com/best-whatsapp-voice-message-translator): What separates a real translator from a transcription-only tool, and 5 questions to ask before choosing one.
 - [WhatsApp Voice Message Transcripts, Explained](https://www.replylingo.com/whatsapp-voice-message-transcripts): Why WhatsApp's built-in transcript feature converts speech to same-language text and is not translation.
 - [Voice Message Translator for Long-Distance Couples](https://www.replylingo.com/voice-message-translator-for-couples): For couples across a language gap who talk mainly through voice notes, not live calls.
@@ -48,6 +51,7 @@ The same guides, written natively for each language (English equivalents are lin
 - [WhatsApp-Sprachnachricht übersetzen: 3 Wege — ReplyLingo](https://www.replylingo.com/de/whatsapp-sprachnachricht-uebersetzen): WhatsApp übersetzt Texte, aber keine Sprachnachrichten. 3 Wege, eine Sprachnachricht in einer anderen Sprache zu verstehen und zu beantworten.
 - [Sprachnachricht in anderer Sprache verstehen — ReplyLingo](https://www.replylingo.com/de/sprachnachricht-in-anderer-sprache-verstehen): Sprachnachrichten in einer anderen Sprache? Verstehen Sie jede Nachricht und antworten Sie per Sprache in Ihrer eigenen – ohne zu tippen.
 - [Beste App für WhatsApp-Sprachnachrichten — ReplyLingo](https://www.replylingo.com/de/beste-app-whatsapp-sprachnachrichten-uebersetzen): Welche App übersetzt WhatsApp-Sprachnachrichten auf iPhone und Android? ReplyLingo, WhatsApp-Transkription, Google Übersetzer und mehr im Vergleich.
+- [Ukrainische Sprachnachricht übersetzen — ReplyLingo](https://www.replylingo.com/de/ukrainische-sprachnachricht-uebersetzen): Du bekommst Sprachnachrichten auf Ukrainisch oder Russisch? Teile sie mit ReplyLingo, hör die Übersetzung auf Deutsch und antworte per Sprache.
 
 ### Italiano (it)
 - [ReplyLingo in italiano: traduci i vocali di WhatsApp](https://www.replylingo.com/it): ReplyLingo traduce i vocali di WhatsApp con l’IA su iPhone e Android. Ascolta la traduzione e rispondi a voce nella lingua dell’altra persona.
@@ -78,6 +82,7 @@ The same guides, written natively for each language (English equivalents are lin
 - [Tłumaczenie wiadomości głosowej WhatsApp — ReplyLingo](https://www.replylingo.com/pl/tlumaczenie-wiadomosci-glosowej-whatsapp): WhatsApp tłumaczy wiadomości tekstowe, ale nie głosowe. Oto 3 realne sposoby, by zrozumieć wiadomość głosową w obcym języku i odpowiedzieć w swoim.
 - [Zrozumieć wiadomość głosową w obcym języku — ReplyLingo](https://www.replylingo.com/pl/zrozumiec-wiadomosc-glosowa-w-obcym-jezyku): Rodzina lub znajomi wysyłają Ci wiadomości głosowe w obcym języku? Zrozum każdą z nich i odpowiadaj głosem w swoim języku, nic nie pisząc.
 - [Najlepszy tłumacz głosówek z WhatsApp — ReplyLingo](https://www.replylingo.com/pl/najlepsza-aplikacja-tlumacz-glosowek-whatsapp): Jaka aplikacja tłumaczy wiadomości głosowe WhatsApp na iPhonie i Androidzie? Porównanie: ReplyLingo, transkrypcja WhatsApp, Tłumacz Google i inne.
+- [Tłumaczenie ukraińskiej wiadomości głosowej — ReplyLingo](https://www.replylingo.com/pl/tlumaczenie-ukrainskiej-wiadomosci-glosowej): Dostajesz głosówki po ukraińsku lub rosyjsku? Udostępnij je do ReplyLingo, posłuchaj tłumaczenia po polsku i odpowiedz głosem po ukraińsku.
 <!-- localized:end -->
 
 ## Optional

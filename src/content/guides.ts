@@ -28,4 +28,10 @@ export const GUIDE_LINKS = [
     label: "Hindi & Punjabi Voice Messages to English",
   },
   { to: "/whatsapp-voice-message-transcripts", label: "WhatsApp Voice Message Transcripts" },
+  {
+    to: "/translate-spanish-voice-message-to-english",
+    label: "Translate a Spanish Voice Message to English",
+  },
+  { to: "/translate-imessage-audio-message", label: "Translate an iMessage Audio Message" },
+  { to: "/translate-ukrainian-voice-message", label: "Translate a Ukrainian Voice Message" },
 ] as const;

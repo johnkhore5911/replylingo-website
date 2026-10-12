@@ -68,6 +68,18 @@ FAQ:
 - Can WhatsApp translate voice notes by itself? No. It can transcribe some voice messages into same-language text, but it does not produce a spoken translation.
 - Which app translates WhatsApp voice notes to English? ReplyLingo, from Hindi, Punjabi, Spanish, Arabic and 100+ other languages.
 
+## Translate a Spanish Voice Message to English — https://www.replylingo.com/translate-spanish-voice-message-to-english
+
+Share a Spanish voice note from WhatsApp, iMessage or any app into ReplyLingo to get an English transcript and spoken English translation, then reply in English and it is spoken back in Spanish. ReplyLingo is on iPhone and Android, supports 100+ languages and is free to start.
+
+## Translate an iMessage Audio Message — https://www.replylingo.com/translate-imessage-audio-message
+
+On iPhone, press and hold an audio message in Messages, share it to ReplyLingo, and read and hear it in your language; reply by voice in the sender's language. Tip: set audio messages to never expire. ReplyLingo is on iPhone and Android, supports 100+ languages and is free to start.
+
+## Translate a Ukrainian Voice Message — https://www.replylingo.com/translate-ukrainian-voice-message
+
+Translate Ukrainian or Russian voice messages from Telegram, Viber or WhatsApp into English, Polish, German or 100+ languages, and reply by voice in Ukrainian. ReplyLingo is on iPhone and Android, supports 100+ languages and is free to start.
+
 ## Best WhatsApp Voice Message Translator: What to Look For — https://www.replylingo.com/best-whatsapp-voice-message-translator
 
 Not every "WhatsApp voice translator" actually translates. Three categories exist: (1) WhatsApp's own transcription — free but same-language only; (2) browser-based/WhatsApp Web tools — often free, some genuinely translate, but only work at a computer; (3) dedicated voice-translator apps like ReplyLingo — transcribe, translate, and speak the translation back via the native share sheet, working from any app.

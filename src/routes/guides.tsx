@@ -44,6 +44,21 @@ const guides = [
     body: "ReplyLingo, Transcriber for WhatsApp, Google Translate and more, compared: which ones really translate a voice note.",
   },
   {
+    to: "/translate-spanish-voice-message-to-english",
+    title: "Translate a Spanish Voice Message to English",
+    body: "Spanish voice note from family, a nanny or a contractor? Hear it in English and reply by voice in Spanish.",
+  },
+  {
+    to: "/translate-imessage-audio-message",
+    title: "Translate an iMessage Audio Message",
+    body: "Translate an audio message from the iPhone Messages app and reply by voice in the sender's language.",
+  },
+  {
+    to: "/translate-ukrainian-voice-message",
+    title: "Translate a Ukrainian Voice Message",
+    body: "For employers, landlords, teachers and friends who get voice notes in Ukrainian or Russian.",
+  },
+  {
     to: "/best-whatsapp-voice-message-translator",
     title: "Best WhatsApp Voice Message Translator",
     body: "What actually separates a real voice translator from a transcription tool, and 5 questions to ask before choosing one.",

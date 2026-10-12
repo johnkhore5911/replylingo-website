@@ -19,7 +19,10 @@ import { Route as PrivacyRouteImport } from './routes/privacy'
 import { Route as SupportRouteImport } from './routes/support'
 import { Route as TermsRouteImport } from './routes/terms'
 import { Route as TranslateHindiPunjabiVoiceMessageToEnglishRouteImport } from './routes/translate-hindi-punjabi-voice-message-to-english'
+import { Route as TranslateImessageAudioMessageRouteImport } from './routes/translate-imessage-audio-message'
+import { Route as TranslateSpanishVoiceMessageToEnglishRouteImport } from './routes/translate-spanish-voice-message-to-english'
 import { Route as TranslateTelegramVoiceMessageRouteImport } from './routes/translate-telegram-voice-message'
+import { Route as TranslateUkrainianVoiceMessageRouteImport } from './routes/translate-ukrainian-voice-message'
 import { Route as TranslateVoiceMessagesAnyAppRouteImport } from './routes/translate-voice-messages-any-app'
 import { Route as TranslateWhatsappVoiceMessageRouteImport } from './routes/translate-whatsapp-voice-message'
 import { Route as TranslateWhatsappVoiceMessageToEnglishRouteImport } from './routes/translate-whatsapp-voice-message-to-english'
@@ -88,10 +91,28 @@ const TranslateHindiPunjabiVoiceMessageToEnglishRoute =
     path: '/translate-hindi-punjabi-voice-message-to-english',
     getParentRoute: () => rootRouteImport,
   } as any)
+const TranslateImessageAudioMessageRoute =
+  TranslateImessageAudioMessageRouteImport.update({
+    id: '/translate-imessage-audio-message',
+    path: '/translate-imessage-audio-message',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const TranslateSpanishVoiceMessageToEnglishRoute =
+  TranslateSpanishVoiceMessageToEnglishRouteImport.update({
+    id: '/translate-spanish-voice-message-to-english',
+    path: '/translate-spanish-voice-message-to-english',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const TranslateTelegramVoiceMessageRoute =
   TranslateTelegramVoiceMessageRouteImport.update({
     id: '/translate-telegram-voice-message',
     path: '/translate-telegram-voice-message',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const TranslateUkrainianVoiceMessageRoute =
+  TranslateUkrainianVoiceMessageRouteImport.update({
+    id: '/translate-ukrainian-voice-message',
+    path: '/translate-ukrainian-voice-message',
     getParentRoute: () => rootRouteImport,
   } as any)
 const TranslateVoiceMessagesAnyAppRoute =
@@ -180,7 +201,10 @@ export interface FileRoutesByFullPath {
   '/support': typeof SupportRoute
   '/terms': typeof TermsRoute
   '/translate-hindi-punjabi-voice-message-to-english': typeof TranslateHindiPunjabiVoiceMessageToEnglishRoute
+  '/translate-imessage-audio-message': typeof TranslateImessageAudioMessageRoute
+  '/translate-spanish-voice-message-to-english': typeof TranslateSpanishVoiceMessageToEnglishRoute
   '/translate-telegram-voice-message': typeof TranslateTelegramVoiceMessageRoute
+  '/translate-ukrainian-voice-message': typeof TranslateUkrainianVoiceMessageRoute
   '/translate-voice-messages-any-app': typeof TranslateVoiceMessagesAnyAppRoute
   '/translate-whatsapp-voice-message': typeof TranslateWhatsappVoiceMessageRoute
   '/translate-whatsapp-voice-message-to-english': typeof TranslateWhatsappVoiceMessageToEnglishRoute
@@ -206,7 +230,10 @@ export interface FileRoutesByTo {
   '/support': typeof SupportRoute
   '/terms': typeof TermsRoute
   '/translate-hindi-punjabi-voice-message-to-english': typeof TranslateHindiPunjabiVoiceMessageToEnglishRoute
+  '/translate-imessage-audio-message': typeof TranslateImessageAudioMessageRoute
+  '/translate-spanish-voice-message-to-english': typeof TranslateSpanishVoiceMessageToEnglishRoute
   '/translate-telegram-voice-message': typeof TranslateTelegramVoiceMessageRoute
+  '/translate-ukrainian-voice-message': typeof TranslateUkrainianVoiceMessageRoute
   '/translate-voice-messages-any-app': typeof TranslateVoiceMessagesAnyAppRoute
   '/translate-whatsapp-voice-message': typeof TranslateWhatsappVoiceMessageRoute
   '/translate-whatsapp-voice-message-to-english': typeof TranslateWhatsappVoiceMessageToEnglishRoute
@@ -233,7 +260,10 @@ export interface FileRoutesById {
   '/support': typeof SupportRoute
   '/terms': typeof TermsRoute
   '/translate-hindi-punjabi-voice-message-to-english': typeof TranslateHindiPunjabiVoiceMessageToEnglishRoute
+  '/translate-imessage-audio-message': typeof TranslateImessageAudioMessageRoute
+  '/translate-spanish-voice-message-to-english': typeof TranslateSpanishVoiceMessageToEnglishRoute
   '/translate-telegram-voice-message': typeof TranslateTelegramVoiceMessageRoute
+  '/translate-ukrainian-voice-message': typeof TranslateUkrainianVoiceMessageRoute
   '/translate-voice-messages-any-app': typeof TranslateVoiceMessagesAnyAppRoute
   '/translate-whatsapp-voice-message': typeof TranslateWhatsappVoiceMessageRoute
   '/translate-whatsapp-voice-message-to-english': typeof TranslateWhatsappVoiceMessageToEnglishRoute
@@ -261,7 +291,10 @@ export interface FileRouteTypes {
     | '/support'
     | '/terms'
     | '/translate-hindi-punjabi-voice-message-to-english'
+    | '/translate-imessage-audio-message'
+    | '/translate-spanish-voice-message-to-english'
     | '/translate-telegram-voice-message'
+    | '/translate-ukrainian-voice-message'
     | '/translate-voice-messages-any-app'
     | '/translate-whatsapp-voice-message'
     | '/translate-whatsapp-voice-message-to-english'
@@ -287,7 +320,10 @@ export interface FileRouteTypes {
     | '/support'
     | '/terms'
     | '/translate-hindi-punjabi-voice-message-to-english'
+    | '/translate-imessage-audio-message'
+    | '/translate-spanish-voice-message-to-english'
     | '/translate-telegram-voice-message'
+    | '/translate-ukrainian-voice-message'
     | '/translate-voice-messages-any-app'
     | '/translate-whatsapp-voice-message'
     | '/translate-whatsapp-voice-message-to-english'
@@ -313,7 +349,10 @@ export interface FileRouteTypes {
     | '/support'
     | '/terms'
     | '/translate-hindi-punjabi-voice-message-to-english'
+    | '/translate-imessage-audio-message'
+    | '/translate-spanish-voice-message-to-english'
     | '/translate-telegram-voice-message'
+    | '/translate-ukrainian-voice-message'
     | '/translate-voice-messages-any-app'
     | '/translate-whatsapp-voice-message'
     | '/translate-whatsapp-voice-message-to-english'
@@ -340,7 +379,10 @@ export interface RootRouteChildren {
   SupportRoute: typeof SupportRoute
   TermsRoute: typeof TermsRoute
   TranslateHindiPunjabiVoiceMessageToEnglishRoute: typeof TranslateHindiPunjabiVoiceMessageToEnglishRoute
+  TranslateImessageAudioMessageRoute: typeof TranslateImessageAudioMessageRoute
+  TranslateSpanishVoiceMessageToEnglishRoute: typeof TranslateSpanishVoiceMessageToEnglishRoute
   TranslateTelegramVoiceMessageRoute: typeof TranslateTelegramVoiceMessageRoute
+  TranslateUkrainianVoiceMessageRoute: typeof TranslateUkrainianVoiceMessageRoute
   TranslateVoiceMessagesAnyAppRoute: typeof TranslateVoiceMessagesAnyAppRoute
   TranslateWhatsappVoiceMessageRoute: typeof TranslateWhatsappVoiceMessageRoute
   TranslateWhatsappVoiceMessageToEnglishRoute: typeof TranslateWhatsappVoiceMessageToEnglishRoute
@@ -428,11 +470,32 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof TranslateHindiPunjabiVoiceMessageToEnglishRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/translate-imessage-audio-message': {
+      id: '/translate-imessage-audio-message'
+      path: '/translate-imessage-audio-message'
+      fullPath: '/translate-imessage-audio-message'
+      preLoaderRoute: typeof TranslateImessageAudioMessageRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/translate-spanish-voice-message-to-english': {
+      id: '/translate-spanish-voice-message-to-english'
+      path: '/translate-spanish-voice-message-to-english'
+      fullPath: '/translate-spanish-voice-message-to-english'
+      preLoaderRoute: typeof TranslateSpanishVoiceMessageToEnglishRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/translate-telegram-voice-message': {
       id: '/translate-telegram-voice-message'
       path: '/translate-telegram-voice-message'
       fullPath: '/translate-telegram-voice-message'
       preLoaderRoute: typeof TranslateTelegramVoiceMessageRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/translate-ukrainian-voice-message': {
+      id: '/translate-ukrainian-voice-message'
+      path: '/translate-ukrainian-voice-message'
+      fullPath: '/translate-ukrainian-voice-message'
+      preLoaderRoute: typeof TranslateUkrainianVoiceMessageRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/translate-voice-messages-any-app': {
@@ -543,7 +606,11 @@ const rootRouteChildren: RootRouteChildren = {
   TermsRoute: TermsRoute,
   TranslateHindiPunjabiVoiceMessageToEnglishRoute:
     TranslateHindiPunjabiVoiceMessageToEnglishRoute,
+  TranslateImessageAudioMessageRoute: TranslateImessageAudioMessageRoute,
+  TranslateSpanishVoiceMessageToEnglishRoute:
+    TranslateSpanishVoiceMessageToEnglishRoute,
   TranslateTelegramVoiceMessageRoute: TranslateTelegramVoiceMessageRoute,
+  TranslateUkrainianVoiceMessageRoute: TranslateUkrainianVoiceMessageRoute,
   TranslateVoiceMessagesAnyAppRoute: TranslateVoiceMessagesAnyAppRoute,
   TranslateWhatsappVoiceMessageRoute: TranslateWhatsappVoiceMessageRoute,
   TranslateWhatsappVoiceMessageToEnglishRoute:

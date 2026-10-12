@@ -273,5 +273,72 @@ export const de: LocalizedLanguage = {
         "sprachnachricht-in-anderer-sprache-verstehen",
       ],
     },
+    {
+      slug: "ukrainische-sprachnachricht-uebersetzen",
+      enPath: "/translate-ukrainian-voice-message",
+      navLabel: "Ukrainische Sprachnachricht übersetzen",
+      title: "Ukrainische Sprachnachricht übersetzen — ReplyLingo",
+      description:
+        "Du bekommst Sprachnachrichten auf Ukrainisch oder Russisch? Teile sie mit ReplyLingo, hör die Übersetzung auf Deutsch und antworte per Sprache.",
+      h1: "Ukrainische Sprachnachricht ins Deutsche übersetzen",
+      subtitle:
+        "Für Arbeitgeber, Vermieter, Lehrkräfte, Gastfamilien, Kollegen und Freunde, die Sprachnachrichten auf Ukrainisch oder Russisch bekommen und sie verstehen und beantworten wollen.",
+      sections: [
+        {
+          title: "Die kurze Antwort",
+          paragraphs: [
+            "Um eine ukrainische Sprachnachricht zu übersetzen, teilst du sie aus Telegram, Viber, WhatsApp oder einer anderen App mit ReplyLingo – einer App für iPhone und Android, kostenlos zum Start. ReplyLingo erkennt, ob es Ukrainisch oder Russisch ist, macht aus der Aufnahme Text, übersetzt sie ins Deutsche und liest die Übersetzung vor. Danach sprichst du deine Antwort auf Deutsch ein, und ReplyLingo spricht sie auf Ukrainisch.",
+          ],
+        },
+        {
+          title: "Schritt für Schritt",
+          bullets: [
+            "Lade ReplyLingo aus dem App Store oder von Google Play. Kein Konto nötig: Du kannst als Gast starten.",
+            "Halte die Sprachnachricht in Telegram, Viber oder WhatsApp gedrückt und tippe auf Teilen oder Weiterleiten.",
+            "Wähle ReplyLingo im Teilen-Menü.",
+            "Lies das Transkript und hör dir die Übersetzung auf Deutsch an.",
+            "Sprich deine Antwort auf Deutsch ein – ReplyLingo übersetzt sie und spricht sie auf Ukrainisch – und schick sie im selben Chat zurück.",
+          ],
+        },
+        {
+          title: "Für wen das hilfreich ist",
+          bullets: [
+            "Arbeitgeber und Vorgesetzte, deren Mitarbeitende Infos per Sprachnachricht schicken.",
+            "Vermieter, Gastfamilien und Nachbarn.",
+            "Lehrkräfte und Schulen im Kontakt mit ukrainischen Eltern.",
+            "Freunde, Partner und Kollegen, die lieber sprechen als tippen.",
+          ],
+        },
+        {
+          title: "Genauigkeit und Datenschutz",
+          paragraphs: [
+            "ReplyLingo nutzt moderne KI für Spracherkennung und Übersetzung und kommt mit natürlicher Alltagssprache gut zurecht. Hintergrundlärm oder ein Mix aus Ukrainisch und Russisch in einer Nachricht kann die Genauigkeit senken, deshalb solltest du wichtige Details wie Termine, Adressen oder Beträge kurz bestätigen.",
+            "Dein Gesprächsverlauf bleibt auf deinem Gerät. ReplyLingo speichert keine Kopie deiner Aufnahmen, Transkripte oder Übersetzungen auf dem Server.",
+          ],
+        },
+      ],
+      faqs: [
+        {
+          q: "Gibt es eine App, die ukrainische Sprachnachrichten übersetzt?",
+          a: "Ja. ReplyLingo für iPhone und Android übersetzt ukrainische Sprachnachrichten aus Telegram, Viber, WhatsApp und jeder App, die Audiodateien teilen kann, ins Deutsche und in über 100 weitere Sprachen. Antworten kannst du per Sprache auf Deutsch.",
+        },
+        {
+          q: "Funktioniert das auch mit russischen Sprachnachrichten?",
+          a: "Ja. ReplyLingo erkennt die gesprochene Sprache automatisch, also funktionieren ukrainische und russische Sprachnachrichten.",
+        },
+        {
+          q: "Kann ich auf Ukrainisch antworten, ohne die Sprache zu sprechen?",
+          a: "Ja. Du sprichst deine Antwort auf Deutsch ein, und ReplyLingo übersetzt sie und spricht sie auf Ukrainisch.",
+        },
+        {
+          q: "Ist das kostenlos?",
+          a: "ReplyLingo ist kostenlos zum Start, mit einem täglichen Kontingent an Übersetzungen. Das Pro-Abo hebt das Limit auf.",
+        },
+      ],
+      related: [
+        "whatsapp-sprachnachricht-uebersetzen",
+        "beste-app-whatsapp-sprachnachrichten-uebersetzen",
+      ],
+    },
   ],
 };
