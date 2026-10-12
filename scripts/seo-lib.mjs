@@ -1,12 +1,14 @@
-import { createJiti } from "jiti";
 import { fileURLToPath } from "node:url";
 import path from "node:path";
 
 export const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 export const SITE_URL = "https://www.replylingo.com";
-const jiti = createJiti(import.meta.url);
 
+// jiti is loaded lazily so scripts that only need ROOT/SITE_URL (indexnow.mjs)
+// run with plain Node and no `npm install`.
 export async function loadContent() {
+  const { createJiti } = await import("jiti");
+  const jiti = createJiti(import.meta.url);
   const mod = await jiti.import(path.join(ROOT, "src/content/i18n/index.ts"));
   const codes = await jiti.import(path.join(ROOT, "src/content/i18n/codes.ts"));
   return { ...mod, LANGUAGE_LINKS: codes.LANGUAGE_LINKS };

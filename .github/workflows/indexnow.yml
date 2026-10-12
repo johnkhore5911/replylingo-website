@@ -21,6 +21,6 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      # seo-lib.mjs imports jiti, so install dependencies first.
-      - run: npm install --no-audit --no-fund --ignore-scripts
+      # indexnow.mjs only uses Node built-ins, so no `npm install` is needed
+      # (a failed package download can't break the submission).
       - run: npm run indexnow
