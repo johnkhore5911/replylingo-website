@@ -15,9 +15,9 @@ import { LANGUAGES, hreflangSet } from "../content/i18n";
 import { GUIDE_LINKS } from "../content/guides";
 import { APP_SCREEN } from "../content/appScreens";
 
-const title = "WhatsApp Voice Message Translator App — ReplyLingo";
+const title = "ReplyLingo: WhatsApp Voice Message Translator App";
 const description =
-  "WhatsApp voice message translator: understand any voice note in 100+ languages and reply in your own. ReplyLingo for iPhone and Android — free to start.";
+  "ReplyLingo is the AI voice message translator for WhatsApp. Understand any voice note in 100+ languages and reply back in your own, instantly — free to start.";
 
 export const Route = createFileRoute("/")({
   head: () => ({
