@@ -12,6 +12,10 @@ export const GUIDE_LINKS = [
     to: "/understand-voice-message-in-another-language",
     label: "Understand a Voice Message in Another Language",
   },
+  {
+    to: "/best-apps-to-translate-whatsapp-voice-notes",
+    label: "Best Apps to Translate WhatsApp Voice Notes",
+  },
   { to: "/best-whatsapp-voice-message-translator", label: "Best WhatsApp Voice Translator" },
   { to: "/voice-message-translator-for-family", label: "Translator for Family" },
   { to: "/voice-message-translator-for-couples", label: "Translator for Long-Distance Couples" },

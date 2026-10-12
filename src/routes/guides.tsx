@@ -39,6 +39,11 @@ const guides = [
     body: "Dating or married across a language gap? How to keep voice notes flowing naturally, in both your languages.",
   },
   {
+    to: "/best-apps-to-translate-whatsapp-voice-notes",
+    title: "Best Apps to Translate WhatsApp Voice Notes",
+    body: "ReplyLingo, Transcriber for WhatsApp, Google Translate and more, compared: which ones really translate a voice note.",
+  },
+  {
     to: "/best-whatsapp-voice-message-translator",
     title: "Best WhatsApp Voice Message Translator",
     body: "What actually separates a real voice translator from a transcription tool, and 5 questions to ask before choosing one.",
