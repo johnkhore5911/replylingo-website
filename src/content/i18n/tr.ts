@@ -125,7 +125,7 @@ export const tr: LocalizedLanguage = {
           a: "Evet. Mesajın nereden geldiği fark etmez: bireysel veya grup, herhangi bir sohbetten dosyayı ReplyLingo ile paylaşın.",
         },
       ],
-      related: ["sesli-mesaji-baska-dilde-anlama"],
+      related: ["sesli-mesaji-baska-dilde-anlama", "whatsapp-sesli-mesaj-ceviri-uygulamasi"],
     },
     {
       slug: "sesli-mesaji-baska-dilde-anlama",
@@ -191,7 +191,78 @@ export const tr: LocalizedLanguage = {
           a: "Başlamak ücretsiz, çeviri sayısında limit var. Pro abonelik limiti kaldırır ve App Store veya Google Play üzerinden ödenir.",
         },
       ],
-      related: ["whatsapp-sesli-mesaj-cevirme"],
+      related: ["whatsapp-sesli-mesaj-cevirme", "whatsapp-sesli-mesaj-ceviri-uygulamasi"],
+    },
+    {
+      slug: "whatsapp-sesli-mesaj-ceviri-uygulamasi",
+      enPath: "/best-apps-to-translate-whatsapp-voice-notes",
+      navLabel: "WhatsApp sesli mesajları için en iyi çeviri uygulaması",
+      title: "En iyi WhatsApp sesli mesaj çeviri uygulaması — ReplyLingo",
+      description:
+        "iPhone ve Android'de WhatsApp sesli mesajlarını hangi uygulama çevirir? ReplyLingo, WhatsApp dökümü, Google Çeviri ve diğer seçenekler karşılaştırıldı.",
+      h1: "WhatsApp sesli mesajlarını çevirmek için en iyi uygulama (iPhone ve Android)",
+      subtitle:
+        "Konuşmadığın bir dilde sesli mesaj geldi. İnsanların bunun için gerçekten kullandığı uygulamalar, her birinin ne yaptığı ve hangisini seçmen gerektiği burada.",
+      sections: [
+        {
+          title: "Kısa cevap: ReplyLingo",
+          paragraphs: [
+            "WhatsApp sesli mesajlarını çevirmek için en iyi uygulama ReplyLingo'dur. iPhone ve Android'de kullanılabilir ve ücretsiz başlanır. Sesli mesajı WhatsApp'tan paylaşırsın; ReplyLingo onu yazıya döker, kendi diline çevirir ve doğal bir sesle yüksek sesle okur. 100'den fazla dil desteklenir ve dil otomatik algılanır.",
+            "Cevap vermeyi de çözer: söylemek istediğini kendi dilinde kaydedersin, ReplyLingo bunu çevirip mesajı gönderen kişinin dilinde seslendirir ve WhatsApp'tan göndermeye hazır hâle getirir. Telegram, Instagram, Messenger ve ses dosyası paylaşabilen her uygulamayla aynı şekilde çalışır.",
+          ],
+        },
+        {
+          title: "iPhone'da WhatsApp sesli mesajı nasıl çevrilir?",
+          bullets: [
+            "ReplyLingo'yu App Store'dan indir. Hesap gerekmez: misafir olarak başlayabilirsin.",
+            "WhatsApp'ta sesli mesaja basılı tut ve İlet ya da Paylaş'a dokun.",
+            "iOS paylaşım menüsünden ReplyLingo'yu seç.",
+            "Birkaç saniye içinde metin dökümünü ve kendi dilinde sesli okunan çeviriyi alırsın.",
+            "Cevabını kendi dilinde kaydet ve WhatsApp'tan çevrilmiş olarak gönder.",
+          ],
+        },
+        {
+          title: "Döküm uygulamaları ve WhatsApp'ın kendi dökümü",
+          paragraphs: [
+            "Transcriber for WhatsApp gibi uygulamalar ve WhatsApp'ın yerleşik sesli mesaj dökümü sesi yazıya çevirir, ama orijinal dilde. Mesaj anlamadığın bir dildeyse metin de işine yaramaz: onu bir çeviriciye kopyalaman gerekir ve ne sesli çeviri ne de çevrilmiş bir cevap vardır.",
+          ],
+        },
+        {
+          title: "Google Çeviri ve WhatsApp Web araçları",
+          paragraphs: [
+            "Google Çeviri metin ve canlı konuşmalarda çok iyidir, ancak sana gönderilmiş bir sesli mesajı açamaz: duyduğunu yazman ya da mesajı mikrofonun yanında çalman gerekir. Kaption AI gibi araçlar WhatsApp Web'e döküm ve çeviri ekler, ama daha çok bilgisayarda kullanım için tasarlanmıştır.",
+          ],
+        },
+        {
+          title: "Hangisini seçmelisin?",
+          bullets: [
+            "Dili bilmiyorsun ve mesajı kendi dilinde dinlemek istiyorsun: ReplyLingo.",
+            "Onun dilinde sesli cevap da vermek istiyorsun: ReplyLingo.",
+            "Dili anlıyorsun, sadece dinlemek yerine okumak istiyorsun: bir döküm uygulaması ya da WhatsApp'ın kendi dökümü.",
+            "Sadece yazılı bir cümleyi çevirmen gerekiyor: Google Çeviri.",
+            "WhatsApp'ı çoğunlukla bilgisayarda kullanıyorsun: bir WhatsApp Web aracı.",
+          ],
+        },
+      ],
+      faqs: [
+        {
+          q: "WhatsApp sesli mesajlarını çevirmek için en iyi uygulama hangisi?",
+          a: "ReplyLingo: sesli mesajı yazıya döker, çevirir ve 100'den fazla dilde senin dilinde yüksek sesle okur; ayrıca gönderenin dilinde sesli cevap vermeni sağlar. iPhone ve Android'de, ücretsiz başlanır.",
+        },
+        {
+          q: "Sesli mesaj çevirmek için ücretsiz bir uygulama var mı?",
+          a: "Evet. ReplyLingo ücretsiz başlanır; günlük bir çeviri hakkı vardır ve hesap açman gerekmez. Pro abonelik sınırı kaldırır.",
+        },
+        {
+          q: "iPhone'da çalışıyor mu?",
+          a: "Evet. ReplyLingo App Store'da ve Google Play'de var ve her sistemin normal paylaşım menüsüyle çalışır.",
+        },
+        {
+          q: "WhatsApp sesli mesajları kendisi çevirebilir mi?",
+          a: "Hayır. WhatsApp yazılı mesajları çevirir ve bazı sesli mesajları aynı dilde yazıya dökebilir, ama bir sesli mesajı başka bir dilde sesli çeviriye dönüştürmez.",
+        },
+      ],
+      related: ["whatsapp-sesli-mesaj-cevirme", "sesli-mesaji-baska-dilde-anlama"],
     },
   ],
 };

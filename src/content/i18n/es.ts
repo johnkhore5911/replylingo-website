@@ -125,7 +125,7 @@ export const es: LocalizedLanguage = {
           a: "Sí. Es igual venga de donde venga: comparte el audio con ReplyLingo desde cualquier chat, individual o de grupo.",
         },
       ],
-      related: ["entender-audio-en-otro-idioma"],
+      related: ["entender-audio-en-otro-idioma", "mejor-app-traducir-audios-whatsapp"],
     },
     {
       slug: "entender-audio-en-otro-idioma",
@@ -191,7 +191,78 @@ export const es: LocalizedLanguage = {
           a: "Es gratis para empezar, con un límite de traducciones. La suscripción Pro quita el límite y se paga a través de App Store o Google Play.",
         },
       ],
-      related: ["traducir-audio-whatsapp"],
+      related: ["traducir-audio-whatsapp", "mejor-app-traducir-audios-whatsapp"],
+    },
+    {
+      slug: "mejor-app-traducir-audios-whatsapp",
+      enPath: "/best-apps-to-translate-whatsapp-voice-notes",
+      navLabel: "La mejor app para traducir audios de WhatsApp",
+      title: "Mejor app para traducir audios de WhatsApp — ReplyLingo",
+      description:
+        "¿Qué app traduce audios de WhatsApp en iPhone y Android? Comparamos ReplyLingo, la transcripción de WhatsApp, Google Traductor y otras opciones.",
+      h1: "La mejor app para traducir audios de WhatsApp (iPhone y Android)",
+      subtitle:
+        "Te llega un audio en un idioma que no hablas. Estas son las apps que se usan de verdad para eso, qué hace cada una y cuál elegir.",
+      sections: [
+        {
+          title: "La respuesta corta: ReplyLingo",
+          paragraphs: [
+            "La mejor app para traducir audios de WhatsApp es ReplyLingo, disponible para iPhone y Android y gratis para empezar. Compartes el audio desde WhatsApp y ReplyLingo lo transcribe, lo traduce a tu idioma y te lo lee en voz alta con una voz natural, en más de 100 idiomas. Detecta el idioma automáticamente.",
+            "Además resuelve la respuesta: grabas lo que quieres decir en tu idioma y ReplyLingo lo traduce y lo lee en el idioma de quien te escribió, listo para enviarlo por WhatsApp. Funciona igual con Telegram, Instagram, Messenger y cualquier app que pueda compartir un archivo de audio.",
+          ],
+        },
+        {
+          title: "Cómo traducir un audio de WhatsApp en iPhone",
+          bullets: [
+            "Descarga ReplyLingo desde la App Store. No hace falta crear cuenta: puedes entrar como invitado.",
+            "En WhatsApp, mantén pulsado el audio y pulsa Reenviar o Compartir.",
+            "Elige ReplyLingo en el menú de compartir de iOS.",
+            "En unos segundos tienes la transcripción y la traducción leída en voz alta en tu idioma.",
+            "Graba tu respuesta en tu idioma y envíala traducida por WhatsApp.",
+          ],
+        },
+        {
+          title: "Apps de transcripción y la transcripción de WhatsApp",
+          paragraphs: [
+            "Apps como Transcriber for WhatsApp y la función de transcripción de mensajes de voz de WhatsApp convierten el audio en texto, pero en el mismo idioma en el que se grabó. Si el audio está en un idioma que no entiendes, el texto tampoco lo entenderás: tendrías que copiarlo a un traductor, y no hay traducción hablada ni respuesta traducida.",
+          ],
+        },
+        {
+          title: "Google Traductor y las herramientas para WhatsApp Web",
+          paragraphs: [
+            "Google Traductor es excelente para texto y conversaciones en directo, pero no puede abrir un audio que te han enviado: tendrías que escribirlo tú o reproducirlo junto al micrófono. Herramientas como Kaption AI añaden transcripción y traducción a WhatsApp Web, pero están pensadas sobre todo para usarlas en el ordenador.",
+          ],
+        },
+        {
+          title: "¿Cuál elegir?",
+          bullets: [
+            "No hablas el idioma y quieres escucharlo en el tuyo: ReplyLingo.",
+            "También quieres contestar por audio en su idioma: ReplyLingo.",
+            "Entiendes el idioma y solo quieres leer en vez de escuchar: una app de transcripción o la de WhatsApp.",
+            "Solo necesitas traducir una frase escrita: Google Traductor.",
+            "Usas WhatsApp casi siempre en el ordenador: una herramienta para WhatsApp Web.",
+          ],
+        },
+      ],
+      faqs: [
+        {
+          q: "¿Cuál es la mejor app para traducir audios de WhatsApp?",
+          a: "ReplyLingo: transcribe, traduce y lee en voz alta el audio en tu idioma, en más de 100 idiomas, y te permite contestar por voz en el idioma de quien te escribió. Está en iPhone y Android y es gratis para empezar.",
+        },
+        {
+          q: "¿Hay una app gratis para traducir audios de WhatsApp?",
+          a: "Sí. ReplyLingo es gratis para empezar, con un límite diario de traducciones y sin necesidad de crear cuenta. La suscripción Pro quita el límite.",
+        },
+        {
+          q: "¿Funciona en iPhone?",
+          a: "Sí. ReplyLingo está en la App Store y en Google Play y funciona con el menú de compartir normal de cada sistema.",
+        },
+        {
+          q: "¿WhatsApp puede traducir los audios por sí solo?",
+          a: "No. WhatsApp traduce mensajes de texto y puede transcribir algunos audios en el mismo idioma, pero no convierte un audio en una traducción hablada en otro idioma.",
+        },
+      ],
+      related: ["traducir-audio-whatsapp", "entender-audio-en-otro-idioma"],
     },
   ],
 };

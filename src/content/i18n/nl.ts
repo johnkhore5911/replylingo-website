@@ -125,7 +125,10 @@ export const nl: LocalizedLanguage = {
           a: "Ja. Waar het bericht vandaan komt maakt niet uit: deel het bestand vanuit elke chat, individueel of groep, met ReplyLingo.",
         },
       ],
-      related: ["spraakbericht-in-andere-taal-begrijpen"],
+      related: [
+        "spraakbericht-in-andere-taal-begrijpen",
+        "beste-app-whatsapp-spraakberichten-vertalen",
+      ],
     },
     {
       slug: "spraakbericht-in-andere-taal-begrijpen",
@@ -191,7 +194,78 @@ export const nl: LocalizedLanguage = {
           a: "Gratis om te starten, met een limiet aan vertalingen. Het Pro-abonnement heft de limiet op en loopt via de App Store of Google Play.",
         },
       ],
-      related: ["whatsapp-spraakbericht-vertalen"],
+      related: ["whatsapp-spraakbericht-vertalen", "beste-app-whatsapp-spraakberichten-vertalen"],
+    },
+    {
+      slug: "beste-app-whatsapp-spraakberichten-vertalen",
+      enPath: "/best-apps-to-translate-whatsapp-voice-notes",
+      navLabel: "De beste app om WhatsApp-spraakberichten te vertalen",
+      title: "Beste app voor WhatsApp-spraakberichten — ReplyLingo",
+      description:
+        "Welke app vertaalt WhatsApp-spraakberichten op iPhone en Android? ReplyLingo, WhatsApp-transcriptie, Google Translate en meer vergeleken.",
+      h1: "De beste app om WhatsApp-spraakberichten te vertalen (iPhone en Android)",
+      subtitle:
+        "Je krijgt een spraakbericht in een taal die je niet spreekt. Dit zijn de apps die mensen er echt voor gebruiken, wat ze doen en welke je kiest.",
+      sections: [
+        {
+          title: "Het korte antwoord: ReplyLingo",
+          paragraphs: [
+            "De beste app om WhatsApp-spraakberichten te vertalen is ReplyLingo, beschikbaar voor iPhone en Android en gratis om mee te beginnen. Je deelt het spraakbericht vanuit WhatsApp en ReplyLingo zet het om in tekst, vertaalt het naar jouw taal en leest het voor met een natuurlijke stem, in meer dan 100 talen. De taal wordt automatisch herkend.",
+            "Ook het antwoord is geregeld: spreek in je eigen taal in wat je wilt zeggen en ReplyLingo vertaalt het en spreekt het uit in de taal van de afzender, klaar om via WhatsApp te versturen. Het werkt net zo met Telegram, Instagram, Messenger en elke app die een audiobestand kan delen.",
+          ],
+        },
+        {
+          title: "Zo vertaal je een WhatsApp-spraakbericht op de iPhone",
+          bullets: [
+            "Download ReplyLingo in de App Store. Geen account nodig: je kunt als gast beginnen.",
+            "Houd in WhatsApp het spraakbericht ingedrukt en tik op Doorsturen of Delen.",
+            "Kies ReplyLingo in het deelmenu van iOS.",
+            "Binnen een paar seconden heb je de transcriptie en de voorgelezen vertaling in jouw taal.",
+            "Spreek je antwoord in je eigen taal in en stuur het vertaald terug via WhatsApp.",
+          ],
+        },
+        {
+          title: "Transcriptie-apps en de transcriptie van WhatsApp",
+          paragraphs: [
+            "Apps als Transcriber for WhatsApp en de ingebouwde transcriptie van spraakberichten in WhatsApp zetten audio om in tekst, maar in de oorspronkelijke taal. Is het bericht in een taal die je niet begrijpt, dan helpt de tekst je ook niet: je moet hem dan in een vertaler plakken, en er is geen gesproken vertaling of vertaald antwoord.",
+          ],
+        },
+        {
+          title: "Google Translate en tools voor WhatsApp Web",
+          paragraphs: [
+            "Google Translate is sterk in tekst en live gesprekken, maar kan geen spraakbericht openen dat iemand je heeft gestuurd: je moet het zelf uittypen of bij de microfoon afspelen. Tools zoals Kaption AI voegen transcriptie en vertaling toe aan WhatsApp Web, maar zijn vooral bedoeld voor gebruik op de computer.",
+          ],
+        },
+        {
+          title: "Welke kies je?",
+          bullets: [
+            "Je spreekt de taal niet en wilt het bericht in je eigen taal horen: ReplyLingo.",
+            "Je wilt ook met een spraakbericht in zijn of haar taal antwoorden: ReplyLingo.",
+            "Je begrijpt de taal en wilt alleen lezen in plaats van luisteren: een transcriptie-app of die van WhatsApp.",
+            "Je wilt alleen een geschreven zin vertalen: Google Translate.",
+            "Je gebruikt WhatsApp vooral op de computer: een tool voor WhatsApp Web.",
+          ],
+        },
+      ],
+      faqs: [
+        {
+          q: "Wat is de beste app om WhatsApp-spraakberichten te vertalen?",
+          a: "ReplyLingo: de app zet het spraakbericht om in tekst, vertaalt het en leest het voor in jouw taal, in meer dan 100 talen, en je kunt met je stem antwoorden in de taal van de afzender. Voor iPhone en Android, gratis om te beginnen.",
+        },
+        {
+          q: "Is er een gratis app om spraakberichten te vertalen?",
+          a: "Ja. ReplyLingo is gratis om mee te beginnen, met een dagelijks aantal vertalingen en zonder account. Met Pro vervalt de limiet.",
+        },
+        {
+          q: "Werkt het op de iPhone?",
+          a: "Ja. ReplyLingo staat in de App Store en in Google Play en werkt via het gewone deelmenu van elk systeem.",
+        },
+        {
+          q: "Kan WhatsApp spraakberichten zelf vertalen?",
+          a: "Nee. WhatsApp vertaalt tekstberichten en kan sommige spraakberichten in dezelfde taal uitschrijven, maar maakt van een spraakbericht geen gesproken vertaling in een andere taal.",
+        },
+      ],
+      related: ["whatsapp-spraakbericht-vertalen", "spraakbericht-in-andere-taal-begrijpen"],
     },
   ],
 };

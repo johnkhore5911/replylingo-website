@@ -1,6 +1,8 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { GuideTemplate, guideHead, type GuideConfig } from "../components/site/GuideTemplate";
 import { APP_SCREEN } from "../content/appScreens";
+import { hreflangSet } from "../content/i18n";
+import { absoluteUrl } from "../lib/site";
 
 const config: GuideConfig = {
   path: "/best-apps-to-translate-whatsapp-voice-notes",
@@ -137,6 +139,15 @@ const config: GuideConfig = {
 };
 
 export const Route = createFileRoute("/best-apps-to-translate-whatsapp-voice-notes")({
-  head: () => guideHead(config),
+  head: () => {
+    const head = guideHead(config);
+    return {
+      ...head,
+      links: [
+        ...head.links,
+        ...hreflangSet(absoluteUrl, "/best-apps-to-translate-whatsapp-voice-notes"),
+      ],
+    };
+  },
   component: () => <GuideTemplate config={config} />,
 });

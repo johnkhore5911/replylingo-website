@@ -125,7 +125,10 @@ export const de: LocalizedLanguage = {
           a: "Ja. Es spielt keine Rolle, woher die Nachricht kommt: Teilen Sie die Datei aus jedem Chat, Einzel- oder Gruppenchat, mit ReplyLingo.",
         },
       ],
-      related: ["sprachnachricht-in-anderer-sprache-verstehen"],
+      related: [
+        "sprachnachricht-in-anderer-sprache-verstehen",
+        "beste-app-whatsapp-sprachnachrichten-uebersetzen",
+      ],
     },
     {
       slug: "sprachnachricht-in-anderer-sprache-verstehen",
@@ -191,7 +194,84 @@ export const de: LocalizedLanguage = {
           a: "Zum Start ja, mit einem Limit an Übersetzungen. Das Pro-Abo hebt das Limit auf und wird über den App Store oder Google Play abgerechnet.",
         },
       ],
-      related: ["whatsapp-sprachnachricht-uebersetzen"],
+      related: [
+        "whatsapp-sprachnachricht-uebersetzen",
+        "beste-app-whatsapp-sprachnachrichten-uebersetzen",
+      ],
+    },
+    {
+      slug: "beste-app-whatsapp-sprachnachrichten-uebersetzen",
+      enPath: "/best-apps-to-translate-whatsapp-voice-notes",
+      navLabel: "Die beste App für WhatsApp-Sprachnachrichten",
+      title: "Beste App für WhatsApp-Sprachnachrichten — ReplyLingo",
+      description:
+        "Welche App übersetzt WhatsApp-Sprachnachrichten auf iPhone und Android? ReplyLingo, WhatsApp-Transkription, Google Übersetzer und mehr im Vergleich.",
+      h1: "Die beste App, um WhatsApp-Sprachnachrichten zu übersetzen (iPhone und Android)",
+      subtitle:
+        "Du bekommst eine Sprachnachricht in einer Sprache, die du nicht sprichst. Diese Apps werden dafür wirklich genutzt – was sie können und welche du wählen solltest.",
+      sections: [
+        {
+          title: "Die kurze Antwort: ReplyLingo",
+          paragraphs: [
+            "Die beste App zum Übersetzen von WhatsApp-Sprachnachrichten ist ReplyLingo, verfügbar für iPhone und Android und kostenlos zum Start. Du teilst die Sprachnachricht aus WhatsApp, und ReplyLingo transkribiert sie, übersetzt sie in deine Sprache und liest sie dir mit natürlicher Stimme vor – in über 100 Sprachen. Die Sprache wird automatisch erkannt.",
+            "Auch die Antwort ist gelöst: Sprich deine Antwort in deiner Sprache ein, ReplyLingo übersetzt sie und spricht sie in der Sprache des Absenders, bereit zum Senden über WhatsApp. Das funktioniert genauso mit Telegram, Instagram, Messenger und jeder App, die eine Audiodatei teilen kann.",
+          ],
+        },
+        {
+          title: "So übersetzt du eine WhatsApp-Sprachnachricht auf dem iPhone",
+          bullets: [
+            "Lade ReplyLingo aus dem App Store. Kein Konto nötig: Du kannst als Gast starten.",
+            "Halte in WhatsApp die Sprachnachricht gedrückt und tippe auf Weiterleiten oder Teilen.",
+            "Wähle ReplyLingo im Teilen-Menü von iOS.",
+            "Nach wenigen Sekunden hast du das Transkript und die vorgelesene Übersetzung in deiner Sprache.",
+            "Sprich deine Antwort in deiner Sprache ein und schicke sie übersetzt über WhatsApp zurück.",
+          ],
+        },
+        {
+          title: "Transkriptions-Apps und die WhatsApp-Transkription",
+          paragraphs: [
+            "Apps wie Transcriber for WhatsApp und die in WhatsApp eingebaute Transkription von Sprachnachrichten machen aus Audio Text – aber in der Originalsprache. Ist die Nachricht in einer Sprache, die du nicht verstehst, hilft dir der Text nicht weiter: Du müsstest ihn in einen Übersetzer kopieren, und es gibt weder eine gesprochene Übersetzung noch eine übersetzte Antwort.",
+          ],
+        },
+        {
+          title: "Google Übersetzer und Tools für WhatsApp Web",
+          paragraphs: [
+            "Google Übersetzer ist stark bei Text und Live-Gesprächen, kann aber keine Sprachnachricht öffnen, die dir jemand geschickt hat: Du müsstest sie abtippen oder vor dem Mikrofon abspielen. Tools wie Kaption AI ergänzen WhatsApp Web um Transkription und Übersetzung, sind aber vor allem für die Nutzung am Computer gedacht.",
+          ],
+        },
+        {
+          title: "Welche App passt zu dir?",
+          bullets: [
+            "Du sprichst die Sprache nicht und willst die Nachricht in deiner hören: ReplyLingo.",
+            "Du willst auch per Sprachnachricht in seiner Sprache antworten: ReplyLingo.",
+            "Du verstehst die Sprache und willst nur lesen statt hören: eine Transkriptions-App oder die von WhatsApp.",
+            "Du willst nur einen geschriebenen Satz übersetzen: Google Übersetzer.",
+            "Du nutzt WhatsApp fast nur am Computer: ein Tool für WhatsApp Web.",
+          ],
+        },
+      ],
+      faqs: [
+        {
+          q: "Welche App übersetzt WhatsApp-Sprachnachrichten am besten?",
+          a: "ReplyLingo: Die App transkribiert, übersetzt und liest die Sprachnachricht in deiner Sprache vor, in über 100 Sprachen, und du kannst per Sprache in der Sprache des Absenders antworten. Für iPhone und Android, kostenlos zum Start.",
+        },
+        {
+          q: "Gibt es eine kostenlose App zum Übersetzen von Sprachnachrichten?",
+          a: "Ja. ReplyLingo ist kostenlos zum Start, mit einem täglichen Kontingent an Übersetzungen und ohne Konto. Das Pro-Abo hebt das Limit auf.",
+        },
+        {
+          q: "Funktioniert das auf dem iPhone?",
+          a: "Ja. ReplyLingo gibt es im App Store und bei Google Play, und es funktioniert über das normale Teilen-Menü des jeweiligen Systems.",
+        },
+        {
+          q: "Kann WhatsApp Sprachnachrichten selbst übersetzen?",
+          a: "Nein. WhatsApp übersetzt Textnachrichten und kann manche Sprachnachrichten in derselben Sprache transkribieren, macht aber aus einer Sprachnachricht keine gesprochene Übersetzung in eine andere Sprache.",
+        },
+      ],
+      related: [
+        "whatsapp-sprachnachricht-uebersetzen",
+        "sprachnachricht-in-anderer-sprache-verstehen",
+      ],
     },
   ],
 };

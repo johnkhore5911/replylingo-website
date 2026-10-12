@@ -125,7 +125,10 @@ export const fr: LocalizedLanguage = {
           a: "Oui. Peu importe l’origine du vocal : partagez le fichier avec ReplyLingo depuis n’importe quelle discussion, individuelle ou de groupe.",
         },
       ],
-      related: ["comprendre-message-vocal-autre-langue"],
+      related: [
+        "comprendre-message-vocal-autre-langue",
+        "meilleure-app-traduire-message-vocal-whatsapp",
+      ],
     },
     {
       slug: "comprendre-message-vocal-autre-langue",
@@ -191,7 +194,78 @@ export const fr: LocalizedLanguage = {
           a: "Gratuit pour commencer, avec une limite de traductions. L’abonnement Pro lève la limite et se règle via l’App Store ou Google Play.",
         },
       ],
-      related: ["traduire-message-vocal-whatsapp"],
+      related: ["traduire-message-vocal-whatsapp", "meilleure-app-traduire-message-vocal-whatsapp"],
+    },
+    {
+      slug: "meilleure-app-traduire-message-vocal-whatsapp",
+      enPath: "/best-apps-to-translate-whatsapp-voice-notes",
+      navLabel: "La meilleure app pour traduire un vocal WhatsApp",
+      title: "Meilleure app pour traduire un vocal WhatsApp — ReplyLingo",
+      description:
+        "Quelle app traduit les messages vocaux WhatsApp sur iPhone et Android ? Comparatif : ReplyLingo, transcription WhatsApp, Google Traduction et plus.",
+      h1: "La meilleure app pour traduire les messages vocaux WhatsApp (iPhone et Android)",
+      subtitle:
+        "Vous recevez un vocal dans une langue que vous ne parlez pas. Voici les apps réellement utilisées pour ça, ce que fait chacune et laquelle choisir.",
+      sections: [
+        {
+          title: "La réponse courte : ReplyLingo",
+          paragraphs: [
+            "La meilleure app pour traduire un message vocal WhatsApp est ReplyLingo, disponible sur iPhone et Android et gratuite pour commencer. Vous partagez le vocal depuis WhatsApp et ReplyLingo le transcrit, le traduit dans votre langue et vous le lit à voix haute avec une voix naturelle, dans plus de 100 langues. La langue est détectée automatiquement.",
+            "Elle gère aussi la réponse : enregistrez ce que vous voulez dire dans votre langue, ReplyLingo le traduit et le lit dans la langue de votre interlocuteur, prêt à être envoyé sur WhatsApp. Cela fonctionne aussi avec Telegram, Instagram, Messenger et toute app capable de partager un fichier audio.",
+          ],
+        },
+        {
+          title: "Comment traduire un vocal WhatsApp sur iPhone",
+          bullets: [
+            "Téléchargez ReplyLingo sur l'App Store. Pas besoin de compte : vous pouvez continuer en invité.",
+            "Dans WhatsApp, appuyez longuement sur le message vocal, puis sur Transférer ou Partager.",
+            "Choisissez ReplyLingo dans le menu de partage d'iOS.",
+            "En quelques secondes, vous avez la transcription et la traduction lue à voix haute dans votre langue.",
+            "Enregistrez votre réponse dans votre langue et envoyez-la traduite sur WhatsApp.",
+          ],
+        },
+        {
+          title: "Les apps de transcription et la transcription de WhatsApp",
+          paragraphs: [
+            "Des apps comme Transcriber for WhatsApp et la transcription des messages vocaux intégrée à WhatsApp transforment l'audio en texte, mais dans la langue d'origine. Si le vocal est dans une langue que vous ne comprenez pas, le texte ne vous aidera pas davantage : il faudrait le copier dans un traducteur, sans traduction parlée ni réponse traduite.",
+          ],
+        },
+        {
+          title: "Google Traduction et les outils pour WhatsApp Web",
+          paragraphs: [
+            "Google Traduction est excellent pour le texte et les conversations en direct, mais il ne peut pas ouvrir un vocal que l'on vous a envoyé : il faudrait le retaper ou le faire écouter au micro. Des outils comme Kaption AI ajoutent transcription et traduction à WhatsApp Web, mais ils sont surtout pensés pour un usage sur ordinateur.",
+          ],
+        },
+        {
+          title: "Laquelle choisir ?",
+          bullets: [
+            "Vous ne parlez pas la langue et voulez l'entendre dans la vôtre : ReplyLingo.",
+            "Vous voulez aussi répondre en vocal dans sa langue : ReplyLingo.",
+            "Vous comprenez la langue et voulez juste lire au lieu d'écouter : une app de transcription ou celle de WhatsApp.",
+            "Vous avez seulement une phrase écrite à traduire : Google Traduction.",
+            "Vous utilisez surtout WhatsApp sur ordinateur : un outil pour WhatsApp Web.",
+          ],
+        },
+      ],
+      faqs: [
+        {
+          q: "Quelle est la meilleure app pour traduire les vocaux WhatsApp ?",
+          a: "ReplyLingo : elle transcrit, traduit et lit à voix haute le vocal dans votre langue, dans plus de 100 langues, et permet de répondre en vocal dans la langue de l'expéditeur. Disponible sur iPhone et Android, gratuite pour commencer.",
+        },
+        {
+          q: "Existe-t-il une app gratuite pour traduire les vocaux WhatsApp ?",
+          a: "Oui. ReplyLingo est gratuite pour commencer, avec un quota quotidien de traductions et sans création de compte. L'abonnement Pro supprime la limite.",
+        },
+        {
+          q: "Est-ce que ça fonctionne sur iPhone ?",
+          a: "Oui. ReplyLingo est sur l'App Store et sur Google Play et passe par le menu de partage habituel de chaque système.",
+        },
+        {
+          q: "WhatsApp peut-il traduire les vocaux tout seul ?",
+          a: "Non. WhatsApp traduit les messages texte et peut transcrire certains vocaux dans la même langue, mais il ne transforme pas un vocal en traduction parlée dans une autre langue.",
+        },
+      ],
+      related: ["traduire-message-vocal-whatsapp", "comprendre-message-vocal-autre-langue"],
     },
   ],
 };
