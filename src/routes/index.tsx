@@ -62,7 +62,7 @@ export const Route = createFileRoute("/")({
             "A 38-second demo of ReplyLingo translating a WhatsApp voice message into your language and turning your spoken reply into the sender's language.",
           thumbnailUrl: absoluteUrl("/screenshots/hero-app-preview2.webp"),
           contentUrl: "https://www.replylingo.com/videos/replylingo-demo.mp4",
-          uploadDate: "2026-10-08",
+          uploadDate: "2026-10-08T00:00:00+05:30",
           duration: "PT38S",
         }),
       },
