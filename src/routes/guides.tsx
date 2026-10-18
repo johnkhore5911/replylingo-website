@@ -93,6 +93,16 @@ const guides = [
     title: "WhatsApp Voice Message Transcripts, Explained",
     body: "How WhatsApp's built-in transcript feature works, why it isn't translation, and what to do when it doesn't show up.",
   },
+  {
+    to: "/can-whatsapp-translate-voice-messages",
+    title: "Can WhatsApp Translate Voice Messages?",
+    body: "What WhatsApp can and can't do with voice notes in 2026, and how to translate one and reply by voice.",
+  },
+  {
+    to: "/replylingo-vs-whatlingo-vs-transcriber-for-whatsapp",
+    title: "ReplyLingo vs WhatLingo vs Transcriber for WhatsApp",
+    body: "Features, voice replies, prices and ratings of four WhatsApp voice message translator apps.",
+  },
 ] as const;
 
 export const Route = createFileRoute("/guides")({

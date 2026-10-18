@@ -12,10 +12,12 @@ import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as BestAppsToTranslateWhatsappVoiceNotesRouteImport } from './routes/best-apps-to-translate-whatsapp-voice-notes'
 import { Route as BestWhatsappVoiceMessageTranslatorRouteImport } from './routes/best-whatsapp-voice-message-translator'
+import { Route as CanWhatsappTranslateVoiceMessagesRouteImport } from './routes/can-whatsapp-translate-voice-messages'
 import { Route as DeleteAccountRouteImport } from './routes/delete-account'
 import { Route as FreeVoiceMessageTranslatorAppRouteImport } from './routes/free-voice-message-translator-app'
 import { Route as GuidesRouteImport } from './routes/guides'
 import { Route as PrivacyRouteImport } from './routes/privacy'
+import { Route as ReplylingoVsWhatlingoVsTranscriberForWhatsappRouteImport } from './routes/replylingo-vs-whatlingo-vs-transcriber-for-whatsapp'
 import { Route as SupportRouteImport } from './routes/support'
 import { Route as TermsRouteImport } from './routes/terms'
 import { Route as TranslateHindiPunjabiVoiceMessageToEnglishRouteImport } from './routes/translate-hindi-punjabi-voice-message-to-english'
@@ -54,6 +56,12 @@ const BestWhatsappVoiceMessageTranslatorRoute =
     path: '/best-whatsapp-voice-message-translator',
     getParentRoute: () => rootRouteImport,
   } as any)
+const CanWhatsappTranslateVoiceMessagesRoute =
+  CanWhatsappTranslateVoiceMessagesRouteImport.update({
+    id: '/can-whatsapp-translate-voice-messages',
+    path: '/can-whatsapp-translate-voice-messages',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const DeleteAccountRoute = DeleteAccountRouteImport.update({
   id: '/delete-account',
   path: '/delete-account',
@@ -75,6 +83,12 @@ const PrivacyRoute = PrivacyRouteImport.update({
   path: '/privacy',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ReplylingoVsWhatlingoVsTranscriberForWhatsappRoute =
+  ReplylingoVsWhatlingoVsTranscriberForWhatsappRouteImport.update({
+    id: '/replylingo-vs-whatlingo-vs-transcriber-for-whatsapp',
+    path: '/replylingo-vs-whatlingo-vs-transcriber-for-whatsapp',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const SupportRoute = SupportRouteImport.update({
   id: '/support',
   path: '/support',
@@ -194,10 +208,12 @@ export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/best-apps-to-translate-whatsapp-voice-notes': typeof BestAppsToTranslateWhatsappVoiceNotesRoute
   '/best-whatsapp-voice-message-translator': typeof BestWhatsappVoiceMessageTranslatorRoute
+  '/can-whatsapp-translate-voice-messages': typeof CanWhatsappTranslateVoiceMessagesRoute
   '/delete-account': typeof DeleteAccountRoute
   '/free-voice-message-translator-app': typeof FreeVoiceMessageTranslatorAppRoute
   '/guides': typeof GuidesRoute
   '/privacy': typeof PrivacyRoute
+  '/replylingo-vs-whatlingo-vs-transcriber-for-whatsapp': typeof ReplylingoVsWhatlingoVsTranscriberForWhatsappRoute
   '/support': typeof SupportRoute
   '/terms': typeof TermsRoute
   '/translate-hindi-punjabi-voice-message-to-english': typeof TranslateHindiPunjabiVoiceMessageToEnglishRoute
@@ -223,10 +239,12 @@ export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/best-apps-to-translate-whatsapp-voice-notes': typeof BestAppsToTranslateWhatsappVoiceNotesRoute
   '/best-whatsapp-voice-message-translator': typeof BestWhatsappVoiceMessageTranslatorRoute
+  '/can-whatsapp-translate-voice-messages': typeof CanWhatsappTranslateVoiceMessagesRoute
   '/delete-account': typeof DeleteAccountRoute
   '/free-voice-message-translator-app': typeof FreeVoiceMessageTranslatorAppRoute
   '/guides': typeof GuidesRoute
   '/privacy': typeof PrivacyRoute
+  '/replylingo-vs-whatlingo-vs-transcriber-for-whatsapp': typeof ReplylingoVsWhatlingoVsTranscriberForWhatsappRoute
   '/support': typeof SupportRoute
   '/terms': typeof TermsRoute
   '/translate-hindi-punjabi-voice-message-to-english': typeof TranslateHindiPunjabiVoiceMessageToEnglishRoute
@@ -253,10 +271,12 @@ export interface FileRoutesById {
   '/': typeof IndexRoute
   '/best-apps-to-translate-whatsapp-voice-notes': typeof BestAppsToTranslateWhatsappVoiceNotesRoute
   '/best-whatsapp-voice-message-translator': typeof BestWhatsappVoiceMessageTranslatorRoute
+  '/can-whatsapp-translate-voice-messages': typeof CanWhatsappTranslateVoiceMessagesRoute
   '/delete-account': typeof DeleteAccountRoute
   '/free-voice-message-translator-app': typeof FreeVoiceMessageTranslatorAppRoute
   '/guides': typeof GuidesRoute
   '/privacy': typeof PrivacyRoute
+  '/replylingo-vs-whatlingo-vs-transcriber-for-whatsapp': typeof ReplylingoVsWhatlingoVsTranscriberForWhatsappRoute
   '/support': typeof SupportRoute
   '/terms': typeof TermsRoute
   '/translate-hindi-punjabi-voice-message-to-english': typeof TranslateHindiPunjabiVoiceMessageToEnglishRoute
@@ -284,10 +304,12 @@ export interface FileRouteTypes {
     | '/'
     | '/best-apps-to-translate-whatsapp-voice-notes'
     | '/best-whatsapp-voice-message-translator'
+    | '/can-whatsapp-translate-voice-messages'
     | '/delete-account'
     | '/free-voice-message-translator-app'
     | '/guides'
     | '/privacy'
+    | '/replylingo-vs-whatlingo-vs-transcriber-for-whatsapp'
     | '/support'
     | '/terms'
     | '/translate-hindi-punjabi-voice-message-to-english'
@@ -313,10 +335,12 @@ export interface FileRouteTypes {
     | '/'
     | '/best-apps-to-translate-whatsapp-voice-notes'
     | '/best-whatsapp-voice-message-translator'
+    | '/can-whatsapp-translate-voice-messages'
     | '/delete-account'
     | '/free-voice-message-translator-app'
     | '/guides'
     | '/privacy'
+    | '/replylingo-vs-whatlingo-vs-transcriber-for-whatsapp'
     | '/support'
     | '/terms'
     | '/translate-hindi-punjabi-voice-message-to-english'
@@ -342,10 +366,12 @@ export interface FileRouteTypes {
     | '/'
     | '/best-apps-to-translate-whatsapp-voice-notes'
     | '/best-whatsapp-voice-message-translator'
+    | '/can-whatsapp-translate-voice-messages'
     | '/delete-account'
     | '/free-voice-message-translator-app'
     | '/guides'
     | '/privacy'
+    | '/replylingo-vs-whatlingo-vs-transcriber-for-whatsapp'
     | '/support'
     | '/terms'
     | '/translate-hindi-punjabi-voice-message-to-english'
@@ -372,10 +398,12 @@ export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   BestAppsToTranslateWhatsappVoiceNotesRoute: typeof BestAppsToTranslateWhatsappVoiceNotesRoute
   BestWhatsappVoiceMessageTranslatorRoute: typeof BestWhatsappVoiceMessageTranslatorRoute
+  CanWhatsappTranslateVoiceMessagesRoute: typeof CanWhatsappTranslateVoiceMessagesRoute
   DeleteAccountRoute: typeof DeleteAccountRoute
   FreeVoiceMessageTranslatorAppRoute: typeof FreeVoiceMessageTranslatorAppRoute
   GuidesRoute: typeof GuidesRoute
   PrivacyRoute: typeof PrivacyRoute
+  ReplylingoVsWhatlingoVsTranscriberForWhatsappRoute: typeof ReplylingoVsWhatlingoVsTranscriberForWhatsappRoute
   SupportRoute: typeof SupportRoute
   TermsRoute: typeof TermsRoute
   TranslateHindiPunjabiVoiceMessageToEnglishRoute: typeof TranslateHindiPunjabiVoiceMessageToEnglishRoute
@@ -421,6 +449,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof BestWhatsappVoiceMessageTranslatorRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/can-whatsapp-translate-voice-messages': {
+      id: '/can-whatsapp-translate-voice-messages'
+      path: '/can-whatsapp-translate-voice-messages'
+      fullPath: '/can-whatsapp-translate-voice-messages'
+      preLoaderRoute: typeof CanWhatsappTranslateVoiceMessagesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/delete-account': {
       id: '/delete-account'
       path: '/delete-account'
@@ -447,6 +482,13 @@ declare module '@tanstack/react-router' {
       path: '/privacy'
       fullPath: '/privacy'
       preLoaderRoute: typeof PrivacyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/replylingo-vs-whatlingo-vs-transcriber-for-whatsapp': {
+      id: '/replylingo-vs-whatlingo-vs-transcriber-for-whatsapp'
+      path: '/replylingo-vs-whatlingo-vs-transcriber-for-whatsapp'
+      fullPath: '/replylingo-vs-whatlingo-vs-transcriber-for-whatsapp'
+      preLoaderRoute: typeof ReplylingoVsWhatlingoVsTranscriberForWhatsappRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/support': {
@@ -598,10 +640,14 @@ const rootRouteChildren: RootRouteChildren = {
     BestAppsToTranslateWhatsappVoiceNotesRoute,
   BestWhatsappVoiceMessageTranslatorRoute:
     BestWhatsappVoiceMessageTranslatorRoute,
+  CanWhatsappTranslateVoiceMessagesRoute:
+    CanWhatsappTranslateVoiceMessagesRoute,
   DeleteAccountRoute: DeleteAccountRoute,
   FreeVoiceMessageTranslatorAppRoute: FreeVoiceMessageTranslatorAppRoute,
   GuidesRoute: GuidesRoute,
   PrivacyRoute: PrivacyRoute,
+  ReplylingoVsWhatlingoVsTranscriberForWhatsappRoute:
+    ReplylingoVsWhatlingoVsTranscriberForWhatsappRoute,
   SupportRoute: SupportRoute,
   TermsRoute: TermsRoute,
   TranslateHindiPunjabiVoiceMessageToEnglishRoute:

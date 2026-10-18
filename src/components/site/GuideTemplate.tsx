@@ -8,7 +8,7 @@ import {
 import { PageHero, Prose, Section, Bullets } from "./PageShell";
 import { Reveal } from "./Reveal";
 import { DownloadButtons } from "./DownloadButtons";
-import { absoluteUrl } from "../../lib/site";
+import { absoluteUrl, SITE_URL } from "../../lib/site";
 
 export type GuideShot = {
   src: string;
@@ -27,11 +27,19 @@ export type GuideSection = {
   numbered?: boolean;
   // One or more real app screenshots shown under this section (see content/appScreens.ts).
   screenshot?: GuideShot | readonly GuideShot[];
+  // A table shown inside this section (after its text and screenshots).
+  table?: Omit<GuideTable, "title">;
+  // Links shown as a list at the end of the section: internal (`to`) or external (`href`).
+  links?: readonly (
+    { to: NonNullable<LinkProps["to"]>; label: string } | { href: string; label: string }
+  )[];
 };
 
 export type GuideTable = {
   title: string;
   intro?: string;
+  // Smallest width before the table scrolls sideways on narrow screens.
+  minWidth?: string;
   headers: readonly string[];
   rows: readonly (readonly string[])[];
 };
@@ -55,6 +63,15 @@ export type GuideConfig = {
   faqs: readonly GuideFaq[];
   related: readonly { to: NonNullable<LinkProps["to"]>; label: string }[];
   ctaTitle: string;
+  // Shown under the H1, e.g. "Last updated: October 2026".
+  lastUpdated?: string;
+  // Extra line under lastUpdated (caveats about the data on the page).
+  note?: string;
+  // ISO dates. When `published` is set the page also emits Article JSON-LD.
+  published?: string;
+  modified?: string;
+  // Emits ItemList JSON-LD for pages that compare several things.
+  itemList?: readonly { name: string; description: string }[];
 };
 
 export function guideHead(c: GuideConfig) {
@@ -65,9 +82,52 @@ export function guideHead(c: GuideConfig) {
       { property: "og:title", content: c.title },
       { property: "og:description", content: c.description },
       { property: "og:url", content: absoluteUrl(c.path) },
+      { name: "twitter:title", content: c.title },
+      { name: "twitter:description", content: c.description },
     ],
     links: [{ rel: "canonical", href: absoluteUrl(c.path) }],
     scripts: [
+      ...(c.published
+        ? [
+            {
+              type: "application/ld+json",
+              children: JSON.stringify({
+                "@context": "https://schema.org",
+                "@type": "Article",
+                headline: c.heading,
+                description: c.description,
+                datePublished: c.published,
+                dateModified: c.modified ?? c.published,
+                mainEntityOfPage: absoluteUrl(c.path),
+                author: { "@type": "Organization", name: "ReplyLingo Team", url: SITE_URL },
+                publisher: {
+                  "@type": "Organization",
+                  name: "ReplyLingo",
+                  logo: { "@type": "ImageObject", url: `${SITE_URL}/play_Store_icon.jpg` },
+                },
+                image: absoluteUrl("/og-image.jpg"),
+              }),
+            },
+          ]
+        : []),
+      ...(c.itemList
+        ? [
+            {
+              type: "application/ld+json",
+              children: JSON.stringify({
+                "@context": "https://schema.org",
+                "@type": "ItemList",
+                name: c.heading,
+                itemListElement: c.itemList.map((it, i) => ({
+                  "@type": "ListItem",
+                  position: i + 1,
+                  name: it.name,
+                  description: it.description,
+                })),
+              }),
+            },
+          ]
+        : []),
       {
         type: "application/ld+json",
         children: JSON.stringify({
@@ -111,12 +171,62 @@ function NumberedSteps({ items }: { items: readonly string[] }) {
   );
 }
 
+function DataTable({ t }: { t: Omit<GuideTable, "title"> }) {
+  return (
+    <div className="-mx-2 overflow-x-auto px-2">
+      <table
+        className="w-full border-collapse text-left text-sm"
+        style={{ minWidth: t.minWidth ?? "34rem" }}
+      >
+        <thead>
+          <tr className="border-b border-border">
+            {t.headers.map((h) => (
+              <th key={h} scope="col" className="px-3 py-2.5 font-semibold text-foreground">
+                {h}
+              </th>
+            ))}
+          </tr>
+        </thead>
+        <tbody>
+          {t.rows.map((row) => (
+            <tr key={row[0]} className="border-b border-border/70 align-top">
+              {row.map((cell, k) =>
+                k === 0 ? (
+                  <th key={k} scope="row" className="px-3 py-2.5 font-medium text-foreground">
+                    {cell}
+                  </th>
+                ) : (
+                  <td key={k} className="px-3 py-2.5">
+                    {cell}
+                  </td>
+                ),
+              )}
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  );
+}
+
 export function GuideTemplate({ config: c }: { config: GuideConfig }) {
   return (
     <>
       <PageHero eyebrow={c.eyebrow} title={c.heading} subtitle={c.subtitle} />
 
       <Prose>
+        {c.lastUpdated ? (
+          <p className="mb-6 text-center text-sm text-muted-foreground">
+            {c.lastUpdated}
+            {c.note ? (
+              <>
+                <br />
+                {c.note}
+              </>
+            ) : null}
+          </p>
+        ) : null}
+
         <Reveal className="mx-auto mb-10 max-w-3xl px-0">
           <DownloadButtons />
         </Reveal>
@@ -168,6 +278,34 @@ export function GuideTemplate({ config: c }: { config: GuideConfig }) {
                 ))}
               </div>
             ) : null}
+            {s.table ? (
+              <>
+                {s.table.intro ? <p>{s.table.intro}</p> : null}
+                <DataTable t={s.table} />
+              </>
+            ) : null}
+            {s.links ? (
+              <ul className="space-y-2">
+                {s.links.map((l) => (
+                  <li key={l.label}>
+                    {"href" in l ? (
+                      <a
+                        href={l.href}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="font-medium text-primary underline"
+                      >
+                        {l.label}
+                      </a>
+                    ) : (
+                      <Link to={l.to} className="font-medium text-primary underline">
+                        {l.label}
+                      </Link>
+                    )}
+                  </li>
+                ))}
+              </ul>
+            ) : null}
             {i === 0 && c.images.length ? (
               <div className="my-8 grid gap-5 sm:grid-cols-2">
                 {c.images.map((img) => (
@@ -190,40 +328,7 @@ export function GuideTemplate({ config: c }: { config: GuideConfig }) {
         {c.table ? (
           <Section title={c.table.title} delay={0.04}>
             {c.table.intro ? <p>{c.table.intro}</p> : null}
-            <div className="-mx-2 overflow-x-auto px-2">
-              <table className="w-full min-w-[34rem] border-collapse text-left text-sm">
-                <thead>
-                  <tr className="border-b border-border">
-                    {c.table.headers.map((h) => (
-                      <th key={h} scope="col" className="px-3 py-2.5 font-semibold text-foreground">
-                        {h}
-                      </th>
-                    ))}
-                  </tr>
-                </thead>
-                <tbody>
-                  {c.table.rows.map((row) => (
-                    <tr key={row[0]} className="border-b border-border/70 align-top">
-                      {row.map((cell, k) =>
-                        k === 0 ? (
-                          <th
-                            key={k}
-                            scope="row"
-                            className="px-3 py-2.5 font-medium text-foreground"
-                          >
-                            {cell}
-                          </th>
-                        ) : (
-                          <td key={k} className="px-3 py-2.5">
-                            {cell}
-                          </td>
-                        ),
-                      )}
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
-            </div>
+            <DataTable t={c.table} />
           </Section>
         ) : null}
 

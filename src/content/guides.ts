@@ -34,4 +34,9 @@ export const GUIDE_LINKS = [
   },
   { to: "/translate-imessage-audio-message", label: "Translate an iMessage Audio Message" },
   { to: "/translate-ukrainian-voice-message", label: "Translate a Ukrainian Voice Message" },
+  { to: "/can-whatsapp-translate-voice-messages", label: "Can WhatsApp Translate Voice Messages?" },
+  {
+    to: "/replylingo-vs-whatlingo-vs-transcriber-for-whatsapp",
+    label: "ReplyLingo vs WhatLingo vs Transcriber",
+  },
 ] as const;

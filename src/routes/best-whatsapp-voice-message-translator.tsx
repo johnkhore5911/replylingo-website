@@ -204,6 +204,18 @@ function BestTranslatorGuide() {
               How to translate a WhatsApp voice message
             </Link>
             <Link
+              to="/can-whatsapp-translate-voice-messages"
+              className="font-medium text-primary underline"
+            >
+              Can WhatsApp translate voice messages?
+            </Link>
+            <Link
+              to="/replylingo-vs-whatlingo-vs-transcriber-for-whatsapp"
+              className="font-medium text-primary underline"
+            >
+              ReplyLingo vs WhatLingo vs Transcriber for WhatsApp
+            </Link>
+            <Link
               to="/translate-voice-messages-any-app"
               className="font-medium text-primary underline"
             >
