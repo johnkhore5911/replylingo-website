@@ -1,4 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { absoluteUrl } from "../lib/site";
+import { hreflangSet } from "../content/i18n";
 import { GuideTemplate, guideHead, type GuideConfig } from "../components/site/GuideTemplate";
 import { APP_SCREEN } from "../content/appScreens";
 
@@ -184,6 +186,9 @@ const config: GuideConfig = {
 };
 
 export const Route = createFileRoute("/can-whatsapp-translate-voice-messages")({
-  head: () => guideHead(config),
+  head: () => {
+    const head = guideHead(config);
+    return { ...head, links: [...head.links, ...hreflangSet(absoluteUrl, config.path)] };
+  },
   component: () => <GuideTemplate config={config} />,
 });

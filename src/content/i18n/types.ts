@@ -2,6 +2,9 @@ export type LocalizedSection = {
   title: string;
   paragraphs?: string[];
   bullets?: string[];
+  // Optional table and links shown after the text (used by the blog-style pages).
+  table?: { headers: string[]; rows: string[][]; minWidth?: string };
+  links?: { href: string; label: string; external?: boolean }[];
 };
 
 export type LocalizedFaq = { q: string; a: string };
@@ -21,6 +24,12 @@ export type LocalizedPage = {
   related: string[];
   // Label used in the hub list and related links.
   navLabel: string;
+  // Optional blog-style extras: "Last updated" line, Article/ItemList JSON-LD.
+  lastUpdated?: string;
+  note?: string;
+  published?: string;
+  modified?: string;
+  itemList?: { name: string; description: string }[];
 };
 
 export type LocalizedUi = {

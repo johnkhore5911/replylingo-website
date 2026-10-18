@@ -1,4 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { absoluteUrl } from "../lib/site";
+import { hreflangSet } from "../content/i18n";
 import { GuideTemplate, guideHead, type GuideConfig } from "../components/site/GuideTemplate";
 
 const config: GuideConfig = {
@@ -194,6 +196,9 @@ const config: GuideConfig = {
 };
 
 export const Route = createFileRoute("/replylingo-vs-whatlingo-vs-transcriber-for-whatsapp")({
-  head: () => guideHead(config),
+  head: () => {
+    const head = guideHead(config);
+    return { ...head, links: [...head.links, ...hreflangSet(absoluteUrl, config.path)] };
+  },
   component: () => <GuideTemplate config={config} />,
 });

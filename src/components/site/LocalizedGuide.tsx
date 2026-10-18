@@ -6,6 +6,7 @@ import {
   AccordionTrigger,
 } from "@/components/ui/accordion";
 import { PageHero, Prose, Section, Bullets } from "./PageShell";
+import { DataTable } from "./GuideTemplate";
 import { Reveal } from "./Reveal";
 import { DownloadButtons } from "./DownloadButtons";
 import type { LocalizedLanguage, LocalizedPage } from "@/content/i18n";
@@ -27,6 +28,18 @@ export function LocalizedGuide({
       <PageHero eyebrow={ui.guideEyebrow} title={page.h1} subtitle={page.subtitle} />
 
       <Prose>
+        {page.lastUpdated ? (
+          <p className="mb-6 text-center text-sm text-muted-foreground">
+            {page.lastUpdated}
+            {page.note ? (
+              <>
+                <br />
+                {page.note}
+              </>
+            ) : null}
+          </p>
+        ) : null}
+
         <Reveal className="mx-auto mb-10 max-w-3xl px-0">
           <DownloadButtons labels={{ appStore: ui.appStore, googlePlay: ui.googlePlay }} />
         </Reveal>
@@ -37,6 +50,22 @@ export function LocalizedGuide({
               <p key={p}>{p}</p>
             ))}
             {s.bullets ? <Bullets items={s.bullets} /> : null}
+            {s.table ? <DataTable t={s.table} /> : null}
+            {s.links ? (
+              <ul className="space-y-2">
+                {s.links.map((l) => (
+                  <li key={l.href}>
+                    <a
+                      href={l.href}
+                      {...(l.external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
+                      className="font-medium text-primary underline"
+                    >
+                      {l.label}
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            ) : null}
           </Section>
         ))}
 

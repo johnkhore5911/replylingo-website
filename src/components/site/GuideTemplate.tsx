@@ -171,7 +171,7 @@ function NumberedSteps({ items }: { items: readonly string[] }) {
   );
 }
 
-function DataTable({ t }: { t: Omit<GuideTable, "title"> }) {
+export function DataTable({ t }: { t: Omit<GuideTable, "title"> }) {
   return (
     <div className="-mx-2 overflow-x-auto px-2">
       <table

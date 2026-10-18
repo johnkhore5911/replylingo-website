@@ -1,7 +1,7 @@
 import { createFileRoute, notFound } from "@tanstack/react-router";
 import { LocalizedGuide } from "../components/site/LocalizedGuide";
 import { getLanguage, getPage, hreflangLinks, localizedPath } from "../content/i18n";
-import { absoluteUrl } from "../lib/site";
+import { absoluteUrl, SITE_URL } from "../lib/site";
 
 export const Route = createFileRoute("/$lang/$slug")({
   loader: ({ params }) => {
@@ -26,6 +26,49 @@ export const Route = createFileRoute("/$lang/$slug")({
       ],
       links: [{ rel: "canonical", href: url }, ...hreflangLinks(absoluteUrl, language, page)],
       scripts: [
+        ...(page.published
+          ? [
+              {
+                type: "application/ld+json",
+                children: JSON.stringify({
+                  "@context": "https://schema.org",
+                  "@type": "Article",
+                  inLanguage: language.locale,
+                  headline: page.h1,
+                  description: page.description,
+                  datePublished: page.published,
+                  dateModified: page.modified ?? page.published,
+                  mainEntityOfPage: url,
+                  author: { "@type": "Organization", name: "ReplyLingo Team", url: SITE_URL },
+                  publisher: {
+                    "@type": "Organization",
+                    name: "ReplyLingo",
+                    logo: { "@type": "ImageObject", url: `${SITE_URL}/play_Store_icon.jpg` },
+                  },
+                  image: absoluteUrl("/og-image.jpg"),
+                }),
+              },
+            ]
+          : []),
+        ...(page.itemList
+          ? [
+              {
+                type: "application/ld+json",
+                children: JSON.stringify({
+                  "@context": "https://schema.org",
+                  "@type": "ItemList",
+                  name: page.h1,
+                  inLanguage: language.locale,
+                  itemListElement: page.itemList.map((it, i) => ({
+                    "@type": "ListItem",
+                    position: i + 1,
+                    name: it.name,
+                    description: it.description,
+                  })),
+                }),
+              },
+            ]
+          : []),
         {
           type: "application/ld+json",
           children: JSON.stringify({
