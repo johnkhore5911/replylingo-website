@@ -42,7 +42,7 @@ const config: GuideConfig = {
             "Yes",
             "$6.99/month, $49.99/year",
             "3 days",
-            "Not listed here",
+            "New app (few ratings yet)",
           ],
           [
             "WhatLingo",
@@ -166,6 +166,14 @@ const config: GuideConfig = {
     {
       q: "Is my voice note private?",
       a: "For ReplyLingo: your conversation history stays on your device and there is no server-side copy of your audio, transcripts or translations. Audio is sent to OpenAI and Google Cloud only while a translation is processed, as described in the privacy policy at replylingo.com/privacy. For the other apps, read their own privacy policies.",
+    },
+    {
+      q: "Can any app send my reply as a voice message in another language?",
+      a: "Of the apps compared here, only ReplyLingo turns your spoken reply into a voice message in the other person's language, ready to send on WhatsApp.",
+    },
+    {
+      q: "Which app is best for translating WhatsApp voice messages from family?",
+      a: "If you mainly listen, any transcriber works. If you want to reply naturally by voice, as most family chats do, ReplyLingo is the best fit.",
     },
   ],
   related: [

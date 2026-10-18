@@ -38,6 +38,7 @@ const config: GuideConfig = {
           items: [
             "Turns speech into text in the same language. It does not translate.",
             "On iPhone: Settings → Chats → Voice message transcripts, then choose Automatic, Manual or Off.",
+            "Language support for transcripts is limited and differs by phone. On iPhone, transcripts use Apple's speech recognition (about 20 languages on iOS 17+). On Android, support started with just English, Portuguese, Spanish and Russian in late 2024 and has slowly expanded (Arabic, Hindi and more, with extra languages in beta as of September 2026). Many languages, such as Punjabi, Urdu or Bengali, may still not be available, and in every case the transcript stays in the same language as the voice note. It is not a translation.",
           ],
         },
       ],
@@ -45,6 +46,14 @@ const config: GuideConfig = {
         {
           href: "https://blog.whatsapp.com/introducing-message-translations",
           label: "Source: WhatsApp, “Introducing message translations”",
+        },
+        {
+          href: "https://www.bgr.com/tech/whatsapp-supports-voice-message-transcription-and-the-iphone-got-the-better-deal/",
+          label: "Source: BGR, WhatsApp voice message transcription and the iPhone",
+        },
+        {
+          href: "https://wabetainfo.com/whatsapp-is-rolling-out-new-languages-for-voice-transcriptions/",
+          label: "Source: WABetaInfo, new languages for voice transcriptions",
         },
       ],
     },
@@ -146,6 +155,14 @@ const config: GuideConfig = {
     {
       q: "Which languages can WhatsApp translate?",
       a: "For typed messages, Android launched with English, Spanish, Hindi, Portuguese, Russian and Arabic, and iPhone supports 19+ languages. WhatsApp announced this on 23 September 2025.",
+    },
+    {
+      q: "Can I translate a Punjabi or Hindi WhatsApp voice message into English?",
+      a: "WhatsApp can't translate voice notes, and may not even transcribe some languages. ReplyLingo detects the language, translates the voice note into English, and lets you reply with a voice message in Punjabi or Hindi.",
+    },
+    {
+      q: "Why doesn't WhatsApp translate my voice notes?",
+      a: "WhatsApp's Translate feature only works on text messages, and voice transcripts only convert speech to text in the same language. Translating audio needs a separate app.",
     },
   ],
   related: [
