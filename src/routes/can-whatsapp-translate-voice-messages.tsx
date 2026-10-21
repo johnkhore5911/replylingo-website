@@ -173,6 +173,7 @@ const config: GuideConfig = {
       label: "How to translate a WhatsApp voice message",
     },
     { to: "/translate-telegram-voice-message", label: "Translate Telegram voice messages" },
+    { to: "/translate-voice-message-on-iphone", label: "Translate a voice message on iPhone" },
     {
       to: "/best-whatsapp-voice-message-translator",
       label: "How to choose the best voice message translator",

@@ -128,6 +128,7 @@ export const pl: LocalizedLanguage = {
       related: [
         "zrozumiec-wiadomosc-glosowa-w-obcym-jezyku",
         "najlepsza-aplikacja-tlumacz-glosowek-whatsapp",
+        "tlumaczenie-wiadomosci-glosowej-iphone",
       ],
     },
     {
@@ -271,6 +272,7 @@ export const pl: LocalizedLanguage = {
       related: [
         "tlumaczenie-wiadomosci-glosowej-whatsapp",
         "zrozumiec-wiadomosc-glosowa-w-obcym-jezyku",
+        "tlumaczenie-wiadomosci-glosowej-iphone",
       ],
     },
     {
@@ -338,6 +340,169 @@ export const pl: LocalizedLanguage = {
       related: [
         "tlumaczenie-wiadomosci-glosowej-whatsapp",
         "najlepsza-aplikacja-tlumacz-glosowek-whatsapp",
+      ],
+    },
+    {
+      slug: "tlumaczenie-wiadomosci-glosowej-iphone",
+      enPath: "/translate-voice-message-on-iphone",
+      navLabel: "Jak przetłumaczyć wiadomość głosową na iPhonie (WhatsApp, Telegram, iMessage)",
+      title: "Tłumaczenie wiadomości głosowej na iPhonie — ReplyLingo",
+      description:
+        "iPhone sam nie przetłumaczy nagrania z wiadomości głosowej. Udostępnij je ReplyLingo, przeczytaj w swoim języku i odpowiedz głosówką w ich języku.",
+      h1: "Jak przetłumaczyć wiadomość głosową na iPhonie (WhatsApp, Telegram, iMessage)",
+      subtitle:
+        "Przyszła do Ciebie głosówka w języku, którego nie znasz? Sprawdź, co potrafi sam iPhone, i jak najszybciej zrozumieć nagranie oraz odpowiedzieć.",
+      lastUpdated: "Ostatnia aktualizacja: październik 2026",
+      published: "2026-10-21",
+      modified: "2026-10-21",
+      sections: [
+        {
+          title: "Krótka odpowiedź",
+          paragraphs: [
+            "iPhone nie ma wbudowanej funkcji, która przetłumaczyłaby dźwięk wiadomości głosowej z WhatsAppa lub Telegrama na Twój język i pozwoliła na nią odpowiedzieć. Najszybciej udostępnisz głosówkę aplikacji ReplyLingo, w kilka sekund przeczytasz ją w swoim języku i odpowiesz wiadomością głosową w języku rozmówcy.",
+          ],
+        },
+        {
+          title: "Co iPhone potrafi sam, a czego nie",
+          paragraphs: [
+            "iPhone i komunikatory potrafią kilka podobnych rzeczy, ale żadna z nich nie tłumaczy głosówki na Twój język i nie pozwala odpowiedzieć głosem.",
+          ],
+          bullets: [
+            "Transkrypcje wiadomości głosowych w WhatsAppie zamieniają mowę na tekst, ale w tym samym języku, w którym ją nagrano. Angielska głosówka zostaje angielskim tekstem, a WhatsApp obsługuje w tej funkcji tylko ograniczony zestaw języków.",
+            "Tłumaczenie wiadomości w WhatsAppie działa na wiadomościach tekstowych, nie na głosówkach.",
+            "Aplikacja Tłumacz firmy Apple obsługuje wpisany tekst i rozmowy mówione na żywo. Nie służy do tego, by wziąć głosówkę otrzymaną w WhatsAppie lub Telegramie i ją przetłumaczyć.",
+            "Skopiowanie transkrypcji do tłumacza tekstu działa tylko wtedy, gdy rozumiesz już język oryginału, i nie pozwala odpowiedzieć głosem.",
+          ],
+        },
+        {
+          title: "Jak przetłumaczyć głosówkę z WhatsAppa na iPhonie",
+          numbered: true,
+          bullets: [
+            "Zainstaluj ReplyLingo z App Store. Nie musisz się rejestrować: możesz kontynuować jako gość.",
+            "W WhatsAppie przytrzymaj wiadomość głosową, dotknij Udostępnij lub Przekaż dalej i wybierz ReplyLingo w menu udostępniania.",
+            "ReplyLingo samo rozpoznaje język nagrania, więc nie musisz wiedzieć, jaki to język.",
+            "Przeczytaj transkrypcję i posłuchaj tłumaczenia w swoim języku. Zwykle trwa to kilka sekund.",
+            "Nagraj odpowiedź w swoim języku.",
+            "ReplyLingo tłumaczy ją i odczytuje w języku drugiej osoby. Wyślij wiadomość głosową z powrotem na czat.",
+          ],
+          screenshots: [
+            {
+              src: "/screenshots/share-directly-from-whatsapp.webp",
+              width: 900,
+              height: 1957,
+              alt: "Udostępnianie wiadomości głosowej z WhatsAppa aplikacji ReplyLingo na iPhonie",
+              caption: "Udostępnij głosówkę z WhatsAppa.",
+            },
+            {
+              src: "/app-screenshots/translate-screen.webp",
+              width: 221,
+              height: 479,
+              alt: "ReplyLingo na iPhonie pokazuje przetłumaczoną głosówkę z WhatsAppa z przyciskiem odtwarzania tłumaczenia",
+              caption: "Przeczytaj i posłuchaj w swoim języku.",
+            },
+            {
+              src: "/app-screenshots/record-screen.webp",
+              width: 221,
+              height: 479,
+              alt: "Nagrywanie odpowiedzi głosowej w ReplyLingo na iPhonie, którą wyślesz w języku drugiej osoby",
+              caption: "Nagraj odpowiedź w swoim języku.",
+            },
+          ],
+        },
+        {
+          title: "Tłumaczenie głosówki z Telegrama na iPhonie",
+          paragraphs: [
+            "Kroki są takie same. W Telegramie przytrzymaj wiadomość głosową, wybierz Przekaż dalej lub Udostępnij i wskaż ReplyLingo. Dostaniesz transkrypcję i tłumaczenie w formie mówionej, a przetłumaczoną odpowiedź odeślesz przez Telegram.",
+            "ReplyLingo działa z każdą aplikacją, która pozwala udostępnić plik audio, więc obsłuży też głosówki z grup i kanałów.",
+          ],
+          links: [
+            {
+              href: "/translate-telegram-voice-message",
+              label: "Pełny poradnik: tłumaczenie głosówek z Telegrama (po angielsku)",
+            },
+          ],
+        },
+        {
+          title: "Tłumaczenie wiadomości audio z iMessage na iPhonie",
+          paragraphs: [
+            "W aplikacji Wiadomości dotknij Zachowaj przy wiadomości audio, żeby nie wygasła. Potem przytrzymaj ją, udostępnij i wybierz ReplyLingo. Tłumaczenie pojawi się w Twoim języku i możesz odpowiedzieć głosem w języku nadawcy.",
+          ],
+          links: [
+            {
+              href: "/translate-imessage-audio-message",
+              label: "Pełny poradnik: tłumaczenie wiadomości audio z iMessage (po angielsku)",
+            },
+          ],
+        },
+        {
+          title: "Odpowiedz wiadomością głosową w ich języku",
+          paragraphs: [
+            "Zrozumienie wiadomości to dopiero połowa sprawy. Większość narzędzi kończy na tłumaczeniu i zostawia Ci pisanie oraz tłumaczenie odpowiedzi na własną rękę.",
+            "W ReplyLingo nagrywasz odpowiedź w swoim języku. Zostaje przetłumaczona i odczytana w języku drugiej osoby, więc wysyłasz prawdziwą wiadomość głosową, a nie blok tekstu. Odbiorca słyszy odpowiedź w swoim języku.",
+          ],
+        },
+        {
+          title: "Wskazówki dla dokładniejszych tłumaczeń",
+          bullets: [
+            "Krótkie głosówki na jeden temat tłumaczą się lepiej niż długie. Jeśli możesz, poproś, by podzielić długą myśl na dwa nagrania.",
+            "Hałas w tle obniża dokładność, tak jak w każdym systemie rozpoznawania mowy. Nagranie zrobione w cichym miejscu daje lepsze wyniki.",
+            "W ważnych sprawach, takich jak pieniądze, zdrowie czy prawo, potwierdź kluczowe szczegóły z nadawcą.",
+            "Nagrywając odpowiedź, mów naturalnie i w normalnym tempie. Nie trzeba mówić wolno ani używać prostych słów.",
+          ],
+        },
+        {
+          title: "Wbudowane opcje iPhone’a a ReplyLingo",
+          table: {
+            minWidth: "30rem",
+            headers: ["Funkcja", "Wbudowane opcje iPhone’a", "ReplyLingo"],
+            rows: [
+              ["Tłumaczenie otrzymanej głosówki", "Nie", "Tak"],
+              [
+                "Języki",
+                "Transkrypcje: ograniczony zestaw, tylko w tym samym języku",
+                "Ponad 100, rozpoznawane automatycznie",
+              ],
+              ["Tłumaczenie odczytane na głos", "Nie", "Tak"],
+              ["Odpowiedź głosowa w ich języku", "Nie", "Tak"],
+              [
+                "Działa z WhatsAppem i Telegramem",
+                "Tylko transkrypcje w WhatsAppie",
+                "Tak, przez menu udostępniania",
+              ],
+            ],
+          },
+        },
+      ],
+      faqs: [
+        {
+          q: "Czy iPhone potrafi tłumaczyć głosówki z WhatsAppa?",
+          a: "Sam nie. WhatsApp potrafi zamienić część głosówek na tekst w tym samym języku i tłumaczy wiadomości tekstowe, ale żadna z tych funkcji nie tłumaczy nagrania. Gdy udostępnisz głosówkę ReplyLingo, dostaniesz tłumaczenie, które możesz przeczytać i odsłuchać.",
+        },
+        {
+          q: "Czy to jest darmowe?",
+          a: "ReplyLingo można zacząć używać za darmo: jest dzienny limit tłumaczeń i nie trzeba podawać danych płatniczych. Subskrypcja Pro znosi dzienny limit. Aktualną cenę zobaczysz w aplikacji.",
+        },
+        {
+          q: "Czy działa offline?",
+          a: "Tłumaczenie i nagrywanie nie, bo przetwarzanie odbywa się online. Historię możesz za to otworzyć offline i odsłuchać wcześniejsze tłumaczenia, ponieważ nagrania są zapisane na Twoim urządzeniu.",
+        },
+        {
+          q: "Jakie języki są obsługiwane?",
+          a: "Ponad 100 języków, a język nagrania jest rozpoznawany automatycznie. Przy niektórych językach dostajesz tekst tłumaczenia bez wersji mówionej.",
+        },
+        {
+          q: "Czy to jest prywatne?",
+          a: "Historia Twoich rozmów zostaje na urządzeniu, a ReplyLingo nie przechowuje na serwerach kopii Twoich nagrań, transkrypcji ani tłumaczeń. Dźwięk trafia do dostawców AI (OpenAI i Google Cloud) tylko na czas przetwarzania tłumaczenia. Szczegóły znajdziesz w polityce prywatności.",
+        },
+        {
+          q: "Czy działa też na Androidzie?",
+          a: "Tak. ReplyLingo jest też w Google Play i działa tak samo przez menu udostępniania Androida.",
+        },
+      ],
+      related: [
+        "tlumaczenie-wiadomosci-glosowej-whatsapp",
+        "najlepsza-aplikacja-tlumacz-glosowek-whatsapp",
+        "zrozumiec-wiadomosc-glosowa-w-obcym-jezyku",
       ],
     },
   ],

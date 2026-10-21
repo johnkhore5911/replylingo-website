@@ -23,6 +23,8 @@ export const Route = createFileRoute("/$lang/$slug")({
         { property: "og:description", content: page.description },
         { property: "og:url", content: url },
         { property: "og:locale", content: language.ogLocale },
+        { name: "twitter:title", content: page.title },
+        { name: "twitter:description", content: page.description },
       ],
       links: [{ rel: "canonical", href: url }, ...hreflangLinks(absoluteUrl, language, page)],
       scripts: [

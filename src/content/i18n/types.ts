@@ -2,6 +2,10 @@ export type LocalizedSection = {
   title: string;
   paragraphs?: string[];
   bullets?: string[];
+  // Show the bullets as 1, 2, 3… steps.
+  numbered?: boolean;
+  // Real app screenshots shown under the text (see content/appScreens.ts).
+  screenshots?: { src: string; width: number; height: number; alt: string; caption?: string }[];
   // Optional table and links shown after the text (used by the blog-style pages).
   table?: { headers: string[]; rows: string[][]; minWidth?: string };
   links?: { href: string; label: string; external?: boolean }[];

@@ -143,6 +143,10 @@ const config: GuideConfig = {
     { to: "/free-voice-message-translator-app", label: "A free voice message translator app" },
     { to: "/translate-voice-messages-any-app", label: "Translate a voice message from any app" },
     { to: "/translate-whatsapp-voice-message", label: "How to translate a WhatsApp voice message" },
+    {
+      to: "/translate-voice-message-on-iphone",
+      label: "How to translate a voice message on iPhone",
+    },
   ],
   ctaTitle: "Translate voice messages on your phone",
 };

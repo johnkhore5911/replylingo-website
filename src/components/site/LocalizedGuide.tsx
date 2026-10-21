@@ -6,7 +6,7 @@ import {
   AccordionTrigger,
 } from "@/components/ui/accordion";
 import { PageHero, Prose, Section, Bullets } from "./PageShell";
-import { DataTable } from "./GuideTemplate";
+import { DataTable, NumberedSteps } from "./GuideTemplate";
 import { Reveal } from "./Reveal";
 import { DownloadButtons } from "./DownloadButtons";
 import type { LocalizedLanguage, LocalizedPage } from "@/content/i18n";
@@ -49,7 +49,33 @@ export function LocalizedGuide({
             {s.paragraphs?.map((p) => (
               <p key={p}>{p}</p>
             ))}
-            {s.bullets ? <Bullets items={s.bullets} /> : null}
+            {s.bullets && s.numbered ? <NumberedSteps items={s.bullets} /> : null}
+            {s.bullets && !s.numbered ? <Bullets items={s.bullets} /> : null}
+            {s.screenshots ? (
+              <div className="my-6 flex flex-wrap justify-center gap-5">
+                {s.screenshots.map((shot) => (
+                  <figure
+                    key={shot.src}
+                    className="surface-card w-full max-w-[14.5rem] overflow-hidden p-3"
+                  >
+                    <img
+                      src={shot.src}
+                      alt={shot.alt}
+                      width={shot.width}
+                      height={shot.height}
+                      loading="lazy"
+                      decoding="async"
+                      className="h-auto w-full rounded-[1.2rem]"
+                    />
+                    {shot.caption ? (
+                      <figcaption className="px-1 pt-3 pb-1 text-center text-sm text-muted-foreground">
+                        {shot.caption}
+                      </figcaption>
+                    ) : null}
+                  </figure>
+                ))}
+              </div>
+            ) : null}
             {s.table ? <DataTable t={s.table} /> : null}
             {s.links ? (
               <ul className="space-y-2">

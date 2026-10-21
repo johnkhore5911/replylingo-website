@@ -25,6 +25,7 @@ import { Route as TranslateImessageAudioMessageRouteImport } from './routes/tran
 import { Route as TranslateSpanishVoiceMessageToEnglishRouteImport } from './routes/translate-spanish-voice-message-to-english'
 import { Route as TranslateTelegramVoiceMessageRouteImport } from './routes/translate-telegram-voice-message'
 import { Route as TranslateUkrainianVoiceMessageRouteImport } from './routes/translate-ukrainian-voice-message'
+import { Route as TranslateVoiceMessageOnIphoneRouteImport } from './routes/translate-voice-message-on-iphone'
 import { Route as TranslateVoiceMessagesAnyAppRouteImport } from './routes/translate-voice-messages-any-app'
 import { Route as TranslateWhatsappVoiceMessageRouteImport } from './routes/translate-whatsapp-voice-message'
 import { Route as TranslateWhatsappVoiceMessageToEnglishRouteImport } from './routes/translate-whatsapp-voice-message-to-english'
@@ -129,6 +130,12 @@ const TranslateUkrainianVoiceMessageRoute =
     path: '/translate-ukrainian-voice-message',
     getParentRoute: () => rootRouteImport,
   } as any)
+const TranslateVoiceMessageOnIphoneRoute =
+  TranslateVoiceMessageOnIphoneRouteImport.update({
+    id: '/translate-voice-message-on-iphone',
+    path: '/translate-voice-message-on-iphone',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const TranslateVoiceMessagesAnyAppRoute =
   TranslateVoiceMessagesAnyAppRouteImport.update({
     id: '/translate-voice-messages-any-app',
@@ -221,6 +228,7 @@ export interface FileRoutesByFullPath {
   '/translate-spanish-voice-message-to-english': typeof TranslateSpanishVoiceMessageToEnglishRoute
   '/translate-telegram-voice-message': typeof TranslateTelegramVoiceMessageRoute
   '/translate-ukrainian-voice-message': typeof TranslateUkrainianVoiceMessageRoute
+  '/translate-voice-message-on-iphone': typeof TranslateVoiceMessageOnIphoneRoute
   '/translate-voice-messages-any-app': typeof TranslateVoiceMessagesAnyAppRoute
   '/translate-whatsapp-voice-message': typeof TranslateWhatsappVoiceMessageRoute
   '/translate-whatsapp-voice-message-to-english': typeof TranslateWhatsappVoiceMessageToEnglishRoute
@@ -252,6 +260,7 @@ export interface FileRoutesByTo {
   '/translate-spanish-voice-message-to-english': typeof TranslateSpanishVoiceMessageToEnglishRoute
   '/translate-telegram-voice-message': typeof TranslateTelegramVoiceMessageRoute
   '/translate-ukrainian-voice-message': typeof TranslateUkrainianVoiceMessageRoute
+  '/translate-voice-message-on-iphone': typeof TranslateVoiceMessageOnIphoneRoute
   '/translate-voice-messages-any-app': typeof TranslateVoiceMessagesAnyAppRoute
   '/translate-whatsapp-voice-message': typeof TranslateWhatsappVoiceMessageRoute
   '/translate-whatsapp-voice-message-to-english': typeof TranslateWhatsappVoiceMessageToEnglishRoute
@@ -284,6 +293,7 @@ export interface FileRoutesById {
   '/translate-spanish-voice-message-to-english': typeof TranslateSpanishVoiceMessageToEnglishRoute
   '/translate-telegram-voice-message': typeof TranslateTelegramVoiceMessageRoute
   '/translate-ukrainian-voice-message': typeof TranslateUkrainianVoiceMessageRoute
+  '/translate-voice-message-on-iphone': typeof TranslateVoiceMessageOnIphoneRoute
   '/translate-voice-messages-any-app': typeof TranslateVoiceMessagesAnyAppRoute
   '/translate-whatsapp-voice-message': typeof TranslateWhatsappVoiceMessageRoute
   '/translate-whatsapp-voice-message-to-english': typeof TranslateWhatsappVoiceMessageToEnglishRoute
@@ -317,6 +327,7 @@ export interface FileRouteTypes {
     | '/translate-spanish-voice-message-to-english'
     | '/translate-telegram-voice-message'
     | '/translate-ukrainian-voice-message'
+    | '/translate-voice-message-on-iphone'
     | '/translate-voice-messages-any-app'
     | '/translate-whatsapp-voice-message'
     | '/translate-whatsapp-voice-message-to-english'
@@ -348,6 +359,7 @@ export interface FileRouteTypes {
     | '/translate-spanish-voice-message-to-english'
     | '/translate-telegram-voice-message'
     | '/translate-ukrainian-voice-message'
+    | '/translate-voice-message-on-iphone'
     | '/translate-voice-messages-any-app'
     | '/translate-whatsapp-voice-message'
     | '/translate-whatsapp-voice-message-to-english'
@@ -379,6 +391,7 @@ export interface FileRouteTypes {
     | '/translate-spanish-voice-message-to-english'
     | '/translate-telegram-voice-message'
     | '/translate-ukrainian-voice-message'
+    | '/translate-voice-message-on-iphone'
     | '/translate-voice-messages-any-app'
     | '/translate-whatsapp-voice-message'
     | '/translate-whatsapp-voice-message-to-english'
@@ -411,6 +424,7 @@ export interface RootRouteChildren {
   TranslateSpanishVoiceMessageToEnglishRoute: typeof TranslateSpanishVoiceMessageToEnglishRoute
   TranslateTelegramVoiceMessageRoute: typeof TranslateTelegramVoiceMessageRoute
   TranslateUkrainianVoiceMessageRoute: typeof TranslateUkrainianVoiceMessageRoute
+  TranslateVoiceMessageOnIphoneRoute: typeof TranslateVoiceMessageOnIphoneRoute
   TranslateVoiceMessagesAnyAppRoute: typeof TranslateVoiceMessagesAnyAppRoute
   TranslateWhatsappVoiceMessageRoute: typeof TranslateWhatsappVoiceMessageRoute
   TranslateWhatsappVoiceMessageToEnglishRoute: typeof TranslateWhatsappVoiceMessageToEnglishRoute
@@ -540,6 +554,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof TranslateUkrainianVoiceMessageRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/translate-voice-message-on-iphone': {
+      id: '/translate-voice-message-on-iphone'
+      path: '/translate-voice-message-on-iphone'
+      fullPath: '/translate-voice-message-on-iphone'
+      preLoaderRoute: typeof TranslateVoiceMessageOnIphoneRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/translate-voice-messages-any-app': {
       id: '/translate-voice-messages-any-app'
       path: '/translate-voice-messages-any-app'
@@ -657,6 +678,7 @@ const rootRouteChildren: RootRouteChildren = {
     TranslateSpanishVoiceMessageToEnglishRoute,
   TranslateTelegramVoiceMessageRoute: TranslateTelegramVoiceMessageRoute,
   TranslateUkrainianVoiceMessageRoute: TranslateUkrainianVoiceMessageRoute,
+  TranslateVoiceMessageOnIphoneRoute: TranslateVoiceMessageOnIphoneRoute,
   TranslateVoiceMessagesAnyAppRoute: TranslateVoiceMessagesAnyAppRoute,
   TranslateWhatsappVoiceMessageRoute: TranslateWhatsappVoiceMessageRoute,
   TranslateWhatsappVoiceMessageToEnglishRoute:

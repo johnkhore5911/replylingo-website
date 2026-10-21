@@ -128,6 +128,7 @@ export const nl: LocalizedLanguage = {
       related: [
         "spraakbericht-in-andere-taal-begrijpen",
         "beste-app-whatsapp-spraakberichten-vertalen",
+        "spraakbericht-vertalen-iphone",
       ],
     },
     {
@@ -265,7 +266,174 @@ export const nl: LocalizedLanguage = {
           a: "Nee. WhatsApp vertaalt tekstberichten en kan sommige spraakberichten in dezelfde taal uitschrijven, maar maakt van een spraakbericht geen gesproken vertaling in een andere taal.",
         },
       ],
-      related: ["whatsapp-spraakbericht-vertalen", "spraakbericht-in-andere-taal-begrijpen"],
+      related: [
+        "whatsapp-spraakbericht-vertalen",
+        "spraakbericht-in-andere-taal-begrijpen",
+        "spraakbericht-vertalen-iphone",
+      ],
+    },
+    {
+      slug: "spraakbericht-vertalen-iphone",
+      enPath: "/translate-voice-message-on-iphone",
+      navLabel: "Een spraakbericht vertalen op iPhone (WhatsApp, Telegram, iMessage)",
+      title: "Spraakbericht vertalen op iPhone — ReplyLingo",
+      description:
+        "Een iPhone vertaalt de audio van een spraakbericht niet zelf. Deel het met ReplyLingo, lees het in je taal en antwoord met een spraakbericht in hun taal.",
+      h1: "Een spraakbericht vertalen op iPhone (WhatsApp, Telegram, iMessage)",
+      subtitle:
+        "Een spraakbericht gekregen in een taal die je niet spreekt? Hier lees je wat je iPhone zelf kan en hoe je het bericht het snelst begrijpt en beantwoordt.",
+      lastUpdated: "Laatst bijgewerkt: oktober 2026",
+      published: "2026-10-21",
+      modified: "2026-10-21",
+      sections: [
+        {
+          title: "Het korte antwoord",
+          paragraphs: [
+            "Een iPhone heeft geen ingebouwde functie om de audio van een spraakbericht uit WhatsApp of Telegram naar jouw taal te vertalen en erop te antwoorden. De snelste manier is het spraakbericht delen met ReplyLingo, het binnen een paar seconden in je eigen taal lezen en antwoorden met een spraakbericht in de taal van de ander.",
+          ],
+        },
+        {
+          title: "Wat een iPhone zelf wel en niet kan",
+          paragraphs: [
+            "Je iPhone en de berichtenapps erop doen al een paar verwante dingen, maar geen ervan vertaalt een spraakbericht naar jouw taal en laat je met je stem antwoorden.",
+          ],
+          bullets: [
+            "WhatsApp-transcripties van spraakberichten zetten spraak om in tekst, maar in de taal die is gesproken. Een Engels spraakbericht blijft Engelse tekst, en WhatsApp ondersteunt hiervoor maar een beperkt aantal talen.",
+            "De berichtvertaling in WhatsApp werkt voor getypte berichten, niet voor spraakberichten.",
+            "De Apple-app Vertaal werkt met getypte tekst en gesprekken die live worden gesproken. Hij is niet bedoeld om een spraakbericht uit WhatsApp of Telegram te vertalen.",
+            "De transcriptie kopiëren naar een tekstvertaler werkt alleen als je de oorspronkelijke taal al kunt lezen, en je kunt er niet mee met een spraakbericht antwoorden.",
+          ],
+        },
+        {
+          title: "Een WhatsApp-spraakbericht vertalen op iPhone",
+          numbered: true,
+          bullets: [
+            "Installeer ReplyLingo uit de App Store. Je hoeft je niet te registreren: ga gewoon door als gast.",
+            "Houd in WhatsApp het spraakbericht ingedrukt, tik op Deel of Doorsturen en kies ReplyLingo in het deelmenu.",
+            "ReplyLingo herkent automatisch welke taal er wordt gesproken, dus je hoeft dat niet te weten.",
+            "Lees de transcriptie en luister naar de vertaling in je eigen taal. Dat duurt meestal een paar seconden.",
+            "Neem je antwoord op in je eigen taal.",
+            "ReplyLingo vertaalt het en spreekt het uit in de taal van de ander. Stuur het spraakbericht terug naar de chat.",
+          ],
+          screenshots: [
+            {
+              src: "/screenshots/share-directly-from-whatsapp.webp",
+              width: 900,
+              height: 1957,
+              alt: "Een WhatsApp-spraakbericht delen met ReplyLingo op iPhone",
+              caption: "Deel het spraakbericht vanuit WhatsApp.",
+            },
+            {
+              src: "/app-screenshots/translate-screen.webp",
+              width: 221,
+              height: 479,
+              alt: "ReplyLingo op iPhone toont een vertaald WhatsApp-spraakbericht met een knop om de vertaling af te spelen",
+              caption: "Lees en beluister het in je eigen taal.",
+            },
+            {
+              src: "/app-screenshots/record-screen.webp",
+              width: 221,
+              height: 479,
+              alt: "Een gesproken antwoord opnemen in ReplyLingo op iPhone om te versturen in de taal van de ander",
+              caption: "Neem je antwoord op in je eigen taal.",
+            },
+          ],
+        },
+        {
+          title: "Een Telegram-spraakbericht vertalen op iPhone",
+          paragraphs: [
+            "De stappen zijn dezelfde. Houd in Telegram het spraakbericht ingedrukt, kies Doorsturen of Deel en selecteer ReplyLingo. Je krijgt de transcriptie en de gesproken vertaling, en je kunt je vertaalde antwoord via Telegram terugsturen.",
+            "ReplyLingo werkt met elke app waarmee je een audiobestand kunt delen, dus ook met spraakberichten uit groepen en kanalen.",
+          ],
+          links: [
+            {
+              href: "/translate-telegram-voice-message",
+              label: "Volledige gids: Telegram-spraakbericht vertalen (in het Engels)",
+            },
+          ],
+        },
+        {
+          title: "Een iMessage-audiobericht vertalen op iPhone",
+          paragraphs: [
+            "Tik in Berichten op Bewaar bij het audiobericht, zodat het niet verloopt. Houd het daarna ingedrukt, deel het en kies ReplyLingo. De vertaling verschijnt in je eigen taal en je kunt met je stem antwoorden in de taal van de afzender.",
+          ],
+          links: [
+            {
+              href: "/translate-imessage-audio-message",
+              label: "Volledige gids: iMessage-audiobericht vertalen (in het Engels)",
+            },
+          ],
+        },
+        {
+          title: "Antwoorden met een spraakbericht in hun taal",
+          paragraphs: [
+            "Het bericht begrijpen is maar het halve werk. De meeste tools stoppen bij de vertaling en laten je het antwoord zelf typen en vertalen.",
+            "Met ReplyLingo neem je je antwoord op in je eigen taal. Het wordt vertaald en uitgesproken in de taal van de ander, dus je stuurt een echt spraakbericht terug en geen lap tekst. De ontvanger hoort je antwoord in de eigen taal.",
+          ],
+        },
+        {
+          title: "Tips voor duidelijkere vertalingen",
+          bullets: [
+            "Korte spraakberichten over één onderwerp worden beter vertaald dan lange. Vraag zo mogelijk om een lang verhaal in twee berichten te splitsen.",
+            "Achtergrondgeluid verlaagt de nauwkeurigheid, zoals bij elke spraakherkenning. Een opname op een rustige plek geeft betere resultaten.",
+            "Controleer bij belangrijke zaken, zoals geld, gezondheid of juridische kwesties, de kernpunten bij de afzender.",
+            "Praat bij je antwoord gewoon op normaal tempo. Je hoeft niet langzaam te praten of simpele woorden te gebruiken.",
+          ],
+        },
+        {
+          title: "Ingebouwde iPhone-opties versus ReplyLingo",
+          table: {
+            minWidth: "30rem",
+            headers: ["Functie", "Ingebouwde iPhone-opties", "ReplyLingo"],
+            rows: [
+              ["Een ontvangen spraakbericht vertalen", "Nee", "Ja"],
+              [
+                "Talen",
+                "Transcripties: een beperkt aantal, alleen in dezelfde taal",
+                "Meer dan 100, automatisch herkend",
+              ],
+              ["Vertaling hardop voorgelezen", "Nee", "Ja"],
+              ["Spraakantwoord in hun taal", "Nee", "Ja"],
+              [
+                "Werkt met WhatsApp en Telegram",
+                "Alleen transcripties in WhatsApp",
+                "Ja, via het deelmenu",
+              ],
+            ],
+          },
+        },
+      ],
+      faqs: [
+        {
+          q: "Kan een iPhone WhatsApp-spraakberichten vertalen?",
+          a: "Niet zelf. WhatsApp kan sommige spraakberichten in dezelfde taal naar tekst omzetten en getypte berichten vertalen, maar geen van beide vertaalt de audio. Als je het spraakbericht deelt met ReplyLingo, krijg je een vertaling die je kunt lezen en beluisteren.",
+        },
+        {
+          q: "Is het gratis?",
+          a: "ReplyLingo is gratis om mee te beginnen, met een dagelijks aantal vertalingen en zonder betaalgegevens. Met een Pro-abonnement vervalt de dagelijkse limiet. De actuele prijs zie je in de app.",
+        },
+        {
+          q: "Werkt het offline?",
+          a: "Voor vertalen en opnemen niet, want de verwerking gebeurt online. Je kunt de Geschiedenis wel offline openen en eerdere vertalingen terugluisteren, omdat de audio op je toestel is opgeslagen.",
+        },
+        {
+          q: "Welke talen worden ondersteund?",
+          a: "Meer dan 100 talen, en de gesproken taal wordt automatisch herkend. Bij sommige talen krijg je de tekst van de vertaling zonder gesproken versie.",
+        },
+        {
+          q: "Is het privé?",
+          a: "Je gespreksgeschiedenis blijft op je toestel en ReplyLingo bewaart op zijn servers geen kopie van je audio, transcripties of vertalingen. De audio gaat alleen naar AI-aanbieders (OpenAI en Google Cloud) zolang je vertaling wordt verwerkt. De details staan in het privacybeleid.",
+        },
+        {
+          q: "Werkt het ook op Android?",
+          a: "Ja. ReplyLingo staat ook in Google Play en werkt op dezelfde manier via het deelmenu van Android.",
+        },
+      ],
+      related: [
+        "whatsapp-spraakbericht-vertalen",
+        "beste-app-whatsapp-spraakberichten-vertalen",
+        "spraakbericht-in-andere-taal-begrijpen",
+      ],
     },
   ],
 };

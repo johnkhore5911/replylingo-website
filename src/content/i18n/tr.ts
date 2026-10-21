@@ -125,7 +125,11 @@ export const tr: LocalizedLanguage = {
           a: "Evet. Mesajın nereden geldiği fark etmez: bireysel veya grup, herhangi bir sohbetten dosyayı ReplyLingo ile paylaşın.",
         },
       ],
-      related: ["sesli-mesaji-baska-dilde-anlama", "whatsapp-sesli-mesaj-ceviri-uygulamasi"],
+      related: [
+        "sesli-mesaji-baska-dilde-anlama",
+        "whatsapp-sesli-mesaj-ceviri-uygulamasi",
+        "iphone-sesli-mesaj-cevirme",
+      ],
     },
     {
       slug: "sesli-mesaji-baska-dilde-anlama",
@@ -262,7 +266,174 @@ export const tr: LocalizedLanguage = {
           a: "Hayır. WhatsApp yazılı mesajları çevirir ve bazı sesli mesajları aynı dilde yazıya dökebilir, ama bir sesli mesajı başka bir dilde sesli çeviriye dönüştürmez.",
         },
       ],
-      related: ["whatsapp-sesli-mesaj-cevirme", "sesli-mesaji-baska-dilde-anlama"],
+      related: [
+        "whatsapp-sesli-mesaj-cevirme",
+        "sesli-mesaji-baska-dilde-anlama",
+        "iphone-sesli-mesaj-cevirme",
+      ],
+    },
+    {
+      slug: "iphone-sesli-mesaj-cevirme",
+      enPath: "/translate-voice-message-on-iphone",
+      navLabel: "iPhone’da sesli mesaj nasıl çevrilir? (WhatsApp, Telegram, iMessage)",
+      title: "iPhone’da sesli mesaj çevirme — ReplyLingo",
+      description:
+        "iPhone sesli mesajın sesini kendi başına çevirmez. ReplyLingo ile paylaşın, kendi dilinizde okuyun ve karşı tarafın dilinde sesli mesajla yanıtlayın.",
+      h1: "iPhone’da sesli mesaj nasıl çevrilir? (WhatsApp, Telegram, iMessage)",
+      subtitle:
+        "Bilmediğiniz bir dilde sesli mesaj mı aldınız? iPhone’un kendi başına neler yapabildiğini ve mesajı en hızlı nasıl anlayıp yanıtlayacağınızı anlatıyoruz.",
+      lastUpdated: "Son güncelleme: Ekim 2026",
+      published: "2026-10-21",
+      modified: "2026-10-21",
+      sections: [
+        {
+          title: "Kısa cevap",
+          paragraphs: [
+            "iPhone’da WhatsApp veya Telegram sesli mesajının sesini kendi dilinize çevirip yanıtlamanızı sağlayan yerleşik bir özellik yok. En hızlı yol, sesli mesajı ReplyLingo ile paylaşmak, birkaç saniye içinde kendi dilinizde okumak ve karşı tarafın dilinde bir sesli mesajla yanıt vermektir.",
+          ],
+        },
+        {
+          title: "iPhone tek başına neler yapabilir, neler yapamaz?",
+          paragraphs: [
+            "iPhone’unuz ve üzerindeki mesajlaşma uygulamaları buna yakın birkaç şey yapıyor, ama hiçbiri sesli mesajı kendi dilinize çevirip sesli yanıt vermenize izin vermiyor.",
+          ],
+          bullets: [
+            "WhatsApp sesli mesaj dökümleri konuşmayı metne çevirir, ancak konuşulan dilde. İngilizce bir sesli mesaj İngilizce metin olarak kalır ve WhatsApp bu özellikte yalnızca sınırlı sayıda dili destekler.",
+            "WhatsApp’taki mesaj çevirisi yazılı mesajlarda çalışır, sesli mesajlarda değil.",
+            "Apple’ın Çeviri uygulaması yazılan metinle ve canlı konuşmalarla çalışır. WhatsApp veya Telegram’dan aldığınız bir sesli mesajı çevirmek için tasarlanmamıştır.",
+            "Dökümü bir metin çevirmenine kopyalamak ancak özgün dili zaten okuyabiliyorsanız işe yarar ve sesli yanıt vermenizi sağlamaz.",
+          ],
+        },
+        {
+          title: "iPhone’da WhatsApp sesli mesajı nasıl çevrilir?",
+          numbered: true,
+          bullets: [
+            "ReplyLingo’yu App Store’dan yükleyin. Kayıt gerekmez: misafir olarak devam edebilirsiniz.",
+            "WhatsApp’ta sesli mesaja basılı tutun, Paylaş veya İlet’e dokunun ve paylaşım menüsünden ReplyLingo’yu seçin.",
+            "ReplyLingo konuşulan dili otomatik olarak algılar, hangi dil olduğunu bilmeniz gerekmez.",
+            "Dökümü okuyun ve çeviriyi kendi dilinizde dinleyin. Bu genellikle birkaç saniye sürer.",
+            "Yanıtınızı kendi dilinizde kaydedin.",
+            "ReplyLingo yanıtınızı çevirir ve karşı tarafın dilinde seslendirir. Sesli mesajı sohbete geri gönderin.",
+          ],
+          screenshots: [
+            {
+              src: "/screenshots/share-directly-from-whatsapp.webp",
+              width: 900,
+              height: 1957,
+              alt: "iPhone’da bir WhatsApp sesli mesajını ReplyLingo ile paylaşma",
+              caption: "Sesli mesajı WhatsApp’tan paylaşın.",
+            },
+            {
+              src: "/app-screenshots/translate-screen.webp",
+              width: 221,
+              height: 479,
+              alt: "iPhone’da ReplyLingo, çevrilmiş bir WhatsApp sesli mesajını ve çeviriyi oynatma düğmesini gösteriyor",
+              caption: "Kendi dilinizde okuyun ve dinleyin.",
+            },
+            {
+              src: "/app-screenshots/record-screen.webp",
+              width: 221,
+              height: 479,
+              alt: "iPhone’da ReplyLingo ile karşı tarafın dilinde göndermek üzere sesli yanıt kaydetme",
+              caption: "Yanıtınızı kendi dilinizde kaydedin.",
+            },
+          ],
+        },
+        {
+          title: "iPhone’da Telegram sesli mesajı çevirme",
+          paragraphs: [
+            "Adımlar aynıdır. Telegram’da sesli mesaja basılı tutun, İlet veya Paylaş’ı seçin ve ReplyLingo’ya dokunun. Döküm ile sesli çeviriyi alırsınız, çevrilmiş yanıtınızı da Telegram üzerinden geri gönderebilirsiniz.",
+            "ReplyLingo, ses dosyası paylaşmaya izin veren her uygulamayla çalışır; grup ve kanallardaki sesli mesajlar da buna dahildir.",
+          ],
+          links: [
+            {
+              href: "/translate-telegram-voice-message",
+              label: "Ayrıntılı rehber: Telegram sesli mesajı çevirme (İngilizce)",
+            },
+          ],
+        },
+        {
+          title: "iPhone’da iMessage ses mesajı çevirme",
+          paragraphs: [
+            "Mesajlar uygulamasında ses mesajında Sakla’ya dokunun ki süresi dolmasın. Sonra basılı tutun, paylaşın ve ReplyLingo’yu seçin. Çeviri kendi dilinizde görünür ve gönderenin dilinde sesli yanıt verebilirsiniz.",
+          ],
+          links: [
+            {
+              href: "/translate-imessage-audio-message",
+              label: "Ayrıntılı rehber: iMessage ses mesajı çevirme (İngilizce)",
+            },
+          ],
+        },
+        {
+          title: "Karşı tarafın dilinde sesli mesajla yanıtlayın",
+          paragraphs: [
+            "Mesajı anlamak işin yalnızca yarısı. Çoğu araç çeviride durur ve yanıtı yazıp çevirmeyi size bırakır.",
+            "ReplyLingo ile yanıtınızı kendi dilinizde kaydedersiniz. Yanıt çevrilir ve karşı tarafın dilinde seslendirilir; yani gönderdiğiniz şey bir metin yığını değil, gerçek bir sesli mesajdır. Karşınızdaki kişi yanıtı kendi dilinde duyar.",
+          ],
+        },
+        {
+          title: "Daha net çeviriler için ipuçları",
+          bullets: [
+            "Kısa ve tek konulu sesli mesajlar, uzun olanlardan daha iyi çevrilir. Mümkünse uzun bir düşünceyi iki mesaja bölmelerini isteyin.",
+            "Arka plan gürültüsü, her konuşma tanıma sisteminde olduğu gibi doğruluğu düşürür. Sessiz bir yerde kaydedilen mesaj daha iyi sonuç verir.",
+            "Para, sağlık veya hukuki konular gibi önemli işlerde kritik ayrıntıları gönderen kişiyle teyit edin.",
+            "Yanıtınızı kaydederken doğal ve normal hızda konuşun. Yavaş konuşmanız ya da basit kelimeler kullanmanız gerekmez.",
+          ],
+        },
+        {
+          title: "iPhone’un yerleşik seçenekleri ve ReplyLingo",
+          table: {
+            minWidth: "30rem",
+            headers: ["Özellik", "iPhone’un yerleşik seçenekleri", "ReplyLingo"],
+            rows: [
+              ["Alınan sesli mesajı çevirme", "Hayır", "Evet"],
+              [
+                "Diller",
+                "Dökümler: sınırlı sayıda dil, yalnızca aynı dilde",
+                "100’den fazla, otomatik algılanır",
+              ],
+              ["Çevirinin sesli okunması", "Hayır", "Evet"],
+              ["Karşı tarafın dilinde sesli yanıt", "Hayır", "Evet"],
+              [
+                "WhatsApp ve Telegram ile çalışır",
+                "Yalnızca WhatsApp’ta dökümler",
+                "Evet, paylaşım menüsü üzerinden",
+              ],
+            ],
+          },
+        },
+      ],
+      faqs: [
+        {
+          q: "iPhone WhatsApp sesli mesajlarını çevirebilir mi?",
+          a: "Kendi başına çeviremez. WhatsApp bazı sesli mesajları aynı dilde metne dökebilir ve yazılı mesajları çevirebilir, ama bu özelliklerin hiçbiri sesi çevirmez. Sesli mesajı ReplyLingo ile paylaşırsanız okuyup dinleyebileceğiniz bir çeviri alırsınız.",
+        },
+        {
+          q: "Ücretsiz mi?",
+          a: "ReplyLingo ile ücretsiz başlayabilirsiniz: günlük bir çeviri hakkı vardır ve ödeme bilgisi gerekmez. Pro abonelik günlük sınırı kaldırır. Güncel fiyat uygulamada gösterilir.",
+        },
+        {
+          q: "Çevrimdışı çalışır mı?",
+          a: "Çeviri ve kayıt için hayır, çünkü işlem internet üzerinden yapılır. Ancak Geçmiş ekranını çevrimdışı açıp önceki çevirileri dinleyebilirsiniz, çünkü ses cihazınızda saklanır.",
+        },
+        {
+          q: "Hangi dilleri destekliyor?",
+          a: "100’den fazla dil desteklenir ve konuşulan dil otomatik algılanır. Bazı dillerde çevirinin metnini alırsınız, sesli sürüm olmaz.",
+        },
+        {
+          q: "Gizliliğim korunuyor mu?",
+          a: "Sohbet geçmişiniz cihazınızda kalır ve ReplyLingo ses kayıtlarınızın, dökümlerinizin veya çevirilerinizin sunucularda kopyasını tutmaz. Ses, yalnızca çeviriniz işlenirken yapay zekâ sağlayıcılarına (OpenAI ve Google Cloud) gönderilir. Ayrıntılar gizlilik politikasındadır.",
+        },
+        {
+          q: "Android’de de çalışır mı?",
+          a: "Evet. ReplyLingo Google Play’de de var ve Android’in paylaşım menüsü üzerinden aynı şekilde çalışır.",
+        },
+      ],
+      related: [
+        "whatsapp-sesli-mesaj-cevirme",
+        "whatsapp-sesli-mesaj-ceviri-uygulamasi",
+        "sesli-mesaji-baska-dilde-anlama",
+      ],
     },
   ],
 };

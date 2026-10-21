@@ -128,6 +128,7 @@ export const de: LocalizedLanguage = {
       related: [
         "sprachnachricht-in-anderer-sprache-verstehen",
         "beste-app-whatsapp-sprachnachrichten-uebersetzen",
+        "sprachnachricht-uebersetzen-iphone",
       ],
     },
     {
@@ -271,6 +272,7 @@ export const de: LocalizedLanguage = {
       related: [
         "whatsapp-sprachnachricht-uebersetzen",
         "sprachnachricht-in-anderer-sprache-verstehen",
+        "sprachnachricht-uebersetzen-iphone",
       ],
     },
     {
@@ -338,6 +340,169 @@ export const de: LocalizedLanguage = {
       related: [
         "whatsapp-sprachnachricht-uebersetzen",
         "beste-app-whatsapp-sprachnachrichten-uebersetzen",
+      ],
+    },
+    {
+      slug: "sprachnachricht-uebersetzen-iphone",
+      enPath: "/translate-voice-message-on-iphone",
+      navLabel: "Sprachnachricht auf dem iPhone übersetzen (WhatsApp, Telegram, iMessage)",
+      title: "Sprachnachricht auf dem iPhone übersetzen – ReplyLingo",
+      description:
+        "Das iPhone übersetzt den Ton einer Sprachnachricht nicht von allein. Teile sie mit ReplyLingo, lies sie in deiner Sprache und antworte per Sprachnachricht.",
+      h1: "Sprachnachricht auf dem iPhone übersetzen (WhatsApp, Telegram, iMessage)",
+      subtitle:
+        "Du hast eine Sprachnachricht in einer Sprache bekommen, die du nicht sprichst? Hier steht, was dein iPhone allein kann und wie du die Nachricht am schnellsten verstehst und beantwortest.",
+      lastUpdated: "Zuletzt aktualisiert: Oktober 2026",
+      published: "2026-10-21",
+      modified: "2026-10-21",
+      sections: [
+        {
+          title: "Die kurze Antwort",
+          paragraphs: [
+            "Das iPhone hat keine eingebaute Funktion, die den Ton einer Sprachnachricht aus WhatsApp oder Telegram in deine Sprache übersetzt und dir das Antworten ermöglicht. Am schnellsten teilst du die Sprachnachricht mit ReplyLingo, liest sie in wenigen Sekunden in deiner Sprache und antwortest mit einer Sprachnachricht in der Sprache deines Gegenübers.",
+          ],
+        },
+        {
+          title: "Was das iPhone allein kann und was nicht",
+          paragraphs: [
+            "Dein iPhone und die Messenger darauf können einiges Verwandtes, aber nichts davon übersetzt eine Sprachnachricht in deine Sprache und lässt dich per Stimme antworten.",
+          ],
+          bullets: [
+            "WhatsApp-Transkripte für Sprachnachrichten wandeln Sprache in Text um, aber in der gesprochenen Sprache. Eine englische Sprachnachricht bleibt englischer Text, und WhatsApp unterstützt dafür nur eine begrenzte Auswahl an Sprachen.",
+            "Die Nachrichtenübersetzung in WhatsApp funktioniert bei getippten Nachrichten, nicht bei Sprachnachrichten.",
+            "Die Apple-App „Übersetzen“ verarbeitet getippten Text und Gespräche in Echtzeit. Sie ist nicht dafür gedacht, eine empfangene Sprachnachricht aus WhatsApp oder Telegram zu übersetzen.",
+            "Das Transkript in einen Textübersetzer zu kopieren klappt nur, wenn du die Originalsprache schon lesen kannst. Per Stimme antworten kannst du so auch nicht.",
+          ],
+        },
+        {
+          title: "So übersetzt du eine WhatsApp-Sprachnachricht auf dem iPhone",
+          numbered: true,
+          bullets: [
+            "Lade ReplyLingo aus dem App Store. Eine Anmeldung ist nicht nötig: Du kannst als Gast starten.",
+            "Halte in WhatsApp die Sprachnachricht gedrückt, tippe auf Teilen oder Weiterleiten und wähle ReplyLingo im Teilen-Menü.",
+            "ReplyLingo erkennt die gesprochene Sprache automatisch. Du musst nicht wissen, welche es ist.",
+            "Lies das Transkript und hör dir die Übersetzung in deiner Sprache an. Das dauert meist nur wenige Sekunden.",
+            "Nimm deine Antwort in deiner eigenen Sprache auf.",
+            "ReplyLingo übersetzt sie und spricht sie in der Sprache der anderen Person. Schick die Sprachnachricht zurück in den Chat.",
+          ],
+          screenshots: [
+            {
+              src: "/screenshots/share-directly-from-whatsapp.webp",
+              width: 900,
+              height: 1957,
+              alt: "Eine WhatsApp-Sprachnachricht auf dem iPhone mit ReplyLingo teilen",
+              caption: "Teile die Sprachnachricht aus WhatsApp.",
+            },
+            {
+              src: "/app-screenshots/translate-screen.webp",
+              width: 221,
+              height: 479,
+              alt: "ReplyLingo auf dem iPhone zeigt eine übersetzte WhatsApp-Sprachnachricht mit Wiedergabe-Button für die Übersetzung",
+              caption: "Lies sie und hör sie in deiner Sprache.",
+            },
+            {
+              src: "/app-screenshots/record-screen.webp",
+              width: 221,
+              height: 479,
+              alt: "Sprachantwort in ReplyLingo auf dem iPhone aufnehmen, um sie in der Sprache der anderen Person zu senden",
+              caption: "Nimm deine Antwort in deiner Sprache auf.",
+            },
+          ],
+        },
+        {
+          title: "Telegram-Sprachnachricht auf dem iPhone übersetzen",
+          paragraphs: [
+            "Die Schritte sind dieselben. Halte in Telegram die Sprachnachricht gedrückt, wähle Weiterleiten oder Teilen und tippe auf ReplyLingo. Du bekommst das Transkript und die gesprochene Übersetzung und kannst deine übersetzte Antwort über Telegram zurückschicken.",
+            "ReplyLingo funktioniert mit jeder App, die das Teilen einer Audiodatei erlaubt. Das gilt auch für Sprachnachrichten aus Gruppen und Kanälen.",
+          ],
+          links: [
+            {
+              href: "/translate-telegram-voice-message",
+              label: "Ausführliche Anleitung: Telegram-Sprachnachricht übersetzen (auf Englisch)",
+            },
+          ],
+        },
+        {
+          title: "iMessage-Audionachricht auf dem iPhone übersetzen",
+          paragraphs: [
+            "Tippe in Nachrichten bei der Audionachricht auf „Behalten“, damit sie nicht abläuft. Halte sie dann gedrückt, teile sie und wähle ReplyLingo. Die Übersetzung erscheint in deiner Sprache, und du kannst per Stimme in der Sprache des Absenders antworten.",
+          ],
+          links: [
+            {
+              href: "/translate-imessage-audio-message",
+              label: "Ausführliche Anleitung: iMessage-Audionachricht übersetzen (auf Englisch)",
+            },
+          ],
+        },
+        {
+          title: "Per Sprachnachricht in ihrer Sprache antworten",
+          paragraphs: [
+            "Die Nachricht zu verstehen ist nur die halbe Aufgabe. Die meisten Tools hören bei der Übersetzung auf und lassen dich die Antwort selbst tippen und übersetzen.",
+            "Mit ReplyLingo nimmst du deine Antwort in deiner Sprache auf. Sie wird übersetzt und in der Sprache der anderen Person gesprochen. Du schickst also eine echte Sprachnachricht und keinen Textblock zurück, und dein Gegenüber hört die Antwort in der eigenen Sprache.",
+          ],
+        },
+        {
+          title: "Tipps für klarere Übersetzungen",
+          bullets: [
+            "Kurze Sprachnachrichten zu einem Thema werden besser übersetzt als lange. Bitte nach Möglichkeit darum, einen langen Gedanken auf zwei Nachrichten aufzuteilen.",
+            "Hintergrundgeräusche verringern die Genauigkeit, wie bei jeder Spracherkennung. Eine Aufnahme an einem ruhigen Ort liefert bessere Ergebnisse.",
+            "Bei wichtigen Dingen wie Geld, Gesundheit oder Rechtlichem solltest du die entscheidenden Details beim Absender nachfragen.",
+            "Sprich bei deiner Antwort natürlich und in normalem Tempo. Du musst weder langsam sprechen noch einfache Wörter wählen.",
+          ],
+        },
+        {
+          title: "Eingebaute iPhone-Optionen im Vergleich zu ReplyLingo",
+          table: {
+            minWidth: "30rem",
+            headers: ["Funktion", "Eingebaute iPhone-Optionen", "ReplyLingo"],
+            rows: [
+              ["Empfangene Sprachnachricht übersetzen", "Nein", "Ja"],
+              [
+                "Sprachen",
+                "Transkripte: begrenzte Auswahl, nur in derselben Sprache",
+                "Über 100, automatisch erkannt",
+              ],
+              ["Übersetzung vorgelesen", "Nein", "Ja"],
+              ["Sprachantwort in ihrer Sprache", "Nein", "Ja"],
+              [
+                "Funktioniert mit WhatsApp und Telegram",
+                "Nur Transkripte in WhatsApp",
+                "Ja, über das Teilen-Menü",
+              ],
+            ],
+          },
+        },
+      ],
+      faqs: [
+        {
+          q: "Kann das iPhone WhatsApp-Sprachnachrichten übersetzen?",
+          a: "Von allein nicht. WhatsApp kann manche Sprachnachrichten in derselben Sprache transkribieren und getippte Nachrichten übersetzen, aber keine dieser Funktionen übersetzt den Ton. Wenn du die Sprachnachricht mit ReplyLingo teilst, bekommst du eine Übersetzung zum Lesen und Anhören.",
+        },
+        {
+          q: "Ist es kostenlos?",
+          a: "ReplyLingo ist zum Start kostenlos, mit einem täglichen Kontingent an Übersetzungen und ohne Zahlungsdaten. Ein Pro-Abo hebt das Tageslimit auf. Den aktuellen Preis siehst du in der App.",
+        },
+        {
+          q: "Funktioniert es offline?",
+          a: "Zum Übersetzen und Aufnehmen nicht, denn die Verarbeitung läuft online. Den Verlauf kannst du dagegen offline öffnen und frühere Übersetzungen abspielen, weil das Audio auf deinem Gerät zwischengespeichert ist.",
+        },
+        {
+          q: "Welche Sprachen werden unterstützt?",
+          a: "Über 100 Sprachen, und die gesprochene Sprache wird automatisch erkannt. Bei manchen Sprachen erhältst du den Text der Übersetzung ohne gesprochene Version.",
+        },
+        {
+          q: "Ist es privat?",
+          a: "Dein Chatverlauf bleibt auf deinem Gerät, und ReplyLingo speichert auf seinen Servern keine Kopie deiner Audios, Transkripte oder Übersetzungen. Das Audio geht nur für die Dauer der Verarbeitung an KI-Anbieter (OpenAI und Google Cloud). Die Details stehen in der Datenschutzerklärung.",
+        },
+        {
+          q: "Funktioniert es auch auf Android?",
+          a: "Ja. ReplyLingo gibt es auch bei Google Play, und es funktioniert genauso über das Teilen-Menü von Android.",
+        },
+      ],
+      related: [
+        "whatsapp-sprachnachricht-uebersetzen",
+        "beste-app-whatsapp-sprachnachrichten-uebersetzen",
+        "sprachnachricht-in-anderer-sprache-verstehen",
       ],
     },
   ],

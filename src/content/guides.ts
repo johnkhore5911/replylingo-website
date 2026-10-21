@@ -32,6 +32,7 @@ export const GUIDE_LINKS = [
     to: "/translate-spanish-voice-message-to-english",
     label: "Translate a Spanish Voice Message to English",
   },
+  { to: "/translate-voice-message-on-iphone", label: "Translate a Voice Message on iPhone" },
   { to: "/translate-imessage-audio-message", label: "Translate an iMessage Audio Message" },
   { to: "/translate-ukrainian-voice-message", label: "Translate a Ukrainian Voice Message" },
   { to: "/can-whatsapp-translate-voice-messages", label: "Can WhatsApp Translate Voice Messages?" },

@@ -128,6 +128,7 @@ export const fr: LocalizedLanguage = {
       related: [
         "comprendre-message-vocal-autre-langue",
         "meilleure-app-traduire-message-vocal-whatsapp",
+        "traduire-message-vocal-iphone",
       ],
     },
     {
@@ -265,7 +266,174 @@ export const fr: LocalizedLanguage = {
           a: "Non. WhatsApp traduit les messages texte et peut transcrire certains vocaux dans la même langue, mais il ne transforme pas un vocal en traduction parlée dans une autre langue.",
         },
       ],
-      related: ["traduire-message-vocal-whatsapp", "comprendre-message-vocal-autre-langue"],
+      related: [
+        "traduire-message-vocal-whatsapp",
+        "comprendre-message-vocal-autre-langue",
+        "traduire-message-vocal-iphone",
+      ],
+    },
+    {
+      slug: "traduire-message-vocal-iphone",
+      enPath: "/translate-voice-message-on-iphone",
+      navLabel: "Comment traduire un message vocal sur iPhone (WhatsApp, Telegram, iMessage)",
+      title: "Traduire un message vocal sur iPhone : WhatsApp, Telegram",
+      description:
+        "L’iPhone ne traduit pas seul l’audio d’un vocal. Partagez-le avec ReplyLingo, lisez-le dans votre langue et répondez par un vocal dans la sienne.",
+      h1: "Comment traduire un message vocal sur iPhone (WhatsApp, Telegram, iMessage)",
+      subtitle:
+        "Vous avez reçu un vocal dans une langue que vous ne parlez pas ? Voici ce que l’iPhone sait faire seul, et le moyen le plus rapide de comprendre et de répondre.",
+      lastUpdated: "Dernière mise à jour : octobre 2026",
+      published: "2026-10-21",
+      modified: "2026-10-21",
+      sections: [
+        {
+          title: "La réponse courte",
+          paragraphs: [
+            "L’iPhone n’a aucune fonction intégrée pour traduire l’audio d’un message vocal WhatsApp ou Telegram dans votre langue et y répondre. Le plus rapide est de partager le vocal avec ReplyLingo, de le lire dans votre langue en quelques secondes, puis de répondre par un message vocal dans la langue de votre interlocuteur.",
+          ],
+        },
+        {
+          title: "Ce que l’iPhone peut et ne peut pas faire seul",
+          paragraphs: [
+            "Votre iPhone et vos applications de messagerie savent faire certaines choses voisines, mais aucune ne traduit un vocal dans votre langue tout en vous laissant répondre à voix haute.",
+          ],
+          bullets: [
+            "Les transcriptions des messages vocaux WhatsApp convertissent la voix en texte, mais dans la langue parlée. Un vocal en anglais reste du texte en anglais, et WhatsApp ne couvre qu’un nombre limité de langues.",
+            "La traduction des messages WhatsApp fonctionne sur les messages écrits, pas sur les vocaux.",
+            "L’application Traduire d’Apple gère le texte saisi et les conversations parlées en direct. Elle n’est pas conçue pour prendre un vocal reçu sur WhatsApp ou Telegram et le traduire.",
+            "Copier la transcription dans un traducteur de texte ne marche que si vous comprenez déjà la langue d’origine, et ne permet pas de répondre par un vocal.",
+          ],
+        },
+        {
+          title: "Comment traduire un vocal WhatsApp sur iPhone",
+          numbered: true,
+          bullets: [
+            "Installez ReplyLingo depuis l’App Store. Aucune inscription n’est nécessaire : continuez en invité.",
+            "Dans WhatsApp, maintenez le doigt sur le message vocal, touchez Partager ou Transférer, puis choisissez ReplyLingo dans la feuille de partage.",
+            "ReplyLingo détecte automatiquement la langue parlée : inutile de savoir laquelle c’est.",
+            "Lisez la transcription et écoutez la traduction dans votre langue. Cela prend en général quelques secondes.",
+            "Enregistrez votre réponse dans votre propre langue.",
+            "ReplyLingo la traduit et la prononce dans la langue de l’autre personne. Renvoyez le vocal dans la conversation.",
+          ],
+          screenshots: [
+            {
+              src: "/screenshots/share-directly-from-whatsapp.webp",
+              width: 900,
+              height: 1957,
+              alt: "Partager un message vocal WhatsApp avec ReplyLingo sur iPhone",
+              caption: "Partagez le vocal depuis WhatsApp.",
+            },
+            {
+              src: "/app-screenshots/translate-screen.webp",
+              width: 221,
+              height: 479,
+              alt: "ReplyLingo sur iPhone affichant un vocal WhatsApp traduit, avec le bouton pour écouter la traduction",
+              caption: "Lisez-le et écoutez-le dans votre langue.",
+            },
+            {
+              src: "/app-screenshots/record-screen.webp",
+              width: 221,
+              height: 479,
+              alt: "Enregistrement d’une réponse vocale dans ReplyLingo sur iPhone, à envoyer dans la langue de l’autre personne",
+              caption: "Enregistrez votre réponse dans votre langue.",
+            },
+          ],
+        },
+        {
+          title: "Traduire un message vocal Telegram sur iPhone",
+          paragraphs: [
+            "Les étapes sont les mêmes. Dans Telegram, maintenez le doigt sur le message vocal, choisissez Transférer ou Partager, puis ReplyLingo. Vous obtenez la transcription et la traduction à l’oral, et vous pouvez renvoyer votre réponse traduite par Telegram.",
+            "ReplyLingo fonctionne avec toute application qui permet de partager un fichier audio : cela couvre aussi les vocaux des groupes et des canaux.",
+          ],
+          links: [
+            {
+              href: "/translate-telegram-voice-message",
+              label: "Guide complet : traduire un message vocal Telegram (en anglais)",
+            },
+          ],
+        },
+        {
+          title: "Traduire un message audio iMessage sur iPhone",
+          paragraphs: [
+            "Dans Messages, touchez Conserver sur le message audio pour qu’il n’expire pas. Maintenez-le ensuite, partagez-le et choisissez ReplyLingo. La traduction s’affiche dans votre langue et vous pouvez répondre par la voix dans celle de l’expéditeur.",
+          ],
+          links: [
+            {
+              href: "/translate-imessage-audio-message",
+              label: "Guide complet : traduire un message audio iMessage (en anglais)",
+            },
+          ],
+        },
+        {
+          title: "Répondre par un vocal dans sa langue",
+          paragraphs: [
+            "Comprendre le message n’est que la moitié du travail. La plupart des outils s’arrêtent à la traduction et vous laissent écrire puis traduire votre réponse vous-même.",
+            "Avec ReplyLingo, vous enregistrez votre réponse dans votre langue. Elle est traduite et prononcée dans la langue de l’autre personne : ce que vous envoyez est un vrai vocal, pas un bloc de texte. Votre correspondant entend la réponse dans sa langue.",
+          ],
+        },
+        {
+          title: "Conseils pour des traductions plus claires",
+          bullets: [
+            "Les vocaux courts, centrés sur un seul sujet, se traduisent mieux que les longs. Si possible, demandez de couper une longue idée en deux messages.",
+            "Le bruit de fond réduit la précision, comme pour tout système de reconnaissance vocale. Un vocal enregistré au calme donne de meilleurs résultats.",
+            "Pour tout ce qui compte (argent, santé, démarches juridiques), vérifiez les points clés avec l’expéditeur.",
+            "En enregistrant votre réponse, parlez naturellement, à vitesse normale. Inutile de ralentir ou de simplifier vos mots.",
+          ],
+        },
+        {
+          title: "Options intégrées à l’iPhone ou ReplyLingo",
+          table: {
+            minWidth: "30rem",
+            headers: ["Fonction", "Options intégrées à l’iPhone", "ReplyLingo"],
+            rows: [
+              ["Traduire un vocal reçu", "Non", "Oui"],
+              [
+                "Langues",
+                "Transcriptions : un nombre limité, dans la même langue uniquement",
+                "Plus de 100, détectées automatiquement",
+              ],
+              ["Traduction lue à voix haute", "Non", "Oui"],
+              ["Réponse vocale dans sa langue", "Non", "Oui"],
+              [
+                "Compatible WhatsApp et Telegram",
+                "Transcriptions dans WhatsApp uniquement",
+                "Oui, via la feuille de partage",
+              ],
+            ],
+          },
+        },
+      ],
+      faqs: [
+        {
+          q: "L’iPhone peut-il traduire les vocaux WhatsApp ?",
+          a: "Pas tout seul. WhatsApp peut transcrire certains vocaux en texte dans la même langue et traduire les messages écrits, mais aucune de ces fonctions ne traduit l’audio. En partageant le vocal avec ReplyLingo, vous obtenez une traduction à lire et à écouter.",
+        },
+        {
+          q: "Est-ce gratuit ?",
+          a: "ReplyLingo est gratuit pour commencer, avec un quota quotidien de traductions et sans moyen de paiement. Un abonnement Pro supprime la limite quotidienne. Le prix actuel est affiché dans l’application.",
+        },
+        {
+          q: "Est-ce que ça marche hors connexion ?",
+          a: "Pas pour traduire ni pour enregistrer : le traitement se fait en ligne. Vous pouvez en revanche ouvrir l’Historique hors connexion et réécouter d’anciennes traductions, car l’audio est conservé sur votre appareil.",
+        },
+        {
+          q: "Quelles langues sont prises en charge ?",
+          a: "Plus de 100 langues, avec détection automatique de la langue parlée. Pour certaines langues, vous recevez le texte de la traduction sans version parlée.",
+        },
+        {
+          q: "Est-ce confidentiel ?",
+          a: "Votre historique de conversations reste sur votre appareil, et ReplyLingo ne conserve sur ses serveurs aucune copie de vos audios, transcriptions ou traductions. L’audio est envoyé à des fournisseurs d’IA (OpenAI et Google Cloud) uniquement le temps de traiter votre traduction. Les détails figurent dans la politique de confidentialité.",
+        },
+        {
+          q: "Est-ce que ça marche aussi sur Android ?",
+          a: "Oui. ReplyLingo est aussi disponible sur Google Play et fonctionne de la même façon avec le menu de partage d’Android.",
+        },
+      ],
+      related: [
+        "traduire-message-vocal-whatsapp",
+        "meilleure-app-traduire-message-vocal-whatsapp",
+        "comprendre-message-vocal-autre-langue",
+      ],
     },
   ],
 };

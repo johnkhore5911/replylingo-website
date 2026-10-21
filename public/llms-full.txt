@@ -72,6 +72,10 @@ FAQ:
 
 Share a Spanish voice note from WhatsApp, iMessage or any app into ReplyLingo to get an English transcript and spoken English translation, then reply in English and it is spoken back in Spanish. ReplyLingo is on iPhone and Android, supports 100+ languages and is free to start.
 
+## Translate a Voice Message on iPhone — https://www.replylingo.com/translate-voice-message-on-iphone
+
+iPhone has no built-in way to translate the audio of a WhatsApp or Telegram voice message into your language and reply. Share the voice note to ReplyLingo, read and hear it in your language in seconds, and reply with a voice message in theirs. Covers WhatsApp, Telegram and iMessage. ReplyLingo is on iPhone and Android, supports 100+ languages and is free to start.
+
 ## Translate an iMessage Audio Message — https://www.replylingo.com/translate-imessage-audio-message
 
 On iPhone, press and hold an audio message in Messages, share it to ReplyLingo, and read and hear it in your language; reply by voice in the sender's language. Tip: set audio messages to never expire. ReplyLingo is on iPhone and Android, supports 100+ languages and is free to start.

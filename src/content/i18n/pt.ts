@@ -130,7 +130,11 @@ export const pt: LocalizedLanguage = {
           a: "Sim. O ReplyLingo trata os dois do mesmo jeito: compartilhe o áudio, e ele é transcrito, traduzido e falado para você.",
         },
       ],
-      related: ["entender-audio-em-outro-idioma", "melhor-app-traduzir-audio-whatsapp"],
+      related: [
+        "entender-audio-em-outro-idioma",
+        "melhor-app-traduzir-audio-whatsapp",
+        "traduzir-audio-no-iphone",
+      ],
     },
     {
       slug: "entender-audio-em-outro-idioma",
@@ -267,7 +271,174 @@ export const pt: LocalizedLanguage = {
           a: "Não. O WhatsApp traduz mensagens de texto e pode transcrever alguns áudios no mesmo idioma, mas não transforma um áudio numa tradução falada em outro idioma.",
         },
       ],
-      related: ["traduzir-audio-whatsapp", "entender-audio-em-outro-idioma"],
+      related: [
+        "traduzir-audio-whatsapp",
+        "entender-audio-em-outro-idioma",
+        "traduzir-audio-no-iphone",
+      ],
+    },
+    {
+      slug: "traduzir-audio-no-iphone",
+      enPath: "/translate-voice-message-on-iphone",
+      navLabel: "Como traduzir um áudio no iPhone (WhatsApp, Telegram, iMessage)",
+      title: "Traduzir áudio no iPhone: WhatsApp e Telegram",
+      description:
+        "O iPhone não traduz sozinho o áudio de uma mensagem de voz. Compartilhe com o ReplyLingo, leia no seu idioma e responda com um áudio no idioma da pessoa.",
+      h1: "Como traduzir um áudio no iPhone (WhatsApp, Telegram, iMessage)",
+      subtitle:
+        "Recebeu um áudio em um idioma que você não fala? Veja o que o iPhone faz sozinho e a forma mais rápida de entender o áudio e responder.",
+      lastUpdated: "Última atualização: outubro de 2026",
+      published: "2026-10-21",
+      modified: "2026-10-21",
+      sections: [
+        {
+          title: "A resposta curta",
+          paragraphs: [
+            "O iPhone não tem nenhum recurso nativo para traduzir o som de um áudio do WhatsApp ou do Telegram para o seu idioma e responder. O jeito mais rápido é compartilhar o áudio com o ReplyLingo, ler no seu idioma em poucos segundos e responder com um áudio no idioma da outra pessoa.",
+          ],
+        },
+        {
+          title: "O que o iPhone faz e não faz sozinho",
+          paragraphs: [
+            "O iPhone e os apps de mensagem já fazem algumas coisas parecidas, mas nenhuma traduz um áudio para o seu idioma e deixa você responder por voz.",
+          ],
+          bullets: [
+            "As transcrições de áudios do WhatsApp transformam a voz em texto, mas no mesmo idioma em que a pessoa falou. Um áudio em inglês continua sendo texto em inglês, e o WhatsApp aceita só um conjunto limitado de idiomas nesse recurso.",
+            "A tradução de mensagens do WhatsApp funciona para mensagens de texto, não para áudios.",
+            "O app Tradutor da Apple funciona com texto digitado e conversas faladas ao vivo. Ele não foi feito para pegar um áudio recebido no WhatsApp ou no Telegram e traduzir.",
+            "Copiar a transcrição para um tradutor de texto só funciona se você já entende o idioma original, e não permite responder por voz.",
+          ],
+        },
+        {
+          title: "Como traduzir um áudio do WhatsApp no iPhone",
+          numbered: true,
+          bullets: [
+            "Instale o ReplyLingo pela App Store. Não precisa criar conta: dá para continuar como convidado.",
+            "No WhatsApp, mantenha o áudio pressionado, toque em Compartilhar ou Encaminhar e escolha o ReplyLingo na folha de compartilhamento.",
+            "O ReplyLingo detecta sozinho o idioma falado, então você não precisa saber qual é.",
+            "Leia a transcrição e ouça a tradução no seu idioma. Normalmente leva poucos segundos.",
+            "Grave sua resposta no seu próprio idioma.",
+            "O ReplyLingo traduz e fala a resposta no idioma da outra pessoa. Envie o áudio de volta para a conversa.",
+          ],
+          screenshots: [
+            {
+              src: "/screenshots/share-directly-from-whatsapp.webp",
+              width: 900,
+              height: 1957,
+              alt: "Compartilhando um áudio do WhatsApp com o ReplyLingo no iPhone",
+              caption: "Compartilhe o áudio a partir do WhatsApp.",
+            },
+            {
+              src: "/app-screenshots/translate-screen.webp",
+              width: 221,
+              height: 479,
+              alt: "ReplyLingo no iPhone mostrando um áudio do WhatsApp traduzido, com o botão para ouvir a tradução",
+              caption: "Leia e ouça no seu idioma.",
+            },
+            {
+              src: "/app-screenshots/record-screen.webp",
+              width: 221,
+              height: 479,
+              alt: "Gravando uma resposta por voz no ReplyLingo no iPhone para enviar no idioma da outra pessoa",
+              caption: "Grave sua resposta no seu idioma.",
+            },
+          ],
+        },
+        {
+          title: "Traduzir um áudio do Telegram no iPhone",
+          paragraphs: [
+            "Os passos são os mesmos. No Telegram, mantenha o áudio pressionado, escolha Encaminhar ou Compartilhar e selecione o ReplyLingo. Você recebe a transcrição e a tradução em voz, e pode devolver sua resposta traduzida pelo Telegram.",
+            "O ReplyLingo funciona com qualquer app que permita compartilhar um arquivo de áudio, então serve também para áudios de grupos e canais.",
+          ],
+          links: [
+            {
+              href: "/translate-telegram-voice-message",
+              label: "Guia completo: traduzir áudios do Telegram (em inglês)",
+            },
+          ],
+        },
+        {
+          title: "Traduzir um áudio do iMessage no iPhone",
+          paragraphs: [
+            "No app Mensagens, toque em Manter no áudio para que ele não expire. Depois mantenha-o pressionado, compartilhe e escolha o ReplyLingo. A tradução aparece no seu idioma e você pode responder por voz no idioma de quem escreveu.",
+          ],
+          links: [
+            {
+              href: "/translate-imessage-audio-message",
+              label: "Guia completo: traduzir um áudio do iMessage (em inglês)",
+            },
+          ],
+        },
+        {
+          title: "Responda com um áudio no idioma da pessoa",
+          paragraphs: [
+            "Entender a mensagem é só metade do caminho. A maioria das ferramentas para na tradução e deixa você digitar e traduzir a resposta por conta própria.",
+            "Com o ReplyLingo, você grava a resposta no seu idioma. Ela é traduzida e falada no idioma da outra pessoa, então o que você envia é um áudio de verdade, e não um bloco de texto. Quem recebe ouve a resposta no próprio idioma.",
+          ],
+        },
+        {
+          title: "Dicas para traduções mais claras",
+          bullets: [
+            "Áudios curtos e sobre um só assunto são traduzidos melhor que os longos. Se puder, peça para dividir uma ideia longa em dois áudios.",
+            "Barulho de fundo reduz a precisão, como em qualquer sistema de voz para texto. Um áudio gravado num lugar silencioso dá resultados melhores.",
+            "Para assuntos importantes, como dinheiro, saúde ou questões jurídicas, confirme os detalhes principais com quem enviou.",
+            "Ao gravar a resposta, fale naturalmente e em ritmo normal. Não precisa falar devagar nem usar palavras simples.",
+          ],
+        },
+        {
+          title: "Recursos nativos do iPhone x ReplyLingo",
+          table: {
+            minWidth: "30rem",
+            headers: ["Recurso", "Recursos nativos do iPhone", "ReplyLingo"],
+            rows: [
+              ["Traduzir um áudio recebido", "Não", "Sim"],
+              [
+                "Idiomas",
+                "Transcrições: um conjunto limitado, só no mesmo idioma",
+                "Mais de 100, detectados automaticamente",
+              ],
+              ["Tradução falada em voz alta", "Não", "Sim"],
+              ["Resposta por voz no idioma dela", "Não", "Sim"],
+              [
+                "Funciona com WhatsApp e Telegram",
+                "Só transcrições no WhatsApp",
+                "Sim, pela folha de compartilhamento",
+              ],
+            ],
+          },
+        },
+      ],
+      faqs: [
+        {
+          q: "O iPhone consegue traduzir áudios do WhatsApp?",
+          a: "Sozinho, não. O WhatsApp pode transcrever alguns áudios em texto no mesmo idioma e traduzir mensagens digitadas, mas nenhum dos dois recursos traduz o áudio. Ao compartilhar o áudio com o ReplyLingo, você recebe uma tradução para ler e ouvir.",
+        },
+        {
+          q: "É grátis?",
+          a: "O ReplyLingo é grátis para começar, com um limite diário de traduções e sem precisar de dados de pagamento. A assinatura Pro tira o limite diário. O preço atual aparece no app.",
+        },
+        {
+          q: "Funciona offline?",
+          a: "Para traduzir e gravar, não: o processamento é feito online. Mas você pode abrir o Histórico offline e ouvir de novo traduções anteriores, porque o áudio fica guardado no seu aparelho.",
+        },
+        {
+          q: "Quais idiomas são aceitos?",
+          a: "Mais de 100 idiomas, com detecção automática do idioma falado. Em alguns idiomas você recebe o texto da tradução, sem versão falada.",
+        },
+        {
+          q: "É privado?",
+          a: "O histórico das suas conversas fica no seu aparelho, e o ReplyLingo não guarda nos servidores uma cópia dos seus áudios, transcrições ou traduções. O áudio é enviado a provedores de IA (OpenAI e Google Cloud) apenas enquanto a tradução é processada. Os detalhes estão na política de privacidade.",
+        },
+        {
+          q: "Funciona também no Android?",
+          a: "Sim. O ReplyLingo também está no Google Play e funciona do mesmo jeito pelo menu de compartilhamento do Android.",
+        },
+      ],
+      related: [
+        "traduzir-audio-whatsapp",
+        "melhor-app-traduzir-audio-whatsapp",
+        "entender-audio-em-outro-idioma",
+      ],
     },
   ],
 };

@@ -49,6 +49,11 @@ const guides = [
     body: "Spanish voice note from family, a nanny or a contractor? Hear it in English and reply by voice in Spanish.",
   },
   {
+    to: "/translate-voice-message-on-iphone",
+    title: "How to Translate a Voice Message on iPhone",
+    body: "What iPhone can and can't do on its own, and how to translate a WhatsApp, Telegram or iMessage voice note and reply by voice.",
+  },
+  {
     to: "/translate-imessage-audio-message",
     title: "Translate an iMessage Audio Message",
     body: "Translate an audio message from the iPhone Messages app and reply by voice in the sender's language.",

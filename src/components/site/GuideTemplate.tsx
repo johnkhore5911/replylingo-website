@@ -156,7 +156,7 @@ export function guideHead(c: GuideConfig) {
   };
 }
 
-function NumberedSteps({ items }: { items: readonly string[] }) {
+export function NumberedSteps({ items }: { items: readonly string[] }) {
   return (
     <ol className="space-y-3">
       {items.map((item, i) => (
