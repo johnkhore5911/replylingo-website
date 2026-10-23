@@ -1,5 +1,6 @@
 import type { LocalizedLanguage } from "./types";
 import { nlBatch1 } from "./batch1/nl";
+import { nlBatch2 } from "./batch2/nl";
 
 export const nl: LocalizedLanguage = {
   lang: "nl",
@@ -133,6 +134,8 @@ export const nl: LocalizedLanguage = {
         "whatsapp-spraakbericht-naar-tekst",
         "whatsapp-spraakbericht-vertalen-android",
         "spraakbericht-vertalen",
+        "telegram-spraakbericht-vertalen",
+        "spraakbericht-vertaler-familie",
       ],
     },
     {
@@ -443,8 +446,11 @@ export const nl: LocalizedLanguage = {
         "beste-app-whatsapp-spraakberichten-vertalen",
         "spraakbericht-in-andere-taal-begrijpen",
         "whatsapp-spraakbericht-vertalen-android",
+        "spraakmemo-of-audiobestand-vertalen",
+        "imessage-audiobericht-vertalen",
       ],
     },
     ...nlBatch1,
+    ...nlBatch2,
   ],
 };

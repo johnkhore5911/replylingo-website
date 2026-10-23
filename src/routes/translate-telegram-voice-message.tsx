@@ -1,4 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { absoluteUrl } from "../lib/site";
+import { hreflangSet } from "../content/i18n";
 import { GuideTemplate, guideHead, type GuideConfig } from "../components/site/GuideTemplate";
 import { APP_SCREEN } from "../content/appScreens";
 
@@ -12,6 +14,20 @@ const config: GuideConfig = {
   heading: "Translate Telegram voice messages",
   subtitle:
     "Someone sent you a Telegram voice message in a language you don't speak. Here's the quickest way to understand it and answer back.",
+  lastUpdated: "Last updated: October 2026",
+  published: "2026-10-23",
+  modified: "2026-10-23",
+  howTo: {
+    name: "How to translate a Telegram voice message",
+    steps: [
+      "Install ReplyLingo from the App Store or Google Play.",
+      "Open the Telegram chat that contains the voice message.",
+      "Tap and hold the voice message, then choose Forward or Share.",
+      "Select ReplyLingo from your phone's share sheet.",
+      "Read the transcript and listen to the translation in your language.",
+      "Record a reply in your own language and send the translated audio back through Telegram.",
+    ],
+  },
   shortAnswer:
     "To translate Telegram voice messages, share the voice message from Telegram into ReplyLingo, an app for iPhone and Android that is free to start. ReplyLingo transcribes the audio, translates it into your language and reads the translation aloud, usually in a few seconds. You can then record a reply in your own language and send it back, translated, through your phone's share sheet.",
   sections: [
@@ -162,6 +178,9 @@ const config: GuideConfig = {
 };
 
 export const Route = createFileRoute("/translate-telegram-voice-message")({
-  head: () => guideHead(config),
+  head: () => {
+    const head = guideHead(config);
+    return { ...head, links: [...head.links, ...hreflangSet(absoluteUrl, config.path)] };
+  },
   component: () => <GuideTemplate config={config} />,
 });

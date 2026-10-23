@@ -1,5 +1,6 @@
 import type { LocalizedLanguage } from "./types";
 import { frBatch1 } from "./batch1/fr";
+import { frBatch2 } from "./batch2/fr";
 
 export const fr: LocalizedLanguage = {
   lang: "fr",
@@ -133,6 +134,8 @@ export const fr: LocalizedLanguage = {
         "message-vocal-whatsapp-en-texte",
         "traduire-message-vocal-whatsapp-android",
         "comment-traduire-un-message-vocal",
+        "traduire-message-vocal-telegram",
+        "traducteur-message-vocal-famille",
       ],
     },
     {
@@ -443,8 +446,11 @@ export const fr: LocalizedLanguage = {
         "meilleure-app-traduire-message-vocal-whatsapp",
         "comprendre-message-vocal-autre-langue",
         "traduire-message-vocal-whatsapp-android",
+        "traduire-memo-vocal-ou-fichier-audio",
+        "traduire-message-audio-imessage",
       ],
     },
     ...frBatch1,
+    ...frBatch2,
   ],
 };

@@ -73,8 +73,12 @@ const config: GuideConfig = {
             "Tap Keep on the audio message so it doesn't expire, then press and hold it, share it and choose ReplyLingo.",
           ],
           [
-            "Instagram and other apps",
-            "If the app lets you share or save the audio, use that option and choose ReplyLingo. Menu wording varies by app version.",
+            "Signal",
+            "Save the voice message from the chat's media list, then share the saved file to ReplyLingo.",
+          ],
+          [
+            "Instagram, Messenger, Viber",
+            "These apps document no Save or Share for a received voice message. Ask for a resend through another app, or use the per-app guides below.",
           ],
         ],
       },
@@ -82,6 +86,22 @@ const config: GuideConfig = {
         { to: "/translate-whatsapp-voice-message", label: "Guide: WhatsApp voice messages" },
         { to: "/translate-telegram-voice-message", label: "Guide: Telegram voice messages" },
         { to: "/translate-imessage-audio-message", label: "Guide: iMessage audio messages" },
+      ],
+    },
+    {
+      title: "Guides for each app",
+      paragraphs: [
+        "Each app stores and shares voice messages differently. These guides say what each one does and how to get the audio into ReplyLingo.",
+      ],
+      links: [
+        { to: "/translate-instagram-voice-message", label: "Instagram voice messages" },
+        { to: "/translate-messenger-voice-message", label: "Facebook Messenger voice messages" },
+        { to: "/translate-viber-voice-message", label: "Viber voice messages" },
+        { to: "/translate-signal-voice-message", label: "Signal voice messages" },
+        {
+          to: "/translate-audio-file-or-voice-memo",
+          label: "A voice memo or audio file",
+        },
       ],
     },
     {

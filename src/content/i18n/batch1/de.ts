@@ -366,6 +366,18 @@ export const deBatch1: LocalizedPage[] = [
           "Ohne App kannst du die Sprachnachricht abspielen, abtippen und in einen Textübersetzer einfügen. Das ist kostenlos, klappt aber nur, wenn du die Sprache schon größtenteils verstehst, dauert viel länger und lässt dich nicht per Sprache antworten.",
         ],
       },
+      {
+        title: "Anleitungen pro App",
+        paragraphs: ["Jede App speichert und teilt Sprachnachrichten anders. Diese Anleitungen zeigen, was jede kann und wie das Audio zu ReplyLingo kommt."],
+        links: [
+          { href: "/de/instagram-sprachnachricht-uebersetzen", label: "Instagram-Sprachnachricht übersetzen" },
+          { href: "/de/messenger-sprachnachricht-uebersetzen", label: "Messenger-Sprachnachricht übersetzen" },
+          { href: "/de/viber-sprachnachricht-uebersetzen", label: "Viber-Sprachnachricht übersetzen" },
+          { href: "/de/signal-sprachnachricht-uebersetzen", label: "Signal-Sprachnachricht übersetzen" },
+          { href: "/de/sprachmemo-audiodatei-uebersetzen", label: "Sprachmemo oder Audiodatei übersetzen" },
+          { href: "/de/telegram-sprachnachricht-uebersetzen", label: "Telegram-Sprachnachricht übersetzen" },
+        ],
+      },
     ],
     faqs: [
       {
@@ -393,6 +405,12 @@ export const deBatch1: LocalizedPage[] = [
       "whatsapp-sprachnachricht-uebersetzen",
       "sprachnachricht-in-anderer-sprache-verstehen",
       "auf-sprachnachricht-in-anderer-sprache-antworten",
+      "instagram-sprachnachricht-uebersetzen",
+      "messenger-sprachnachricht-uebersetzen",
+      "viber-sprachnachricht-uebersetzen",
+      "signal-sprachnachricht-uebersetzen",
+      "sprachmemo-audiodatei-uebersetzen",
+      "telegram-sprachnachricht-uebersetzen",
     ],
   },
   {

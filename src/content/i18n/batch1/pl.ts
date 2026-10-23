@@ -367,6 +367,18 @@ export const plBatch1: LocalizedPage[] = [
           "Niezależnie od tego, czy wpisujesz w wyszukiwarkę „tłumaczenie głosówki”, czy „tlumaczenie glosowki” bez polskich znaków, chodzi o ten sam sposób: udostępnić nagranie aplikacji, która je przetłumaczy.",
         ],
       },
+      {
+        title: "Poradniki dla poszczególnych aplikacji",
+        paragraphs: ["Każda aplikacja inaczej zapisuje i udostępnia wiadomości głosowe. Te poradniki pokazują, co potrafi każda i jak przekazać dźwięk do ReplyLingo."],
+        links: [
+          { href: "/pl/tlumaczenie-glosowki-instagram", label: "Jak przetłumaczyć głosówkę z Instagrama" },
+          { href: "/pl/tlumaczenie-glosowki-messenger", label: "Jak przetłumaczyć głosówkę z Messengera" },
+          { href: "/pl/tlumaczenie-glosowki-viber", label: "Jak przetłumaczyć głosówkę z Vibera" },
+          { href: "/pl/tlumaczenie-glosowki-signal", label: "Jak przetłumaczyć głosówkę z Signala" },
+          { href: "/pl/tlumaczenie-nagrania-dyktafonu-plik-audio", label: "Jak przetłumaczyć nagranie z Dyktafonu lub plik audio" },
+          { href: "/pl/tlumaczenie-glosowki-telegram", label: "Jak przetłumaczyć głosówkę z Telegrama" },
+        ],
+      },
     ],
     faqs: [
       {
@@ -394,6 +406,12 @@ export const plBatch1: LocalizedPage[] = [
       "tlumaczenie-wiadomosci-glosowej-whatsapp",
       "zrozumiec-wiadomosc-glosowa-w-obcym-jezyku",
       "odpowiedz-na-wiadomosc-glosowa-w-innym-jezyku",
+      "tlumaczenie-glosowki-instagram",
+      "tlumaczenie-glosowki-messenger",
+      "tlumaczenie-glosowki-viber",
+      "tlumaczenie-glosowki-signal",
+      "tlumaczenie-nagrania-dyktafonu-plik-audio",
+      "tlumaczenie-glosowki-telegram",
     ],
   },
   {

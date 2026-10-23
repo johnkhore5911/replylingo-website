@@ -366,6 +366,18 @@ export const itBatch1: LocalizedPage[] = [
           "Senza app puoi ascoltare il vocale, scrivere ciò che senti e incollarlo in un traduttore di testo. È gratis, ma funziona solo se capisci già buona parte della lingua, richiede molto più tempo e non ti permette di rispondere a voce.",
         ],
       },
+      {
+        title: "Guide per app",
+        paragraphs: ["Ogni app salva e condivide i vocali a modo suo. Queste guide spiegano cosa fa ciascuna e come portare l'audio in ReplyLingo."],
+        links: [
+          { href: "/it/tradurre-vocale-instagram", label: "Come tradurre un vocale di Instagram" },
+          { href: "/it/tradurre-vocale-messenger", label: "Come tradurre un vocale di Messenger" },
+          { href: "/it/tradurre-vocale-viber", label: "Come tradurre un vocale di Viber" },
+          { href: "/it/tradurre-vocale-signal", label: "Come tradurre un vocale di Signal" },
+          { href: "/it/tradurre-memo-vocale-o-file-audio", label: "Come tradurre un memo vocale o un file audio" },
+          { href: "/it/tradurre-vocale-telegram", label: "Come tradurre un vocale di Telegram" },
+        ],
+      },
     ],
     faqs: [
       {
@@ -393,6 +405,12 @@ export const itBatch1: LocalizedPage[] = [
       "tradurre-messaggio-vocale-whatsapp",
       "capire-messaggio-vocale-in-altra-lingua",
       "rispondere-a-un-vocale-in-un-altra-lingua",
+      "tradurre-vocale-instagram",
+      "tradurre-vocale-messenger",
+      "tradurre-vocale-viber",
+      "tradurre-vocale-signal",
+      "tradurre-memo-vocale-o-file-audio",
+      "tradurre-vocale-telegram",
     ],
   },
   {

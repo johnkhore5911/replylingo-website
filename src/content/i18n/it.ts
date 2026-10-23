@@ -1,5 +1,6 @@
 import type { LocalizedLanguage } from "./types";
 import { itBatch1 } from "./batch1/it";
+import { itBatch2 } from "./batch2/it";
 
 export const it: LocalizedLanguage = {
   lang: "it",
@@ -133,6 +134,8 @@ export const it: LocalizedLanguage = {
         "trascrizione-messaggi-vocali-whatsapp",
         "tradurre-messaggio-vocale-whatsapp-android",
         "come-tradurre-un-messaggio-vocale",
+        "tradurre-vocale-telegram",
+        "traduttore-vocali-famiglia",
       ],
     },
     {
@@ -443,8 +446,11 @@ export const it: LocalizedLanguage = {
         "migliore-app-tradurre-vocali-whatsapp",
         "capire-messaggio-vocale-in-altra-lingua",
         "tradurre-messaggio-vocale-whatsapp-android",
+        "tradurre-memo-vocale-o-file-audio",
+        "tradurre-messaggio-audio-imessage",
       ],
     },
     ...itBatch1,
+    ...itBatch2,
   ],
 };

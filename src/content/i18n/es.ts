@@ -1,5 +1,6 @@
 import type { LocalizedLanguage } from "./types";
 import { esBatch1 } from "./batch1/es";
+import { esBatch2 } from "./batch2/es";
 
 export const es: LocalizedLanguage = {
   lang: "es",
@@ -134,6 +135,8 @@ export const es: LocalizedLanguage = {
         "pasar-audio-de-whatsapp-a-texto",
         "traducir-audio-whatsapp-android",
         "como-traducir-un-audio",
+        "traducir-audio-de-telegram",
+        "traductor-de-audios-para-la-familia",
       ],
     },
     {
@@ -755,8 +758,11 @@ export const es: LocalizedLanguage = {
         "mejor-app-traducir-audios-whatsapp",
         "whatsapp-traducir-audios",
         "traducir-audio-whatsapp-android",
+        "traducir-nota-de-voz-o-archivo-de-audio",
+        "traducir-audio-de-imessage",
       ],
     },
     ...esBatch1,
+    ...esBatch2,
   ],
 };

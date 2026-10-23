@@ -1,5 +1,6 @@
 import type { LocalizedLanguage } from "./types";
 import { deBatch1 } from "./batch1/de";
+import { deBatch2 } from "./batch2/de";
 
 export const de: LocalizedLanguage = {
   lang: "de",
@@ -133,6 +134,8 @@ export const de: LocalizedLanguage = {
         "whatsapp-sprachnachricht-in-text-umwandeln",
         "whatsapp-sprachnachricht-uebersetzen-android",
         "sprachnachricht-uebersetzen",
+        "telegram-sprachnachricht-uebersetzen",
+        "sprachnachrichten-uebersetzer-familie",
       ],
     },
     {
@@ -510,8 +513,11 @@ export const de: LocalizedLanguage = {
         "beste-app-whatsapp-sprachnachrichten-uebersetzen",
         "sprachnachricht-in-anderer-sprache-verstehen",
         "whatsapp-sprachnachricht-uebersetzen-android",
+        "sprachmemo-audiodatei-uebersetzen",
+        "imessage-audionachricht-uebersetzen",
       ],
     },
     ...deBatch1,
+    ...deBatch2,
   ],
 };

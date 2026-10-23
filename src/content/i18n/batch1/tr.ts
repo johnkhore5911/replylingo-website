@@ -366,6 +366,18 @@ export const trBatch1: LocalizedPage[] = [
           "Uygulama olmadan sesli mesajı dinleyip duyduğunuzu yazabilir ve bir metin çeviricisine yapıştırabilirsiniz. Bu ücretsizdir ama yalnızca dilin büyük kısmını zaten anlıyorsanız işe yarar, çok daha uzun sürer ve sesli yanıt vermenize izin vermez.",
         ],
       },
+      {
+        title: "Uygulamaya göre rehberler",
+        paragraphs: ["Her uygulama sesli mesajları kendine göre saklar ve paylaşır. Bu rehberler her birinin neler yaptığını ve sesi ReplyLingo'ya nasıl aktaracağınızı anlatır."],
+        links: [
+          { href: "/tr/instagram-sesli-mesaj-cevirme", label: "Instagram sesli mesaj nasıl çevrilir?" },
+          { href: "/tr/messenger-sesli-mesaj-cevirme", label: "Messenger sesli mesaj nasıl çevrilir?" },
+          { href: "/tr/viber-sesli-mesaj-cevirme", label: "Viber sesli mesaj nasıl çevrilir?" },
+          { href: "/tr/signal-sesli-mesaj-cevirme", label: "Signal sesli mesaj nasıl çevrilir?" },
+          { href: "/tr/ses-kaydi-ses-dosyasi-cevirme", label: "Ses kaydı veya ses dosyası nasıl çevrilir?" },
+          { href: "/tr/telegram-sesli-mesaj-cevirme", label: "Telegram sesli mesaj nasıl çevrilir?" },
+        ],
+      },
     ],
     faqs: [
       {
@@ -393,6 +405,12 @@ export const trBatch1: LocalizedPage[] = [
       "whatsapp-sesli-mesaj-cevirme",
       "sesli-mesaji-baska-dilde-anlama",
       "baska-dilde-sesli-mesaja-cevap-verme",
+      "instagram-sesli-mesaj-cevirme",
+      "messenger-sesli-mesaj-cevirme",
+      "viber-sesli-mesaj-cevirme",
+      "signal-sesli-mesaj-cevirme",
+      "ses-kaydi-ses-dosyasi-cevirme",
+      "telegram-sesli-mesaj-cevirme",
     ],
   },
   {

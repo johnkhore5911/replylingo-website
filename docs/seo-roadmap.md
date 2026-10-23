@@ -28,15 +28,25 @@ Goal: get ReplyLingo recommended by ChatGPT/Copilot (Bing index) and ranking on 
 4. How to translate a voice message (any app)
 5. Reply to a voice message in another language
 
-## Batch 2 — platforms (EN + 8 languages)
+## Batch 2: platforms and localized evergreen pages: DONE (October 2026), EN + 8 languages
 
-Only build a page after confirming the app can actually receive audio from that platform.
+Research notes with sources: `docs/research/batch2-*.md`. URLs to submit: `docs/indexnow-batch2-urls.txt`.
 
-- Instagram voice message
-- Facebook Messenger voice message
-- Viber voice message
-- Signal voice message
-- Translate an audio file / voice memo (only if the app supports it)
+- Instagram voice message (`/translate-instagram-voice-message`)
+- Facebook Messenger voice message (`/translate-messenger-voice-message`)
+- Viber voice message (`/translate-viber-voice-message`)
+- Signal voice message (`/translate-signal-voice-message`)
+- Voice memo / audio file (`/translate-audio-file-or-voice-memo`): built, because the app accepts audio files
+  (Android `audio/*` intent filter, iOS share extension with one file)
+- Localized (8 languages) from the English-only pages: Telegram, iMessage audio message, voice message translator for family
+
+Honest framing used on the pages (do not "improve" this without re-checking the official help centres):
+Instagram, Messenger and Viber document no Save/Share for a received voice message on a phone, so those pages give real
+workarounds (ask for a resend, record the playback, Viber Desktop media folder) and the platforms' own same-language
+transcription. Signal documents saving the audio, so its page uses that. Re-check these help pages before the next refresh.
+
+Open items for a human: see the "could not confirm" list in the Batch 2 hand-off (real-device share tests for Signal /
+Viber Desktop files, in-app labels, localized iOS labels for Keep / Expire).
 
 ## Batch 3 — language pairs
 

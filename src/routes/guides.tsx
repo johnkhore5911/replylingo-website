@@ -129,6 +129,31 @@ const guides = [
     body: "Record your answer in your language and send it back as a voice message in theirs.",
   },
   {
+    to: "/translate-instagram-voice-message",
+    title: "Translate an Instagram Voice Message",
+    body: "What Instagram does with DM voice messages, and how to translate one with ReplyLingo.",
+  },
+  {
+    to: "/translate-messenger-voice-message",
+    title: "Translate a Facebook Messenger Voice Message",
+    body: "Messenger's Transcribe option explained, and how to get a translation.",
+  },
+  {
+    to: "/translate-viber-voice-message",
+    title: "Translate a Viber Voice Message",
+    body: "For Poland, Ukraine and Eastern Europe: what Viber offers and how to get the audio out.",
+  },
+  {
+    to: "/translate-signal-voice-message",
+    title: "Translate a Signal Voice Message",
+    body: "Save the audio from Signal on iPhone or Android, then translate it.",
+  },
+  {
+    to: "/translate-audio-file-or-voice-memo",
+    title: "Translate a Voice Memo or Audio File",
+    body: "Share a Voice Memos recording, a recorder file or an email attachment into ReplyLingo.",
+  },
+  {
     to: "/replylingo-vs-whatlingo-vs-transcriber-for-whatsapp",
     title: "ReplyLingo vs WhatLingo vs Transcriber for WhatsApp",
     body: "Features, voice replies, prices and ratings of four WhatsApp voice message translator apps.",

@@ -50,6 +50,11 @@ export const GUIDE_LINKS = [
     to: "/reply-to-voice-message-in-another-language",
     label: "Reply to a Voice Message in Another Language",
   },
+  { to: "/translate-instagram-voice-message", label: "Translate an Instagram Voice Message" },
+  { to: "/translate-messenger-voice-message", label: "Translate a Messenger Voice Message" },
+  { to: "/translate-viber-voice-message", label: "Translate a Viber Voice Message" },
+  { to: "/translate-signal-voice-message", label: "Translate a Signal Voice Message" },
+  { to: "/translate-audio-file-or-voice-memo", label: "Translate a Voice Memo or Audio File" },
   {
     to: "/replylingo-vs-whatlingo-vs-transcriber-for-whatsapp",
     label: "ReplyLingo vs WhatLingo vs Transcriber",

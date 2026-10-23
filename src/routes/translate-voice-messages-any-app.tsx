@@ -21,11 +21,11 @@ const faqs = [
   },
   {
     q: "Can I translate an Instagram DM voice note?",
-    a: "Yes, if Instagram lets you save or forward the audio file on your device — tap the voice message's options and share it to ReplyLingo. Instagram's sharing options vary slightly by app version, but the underlying audio file works the same way once it reaches your share sheet.",
+    a: "Yes, with a workaround. Instagram's Help Center describes no way to save or share a received voice message, so ReplyLingo needs the audio as a file: ask the sender to resend it through WhatsApp or Telegram, or record the message with your phone's voice recorder while it plays and share that recording. Instagram itself only shows a same-language transcript.",
   },
   {
     q: "What about iMessage voice memos or Messenger?",
-    a: "Same mechanism: use the share option on the voice message and select ReplyLingo from the share sheet. ReplyLingo doesn't care which app the audio came from — it only needs the audio file.",
+    a: "iMessage: tap Keep on the audio message, then share it to ReplyLingo. Messenger has no documented Save or Share option for voice messages, so use the same workaround as Instagram. ReplyLingo doesn't care which app the audio came from; it only needs the audio file.",
   },
   {
     q: "Why do most voice translator apps only support WhatsApp?",
@@ -124,9 +124,9 @@ function AnyAppGuide() {
           <h3 className="mt-6 text-lg font-semibold text-foreground">Instagram DMs</h3>
           <Bullets
             items={[
-              "Open the voice message's options in the DM thread.",
-              "Share or save the audio, then share it into ReplyLingo.",
-              "Instagram's exact menu wording varies by app version, but the audio file behaves the same once it reaches your share sheet.",
+              "Instagram's Help Center describes no Save or Share button for a voice message you received.",
+              "Ask the sender to resend it through WhatsApp or Telegram, or record it with your voice recorder while it plays, then share the recording to ReplyLingo.",
+              "Full walkthrough: translate an Instagram voice message (linked below).",
             ]}
           />
 
@@ -135,8 +135,8 @@ function AnyAppGuide() {
           </h3>
           <Bullets
             items={[
-              "Use the built-in Share option on the voice message or audio file.",
-              "Select ReplyLingo.",
+              "iMessage and Voice Memos: share the audio message or recording and choose ReplyLingo.",
+              "Messenger has a Transcribe option but no documented Save or Share for voice messages, so ask for a resend or record the playback.",
               "Translated audio and a spoken reply come back the same way regardless of where the original message came from.",
             ]}
           />
@@ -215,6 +215,20 @@ function AnyAppGuide() {
               {
                 to: "/how-to-translate-a-voice-message",
                 label: "How to translate a voice message, step by step",
+              },
+              {
+                to: "/translate-instagram-voice-message",
+                label: "Translate an Instagram voice message",
+              },
+              {
+                to: "/translate-messenger-voice-message",
+                label: "Translate a Facebook Messenger voice message",
+              },
+              { to: "/translate-viber-voice-message", label: "Translate a Viber voice message" },
+              { to: "/translate-signal-voice-message", label: "Translate a Signal voice message" },
+              {
+                to: "/translate-audio-file-or-voice-memo",
+                label: "Translate a voice memo or audio file",
               },
               { to: "/guides", label: "All ReplyLingo guides" },
             ].map((r) => (

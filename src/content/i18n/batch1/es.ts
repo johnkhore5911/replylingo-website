@@ -366,6 +366,18 @@ export const esBatch1: LocalizedPage[] = [
           "Sin app puedes escuchar el audio, escribir lo que oyes y pegarlo en un traductor de texto. Es gratis, pero solo funciona si ya entiendes buena parte del idioma, tarda mucho más y no te deja responder con la voz.",
         ],
       },
+      {
+        title: "Guías por aplicación",
+        paragraphs: ["Cada app guarda y comparte los audios a su manera. Estas guías explican qué hace cada una y cómo pasar el audio a ReplyLingo."],
+        links: [
+          { href: "/es/traducir-audio-de-instagram", label: "Cómo traducir un audio de Instagram" },
+          { href: "/es/traducir-audio-de-messenger", label: "Cómo traducir un audio de Messenger" },
+          { href: "/es/traducir-audio-de-viber", label: "Cómo traducir un audio de Viber" },
+          { href: "/es/traducir-audio-de-signal", label: "Cómo traducir un audio de Signal" },
+          { href: "/es/traducir-nota-de-voz-o-archivo-de-audio", label: "Cómo traducir una nota de voz o un archivo de audio" },
+          { href: "/es/traducir-audio-de-telegram", label: "Cómo traducir un audio de Telegram" },
+        ],
+      },
     ],
     faqs: [
       {
@@ -393,6 +405,12 @@ export const esBatch1: LocalizedPage[] = [
       "traducir-audio-whatsapp",
       "entender-audio-en-otro-idioma",
       "responder-audio-en-otro-idioma",
+      "traducir-audio-de-instagram",
+      "traducir-audio-de-messenger",
+      "traducir-audio-de-viber",
+      "traducir-audio-de-signal",
+      "traducir-nota-de-voz-o-archivo-de-audio",
+      "traducir-audio-de-telegram",
     ],
   },
   {

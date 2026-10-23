@@ -217,6 +217,110 @@ Share the voice message from any app that can share audio (WhatsApp, Telegram, i
 
 Record your reply in your own language in ReplyLingo; it translates it, speaks it in the sender's language, lets you preview it and sends it back through your share sheet as a voice message. The other person does not need the app.
 
+## Translate an Instagram Voice Message — https://www.replylingo.com/translate-instagram-voice-message
+
+Instagram shows a same-language transcript of DM voice messages (View transcription) and its Translate option is described for text only. It documents no Save or Share for a received voice message, so ask the sender to resend via WhatsApp or Telegram, or record the playback, then share that audio to ReplyLingo.
+
+## Translate a Facebook Messenger Voice Message — https://www.replylingo.com/translate-messenger-voice-message
+
+Messenger can transcribe a received voice message (touch and hold, Transcribe) in a listed set of languages, same-language only. Forward keeps it inside Messenger and no Save option is documented, so use a resend or a recording of the playback with ReplyLingo.
+
+## Translate a Viber Voice Message — https://www.replylingo.com/translate-viber-voice-message
+
+Viber translates text but its Help Center does not say it covers voice messages; Viber Plus offers same-language voice to text on iOS only. Voice messages received on Viber for computer are saved in a media folder; copy the file to your phone or ask for a resend, then share it to ReplyLingo.
+
+## Translate a Signal Voice Message — https://www.replylingo.com/translate-signal-voice-message
+
+Signal has no translation but lets you save a voice message (iPhone: chat settings, All Media, Audio, share icon, Save Audio; Android: Shared media, Audio, three dots, Save). Share the saved file to ReplyLingo. Saved copies are outside Signal's end-to-end encryption.
+
+## Translate a Voice Memo or Audio File — https://www.replylingo.com/translate-audio-file-or-voice-memo
+
+Share a Voice Memos recording, a recorder-app file or an email attachment to ReplyLingo on iPhone (one file at a time) or Android. Clips of about three minutes work best; a longer m4a must be trimmed first, and WAV, MP3 and Ogg are cut to the first three minutes.
+
+## Platform guides in other languages — https://www.replylingo.com/guides
+
+The Instagram, Messenger, Viber, Signal, voice memo, Telegram, iMessage and family guides, written natively for each language.
+
+### Español (es)
+- [Cómo traducir un audio de Instagram](https://www.replylingo.com/es/traducir-audio-de-instagram): Instagram convierte un audio en texto pero no lo traduce. Qué funciona de verdad y cómo traducir un audio de Instagram con ReplyLingo.
+- [Cómo traducir un audio de Messenger](https://www.replylingo.com/es/traducir-audio-de-messenger): Messenger pasa un audio a texto solo en el idioma original. Qué ofrece y cómo traducir un mensaje de voz de Messenger con ReplyLingo.
+- [Cómo traducir un audio de Viber](https://www.replylingo.com/es/traducir-audio-de-viber): Viber traduce texto pero no mensajes de voz. Cómo sacar un audio de Viber y traducirlo con ReplyLingo, por ejemplo del búlgaro o el rumano.
+- [Cómo traducir un audio de Signal](https://www.replylingo.com/es/traducir-audio-de-signal): Signal deja guardar un audio pero no lo traduce. Guárdalo y compártelo con ReplyLingo para leerlo y escucharlo en tu idioma.
+- [Cómo traducir una nota de voz o un archivo de audio](https://www.replylingo.com/es/traducir-nota-de-voz-o-archivo-de-audio): Traduce una grabación corta de Notas de voz, de tu grabadora o un archivo de audio del correo en iPhone y Android. Formatos y límites.
+- [Cómo traducir un audio de Telegram](https://www.replylingo.com/es/traducir-audio-de-telegram): Telegram traduce texto, no audios. Comparte el mensaje de voz de Telegram con ReplyLingo y responde con tu voz en tu idioma.
+- [Cómo traducir un mensaje de audio de iMessage](https://www.replylingo.com/es/traducir-audio-de-imessage): Traduce un mensaje de audio de la app Mensajes del iPhone: compártelo con ReplyLingo, léelo en tu idioma y responde con voz en el suyo.
+- [Traductor de audios para la familia](https://www.replylingo.com/es/traductor-de-audios-para-la-familia): ¿Tus abuelos, padres o primos mandan audios en un idioma que no dominas? Tradúcelos con ReplyLingo y responde con voz en el suyo.
+
+### Français (fr)
+- [Comment traduire un message vocal Instagram](https://www.replylingo.com/fr/traduire-message-vocal-instagram): Instagram transcrit un vocal mais ne le traduit pas. Ce qui marche vraiment et comment traduire un message vocal Instagram avec ReplyLingo.
+- [Comment traduire un message vocal Messenger](https://www.replylingo.com/fr/traduire-message-vocal-messenger): Messenger transcrit un vocal dans la langue d'origine seulement. Ce qu'il offre et comment traduire un message vocal Messenger avec ReplyLingo.
+- [Comment traduire un message vocal Viber](https://www.replylingo.com/fr/traduire-message-vocal-viber): Viber traduit le texte mais pas les vocaux. Comment sortir un message vocal de Viber et le traduire avec ReplyLingo, par exemple du roumain.
+- [Comment traduire un message vocal Signal](https://www.replylingo.com/fr/traduire-message-vocal-signal): Signal permet d'enregistrer un vocal mais ne le traduit pas. Enregistrez-le puis partagez-le à ReplyLingo pour le lire et l'écouter dans votre langue.
+- [Comment traduire un mémo vocal ou un fichier audio](https://www.replylingo.com/fr/traduire-memo-vocal-ou-fichier-audio): Traduisez un court enregistrement de Dictaphone, d'une appli d'enregistrement ou un fichier audio reçu par mail sur iPhone et Android. Formats et limites.
+- [Comment traduire un message vocal Telegram](https://www.replylingo.com/fr/traduire-message-vocal-telegram): Telegram traduit le texte, pas les vocaux. Partagez le message vocal Telegram à ReplyLingo et répondez à voix haute dans votre langue.
+- [Comment traduire un message audio iMessage](https://www.replylingo.com/fr/traduire-message-audio-imessage): Traduisez un message audio de l'appli Messages de l'iPhone : partagez-le à ReplyLingo, lisez-le dans votre langue et répondez à voix haute dans la sienne.
+- [Traducteur de messages vocaux pour la famille](https://www.replylingo.com/fr/traducteur-message-vocal-famille): Vos grands-parents, parents ou cousins envoient des vocaux dans une langue que vous maîtrisez mal ? Traduisez-les avec ReplyLingo et répondez dans la leur.
+
+### Deutsch (de)
+- [Instagram-Sprachnachricht übersetzen](https://www.replylingo.com/de/instagram-sprachnachricht-uebersetzen): Instagram wandelt Sprachnachrichten in Text um, übersetzt sie aber nicht. Was wirklich geht und wie du sie mit ReplyLingo übersetzt.
+- [Messenger-Sprachnachricht übersetzen](https://www.replylingo.com/de/messenger-sprachnachricht-uebersetzen): Messenger wandelt Sprachnachrichten nur in der Originalsprache in Text um. Was es bietet und wie du sie mit ReplyLingo übersetzt.
+- [Viber-Sprachnachricht übersetzen](https://www.replylingo.com/de/viber-sprachnachricht-uebersetzen): Viber übersetzt Text, aber keine Sprachnachrichten. So holst du eine Sprachnachricht aus Viber und übersetzt sie mit ReplyLingo.
+- [Signal-Sprachnachricht übersetzen](https://www.replylingo.com/de/signal-sprachnachricht-uebersetzen): Signal lässt dich Sprachnachrichten speichern, übersetzt sie aber nicht. Speichere sie und teile sie mit ReplyLingo, um sie in deiner Sprache zu hören.
+- [Sprachmemo oder Audiodatei übersetzen](https://www.replylingo.com/de/sprachmemo-audiodatei-uebersetzen): Übersetze ein kurzes Sprachmemo, eine Aufnahme oder eine Audiodatei aus einer E-Mail auf iPhone und Android. Formate und Grenzen.
+- [Telegram-Sprachnachricht übersetzen](https://www.replylingo.com/de/telegram-sprachnachricht-uebersetzen): Telegram übersetzt Text, keine Sprachnachrichten. Teile die Telegram-Sprachnachricht mit ReplyLingo und antworte per Stimme in deiner Sprache.
+- [iMessage-Audionachricht übersetzen](https://www.replylingo.com/de/imessage-audionachricht-uebersetzen): Übersetze eine Audionachricht aus der Nachrichten-App des iPhone: mit ReplyLingo teilen, in deiner Sprache lesen und per Stimme in seiner antworten.
+- [Sprachnachrichten-Übersetzer für die Familie](https://www.replylingo.com/de/sprachnachrichten-uebersetzer-familie): Großeltern, Eltern oder Verwandte schicken Sprachnachrichten in einer Sprache, die du kaum sprichst? Übersetze sie mit ReplyLingo und antworte in ihrer.
+
+### Italiano (it)
+- [Come tradurre un vocale di Instagram](https://www.replylingo.com/it/tradurre-vocale-instagram): Instagram trascrive il vocale ma non lo traduce. Cosa funziona davvero e come tradurre un messaggio vocale di Instagram con ReplyLingo.
+- [Come tradurre un vocale di Messenger](https://www.replylingo.com/it/tradurre-vocale-messenger): Messenger trascrive i vocali solo nella lingua originale. Cosa offre e come tradurre un messaggio vocale di Messenger con ReplyLingo.
+- [Come tradurre un vocale di Viber](https://www.replylingo.com/it/tradurre-vocale-viber): Viber traduce il testo ma non i vocali. Come portare fuori un messaggio vocale da Viber e tradurlo con ReplyLingo, ad esempio dal rumeno.
+- [Come tradurre un vocale di Signal](https://www.replylingo.com/it/tradurre-vocale-signal): Signal permette di salvare un vocale ma non lo traduce. Salvalo e condividilo con ReplyLingo per leggerlo e ascoltarlo nella tua lingua.
+- [Come tradurre un memo vocale o un file audio](https://www.replylingo.com/it/tradurre-memo-vocale-o-file-audio): Traduci una breve registrazione da Memo Vocali, dal registratore o un file audio ricevuto via e-mail su iPhone e Android. Formati e limiti.
+- [Come tradurre un vocale di Telegram](https://www.replylingo.com/it/tradurre-vocale-telegram): Telegram traduce il testo, non i vocali. Condividi il messaggio vocale di Telegram con ReplyLingo e rispondi a voce nella tua lingua.
+- [Come tradurre un messaggio audio di iMessage](https://www.replylingo.com/it/tradurre-messaggio-audio-imessage): Traduci un messaggio audio dell'app Messaggi su iPhone: condividilo con ReplyLingo, leggilo nella tua lingua e rispondi a voce nella sua.
+- [Traduttore di vocali per la famiglia](https://www.replylingo.com/it/traduttore-vocali-famiglia): Nonni, genitori o cugini ti mandano vocali in una lingua che parli poco? Traducili con ReplyLingo e rispondi a voce nella loro.
+
+### Nederlands (nl)
+- [Een Instagram-spraakbericht vertalen](https://www.replylingo.com/nl/instagram-spraakbericht-vertalen): Instagram zet een spraakbericht om in tekst, maar vertaalt het niet. Wat echt werkt en hoe je het met ReplyLingo vertaalt.
+- [Een Messenger-spraakbericht vertalen](https://www.replylingo.com/nl/messenger-spraakbericht-vertalen): Messenger zet spraakberichten alleen om in tekst in de oorspronkelijke taal. Wat het biedt en hoe je het met ReplyLingo vertaalt.
+- [Een Viber-spraakbericht vertalen](https://www.replylingo.com/nl/viber-spraakbericht-vertalen): Viber vertaalt tekst, maar geen spraakberichten. Zo haal je een spraakbericht uit Viber en vertaal je het met ReplyLingo.
+- [Een Signal-spraakbericht vertalen](https://www.replylingo.com/nl/signal-spraakbericht-vertalen): Met Signal kun je een spraakbericht opslaan, maar vertalen doet het niet. Sla het op en deel het met ReplyLingo om het in je taal te horen.
+- [Een spraakmemo of audiobestand vertalen](https://www.replylingo.com/nl/spraakmemo-of-audiobestand-vertalen): Vertaal een korte opname uit Dictafoon, je recorder of een audiobestand uit je mail op iPhone en Android. Formaten en limieten.
+- [Een Telegram-spraakbericht vertalen](https://www.replylingo.com/nl/telegram-spraakbericht-vertalen): Telegram vertaalt tekst, geen spraakberichten. Deel het Telegram-spraakbericht met ReplyLingo en antwoord met je stem in je eigen taal.
+- [Een iMessage-audiobericht vertalen](https://www.replylingo.com/nl/imessage-audiobericht-vertalen): Vertaal een audiobericht uit de Berichten-app van de iPhone: deel het met ReplyLingo, lees het in je eigen taal en antwoord met je stem in de zijne.
+- [Spraakbericht-vertaler voor familie](https://www.replylingo.com/nl/spraakbericht-vertaler-familie): Sturen opa, oma of ouders spraakberichten in een taal die je maar half spreekt? Vertaal ze met ReplyLingo en antwoord met je stem in de hunne.
+
+### Português (pt-BR)
+- [Como traduzir um áudio do Instagram](https://www.replylingo.com/pt/traduzir-audio-do-instagram): O Instagram transcreve o áudio, mas não traduz. O que funciona de verdade e como traduzir um áudio do Instagram com o ReplyLingo.
+- [Como traduzir um áudio do Messenger](https://www.replylingo.com/pt/traduzir-audio-do-messenger): O Messenger transcreve áudios só no idioma original. O que ele oferece e como traduzir uma mensagem de voz do Messenger com o ReplyLingo.
+- [Como traduzir um áudio do Viber](https://www.replylingo.com/pt/traduzir-audio-do-viber): O Viber traduz texto, mas não áudios. Como tirar um áudio do Viber e traduzir com o ReplyLingo, por exemplo do ucraniano ou do romeno.
+- [Como traduzir um áudio do Signal](https://www.replylingo.com/pt/traduzir-audio-do-signal): O Signal permite salvar um áudio, mas não traduz. Salve e compartilhe com o ReplyLingo para ler e ouvir no seu idioma.
+- [Como traduzir uma gravação de voz ou arquivo de áudio](https://www.replylingo.com/pt/traduzir-gravacao-ou-arquivo-de-audio): Traduza uma gravação curta do app de gravação, do gravador ou um arquivo de áudio recebido por e-mail no iPhone e no Android. Formatos e limites.
+- [Como traduzir um áudio do Telegram](https://www.replylingo.com/pt/traduzir-audio-do-telegram): O Telegram traduz texto, não áudios. Compartilhe a mensagem de voz do Telegram com o ReplyLingo e responda por voz no seu idioma.
+- [Como traduzir uma mensagem de áudio do iMessage](https://www.replylingo.com/pt/traduzir-audio-do-imessage): Traduza uma mensagem de áudio do app Mensagens do iPhone: compartilhe com o ReplyLingo, leia no seu idioma e responda por voz no dele.
+- [Tradutor de áudios para a família](https://www.replylingo.com/pt/tradutor-de-audios-para-a-familia): Avós, pais ou primos mandam áudios em um idioma que você domina pouco? Traduza com o ReplyLingo e responda por voz no idioma deles.
+
+### Türkçe (tr)
+- [Instagram sesli mesaj nasıl çevrilir?](https://www.replylingo.com/tr/instagram-sesli-mesaj-cevirme): Instagram sesli mesajı yazıya döker ama çevirmez. Gerçekten işe yarayan yöntemler ve ReplyLingo ile Instagram sesli mesajı çevirme.
+- [Messenger sesli mesaj nasıl çevrilir?](https://www.replylingo.com/tr/messenger-sesli-mesaj-cevirme): Messenger sesli mesajı yalnızca orijinal dilde yazıya döker. Neler sunduğu ve ReplyLingo ile Messenger sesli mesajını çevirme.
+- [Viber sesli mesaj nasıl çevrilir?](https://www.replylingo.com/tr/viber-sesli-mesaj-cevirme): Viber metni çevirir ama sesli mesajları çevirmez. Viber'daki sesli mesajı dışarı çıkarıp ReplyLingo ile çevirmenin yolları.
+- [Signal sesli mesaj nasıl çevrilir?](https://www.replylingo.com/tr/signal-sesli-mesaj-cevirme): Signal sesli mesajı kaydetmenize izin verir ama çevirmez. Kaydedip ReplyLingo ile paylaşın, kendi dilinizde okuyun ve dinleyin.
+- [Ses kaydı veya ses dosyası nasıl çevrilir?](https://www.replylingo.com/tr/ses-kaydi-ses-dosyasi-cevirme): iPhone ve Android'de kısa bir ses kaydını veya e-postadaki ses dosyasını çevirin: paylaşın, okuyun, dinleyin. Biçimler ve sınırlar.
+- [Telegram sesli mesaj nasıl çevrilir?](https://www.replylingo.com/tr/telegram-sesli-mesaj-cevirme): Telegram metni çevirir, sesli mesajları çevirmez. Telegram sesli mesajını ReplyLingo ile paylaşın ve kendi dilinizde sesli cevap verin.
+- [iMessage sesli mesaj nasıl çevrilir?](https://www.replylingo.com/tr/imessage-sesli-mesaj-cevirme): iPhone'daki Mesajlar uygulamasından gelen ses mesajını çevirin: ReplyLingo ile paylaşın, kendi dilinizde okuyun, onun dilinde sesli cevap verin.
+- [Aile için sesli mesaj çevirici](https://www.replylingo.com/tr/aile-icin-sesli-mesaj-ceviri): Anneanne, anne baba ya da akrabalar iyi bilmediğiniz bir dilde sesli mesaj mı gönderiyor? ReplyLingo ile çevirin, onların dilinde sesli cevap verin.
+
+### Polski (pl)
+- [Jak przetłumaczyć głosówkę z Instagrama](https://www.replylingo.com/pl/tlumaczenie-glosowki-instagram): Instagram zamienia głosówkę na tekst, ale jej nie tłumaczy. Co naprawdę działa i jak przetłumaczyć głosówkę z Instagrama w ReplyLingo.
+- [Jak przetłumaczyć głosówkę z Messengera](https://www.replylingo.com/pl/tlumaczenie-glosowki-messenger): Messenger zamienia głosówkę na tekst tylko w języku nagrania. Co oferuje i jak przetłumaczyć wiadomość głosową z Messengera w ReplyLingo.
+- [Jak przetłumaczyć głosówkę z Vibera](https://www.replylingo.com/pl/tlumaczenie-glosowki-viber): Viber tłumaczy tekst, ale nie głosówki. Jak wyciągnąć wiadomość głosową z Vibera i przetłumaczyć ją w ReplyLingo, np. z ukraińskiego na polski.
+- [Jak przetłumaczyć głosówkę z Signala](https://www.replylingo.com/pl/tlumaczenie-glosowki-signal): Signal pozwala zapisać głosówkę, ale jej nie tłumaczy. Zapisz nagranie i udostępnij je ReplyLingo, by przeczytać i usłyszeć tłumaczenie.
+- [Jak przetłumaczyć nagranie z Dyktafonu lub plik audio](https://www.replylingo.com/pl/tlumaczenie-nagrania-dyktafonu-plik-audio): Przetłumacz krótkie nagranie z Dyktafonu, aplikacji nagrywającej lub plik audio z maila na iPhonie i Androidzie. Formaty i limity.
+- [Jak przetłumaczyć głosówkę z Telegrama](https://www.replylingo.com/pl/tlumaczenie-glosowki-telegram): Telegram tłumaczy tekst, ale nie głosówki. Udostępnij wiadomość głosową z Telegrama aplikacji ReplyLingo i odpowiedz głosem po swojemu.
+- [Jak przetłumaczyć wiadomość audio z iMessage](https://www.replylingo.com/pl/tlumaczenie-wiadomosci-audio-imessage): Przetłumacz wiadomość audio z aplikacji Wiadomości na iPhonie: udostępnij ją ReplyLingo, przeczytaj po swojemu i odpowiedz głosem w jego języku.
+- [Tłumacz głosówek dla rodziny](https://www.replylingo.com/pl/tlumacz-glosowek-dla-rodziny): Babcia, rodzice czy kuzyni wysyłają głosówki w języku, którego nie znasz dość dobrze? Tłumacz je w ReplyLingo i odpowiadaj głosem w ich języku.
+
 ## Support / FAQ — https://www.replylingo.com/support
 
 - How do I translate voice messages? Open ReplyLingo, import or record the voice message, pick your target language and tap translate.

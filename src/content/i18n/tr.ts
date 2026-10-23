@@ -1,5 +1,6 @@
 import type { LocalizedLanguage } from "./types";
 import { trBatch1 } from "./batch1/tr";
+import { trBatch2 } from "./batch2/tr";
 
 export const tr: LocalizedLanguage = {
   lang: "tr",
@@ -133,6 +134,8 @@ export const tr: LocalizedLanguage = {
         "whatsapp-sesli-mesaji-yaziya-dokme",
         "whatsapp-sesli-mesaj-cevirme-android",
         "sesli-mesaj-nasil-cevrilir",
+        "telegram-sesli-mesaj-cevirme",
+        "aile-icin-sesli-mesaj-ceviri",
       ],
     },
     {
@@ -443,8 +446,11 @@ export const tr: LocalizedLanguage = {
         "whatsapp-sesli-mesaj-ceviri-uygulamasi",
         "sesli-mesaji-baska-dilde-anlama",
         "whatsapp-sesli-mesaj-cevirme-android",
+        "ses-kaydi-ses-dosyasi-cevirme",
+        "imessage-sesli-mesaj-cevirme",
       ],
     },
     ...trBatch1,
+    ...trBatch2,
   ],
 };

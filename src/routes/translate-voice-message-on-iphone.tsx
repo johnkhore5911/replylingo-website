@@ -178,6 +178,14 @@ const config: GuideConfig = {
       to: "/translate-whatsapp-voice-message-android",
       label: "Translate a WhatsApp voice message on Android",
     },
+    {
+      to: "/translate-audio-file-or-voice-memo",
+      label: "Translate a Voice Memos recording or audio file",
+    },
+    {
+      to: "/translate-imessage-audio-message",
+      label: "Translate an iMessage audio message",
+    },
   ],
   ctaTitle: "Translate your next voice message on iPhone",
 };

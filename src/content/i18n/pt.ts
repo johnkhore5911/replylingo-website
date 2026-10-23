@@ -1,5 +1,6 @@
 import type { LocalizedLanguage } from "./types";
 import { ptBatch1 } from "./batch1/pt";
+import { ptBatch2 } from "./batch2/pt";
 
 export const pt: LocalizedLanguage = {
   lang: "pt",
@@ -138,6 +139,8 @@ export const pt: LocalizedLanguage = {
         "audio-do-whatsapp-para-texto",
         "traduzir-audio-whatsapp-android",
         "como-traduzir-um-audio",
+        "traduzir-audio-do-telegram",
+        "tradutor-de-audios-para-a-familia",
       ],
     },
     {
@@ -448,8 +451,11 @@ export const pt: LocalizedLanguage = {
         "melhor-app-traduzir-audio-whatsapp",
         "entender-audio-em-outro-idioma",
         "traduzir-audio-whatsapp-android",
+        "traduzir-gravacao-ou-arquivo-de-audio",
+        "traduzir-audio-do-imessage",
       ],
     },
     ...ptBatch1,
+    ...ptBatch2,
   ],
 };

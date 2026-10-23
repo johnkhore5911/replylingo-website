@@ -362,6 +362,18 @@ export const nlBatch1: LocalizedPage[] = [
           "Zonder app kun je het spraakbericht afspelen, uittypen wat je hoort en in een tekstvertaler plakken. Dat is gratis, maar het werkt alleen als je de taal al grotendeels begrijpt, kost veel meer tijd en laat je niet met je stem antwoorden.",
         ],
       },
+      {
+        title: "Gidsen per app",
+        paragraphs: ["Elke app bewaart en deelt spraakberichten op een eigen manier. Deze gidsen laten zien wat elke app doet en hoe de audio bij ReplyLingo komt."],
+        links: [
+          { href: "/nl/instagram-spraakbericht-vertalen", label: "Een Instagram-spraakbericht vertalen" },
+          { href: "/nl/messenger-spraakbericht-vertalen", label: "Een Messenger-spraakbericht vertalen" },
+          { href: "/nl/viber-spraakbericht-vertalen", label: "Een Viber-spraakbericht vertalen" },
+          { href: "/nl/signal-spraakbericht-vertalen", label: "Een Signal-spraakbericht vertalen" },
+          { href: "/nl/spraakmemo-of-audiobestand-vertalen", label: "Een spraakmemo of audiobestand vertalen" },
+          { href: "/nl/telegram-spraakbericht-vertalen", label: "Een Telegram-spraakbericht vertalen" },
+        ],
+      },
     ],
     faqs: [
       {
@@ -389,6 +401,12 @@ export const nlBatch1: LocalizedPage[] = [
       "whatsapp-spraakbericht-vertalen",
       "spraakbericht-in-andere-taal-begrijpen",
       "antwoorden-op-spraakbericht-in-andere-taal",
+      "instagram-spraakbericht-vertalen",
+      "messenger-spraakbericht-vertalen",
+      "viber-spraakbericht-vertalen",
+      "signal-spraakbericht-vertalen",
+      "spraakmemo-of-audiobestand-vertalen",
+      "telegram-spraakbericht-vertalen",
     ],
   },
   {

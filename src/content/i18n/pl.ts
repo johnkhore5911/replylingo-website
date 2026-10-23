@@ -1,5 +1,6 @@
 import type { LocalizedLanguage } from "./types";
 import { plBatch1 } from "./batch1/pl";
+import { plBatch2 } from "./batch2/pl";
 
 export const pl: LocalizedLanguage = {
   lang: "pl",
@@ -133,6 +134,8 @@ export const pl: LocalizedLanguage = {
         "wiadomosc-glosowa-na-tekst",
         "tlumaczenie-wiadomosci-glosowej-whatsapp-android",
         "jak-przetlumaczyc-wiadomosc-glosowa",
+        "tlumaczenie-glosowki-telegram",
+        "tlumacz-glosowek-dla-rodziny",
       ],
     },
     {
@@ -510,8 +513,11 @@ export const pl: LocalizedLanguage = {
         "najlepsza-aplikacja-tlumacz-glosowek-whatsapp",
         "zrozumiec-wiadomosc-glosowa-w-obcym-jezyku",
         "tlumaczenie-wiadomosci-glosowej-whatsapp-android",
+        "tlumaczenie-nagrania-dyktafonu-plik-audio",
+        "tlumaczenie-wiadomosci-audio-imessage",
       ],
     },
     ...plBatch1,
+    ...plBatch2,
   ],
 };

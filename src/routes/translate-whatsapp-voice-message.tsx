@@ -259,6 +259,18 @@ function GuidePage() {
               Translate voice messages from any app
             </Link>
             <Link
+              to="/translate-instagram-voice-message"
+              className="font-medium text-primary underline"
+            >
+              Voice message on Instagram?
+            </Link>
+            <Link
+              to="/translate-viber-voice-message"
+              className="font-medium text-primary underline"
+            >
+              Voice message on Viber?
+            </Link>
+            <Link
               to="/understand-voice-message-in-another-language"
               className="font-medium text-primary underline"
             >

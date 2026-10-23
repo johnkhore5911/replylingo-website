@@ -1,4 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { absoluteUrl } from "../lib/site";
+import { hreflangSet } from "../content/i18n";
 import { GuideTemplate, guideHead, type GuideConfig } from "../components/site/GuideTemplate";
 import { APP_SCREEN } from "../content/appScreens";
 
@@ -12,6 +14,20 @@ const config: GuideConfig = {
   heading: "Translate an iMessage audio message on iPhone",
   subtitle:
     "Someone sent you an audio message in Messages, in a language you don't speak. Here's how to understand it and answer back, right on your iPhone.",
+  lastUpdated: "Last updated: October 2026",
+  published: "2026-10-23",
+  modified: "2026-10-23",
+  howTo: {
+    name: "How to translate an iMessage audio message on iPhone",
+    steps: [
+      "Download ReplyLingo from the App Store and continue as a guest.",
+      "In Messages, tap Keep on the audio message so it doesn't expire.",
+      "Press and hold the audio message and share it.",
+      "Choose ReplyLingo from the iOS share sheet.",
+      "Read the transcript and listen to the translation in your language.",
+      "Record a reply in your own language and share the translated audio back into the conversation.",
+    ],
+  },
   shortAnswer:
     "To translate an iMessage audio message on iPhone, share the audio message from the Messages app into ReplyLingo, a voice message translator for iPhone that is free to start. ReplyLingo transcribes the audio, translates it into your language and reads the translation aloud in a few seconds, in 100+ languages. You can then record a reply in your own language and ReplyLingo translates and speaks it in the other person's language, ready to send back in Messages.",
   sections: [
@@ -67,7 +83,7 @@ const config: GuideConfig = {
     {
       title: "Works beyond iMessage too",
       paragraphs: [
-        "The same steps work for voice notes from WhatsApp, Telegram, Instagram, Messenger and any app that can share an audio file. ReplyLingo detects the spoken language automatically across 100+ languages, and your conversation history stays on your device.",
+        "The same steps work for voice notes from WhatsApp, Telegram, Signal and any app that can share an audio file. For Instagram and Messenger, which document no Save or Share for voice messages, see the dedicated guides. ReplyLingo detects the spoken language automatically across 100+ languages, and your conversation history stays on your device.",
       ],
     },
   ],
@@ -123,6 +139,9 @@ const config: GuideConfig = {
 };
 
 export const Route = createFileRoute("/translate-imessage-audio-message")({
-  head: () => guideHead(config),
+  head: () => {
+    const head = guideHead(config);
+    return { ...head, links: [...head.links, ...hreflangSet(absoluteUrl, config.path)] };
+  },
   component: () => <GuideTemplate config={config} />,
 });
