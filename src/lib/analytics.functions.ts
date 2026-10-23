@@ -40,12 +40,13 @@ export const getUserJourney = createServerFn({ method: "GET" })
 
 export const getAiUsage = createServerFn({ method: "GET" })
   .validator((data: unknown) => {
-    const input = (data ?? {}) as { tz?: unknown };
-    return { tz: typeof input.tz === "string" ? input.tz : undefined };
+    const input = (data ?? {}) as { tz?: unknown; days?: unknown };
+    const days = typeof input.days === "number" && input.days > 0 ? Math.min(Math.floor(input.days), 90) : 14;
+    return { tz: typeof input.tz === "string" ? input.tz : undefined, days };
   })
   .handler(async ({ data }) => {
     await requireAdminSession();
-    return fetchAiUsage(data.tz, "14");
+    return fetchAiUsage(data.tz, String(data.days));
   });
 
 export const getTrafficReport = createServerFn({ method: "GET" })
