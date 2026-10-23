@@ -1,4 +1,5 @@
 import type { LocalizedLanguage } from "./types";
+import { frBatch1 } from "./batch1/fr";
 
 export const fr: LocalizedLanguage = {
   lang: "fr",
@@ -129,6 +130,9 @@ export const fr: LocalizedLanguage = {
         "comprendre-message-vocal-autre-langue",
         "meilleure-app-traduire-message-vocal-whatsapp",
         "traduire-message-vocal-iphone",
+        "message-vocal-whatsapp-en-texte",
+        "traduire-message-vocal-whatsapp-android",
+        "comment-traduire-un-message-vocal",
       ],
     },
     {
@@ -195,7 +199,12 @@ export const fr: LocalizedLanguage = {
           a: "Gratuit pour commencer, avec une limite de traductions. L’abonnement Pro lève la limite et se règle via l’App Store ou Google Play.",
         },
       ],
-      related: ["traduire-message-vocal-whatsapp", "meilleure-app-traduire-message-vocal-whatsapp"],
+      related: [
+        "traduire-message-vocal-whatsapp",
+        "meilleure-app-traduire-message-vocal-whatsapp",
+        "repondre-message-vocal-autre-langue",
+        "traducteur-relation-a-distance",
+      ],
     },
     {
       slug: "meilleure-app-traduire-message-vocal-whatsapp",
@@ -433,7 +442,9 @@ export const fr: LocalizedLanguage = {
         "traduire-message-vocal-whatsapp",
         "meilleure-app-traduire-message-vocal-whatsapp",
         "comprendre-message-vocal-autre-langue",
+        "traduire-message-vocal-whatsapp-android",
       ],
     },
+    ...frBatch1,
   ],
 };

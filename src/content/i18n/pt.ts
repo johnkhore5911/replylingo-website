@@ -1,4 +1,5 @@
 import type { LocalizedLanguage } from "./types";
+import { ptBatch1 } from "./batch1/pt";
 
 export const pt: LocalizedLanguage = {
   lang: "pt",
@@ -134,6 +135,9 @@ export const pt: LocalizedLanguage = {
         "entender-audio-em-outro-idioma",
         "melhor-app-traduzir-audio-whatsapp",
         "traduzir-audio-no-iphone",
+        "audio-do-whatsapp-para-texto",
+        "traduzir-audio-whatsapp-android",
+        "como-traduzir-um-audio",
       ],
     },
     {
@@ -200,7 +204,12 @@ export const pt: LocalizedLanguage = {
           a: "É grátis para começar, com um limite de traduções. A assinatura Pro remove o limite e é cobrada pela App Store ou pelo Google Play.",
         },
       ],
-      related: ["traduzir-audio-whatsapp", "melhor-app-traduzir-audio-whatsapp"],
+      related: [
+        "traduzir-audio-whatsapp",
+        "melhor-app-traduzir-audio-whatsapp",
+        "responder-audio-em-outro-idioma",
+        "tradutor-relacionamento-a-distancia",
+      ],
     },
     {
       slug: "melhor-app-traduzir-audio-whatsapp",
@@ -438,7 +447,9 @@ export const pt: LocalizedLanguage = {
         "traduzir-audio-whatsapp",
         "melhor-app-traduzir-audio-whatsapp",
         "entender-audio-em-outro-idioma",
+        "traduzir-audio-whatsapp-android",
       ],
     },
+    ...ptBatch1,
   ],
 };

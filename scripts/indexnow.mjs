@@ -4,6 +4,7 @@
 //   npm run indexnow             submit every URL in public/sitemap.xml
 //   npm run indexnow -- --dry-run   show what would be sent, send nothing
 //   npm run indexnow -- --no-wait   skip the "is the key file live yet?" check
+//   npm run indexnow -- --file=docs/indexnow-batch1-urls.txt   submit only the URLs in a file
 //
 // The key is the name of the 32-character file in public/ (e.g. public/<key>.txt,
 // whose content is the same key). Search engines fetch that file from your site
@@ -25,8 +26,17 @@ if (fs.readFileSync(path.join(ROOT, "public", keyFile), "utf8").trim() !== key) 
 }
 const keyLocation = `${SITE_URL}/${keyFile}`;
 
+// --file=<path> submits only the URLs listed in that text file (one per line)
+// instead of the whole sitemap, e.g. --file=docs/indexnow-batch1-urls.txt
+const fileArg = process.argv.slice(2).find((a) => a.startsWith("--file="));
 const sitemap = fs.readFileSync(path.join(ROOT, "public/sitemap.xml"), "utf8");
-const urls = [...sitemap.matchAll(/<loc>\s*([^<\s]+)\s*<\/loc>/g)].map((m) => m[1]);
+const urls = fileArg
+  ? fs
+      .readFileSync(path.resolve(ROOT, fileArg.slice("--file=".length)), "utf8")
+      .split(/\r?\n/)
+      .map((l) => l.trim())
+      .filter(Boolean)
+  : [...sitemap.matchAll(/<loc>\s*([^<\s]+)\s*<\/loc>/g)].map((m) => m[1]);
 const bad = urls.filter((u) => new URL(u).host !== HOST);
 if (bad.length) throw new Error(`Sitemap has URLs outside ${HOST}: ${bad.slice(0, 3).join(", ")}`);
 if (!urls.length) throw new Error("No URLs found in public/sitemap.xml");

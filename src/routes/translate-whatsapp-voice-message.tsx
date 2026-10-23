@@ -265,6 +265,24 @@ function GuidePage() {
               Understand a voice message in another language
             </Link>
             <Link
+              to="/whatsapp-voice-message-to-text"
+              className="font-medium text-primary underline"
+            >
+              Turn a WhatsApp voice message into text
+            </Link>
+            <Link
+              to="/translate-whatsapp-voice-message-android"
+              className="font-medium text-primary underline"
+            >
+              Translate a WhatsApp voice message on Android
+            </Link>
+            <Link
+              to="/how-to-translate-a-voice-message"
+              className="font-medium text-primary underline"
+            >
+              How to translate a voice message
+            </Link>
+            <Link
               to="/voice-message-translator-for-couples"
               className="font-medium text-primary underline"
             >

@@ -1,4 +1,5 @@
 import type { LocalizedLanguage } from "./types";
+import { nlBatch1 } from "./batch1/nl";
 
 export const nl: LocalizedLanguage = {
   lang: "nl",
@@ -129,6 +130,9 @@ export const nl: LocalizedLanguage = {
         "spraakbericht-in-andere-taal-begrijpen",
         "beste-app-whatsapp-spraakberichten-vertalen",
         "spraakbericht-vertalen-iphone",
+        "whatsapp-spraakbericht-naar-tekst",
+        "whatsapp-spraakbericht-vertalen-android",
+        "spraakbericht-vertalen",
       ],
     },
     {
@@ -195,7 +199,12 @@ export const nl: LocalizedLanguage = {
           a: "Gratis om te starten, met een limiet aan vertalingen. Het Pro-abonnement heft de limiet op en loopt via de App Store of Google Play.",
         },
       ],
-      related: ["whatsapp-spraakbericht-vertalen", "beste-app-whatsapp-spraakberichten-vertalen"],
+      related: [
+        "whatsapp-spraakbericht-vertalen",
+        "beste-app-whatsapp-spraakberichten-vertalen",
+        "antwoorden-op-spraakbericht-in-andere-taal",
+        "vertaler-langeafstandsrelatie",
+      ],
     },
     {
       slug: "beste-app-whatsapp-spraakberichten-vertalen",
@@ -433,7 +442,9 @@ export const nl: LocalizedLanguage = {
         "whatsapp-spraakbericht-vertalen",
         "beste-app-whatsapp-spraakberichten-vertalen",
         "spraakbericht-in-andere-taal-begrijpen",
+        "whatsapp-spraakbericht-vertalen-android",
       ],
     },
+    ...nlBatch1,
   ],
 };

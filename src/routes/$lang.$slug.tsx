@@ -71,6 +71,25 @@ export const Route = createFileRoute("/$lang/$slug")({
               },
             ]
           : []),
+        ...(page.howTo
+          ? [
+              {
+                type: "application/ld+json",
+                children: JSON.stringify({
+                  "@context": "https://schema.org",
+                  "@type": "HowTo",
+                  name: page.howTo.name,
+                  inLanguage: language.locale,
+                  description: page.description,
+                  step: page.howTo.steps.map((text, i) => ({
+                    "@type": "HowToStep",
+                    position: i + 1,
+                    text,
+                  })),
+                }),
+              },
+            ]
+          : []),
         {
           type: "application/ld+json",
           children: JSON.stringify({

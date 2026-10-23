@@ -184,6 +184,18 @@ function UnderstandGuide() {
             >
               Translate voice messages from any app
             </Link>
+            <Link
+              to="/reply-to-voice-message-in-another-language"
+              className="font-medium text-primary underline"
+            >
+              Reply to a voice message in another language
+            </Link>
+            <Link
+              to="/how-to-translate-a-voice-message"
+              className="font-medium text-primary underline"
+            >
+              How to translate a voice message
+            </Link>
           </span>
         </Reveal>
 

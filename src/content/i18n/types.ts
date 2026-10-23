@@ -34,6 +34,8 @@ export type LocalizedPage = {
   published?: string;
   modified?: string;
   itemList?: { name: string; description: string }[];
+  // Emits HowTo JSON-LD for step-by-step pages (steps mirror the numbered section).
+  howTo?: { name: string; steps: string[] };
 };
 
 export type LocalizedUi = {

@@ -21,6 +21,12 @@ Each page has an `enPath`: the English page it is a genuine equivalent of. Pages
 | Guide 1 (translate a WhatsApp voice message)             | `/translate-whatsapp-voice-message`             |
 | Guide 2 (understand a voice message in another language) | `/understand-voice-message-in-another-language` |
 
+## SEO batches
+
+Pages added after the first three guides live in `batch<N>/<lang>.ts` (exported as `<lang>Batch<N>`
+and spread into `pages` at the end of each language file) so a batch can be reviewed as one unit.
+The plan for upcoming batches is in `docs/seo-roadmap.md`. Pages may set `howTo` to emit HowTo JSON-LD.
+
 ## Primary keywords (UNVALIDATED)
 
 **No search-volume or keyword-difficulty data has been collected.** The terms below are the

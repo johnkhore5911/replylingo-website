@@ -1,4 +1,5 @@
 import type { LocalizedLanguage } from "./types";
+import { trBatch1 } from "./batch1/tr";
 
 export const tr: LocalizedLanguage = {
   lang: "tr",
@@ -129,6 +130,9 @@ export const tr: LocalizedLanguage = {
         "sesli-mesaji-baska-dilde-anlama",
         "whatsapp-sesli-mesaj-ceviri-uygulamasi",
         "iphone-sesli-mesaj-cevirme",
+        "whatsapp-sesli-mesaji-yaziya-dokme",
+        "whatsapp-sesli-mesaj-cevirme-android",
+        "sesli-mesaj-nasil-cevrilir",
       ],
     },
     {
@@ -195,7 +199,12 @@ export const tr: LocalizedLanguage = {
           a: "Başlamak ücretsiz, çeviri sayısında limit var. Pro abonelik limiti kaldırır ve App Store veya Google Play üzerinden ödenir.",
         },
       ],
-      related: ["whatsapp-sesli-mesaj-cevirme", "whatsapp-sesli-mesaj-ceviri-uygulamasi"],
+      related: [
+        "whatsapp-sesli-mesaj-cevirme",
+        "whatsapp-sesli-mesaj-ceviri-uygulamasi",
+        "baska-dilde-sesli-mesaja-cevap-verme",
+        "uzak-mesafe-iliski-ceviri",
+      ],
     },
     {
       slug: "whatsapp-sesli-mesaj-ceviri-uygulamasi",
@@ -433,7 +442,9 @@ export const tr: LocalizedLanguage = {
         "whatsapp-sesli-mesaj-cevirme",
         "whatsapp-sesli-mesaj-ceviri-uygulamasi",
         "sesli-mesaji-baska-dilde-anlama",
+        "whatsapp-sesli-mesaj-cevirme-android",
       ],
     },
+    ...trBatch1,
   ],
 };

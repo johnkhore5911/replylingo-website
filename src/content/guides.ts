@@ -36,6 +36,20 @@ export const GUIDE_LINKS = [
   { to: "/translate-imessage-audio-message", label: "Translate an iMessage Audio Message" },
   { to: "/translate-ukrainian-voice-message", label: "Translate a Ukrainian Voice Message" },
   { to: "/can-whatsapp-translate-voice-messages", label: "Can WhatsApp Translate Voice Messages?" },
+  { to: "/whatsapp-voice-message-to-text", label: "WhatsApp Voice Message to Text" },
+  {
+    to: "/translate-whatsapp-voice-message-android",
+    label: "Translate a WhatsApp Voice Message on Android",
+  },
+  {
+    to: "/translator-for-long-distance-relationship",
+    label: "Translator for a Long-Distance Relationship",
+  },
+  { to: "/how-to-translate-a-voice-message", label: "How to Translate a Voice Message" },
+  {
+    to: "/reply-to-voice-message-in-another-language",
+    label: "Reply to a Voice Message in Another Language",
+  },
   {
     to: "/replylingo-vs-whatlingo-vs-transcriber-for-whatsapp",
     label: "ReplyLingo vs WhatLingo vs Transcriber",

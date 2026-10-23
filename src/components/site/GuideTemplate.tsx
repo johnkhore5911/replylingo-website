@@ -72,6 +72,9 @@ export type GuideConfig = {
   modified?: string;
   // Emits ItemList JSON-LD for pages that compare several things.
   itemList?: readonly { name: string; description: string }[];
+  // Emits HowTo JSON-LD for step-by-step pages. Steps should mirror the numbered
+  // list shown on the page.
+  howTo?: { name: string; steps: readonly string[] };
 };
 
 export function guideHead(c: GuideConfig) {
@@ -123,6 +126,24 @@ export function guideHead(c: GuideConfig) {
                   position: i + 1,
                   name: it.name,
                   description: it.description,
+                })),
+              }),
+            },
+          ]
+        : []),
+      ...(c.howTo
+        ? [
+            {
+              type: "application/ld+json",
+              children: JSON.stringify({
+                "@context": "https://schema.org",
+                "@type": "HowTo",
+                name: c.howTo.name,
+                description: c.description,
+                step: c.howTo.steps.map((text, i) => ({
+                  "@type": "HowToStep",
+                  position: i + 1,
+                  text,
                 })),
               }),
             },

@@ -197,6 +197,18 @@ function CouplesGuide() {
             >
               Translator for family across languages
             </Link>
+            <Link
+              to="/translator-for-long-distance-relationship"
+              className="font-medium text-primary underline"
+            >
+              Translator for a long-distance relationship
+            </Link>
+            <Link
+              to="/reply-to-voice-message-in-another-language"
+              className="font-medium text-primary underline"
+            >
+              Reply to a voice message in another language
+            </Link>
           </span>
         </Reveal>
 

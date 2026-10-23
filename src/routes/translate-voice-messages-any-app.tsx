@@ -212,6 +212,10 @@ function AnyAppGuide() {
                 to: "/free-voice-message-translator-app",
                 label: "Free voice message translator app",
               },
+              {
+                to: "/how-to-translate-a-voice-message",
+                label: "How to translate a voice message, step by step",
+              },
               { to: "/guides", label: "All ReplyLingo guides" },
             ].map((r) => (
               <li key={r.to}>

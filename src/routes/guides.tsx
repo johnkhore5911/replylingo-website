@@ -104,6 +104,31 @@ const guides = [
     body: "What WhatsApp can and can't do with voice notes in 2026, and how to translate one and reply by voice.",
   },
   {
+    to: "/whatsapp-voice-message-to-text",
+    title: "WhatsApp Voice Message to Text (and Translate It)",
+    body: "Turn a voice note into text with WhatsApp's own transcripts or ReplyLingo, and read it in your language.",
+  },
+  {
+    to: "/translate-whatsapp-voice-message-android",
+    title: "Translate a WhatsApp Voice Message on Android",
+    body: "Share a voice note from WhatsApp to ReplyLingo through the Android share menu and reply by voice.",
+  },
+  {
+    to: "/translator-for-long-distance-relationship",
+    title: "Translator for a Long-Distance Relationship",
+    body: "Keep exchanging voice notes with a partner who speaks another language, each in your own.",
+  },
+  {
+    to: "/how-to-translate-a-voice-message",
+    title: "How to Translate a Voice Message",
+    body: "The method that works in WhatsApp, Telegram, iMessage and any app that can share audio.",
+  },
+  {
+    to: "/reply-to-voice-message-in-another-language",
+    title: "Reply to a Voice Message in Another Language",
+    body: "Record your answer in your language and send it back as a voice message in theirs.",
+  },
+  {
     to: "/replylingo-vs-whatlingo-vs-transcriber-for-whatsapp",
     title: "ReplyLingo vs WhatLingo vs Transcriber for WhatsApp",
     body: "Features, voice replies, prices and ratings of four WhatsApp voice message translator apps.",

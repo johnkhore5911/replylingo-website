@@ -197,6 +197,26 @@ FAQ:
 - Can I use ReplyLingo to translate voice messages from clients? Yes — share the voice message into ReplyLingo and reply by voice.
 - Is it accurate enough for work? Good for natural speech; noise and accents can reduce accuracy, so confirm critical details in writing.
 
+## WhatsApp Voice Message to Text (and Translate It) — https://www.replylingo.com/whatsapp-voice-message-to-text
+
+Turn a WhatsApp voice message into text with WhatsApp's own Voice Message Transcripts (same language only) or by sharing it to ReplyLingo, which shows the original wording and a translation into your language. Best for voice notes up to about three minutes.
+
+## Translate a WhatsApp Voice Message on Android — https://www.replylingo.com/translate-whatsapp-voice-message-android
+
+Android has no built-in way to translate a WhatsApp voice message. Long-press the voice message, tap Share, choose ReplyLingo from the Android share menu, read and hear the translation, then reply by voice in the sender's language.
+
+## Translator for a Long-Distance Relationship — https://www.replylingo.com/translator-for-long-distance-relationship
+
+For couples who exchange voice notes across a language gap: share your partner's voice note to ReplyLingo to read and hear it in your language, then record your reply in your own language and send it back spoken in theirs. The reply uses a computer-generated voice.
+
+## How to Translate a Voice Message — https://www.replylingo.com/how-to-translate-a-voice-message
+
+Share the voice message from any app that can share audio (WhatsApp, Telegram, iMessage and more) to ReplyLingo. It detects the language, transcribes and translates it in seconds, and you can record a reply. Includes the exact taps per app and what to do if an app has no Share option.
+
+## Reply to a Voice Message in Another Language — https://www.replylingo.com/reply-to-voice-message-in-another-language
+
+Record your reply in your own language in ReplyLingo; it translates it, speaks it in the sender's language, lets you preview it and sends it back through your share sheet as a voice message. The other person does not need the app.
+
 ## Support / FAQ — https://www.replylingo.com/support
 
 - How do I translate voice messages? Open ReplyLingo, import or record the voice message, pick your target language and tap translate.

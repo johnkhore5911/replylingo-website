@@ -192,6 +192,12 @@ function TranscriptsGuide() {
             >
               Translate to English specifically
             </Link>
+            <Link
+              to="/whatsapp-voice-message-to-text"
+              className="font-medium text-primary underline"
+            >
+              Turn a WhatsApp voice message into text
+            </Link>
           </span>
         </Reveal>
 
