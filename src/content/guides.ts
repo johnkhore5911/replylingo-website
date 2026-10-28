@@ -59,4 +59,88 @@ export const GUIDE_LINKS = [
     to: "/replylingo-vs-whatlingo-vs-transcriber-for-whatsapp",
     label: "ReplyLingo vs WhatLingo vs Transcriber",
   },
+  {
+    to: "/translate-polish-voice-message-to-english",
+    label: "Translate a Polish Voice Message to English",
+  },
+  {
+    to: "/translate-arabic-voice-message-to-english",
+    label: "Translate an Arabic Voice Message to English",
+  },
+  {
+    to: "/translate-portuguese-voice-message-to-english",
+    label: "Translate a Portuguese Voice Message to English",
+  },
+  {
+    to: "/translate-italian-voice-message-to-english",
+    label: "Translate an Italian Voice Message to English",
+  },
+  {
+    to: "/translate-french-voice-message-to-english",
+    label: "Translate a French Voice Message to English",
+  },
+  {
+    to: "/translate-german-voice-message-to-english",
+    label: "Translate a German Voice Message to English",
+  },
+  {
+    to: "/translate-turkish-voice-message-to-english",
+    label: "Translate a Turkish Voice Message to English",
+  },
+  {
+    to: "/translate-russian-voice-message-to-english",
+    label: "Translate a Russian Voice Message to English",
+  },
+  {
+    to: "/translate-romanian-voice-message-to-english",
+    label: "Translate a Romanian Voice Message to English",
+  },
+  {
+    to: "/translate-tagalog-voice-message-to-english",
+    label: "Translate a Tagalog Voice Message to English",
+  },
+  {
+    to: "/translate-urdu-voice-message-to-english",
+    label: "Translate an Urdu Voice Message to English",
+  },
+  {
+    to: "/translate-chinese-voice-message-to-english",
+    label: "Translate a Chinese Voice Message to English",
+  },
+  {
+    to: "/translate-vietnamese-voice-message-to-english",
+    label: "Translate a Vietnamese Voice Message to English",
+  },
+  {
+    to: "/translate-english-voice-message-to-spanish",
+    label: "Translate English Voice Messages to Spanish",
+  },
+  {
+    to: "/translate-english-voice-message-to-french",
+    label: "Translate English Voice Messages to French",
+  },
+  {
+    to: "/translate-english-voice-message-to-german",
+    label: "Translate English Voice Messages to German",
+  },
+  {
+    to: "/translate-english-voice-message-to-italian",
+    label: "Translate English Voice Messages to Italian",
+  },
+  {
+    to: "/translate-english-voice-message-to-dutch",
+    label: "Translate English Voice Messages to Dutch",
+  },
+  {
+    to: "/translate-english-voice-message-to-portuguese",
+    label: "Translate English Voice Messages to Portuguese",
+  },
+  {
+    to: "/translate-english-voice-message-to-turkish",
+    label: "Translate English Voice Messages to Turkish",
+  },
+  {
+    to: "/translate-english-voice-message-to-polish",
+    label: "Translate English Voice Messages to Polish",
+  },
 ] as const;

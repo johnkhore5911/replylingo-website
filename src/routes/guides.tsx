@@ -158,6 +158,111 @@ const guides = [
     title: "ReplyLingo vs WhatLingo vs Transcriber for WhatsApp",
     body: "Features, voice replies, prices and ratings of four WhatsApp voice message translator apps.",
   },
+  {
+    to: "/translate-polish-voice-message-to-english",
+    title: "Translate a Polish Voice Message to English",
+    body: "To translate a Polish voice message to English, share it from WhatsApp, Messenger or Telegram into ReplyLingo, an app for iPhone and Android that is free to start.",
+  },
+  {
+    to: "/translate-arabic-voice-message-to-english",
+    title: "Translate an Arabic Voice Message to English",
+    body: "To translate an Arabic voice message to English, share it from WhatsApp, Telegram or Instagram into ReplyLingo, an app for iPhone and Android that is free to start.",
+  },
+  {
+    to: "/translate-portuguese-voice-message-to-english",
+    title: "Translate a Portuguese Voice Message to English",
+    body: "To translate a Portuguese voice message to English, share it from WhatsApp, Telegram or Instagram into ReplyLingo, an app for iPhone and Android that is free to start.",
+  },
+  {
+    to: "/translate-italian-voice-message-to-english",
+    title: "Translate an Italian Voice Message to English",
+    body: "To translate an Italian voice message to English, share it from WhatsApp, Telegram or iMessage into ReplyLingo, an app for iPhone and Android that is free to start.",
+  },
+  {
+    to: "/translate-french-voice-message-to-english",
+    title: "Translate a French Voice Message to English",
+    body: "To translate a French voice message to English, share it from WhatsApp, Telegram or Signal into ReplyLingo, an app for iPhone and Android that is free to start.",
+  },
+  {
+    to: "/translate-german-voice-message-to-english",
+    title: "Translate a German Voice Message to English",
+    body: "To translate a German voice message to English, share it from WhatsApp, Signal or Telegram into ReplyLingo, an app for iPhone and Android that is free to start.",
+  },
+  {
+    to: "/translate-turkish-voice-message-to-english",
+    title: "Translate a Turkish Voice Message to English",
+    body: "To translate a Turkish voice message to English, share it from WhatsApp, Instagram or Telegram into ReplyLingo, an app for iPhone and Android that is free to start.",
+  },
+  {
+    to: "/translate-russian-voice-message-to-english",
+    title: "Translate a Russian Voice Message to English",
+    body: "To translate a Russian voice message to English, share it from Telegram, WhatsApp or Viber into ReplyLingo, an app for iPhone and Android that is free to start.",
+  },
+  {
+    to: "/translate-romanian-voice-message-to-english",
+    title: "Translate a Romanian Voice Message to English",
+    body: "To translate a Romanian voice message to English, share it from WhatsApp, Messenger or Viber into ReplyLingo, an app for iPhone and Android that is free to start.",
+  },
+  {
+    to: "/translate-tagalog-voice-message-to-english",
+    title: "Translate a Tagalog Voice Message to English",
+    body: "To translate a Tagalog voice message to English, share it from Messenger, Viber or WhatsApp into ReplyLingo, an app for iPhone and Android that is free to start.",
+  },
+  {
+    to: "/translate-urdu-voice-message-to-english",
+    title: "Translate an Urdu Voice Message to English",
+    body: "To translate an Urdu voice message to English, share it from WhatsApp, Telegram or Instagram into ReplyLingo, an app for iPhone and Android that is free to start.",
+  },
+  {
+    to: "/translate-chinese-voice-message-to-english",
+    title: "Translate a Chinese Voice Message to English",
+    body: "To translate a Chinese voice message to English, share it from WhatsApp, Telegram or WeChat into ReplyLingo, an app for iPhone and Android that is free to start.",
+  },
+  {
+    to: "/translate-vietnamese-voice-message-to-english",
+    title: "Translate a Vietnamese Voice Message to English",
+    body: "To translate a Vietnamese voice message to English, share it from Messenger, WhatsApp or Zalo into ReplyLingo, an app for iPhone and Android that is free to start.",
+  },
+  {
+    to: "/translate-english-voice-message-to-spanish",
+    title: "Translate English Voice Messages to Spanish",
+    body: "To translate an English voice message to Spanish, share it from WhatsApp, Telegram or any app into ReplyLingo, an app for iPhone and Android that is free to start.",
+  },
+  {
+    to: "/translate-english-voice-message-to-french",
+    title: "Translate English Voice Messages to French",
+    body: "To translate an English voice message to French, share it from WhatsApp, Telegram or any app into ReplyLingo, an app for iPhone and Android that is free to start.",
+  },
+  {
+    to: "/translate-english-voice-message-to-german",
+    title: "Translate English Voice Messages to German",
+    body: "To translate an English voice message to German, share it from WhatsApp, Telegram or any app into ReplyLingo, an app for iPhone and Android that is free to start.",
+  },
+  {
+    to: "/translate-english-voice-message-to-italian",
+    title: "Translate English Voice Messages to Italian",
+    body: "To translate an English voice message to Italian, share it from WhatsApp, Telegram or any app into ReplyLingo, an app for iPhone and Android that is free to start.",
+  },
+  {
+    to: "/translate-english-voice-message-to-dutch",
+    title: "Translate English Voice Messages to Dutch",
+    body: "To translate an English voice message to Dutch, share it from WhatsApp, Telegram or any app into ReplyLingo, an app for iPhone and Android that is free to start.",
+  },
+  {
+    to: "/translate-english-voice-message-to-portuguese",
+    title: "Translate English Voice Messages to Portuguese",
+    body: "To translate an English voice message to Portuguese, share it from WhatsApp, Telegram or any app into ReplyLingo, an app for iPhone and Android that is free to start.",
+  },
+  {
+    to: "/translate-english-voice-message-to-turkish",
+    title: "Translate English Voice Messages to Turkish",
+    body: "To translate an English voice message to Turkish, share it from WhatsApp, Telegram or any app into ReplyLingo, an app for iPhone and Android that is free to start.",
+  },
+  {
+    to: "/translate-english-voice-message-to-polish",
+    title: "Translate English Voice Messages to Polish",
+    body: "To translate an English voice message to Polish, share it from WhatsApp, Telegram or any app into ReplyLingo, an app for iPhone and Android that is free to start.",
+  },
 ] as const;
 
 export const Route = createFileRoute("/guides")({

@@ -1,6 +1,7 @@
 import type { LocalizedLanguage } from "./types";
 import { deBatch1 } from "./batch1/de";
 import { deBatch2 } from "./batch2/de";
+import { deBatch3 } from "./batch3/de";
 
 export const de: LocalizedLanguage = {
   lang: "de",
@@ -136,6 +137,7 @@ export const de: LocalizedLanguage = {
         "sprachnachricht-uebersetzen",
         "telegram-sprachnachricht-uebersetzen",
         "sprachnachrichten-uebersetzer-familie",
+        "englische-sprachnachricht-uebersetzen",
       ],
     },
     {
@@ -519,5 +521,6 @@ export const de: LocalizedLanguage = {
     },
     ...deBatch1,
     ...deBatch2,
+    ...deBatch3,
   ],
 };

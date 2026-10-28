@@ -154,6 +154,10 @@ const config: GuideConfig = {
       label: "Voice message translator for family across languages",
     },
     {
+      to: "/translate-urdu-voice-message-to-english",
+      label: "Translate an Urdu voice message to English",
+    },
+    {
       to: "/understand-voice-message-in-another-language",
       label: "Understand a voice message in another language",
     },

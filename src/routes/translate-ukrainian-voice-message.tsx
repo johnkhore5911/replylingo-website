@@ -118,6 +118,14 @@ const config: GuideConfig = {
     { to: "/translate-voice-messages-any-app", label: "Translate a voice message from any app" },
     { to: "/translate-telegram-voice-message", label: "Translate Telegram voice messages" },
     {
+      to: "/translate-russian-voice-message-to-english",
+      label: "Translate a Russian voice message to English",
+    },
+    {
+      to: "/translate-polish-voice-message-to-english",
+      label: "Translate a Polish voice message to English",
+    },
+    {
       to: "/voice-message-translator-for-business",
       label: "Voice message translator for work",
     },

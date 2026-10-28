@@ -1,6 +1,7 @@
 import type { LocalizedLanguage } from "./types";
 import { frBatch1 } from "./batch1/fr";
 import { frBatch2 } from "./batch2/fr";
+import { frBatch3 } from "./batch3/fr";
 
 export const fr: LocalizedLanguage = {
   lang: "fr",
@@ -136,6 +137,7 @@ export const fr: LocalizedLanguage = {
         "comment-traduire-un-message-vocal",
         "traduire-message-vocal-telegram",
         "traducteur-message-vocal-famille",
+        "traduire-message-vocal-anglais-en-francais",
       ],
     },
     {
@@ -452,5 +454,6 @@ export const fr: LocalizedLanguage = {
     },
     ...frBatch1,
     ...frBatch2,
+    ...frBatch3,
   ],
 };

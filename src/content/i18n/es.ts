@@ -1,6 +1,7 @@
 import type { LocalizedLanguage } from "./types";
 import { esBatch1 } from "./batch1/es";
 import { esBatch2 } from "./batch2/es";
+import { esBatch3 } from "./batch3/es";
 
 export const es: LocalizedLanguage = {
   lang: "es",
@@ -137,6 +138,7 @@ export const es: LocalizedLanguage = {
         "como-traducir-un-audio",
         "traducir-audio-de-telegram",
         "traductor-de-audios-para-la-familia",
+        "traducir-audio-de-ingles-a-espanol",
       ],
     },
     {
@@ -764,5 +766,6 @@ export const es: LocalizedLanguage = {
     },
     ...esBatch1,
     ...esBatch2,
+    ...esBatch3,
   ],
 };

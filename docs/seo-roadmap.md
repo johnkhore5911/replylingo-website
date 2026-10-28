@@ -48,11 +48,18 @@ transcription. Signal documents saving the audio, so its page uses that. Re-chec
 Open items for a human: see the "could not confirm" list in the Batch 2 hand-off (real-device share tests for Signal /
 Viber Desktop files, in-app labels, localized iOS labels for Keep / Expire).
 
-## Batch 3 — language pairs
+## Batch 3: language pairs: DONE (October 2026)
 
-English pages "translate X voice message to English" for: Polish, Arabic, Portuguese, Italian,
-French, German, Turkish, Russian, Romanian, Tagalog, Urdu, Chinese, Vietnamese.
-Plus, in each locale: "translate an English voice message into [local language]".
+Research notes: `docs/research/batch3-language-pairs.md`. URLs to submit: `docs/indexnow-batch3-urls.txt`.
+Page content lives in `src/content/pairs.ts` (one data entry per language; routes are thin wrappers).
+
+- English "translate [language] voice message to English" for Polish, Arabic, Portuguese, Italian, French, German,
+  Turkish, Russian, Romanian, Tagalog, Urdu, Chinese, Vietnamese (Spanish, Ukrainian and Hindi/Punjabi already existed).
+- English "translate English voice messages to [language]" for Spanish, French, German, Italian, Dutch, Portuguese,
+  Turkish, Polish, each with a native page in that locale (`src/content/i18n/batch3/<lang>.ts`) in the same hreflang cluster.
+
+Still open: real-device tests for WeChat / Zalo audio, per-dialect accuracy (no figures; pages say so), validating
+the keyword phrases once Search Console data exists. Possible follow-ups: localize the 13 source-language pages.
 
 ## Batch 4 — comparisons and use cases (EN + 8 languages)
 

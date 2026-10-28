@@ -170,6 +170,39 @@ function ToEnglishGuide() {
           </p>
         </Section>
 
+        <Section title="Guides by language" delay={0.04}>
+          <p>
+            Each language has its own quirks, from Arabic dialects to Taglish, and its own usual
+            apps. Pick yours for a guide written around it:
+          </p>
+          <div className="mt-3 flex flex-wrap gap-x-4 gap-y-2">
+            {(
+              [
+                ["/translate-spanish-voice-message-to-english", "Spanish"],
+                ["/translate-portuguese-voice-message-to-english", "Portuguese"],
+                ["/translate-french-voice-message-to-english", "French"],
+                ["/translate-german-voice-message-to-english", "German"],
+                ["/translate-italian-voice-message-to-english", "Italian"],
+                ["/translate-polish-voice-message-to-english", "Polish"],
+                ["/translate-romanian-voice-message-to-english", "Romanian"],
+                ["/translate-russian-voice-message-to-english", "Russian"],
+                ["/translate-ukrainian-voice-message", "Ukrainian"],
+                ["/translate-turkish-voice-message-to-english", "Turkish"],
+                ["/translate-arabic-voice-message-to-english", "Arabic"],
+                ["/translate-urdu-voice-message-to-english", "Urdu"],
+                ["/translate-hindi-punjabi-voice-message-to-english", "Hindi and Punjabi"],
+                ["/translate-tagalog-voice-message-to-english", "Tagalog"],
+                ["/translate-vietnamese-voice-message-to-english", "Vietnamese"],
+                ["/translate-chinese-voice-message-to-english", "Chinese"],
+              ] as const
+            ).map(([to, label]) => (
+              <Link key={to} to={to} className="font-medium text-primary underline">
+                {label} voice message to English
+              </Link>
+            ))}
+          </div>
+        </Section>
+
         <Reveal className="mb-6 text-center">
           <h2 className="text-3xl font-bold sm:text-4xl">Frequently Asked Questions</h2>
         </Reveal>

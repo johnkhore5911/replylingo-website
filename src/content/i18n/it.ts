@@ -1,6 +1,7 @@
 import type { LocalizedLanguage } from "./types";
 import { itBatch1 } from "./batch1/it";
 import { itBatch2 } from "./batch2/it";
+import { itBatch3 } from "./batch3/it";
 
 export const it: LocalizedLanguage = {
   lang: "it",
@@ -136,6 +137,7 @@ export const it: LocalizedLanguage = {
         "come-tradurre-un-messaggio-vocale",
         "tradurre-vocale-telegram",
         "traduttore-vocali-famiglia",
+        "tradurre-vocale-inglese-in-italiano",
       ],
     },
     {
@@ -452,5 +454,6 @@ export const it: LocalizedLanguage = {
     },
     ...itBatch1,
     ...itBatch2,
+    ...itBatch3,
   ],
 };

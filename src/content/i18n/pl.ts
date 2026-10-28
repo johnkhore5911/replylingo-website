@@ -1,6 +1,7 @@
 import type { LocalizedLanguage } from "./types";
 import { plBatch1 } from "./batch1/pl";
 import { plBatch2 } from "./batch2/pl";
+import { plBatch3 } from "./batch3/pl";
 
 export const pl: LocalizedLanguage = {
   lang: "pl",
@@ -136,6 +137,7 @@ export const pl: LocalizedLanguage = {
         "jak-przetlumaczyc-wiadomosc-glosowa",
         "tlumaczenie-glosowki-telegram",
         "tlumacz-glosowek-dla-rodziny",
+        "tlumaczenie-angielskiej-wiadomosci-glosowej",
       ],
     },
     {
@@ -519,5 +521,6 @@ export const pl: LocalizedLanguage = {
     },
     ...plBatch1,
     ...plBatch2,
+    ...plBatch3,
   ],
 };

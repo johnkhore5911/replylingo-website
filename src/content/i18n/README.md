@@ -25,7 +25,7 @@ Each page has an `enPath`: the English page it is a genuine equivalent of. Pages
 
 Pages added after the first three guides live in `batch<N>/<lang>.ts` (exported as `<lang>Batch<N>`
 and spread into `pages` at the end of each language file) so a batch can be reviewed as one unit.
-Batch 2 lives in `batch2/<lang>.ts` (`<lang>Batch2`). The plan for upcoming batches is in `docs/seo-roadmap.md`. Pages may set `howTo` to emit HowTo JSON-LD.
+Batch 2 lives in `batch2/<lang>.ts` (`<lang>Batch2`), batch 3 in `batch3/<lang>.ts` (`<lang>Batch3`). The plan for upcoming batches is in `docs/seo-roadmap.md`. Pages may set `howTo` to emit HowTo JSON-LD.
 
 ## Primary keywords (UNVALIDATED)
 

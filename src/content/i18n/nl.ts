@@ -1,6 +1,7 @@
 import type { LocalizedLanguage } from "./types";
 import { nlBatch1 } from "./batch1/nl";
 import { nlBatch2 } from "./batch2/nl";
+import { nlBatch3 } from "./batch3/nl";
 
 export const nl: LocalizedLanguage = {
   lang: "nl",
@@ -136,6 +137,7 @@ export const nl: LocalizedLanguage = {
         "spraakbericht-vertalen",
         "telegram-spraakbericht-vertalen",
         "spraakbericht-vertaler-familie",
+        "engels-spraakbericht-vertalen",
       ],
     },
     {
@@ -452,5 +454,6 @@ export const nl: LocalizedLanguage = {
     },
     ...nlBatch1,
     ...nlBatch2,
+    ...nlBatch3,
   ],
 };

@@ -124,6 +124,10 @@ const config: GuideConfig = {
     },
     { to: "/translate-imessage-audio-message", label: "Translate an iMessage audio message" },
     {
+      to: "/translate-english-voice-message-to-spanish",
+      label: "Translate an English voice message to Spanish",
+    },
+    {
       to: "/best-apps-to-translate-whatsapp-voice-notes",
       label: "Best apps to translate WhatsApp voice notes",
     },
