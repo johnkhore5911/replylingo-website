@@ -15,11 +15,11 @@ export const fr: LocalizedLanguage = {
     relatedHeading: "Guides associés :",
     ctaTitle: "Essayez-le avec votre prochain message vocal",
     ctaSubtitle: "Gratuit pour commencer. Aucun compte requis.",
-    hubTitle: "ReplyLingo en français : traduire les vocaux WhatsApp",
+    hubTitle: "ReplyLingo : traducteur de messages vocaux WhatsApp",
     hubSubtitle:
       "Comprenez n’importe quel message vocal dans une autre langue et répondez à voix haute dans la vôtre. Partagez le vocal avec ReplyLingo : il le transcrit, le traduit et le lit en quelques secondes.",
     hubDescription:
-      "ReplyLingo traduit les vocaux WhatsApp avec l’IA sur iPhone et Android. Écoutez la traduction et répondez par la voix dans votre langue.",
+      "Traduisez un message vocal WhatsApp en quelques secondes : partagez-le avec ReplyLingo, lisez et écoutez la traduction, puis répondez à voix haute.",
     hubGuidesHeading: "Guides en français",
     languageName: "Français",
     appStore: "Télécharger sur l’App Store",

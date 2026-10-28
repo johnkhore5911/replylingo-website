@@ -10,9 +10,9 @@ import { Reveal } from "../components/site/Reveal";
 import { DownloadButtons } from "../components/site/DownloadButtons";
 import { absoluteUrl } from "../lib/site";
 
-const title = "Translate a WhatsApp Voice Message to English — ReplyLingo";
+const title = "Translate WhatsApp Voice Messages to English — ReplyLingo";
 const description =
-  "Translate a WhatsApp voice message to English, whether it's Spanish, Hindi, Punjabi or Arabic. Here's how to do it accurately and reply back.";
+  "Share a WhatsApp voice note in Spanish, Hindi, Arabic, Portuguese or 100+ languages into ReplyLingo: read and hear it in English in seconds. Free to start.";
 
 const faqs = [
   {

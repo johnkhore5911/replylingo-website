@@ -10,9 +10,9 @@ import { Reveal } from "../components/site/Reveal";
 import { DownloadButtons } from "../components/site/DownloadButtons";
 import { absoluteUrl } from "../lib/site";
 
-const title = "Translate a Voice Message from Any App — ReplyLingo";
+const title = "Voice Message Translator for Any App — ReplyLingo";
 const description =
-  "Translate a voice message from any app: Telegram, Instagram, Messenger, iMessage and more. Most translators only support WhatsApp. Here's how.";
+  "Translate voice messages from WhatsApp, Telegram, iMessage and more. Share the audio to ReplyLingo, read and hear it in your language, then reply by voice.";
 
 const faqs = [
   {
