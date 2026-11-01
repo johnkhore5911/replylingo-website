@@ -591,7 +591,7 @@ export const plBatch2: LocalizedPage[] = [
       {
         title: "Grupy i kanały",
         paragraphs: [
-          "ReplyLingo potrzebuje tylko pliku audio, więc głosówka z czatu prywatnego, grupy albo kanału działa tak samo, o ile Telegram pozwala ją przekazać lub udostępnić. W ruchliwej grupie tłumacz tylko te wiadomości, które naprawdę Cię dotyczą: każda liczy się do dziennego limitu w darmowym planie.",
+          "ReplyLingo potrzebuje tylko pliku audio, więc głosówka z czatu prywatnego, grupy albo kanału działa tak samo, o ile Telegram pozwala ją przekazać lub udostępnić. W ruchliwej grupie tłumacz tylko te wiadomości, które naprawdę Cię dotyczą: każda liczy się do limitu w darmowym planie.",
         ],
       },
       {
@@ -620,7 +620,7 @@ export const plBatch2: LocalizedPage[] = [
       },
       {
         q: "Czy to jest darmowe?",
-        a: "Można zacząć za darmo, z dziennym limitem tłumaczeń. Subskrypcja Pro znosi limit.",
+        a: "Można zacząć za darmo, z 3 tłumaczeniami w zestawie. Subskrypcja Pro znosi limit.",
       },
       {
         q: "Czy działa offline?",
@@ -712,7 +712,7 @@ export const plBatch2: LocalizedPage[] = [
       },
       {
         q: "Czy to jest darmowe?",
-        a: "Można zacząć za darmo, z dziennym limitem tłumaczeń. Subskrypcja Pro znosi limit.",
+        a: "Można zacząć za darmo, z 3 tłumaczeniami w zestawie. Subskrypcja Pro znosi limit.",
       },
     ],
     related: [
@@ -798,7 +798,7 @@ export const plBatch2: LocalizedPage[] = [
       },
       {
         q: "Czy to jest darmowe?",
-        a: "Można zacząć za darmo, z dziennym limitem tłumaczeń. Subskrypcja Pro znosi limit.",
+        a: "Można zacząć za darmo, z 3 tłumaczeniami w zestawie. Subskrypcja Pro znosi limit.",
       },
     ],
     related: [

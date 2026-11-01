@@ -186,7 +186,7 @@ export const nlBatch1: LocalizedPage[] = [
       },
       {
         q: "Is het gratis?",
-        a: "ReplyLingo is gratis om te starten, met een dagelijks aantal vertalingen en zonder betaalgegevens. Met een Pro-abonnement vervalt het dagelijkse limiet. De actuele prijs zie je in de app.",
+        a: "ReplyLingo is gratis om te starten, met 3 vertalingen inbegrepen en zonder betaalgegevens. Met een Pro-abonnement vervalt het limiet. De actuele prijs zie je in de app.",
       },
       {
         q: "Welke talen worden ondersteund?",
@@ -390,7 +390,7 @@ export const nlBatch1: LocalizedPage[] = [
       },
       {
         q: "Is het gratis?",
-        a: "ReplyLingo is gratis om te starten, met een dagelijks aantal vertalingen en zonder betaalgegevens. Met een Pro-abonnement vervalt het dagelijkse limiet. De actuele prijs zie je in de app.",
+        a: "ReplyLingo is gratis om te starten, met 3 vertalingen inbegrepen en zonder betaalgegevens. Met een Pro-abonnement vervalt het limiet. De actuele prijs zie je in de app.",
       },
       {
         q: "Kan ik mijn eigen spraakbericht vertalen voordat ik het stuur?",

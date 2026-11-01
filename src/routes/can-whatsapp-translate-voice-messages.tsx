@@ -144,7 +144,7 @@ const config: GuideConfig = {
     },
     {
       q: "Is there a free way to translate WhatsApp voice notes?",
-      a: "You can transcribe a voice note with WhatsApp for free, then paste the text into a translator, but only if you can already make out the words. ReplyLingo is free to start with a daily allowance of translations.",
+      a: "You can transcribe a voice note with WhatsApp for free, then paste the text into a translator, but only if you can already make out the words. ReplyLingo is free to start with 3 translations included.",
     },
     {
       q: "Can I reply to a voice message in another language?",

@@ -591,7 +591,7 @@ export const deBatch2: LocalizedPage[] = [
       {
         title: "Gruppen und Kanäle",
         paragraphs: [
-          "ReplyLingo braucht nur die Audiodatei, deshalb funktioniert eine Sprachnachricht aus einem privaten Chat, einer Gruppe oder einem Kanal gleich, solange Telegram das Weiterleiten oder Teilen erlaubt. In einer lebhaften Gruppe übersetzt du am besten nur die, die dich betreffen: Jede zählt im kostenlosen Tarif zum Tageslimit.",
+          "ReplyLingo braucht nur die Audiodatei, deshalb funktioniert eine Sprachnachricht aus einem privaten Chat, einer Gruppe oder einem Kanal gleich, solange Telegram das Weiterleiten oder Teilen erlaubt. In einer lebhaften Gruppe übersetzt du am besten nur die, die dich betreffen: Jede zählt im kostenlosen Tarif zu den enthaltenen Übersetzungen.",
         ],
       },
       {
@@ -620,7 +620,7 @@ export const deBatch2: LocalizedPage[] = [
       },
       {
         q: "Ist das kostenlos?",
-        a: "Du kannst kostenlos starten, mit einem Tageslimit für Übersetzungen. Das Pro-Abo hebt das Limit auf.",
+        a: "Du kannst kostenlos starten, mit 3 enthaltenen Übersetzungen. Das Pro-Abo hebt das Limit auf.",
       },
       {
         q: "Funktioniert es offline?",
@@ -712,7 +712,7 @@ export const deBatch2: LocalizedPage[] = [
       },
       {
         q: "Ist das kostenlos?",
-        a: "Du kannst kostenlos starten, mit einem Tageslimit für Übersetzungen. Das Pro-Abo hebt das Limit auf.",
+        a: "Du kannst kostenlos starten, mit 3 enthaltenen Übersetzungen. Das Pro-Abo hebt das Limit auf.",
       },
     ],
     related: [
@@ -798,7 +798,7 @@ export const deBatch2: LocalizedPage[] = [
       },
       {
         q: "Ist das kostenlos?",
-        a: "Du kannst kostenlos starten, mit einem Tageslimit für Übersetzungen. Das Pro-Abo hebt das Limit auf.",
+        a: "Du kannst kostenlos starten, mit 3 enthaltenen Übersetzungen. Das Pro-Abo hebt das Limit auf.",
       },
     ],
     related: [

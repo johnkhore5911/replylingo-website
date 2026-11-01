@@ -591,7 +591,7 @@ export const ptBatch2: LocalizedPage[] = [
       {
         title: "Grupos e canais",
         paragraphs: [
-          "O ReplyLingo só precisa do arquivo de áudio, então uma mensagem de conversa privada, grupo ou canal funciona igual, desde que o Telegram deixe encaminhar ou compartilhar. Num grupo movimentado, traduza só as que importam para você: cada uma conta no limite diário do plano gratuito.",
+          "O ReplyLingo só precisa do arquivo de áudio, então uma mensagem de conversa privada, grupo ou canal funciona igual, desde que o Telegram deixe encaminhar ou compartilhar. Num grupo movimentado, traduza só as que importam para você: cada uma conta no limite do plano gratuito.",
         ],
       },
       {
@@ -620,7 +620,7 @@ export const ptBatch2: LocalizedPage[] = [
       },
       {
         q: "É grátis?",
-        a: "Você pode começar de graça, com um limite diário de traduções. A assinatura Pro remove o limite.",
+        a: "Você pode começar de graça, com 3 traduções incluídas. A assinatura Pro remove o limite.",
       },
       {
         q: "Funciona offline?",
@@ -712,7 +712,7 @@ export const ptBatch2: LocalizedPage[] = [
       },
       {
         q: "É grátis?",
-        a: "Você pode começar de graça, com um limite diário de traduções. A assinatura Pro remove o limite.",
+        a: "Você pode começar de graça, com 3 traduções incluídas. A assinatura Pro remove o limite.",
       },
     ],
     related: [
@@ -798,7 +798,7 @@ export const ptBatch2: LocalizedPage[] = [
       },
       {
         q: "É grátis?",
-        a: "Você pode começar de graça, com um limite diário de traduções. A assinatura Pro remove o limite.",
+        a: "Você pode começar de graça, com 3 traduções incluídas. A assinatura Pro remove o limite.",
       },
     ],
     related: [

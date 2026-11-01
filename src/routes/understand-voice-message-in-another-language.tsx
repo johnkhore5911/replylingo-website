@@ -31,7 +31,7 @@ const faqs = [
   },
   {
     q: "Is it free?",
-    a: "It's free to start, with a daily limit on translations. The Pro subscription removes the limit and is billed through the App Store or Google Play.",
+    a: "It's free to start, with 3 translations included. The Pro subscription removes the limit and is billed through the App Store or Google Play.",
   },
 ] as const;
 

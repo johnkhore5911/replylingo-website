@@ -591,7 +591,7 @@ export const trBatch2: LocalizedPage[] = [
       {
         title: "Gruplar ve kanallar",
         paragraphs: [
-          "ReplyLingo'nun yalnızca ses dosyasına ihtiyacı var; bu yüzden özel sohbetten, gruptan ya da kanaldan bir sesli mesaj, Telegram iletmenize veya paylaşmanıza izin verdiği sürece aynı şekilde çalışır. Hareketli bir grupta yalnızca sizi ilgilendirenleri çevirin: her biri ücretsiz plandaki günlük sınıra sayılır.",
+          "ReplyLingo'nun yalnızca ses dosyasına ihtiyacı var; bu yüzden özel sohbetten, gruptan ya da kanaldan bir sesli mesaj, Telegram iletmenize veya paylaşmanıza izin verdiği sürece aynı şekilde çalışır. Hareketli bir grupta yalnızca sizi ilgilendirenleri çevirin: her biri ücretsiz plandaki sınıra sayılır.",
         ],
       },
       {
@@ -620,7 +620,7 @@ export const trBatch2: LocalizedPage[] = [
       },
       {
         q: "Ücretsiz mi?",
-        a: "Ücretsiz başlayabilirsiniz; günlük çeviri sınırı var. Pro aboneliği sınırı kaldırır.",
+        a: "Ücretsiz başlayabilirsiniz; 3 çeviri hakkı var. Pro aboneliği sınırı kaldırır.",
       },
       {
         q: "Çevrimdışı çalışır mı?",
@@ -712,7 +712,7 @@ export const trBatch2: LocalizedPage[] = [
       },
       {
         q: "Ücretsiz mi?",
-        a: "Ücretsiz başlayabilirsiniz; günlük çeviri sınırı var. Pro aboneliği sınırı kaldırır.",
+        a: "Ücretsiz başlayabilirsiniz; 3 çeviri hakkı var. Pro aboneliği sınırı kaldırır.",
       },
     ],
     related: [
@@ -798,7 +798,7 @@ export const trBatch2: LocalizedPage[] = [
       },
       {
         q: "Ücretsiz mi?",
-        a: "Ücretsiz başlayabilirsiniz; günlük çeviri sınırı var. Pro aboneliği sınırı kaldırır.",
+        a: "Ücretsiz başlayabilirsiniz; 3 çeviri hakkı var. Pro aboneliği sınırı kaldırır.",
       },
     ],
     related: [

@@ -116,7 +116,7 @@ export const plBatch3: LocalizedPage[] = [
       },
       {
         q: "Czy to jest darmowe?",
-        a: "Można zacząć za darmo, z dzienną liczbą tłumaczeń. Subskrypcja Pro znosi dzienny limit.",
+        a: "Można zacząć za darmo, z 3 tłumaczeniami w zestawie. Subskrypcja Pro znosi limit.",
       },
     ],
     related: [

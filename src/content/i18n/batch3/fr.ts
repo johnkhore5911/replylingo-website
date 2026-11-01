@@ -115,7 +115,7 @@ export const frBatch3: LocalizedPage[] = [
       },
       {
         q: "Est-ce gratuit ?",
-        a: "On peut commencer gratuitement, avec un nombre quotidien de traductions. L'abonnement Pro supprime la limite quotidienne.",
+        a: "On peut commencer gratuitement, avec 3 traductions incluses. L'abonnement Pro supprime la limite.",
       },
     ],
     related: [

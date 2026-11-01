@@ -30,7 +30,7 @@ for (const l of LANGUAGES) {
     if (seenPaths.has(urlPath)) err(`duplicate path ${urlPath}`);
     seenPaths.add(urlPath);
     if (!/^[a-z0-9-]+$/.test(p.slug)) err(`${urlPath}: slug must be lowercase ascii/hyphen`);
-    if (!fs.existsSync(path.join(ROOT, routeFile(p.enPath))))
+    if (p.enPath && !fs.existsSync(path.join(ROOT, routeFile(p.enPath))))
       err(`${urlPath}: enPath ${p.enPath} has no English route`);
     for (const r of p.related)
       if (!l.pages.some((x) => x.slug === r)) err(`${urlPath}: related "${r}" does not exist`);
@@ -47,7 +47,7 @@ for (const l of LANGUAGES) {
 }
 
 // 2b. every English page that localized pages point to must emit the same hreflang cluster
-const enPaths = new Set(["/", ...LANGUAGES.flatMap((l) => l.pages.map((p) => p.enPath))]);
+const enPaths = new Set(["/", ...LANGUAGES.flatMap((l) => l.pages.map((p) => p.enPath).filter(Boolean))]);
 for (const enPath of enPaths) {
   const file = path.join(
     ROOT,
@@ -72,6 +72,7 @@ const setFor = (enPath) =>
     .join("|");
 const all = localizedUrls(LANGUAGES);
 for (const u of all) {
+  if (u.page && !u.page.enPath) continue; // native page: self-only hreflang, nothing to reciprocate
   const enPath = u.page ? u.page.enPath : "/";
   const set = hreflangSet(absoluteUrl, enPath);
   for (const h of set) {

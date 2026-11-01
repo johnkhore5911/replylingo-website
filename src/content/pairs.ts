@@ -570,6 +570,102 @@ export const SOURCE_LANGS: SourceLang[] = [
       },
     ],
   },
+  {
+    slug: "punjabi",
+    name: "Punjabi",
+    appsShort: "WhatsApp or Telegram",
+    apps: "WhatsApp, Telegram or Instagram",
+    why: [
+      "A Punjabi voice message is an audio file, so no text translator can read it until the speech has been written down. Punjabi is written in Gurmukhi in India and in Shahmukhi in Pakistan, and many speakers never type it at all: they send voice notes instead. That leaves you with audio you cannot search, copy or paste into a translator.",
+      "ReplyLingo goes from the audio straight to English, written and spoken, so you do not need to read either script or know how to type Punjabi.",
+    ],
+    speechTitle: "Spoken Punjabi, mixed speech and regional accents",
+    speech: [
+      "ReplyLingo detects the language automatically, so you do not have to choose Punjabi first. Everyday conversational Punjabi is generally handled well when the recording is clear.",
+      "Real voice notes are often a mix. Many speakers move between Punjabi, Hindi, Urdu and English words in the same sentence, and regional speech differs between places. Mixed-language sentences, fast talking and background noise lower accuracy, as with any speech-to-text system, and names of people, villages and shops are the words most worth double-checking.",
+    ],
+    where: [
+      "WhatsApp: share the voice message straight from the chat to ReplyLingo.",
+      "Telegram: forward or share the voice message the same way.",
+      "Instagram: Instagram documents no Save or Share option for a received voice message, so see our Instagram guide for the workarounds.",
+    ],
+    whereLinks: [
+      link(
+        "/translate-hindi-punjabi-voice-message-to-english",
+        "Hindi and Punjabi voice messages to English",
+      ),
+      link("/translate-instagram-voice-message", "Translate an Instagram voice message"),
+    ],
+    who: [
+      "Families in the UK, Canada, Australia, the US and elsewhere whose parents or grandparents send voice notes in Punjabi.",
+      "Partners and in-laws who speak Punjabi at home when you do not.",
+      "Employers, landlords and colleagues who work with Punjabi-speaking staff or tenants.",
+      "Anyone who understands a little spoken Punjabi but wants the details written down in English.",
+    ],
+    tip: "If a relative sends a very long Punjabi voice note, ask them to split it into clips of a minute or two. ReplyLingo is built for messages of up to about three minutes.",
+    faqs: [
+      {
+        q: "Do I need to read Gurmukhi or Shahmukhi?",
+        a: "No. A voice message is spoken audio, so ReplyLingo works from the sound and gives you the English as text and as audio. You never have to read or type Punjabi script.",
+      },
+      {
+        q: "Does it understand Punjabi mixed with Hindi, Urdu or English?",
+        a: "It is built to detect the language automatically and usually follows everyday mixed speech if the recording is clear. Heavy mixing, strong regional speech and noise can lower accuracy, so confirm important details with the sender.",
+      },
+      {
+        q: "Can I reply to my family in Punjabi?",
+        a: "Yes. Record your reply in English and ReplyLingo translates it and speaks it in Punjabi, ready to send back through the same chat.",
+      },
+    ],
+  },
+  {
+    slug: "hindi",
+    name: "Hindi",
+    appsShort: "WhatsApp or Telegram",
+    apps: "WhatsApp, Telegram or Instagram",
+    why: [
+      "A Hindi voice message is an audio file, so no text translator can read it until the speech has been written down. Typing out Hindi you cannot follow is not realistic, and many people send Hindi voice notes precisely because they would rather not type in Devanagari.",
+      "ReplyLingo takes the audio, writes it out, translates it into English and reads the English aloud, so you can follow a long thread of Hindi voice notes without typing anything.",
+    ],
+    speechTitle: "Hindi, Hinglish and Urdu",
+    speech: [
+      "Hinglish is how many people type Hindi in Latin letters. A voice message is spoken, so it is simply Hindi speech, often with English words mixed in, and ReplyLingo works from the audio. You do not need to do anything different for Hinglish speakers.",
+      "Everyday spoken Hindi and Urdu sound very close to each other, and speakers often mix in Punjabi and English. ReplyLingo detects the language automatically, and clear speech is generally handled well. Mixed-language sentences, fast talking and noisy recordings lower accuracy, and names and places are worth double-checking.",
+    ],
+    where: [
+      "WhatsApp: share the voice message from the chat to ReplyLingo.",
+      "Telegram: forward or share the voice message the same way.",
+      "Instagram: Instagram documents no Save or Share option for a received voice message, so see our Instagram guide for the workarounds.",
+    ],
+    whereLinks: [
+      link(
+        "/translate-hindi-punjabi-voice-message-to-english",
+        "Hindi and Punjabi voice messages to English",
+      ),
+      link("/translate-instagram-voice-message", "Translate an Instagram voice message"),
+    ],
+    who: [
+      "Partners and in-laws with family in India who send voice notes in Hindi.",
+      "Clients, suppliers and freelancers working with Hindi-speaking teams.",
+      "Students, colleagues and neighbours who message in Hindi.",
+      "Anyone who follows spoken Hindi a little but needs the details in English.",
+    ],
+    tip: "If someone sends a very long Hindi voice note, ask them to split it into clips of a minute or two. ReplyLingo is built for messages of up to about three minutes.",
+    faqs: [
+      {
+        q: "Does it work with Hinglish?",
+        a: "Hinglish is for typed messages. A voice message is just spoken Hindi, usually with some English words, so ReplyLingo works from the audio and there is nothing to do differently.",
+      },
+      {
+        q: "Do I need to read Devanagari?",
+        a: "No. ReplyLingo gives you the English as text and as audio, so you never have to read or type Hindi script.",
+      },
+      {
+        q: "Can I reply in Hindi if I do not speak it?",
+        a: "Yes. Record your reply in English and ReplyLingo translates it and speaks it in Hindi, ready to send back through the same chat.",
+      },
+    ],
+  },
 ];
 
 const STORE_STEPS = "Install ReplyLingo from the App Store or Google Play and continue as a guest.";
@@ -703,7 +799,7 @@ export function sourceGuide(l: SourceLang): GuideConfig {
       },
       {
         q: "Is it free?",
-        a: "ReplyLingo is free to start with a daily allowance of translations. A Pro subscription removes the daily limit for people who translate often.",
+        a: "ReplyLingo is free to start with 3 translations included. A Pro subscription removes the limit for people who translate often.",
       },
     ],
     related: [
@@ -1103,7 +1199,7 @@ export function targetGuide(l: TargetLang): GuideConfig {
       },
       {
         q: "Is it free?",
-        a: "ReplyLingo is free to start with a daily allowance of translations. A Pro subscription removes the daily limit for people who translate often.",
+        a: "ReplyLingo is free to start with 3 translations included. A Pro subscription removes the limit for people who translate often.",
       },
     ],
     related: [

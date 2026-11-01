@@ -120,7 +120,7 @@ export const trBatch3: LocalizedPage[] = [
       },
       {
         q: "Ücretsiz mi?",
-        a: "Günlük belirli sayıda çeviriyle ücretsiz başlayabilirsiniz. Pro abonelik günlük sınırı kaldırır.",
+        a: "3 çeviri hakkıyla ücretsiz başlayabilirsiniz. Pro abonelik sınırı kaldırır.",
       },
     ],
     related: [

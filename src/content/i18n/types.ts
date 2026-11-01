@@ -17,7 +17,10 @@ export type LocalizedPage = {
   slug: string;
   // Path of the equivalent English page, used for hreflang alternates and the
   // "read in English" link. Pages with the same enPath are hreflang siblings.
-  enPath: string;
+  // Omit for a page written natively for one language with no English twin
+  // (for example Turkish voice messages into German): it gets a self-only
+  // hreflang and no "read in English" link.
+  enPath?: string;
   title: string;
   description: string;
   h1: string;

@@ -45,7 +45,13 @@ export const GUIDE_LINKS = [
     to: "/translator-for-long-distance-relationship",
     label: "Translator for a Long-Distance Relationship",
   },
+  { to: "/what-is-replylingo", label: "What Is ReplyLingo?" },
   { to: "/how-to-translate-a-voice-message", label: "How to Translate a Voice Message" },
+  { to: "/google-translate-vs-replylingo-voice-messages", label: "Google Translate vs ReplyLingo" },
+  { to: "/identify-language-of-a-voice-message", label: "Find Out What Language a Voice Message Is In" },
+  { to: "/translate-punjabi-voice-message-to-english", label: "Translate a Punjabi Voice Message to English" },
+  { to: "/translate-hindi-voice-message-to-english", label: "Translate a Hindi Voice Message to English" },
+  { to: "/translate-hindi-voice-message-to-punjabi", label: "Translate Hindi Voice Messages to Punjabi" },
   {
     to: "/reply-to-voice-message-in-another-language",
     label: "Reply to a Voice Message in Another Language",

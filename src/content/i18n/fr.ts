@@ -2,6 +2,7 @@ import type { LocalizedLanguage } from "./types";
 import { frBatch1 } from "./batch1/fr";
 import { frBatch2 } from "./batch2/fr";
 import { frBatch3 } from "./batch3/fr";
+import { frBatch4 } from "./batch4/fr";
 
 export const fr: LocalizedLanguage = {
   lang: "fr",
@@ -121,7 +122,7 @@ export const fr: LocalizedLanguage = {
         },
         {
           q: "Est-ce gratuit ?",
-          a: "La méthode manuelle est gratuite mais lente. ReplyLingo est gratuit pour commencer, avec une limite quotidienne de traductions, et propose un abonnement Pro pour un usage fréquent.",
+          a: "La méthode manuelle est gratuite mais lente. ReplyLingo est gratuit pour commencer, avec 3 traductions incluses, et propose un abonnement Pro pour un usage fréquent.",
         },
         {
           q: "Cela marche-t-il avec les vocaux de groupe ?",
@@ -269,7 +270,7 @@ export const fr: LocalizedLanguage = {
         },
         {
           q: "Existe-t-il une app gratuite pour traduire les vocaux WhatsApp ?",
-          a: "Oui. ReplyLingo est gratuite pour commencer, avec un quota quotidien de traductions et sans création de compte. L'abonnement Pro supprime la limite.",
+          a: "Oui. ReplyLingo est gratuite pour commencer, avec 3 traductions incluses et sans création de compte. L'abonnement Pro supprime la limite.",
         },
         {
           q: "Est-ce que ça fonctionne sur iPhone ?",
@@ -424,7 +425,7 @@ export const fr: LocalizedLanguage = {
         },
         {
           q: "Est-ce gratuit ?",
-          a: "ReplyLingo est gratuit pour commencer, avec un quota quotidien de traductions et sans moyen de paiement. Un abonnement Pro supprime la limite quotidienne. Le prix actuel est affiché dans l’application.",
+          a: "ReplyLingo est gratuit pour commencer, avec 3 traductions incluses et sans moyen de paiement. Un abonnement Pro supprime la limite. Le prix actuel est affiché dans l’application.",
         },
         {
           q: "Est-ce que ça marche hors connexion ?",
@@ -455,5 +456,6 @@ export const fr: LocalizedLanguage = {
     ...frBatch1,
     ...frBatch2,
     ...frBatch3,
+    ...frBatch4,
   ],
 };

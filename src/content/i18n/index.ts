@@ -6,6 +6,7 @@ import { nl } from "./nl";
 import { pt } from "./pt";
 import { tr } from "./tr";
 import { pl } from "./pl";
+import { ar } from "./ar";
 import type { LocalizedLanguage, LocalizedPage } from "./types";
 
 export type { LocalizedLanguage, LocalizedPage } from "./types";
@@ -13,7 +14,7 @@ export type { LocalizedLanguage, LocalizedPage } from "./types";
 // To add a language: create ./<lang>.ts, add it here and to LANGUAGE_LINKS in
 // ./codes.ts, then run `npm run seo:sync` (sitemap + llms.txt) and
 // `npm run seo:check`. To remove one, undo those steps.
-export const LANGUAGES: LocalizedLanguage[] = [es, fr, de, it, nl, pt, tr, pl];
+export const LANGUAGES: LocalizedLanguage[] = [es, fr, de, it, nl, pt, tr, pl, ar];
 
 export function getLanguage(lang: string): LocalizedLanguage | undefined {
   return LANGUAGES.find((l) => l.lang === lang);
@@ -65,5 +66,14 @@ export function hreflangLinks(
   _language: LocalizedLanguage,
   page?: LocalizedPage,
 ): Alternate[] {
-  return hreflangSet(absoluteUrl, page ? page.enPath : "/");
+  if (page && !page.enPath) {
+    return [
+      {
+        rel: "alternate",
+        hrefLang: _language.locale,
+        href: absoluteUrl(localizedPath(_language.lang, page.slug)),
+      },
+    ];
+  }
+  return hreflangSet(absoluteUrl, page ? page.enPath! : "/");
 }

@@ -2,6 +2,7 @@ import type { LocalizedLanguage } from "./types";
 import { nlBatch1 } from "./batch1/nl";
 import { nlBatch2 } from "./batch2/nl";
 import { nlBatch3 } from "./batch3/nl";
+import { nlBatch4 } from "./batch4/nl";
 
 export const nl: LocalizedLanguage = {
   lang: "nl",
@@ -121,7 +122,7 @@ export const nl: LocalizedLanguage = {
         },
         {
           q: "Is het gratis?",
-          a: "De handmatige manier is gratis maar traag. ReplyLingo is gratis om te starten, met een dagelijks limiet aan vertalingen, en heeft een Pro-abonnement voor wie het vaak gebruikt.",
+          a: "De handmatige manier is gratis maar traag. ReplyLingo is gratis om te starten, met 3 vertalingen inbegrepen, en heeft een Pro-abonnement voor wie het vaak gebruikt.",
         },
         {
           q: "Werkt het ook met spraakberichten uit groepen?",
@@ -269,7 +270,7 @@ export const nl: LocalizedLanguage = {
         },
         {
           q: "Is er een gratis app om spraakberichten te vertalen?",
-          a: "Ja. ReplyLingo is gratis om mee te beginnen, met een dagelijks aantal vertalingen en zonder account. Met Pro vervalt de limiet.",
+          a: "Ja. ReplyLingo is gratis om mee te beginnen, met 3 vertalingen inbegrepen en zonder account. Met Pro vervalt de limiet.",
         },
         {
           q: "Werkt het op de iPhone?",
@@ -424,7 +425,7 @@ export const nl: LocalizedLanguage = {
         },
         {
           q: "Is het gratis?",
-          a: "ReplyLingo is gratis om mee te beginnen, met een dagelijks aantal vertalingen en zonder betaalgegevens. Met een Pro-abonnement vervalt de dagelijkse limiet. De actuele prijs zie je in de app.",
+          a: "ReplyLingo is gratis om mee te beginnen, met 3 vertalingen inbegrepen en zonder betaalgegevens. Met een Pro-abonnement vervalt de limiet. De actuele prijs zie je in de app.",
         },
         {
           q: "Werkt het offline?",
@@ -455,5 +456,6 @@ export const nl: LocalizedLanguage = {
     ...nlBatch1,
     ...nlBatch2,
     ...nlBatch3,
+    ...nlBatch4,
   ],
 };

@@ -591,7 +591,7 @@ export const esBatch2: LocalizedPage[] = [
       {
         title: "Grupos y canales",
         paragraphs: [
-          "ReplyLingo solo necesita el archivo de audio, así que un mensaje de un chat privado, de un grupo o de un canal funciona igual, siempre que Telegram te deje reenviarlo o compartirlo. En un grupo muy activo, traduce solo los que te interesen: cada uno cuenta para el límite diario del plan gratuito.",
+          "ReplyLingo solo necesita el archivo de audio, así que un mensaje de un chat privado, de un grupo o de un canal funciona igual, siempre que Telegram te deje reenviarlo o compartirlo. En un grupo muy activo, traduce solo los que te interesen: cada uno cuenta para el límite del plan gratuito.",
         ],
       },
       {
@@ -620,7 +620,7 @@ export const esBatch2: LocalizedPage[] = [
       },
       {
         q: "¿Es gratis?",
-        a: "Puedes empezar gratis, con un límite diario de traducciones. La suscripción Pro quita el límite.",
+        a: "Puedes empezar gratis, con 3 traducciones incluidas. La suscripción Pro quita el límite.",
       },
       {
         q: "¿Funciona sin conexión?",
@@ -712,7 +712,7 @@ export const esBatch2: LocalizedPage[] = [
       },
       {
         q: "¿Es gratis?",
-        a: "Puedes empezar gratis, con un límite diario de traducciones. La suscripción Pro quita el límite.",
+        a: "Puedes empezar gratis, con 3 traducciones incluidas. La suscripción Pro quita el límite.",
       },
     ],
     related: [
@@ -798,7 +798,7 @@ export const esBatch2: LocalizedPage[] = [
       },
       {
         q: "¿Es gratis?",
-        a: "Puedes empezar gratis, con un límite diario de traducciones. La suscripción Pro quita el límite.",
+        a: "Puedes empezar gratis, con 3 traducciones incluidas. La suscripción Pro quita el límite.",
       },
     ],
     related: [

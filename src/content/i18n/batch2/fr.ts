@@ -591,7 +591,7 @@ export const frBatch2: LocalizedPage[] = [
       {
         title: "Groupes et canaux",
         paragraphs: [
-          "ReplyLingo n'a besoin que du fichier audio : un vocal d'une conversation privée, d'un groupe ou d'un canal fonctionne pareil, tant que Telegram permet de le transférer ou de le partager. Dans un groupe très actif, ne traduisez que ceux qui vous concernent : chacun compte dans la limite quotidienne du forfait gratuit.",
+          "ReplyLingo n'a besoin que du fichier audio : un vocal d'une conversation privée, d'un groupe ou d'un canal fonctionne pareil, tant que Telegram permet de le transférer ou de le partager. Dans un groupe très actif, ne traduisez que ceux qui vous concernent : chacun compte dans la limite du forfait gratuit.",
         ],
       },
       {
@@ -620,7 +620,7 @@ export const frBatch2: LocalizedPage[] = [
       },
       {
         q: "Est-ce gratuit ?",
-        a: "Vous pouvez commencer gratuitement, avec une limite quotidienne de traductions. L'abonnement Pro supprime la limite.",
+        a: "Vous pouvez commencer gratuitement, avec 3 traductions incluses. L'abonnement Pro supprime la limite.",
       },
       {
         q: "Est-ce que ça marche hors connexion ?",
@@ -712,7 +712,7 @@ export const frBatch2: LocalizedPage[] = [
       },
       {
         q: "Est-ce gratuit ?",
-        a: "Vous pouvez commencer gratuitement, avec une limite quotidienne de traductions. L'abonnement Pro supprime la limite.",
+        a: "Vous pouvez commencer gratuitement, avec 3 traductions incluses. L'abonnement Pro supprime la limite.",
       },
     ],
     related: [
@@ -798,7 +798,7 @@ export const frBatch2: LocalizedPage[] = [
       },
       {
         q: "Est-ce gratuit ?",
-        a: "Vous pouvez commencer gratuitement, avec une limite quotidienne de traductions. L'abonnement Pro supprime la limite.",
+        a: "Vous pouvez commencer gratuitement, avec 3 traductions incluses. L'abonnement Pro supprime la limite.",
       },
     ],
     related: [

@@ -2,6 +2,7 @@ import type { LocalizedLanguage } from "./types";
 import { esBatch1 } from "./batch1/es";
 import { esBatch2 } from "./batch2/es";
 import { esBatch3 } from "./batch3/es";
+import { esBatch4 } from "./batch4/es";
 
 export const es: LocalizedLanguage = {
   lang: "es",
@@ -121,7 +122,7 @@ export const es: LocalizedLanguage = {
         },
         {
           q: "¿Es gratis traducir un audio de WhatsApp?",
-          a: "El método manual es gratis pero lento. ReplyLingo es gratis para empezar, con un límite diario de traducciones, y tiene suscripción Pro para quien lo usa a menudo.",
+          a: "El método manual es gratis pero lento. ReplyLingo es gratis para empezar, con 3 traducciones incluidas, y tiene suscripción Pro para quien lo usa a menudo.",
         },
         {
           q: "¿Funciona con audios de grupos?",
@@ -271,7 +272,7 @@ export const es: LocalizedLanguage = {
         },
         {
           q: "¿Hay una app gratis para traducir audios de WhatsApp?",
-          a: "Sí. ReplyLingo es gratis para empezar, con un límite diario de traducciones y sin necesidad de crear cuenta. La suscripción Pro quita el límite.",
+          a: "Sí. ReplyLingo es gratis para empezar, con 3 traducciones incluidas y sin necesidad de crear cuenta. La suscripción Pro quita el límite.",
         },
         {
           q: "¿Funciona en iPhone?",
@@ -386,7 +387,7 @@ export const es: LocalizedLanguage = {
         },
         {
           q: "¿Hay una forma gratis de traducir audios de WhatsApp?",
-          a: "Puedes transcribir el audio con WhatsApp gratis y pegar el texto en un traductor, pero solo si ya entiendes bien las palabras. ReplyLingo es gratis para empezar, con un límite diario de traducciones.",
+          a: "Puedes transcribir el audio con WhatsApp gratis y pegar el texto en un traductor, pero solo si ya entiendes bien las palabras. ReplyLingo es gratis para empezar, con 3 traducciones incluidas.",
         },
         {
           q: "¿Puedo responder a un audio en otro idioma?",
@@ -577,7 +578,7 @@ export const es: LocalizedLanguage = {
         },
         {
           q: "¿Estas apps son gratis?",
-          a: "Ninguna es totalmente gratis. ReplyLingo tiene 3 días de prueba y es gratis para empezar con un límite diario de traducciones, WhatLingo tiene 7 días de prueba, Transcriber for WhatsApp tiene una prueba limitada y Owll no indica prueba en nuestros datos. Revisa los precios actuales en la App Store.",
+          a: "Ninguna es totalmente gratis. ReplyLingo tiene 3 días de prueba y es gratis para empezar con 3 traducciones incluidas, WhatLingo tiene 7 días de prueba, Transcriber for WhatsApp tiene una prueba limitada y Owll no indica prueba en nuestros datos. Revisa los precios actuales en la App Store.",
         },
         {
           q: "¿Mi audio es privado?",
@@ -736,7 +737,7 @@ export const es: LocalizedLanguage = {
         },
         {
           q: "¿Es gratis?",
-          a: "ReplyLingo es gratis para empezar, con un límite diario de traducciones y sin datos de pago. Una suscripción Pro quita el límite diario. El precio actual aparece en la app.",
+          a: "ReplyLingo es gratis para empezar, con 3 traducciones incluidas y sin datos de pago. Una suscripción Pro quita el límite. El precio actual aparece en la app.",
         },
         {
           q: "¿Funciona sin conexión?",
@@ -767,5 +768,6 @@ export const es: LocalizedLanguage = {
     ...esBatch1,
     ...esBatch2,
     ...esBatch3,
+    ...esBatch4,
   ],
 };

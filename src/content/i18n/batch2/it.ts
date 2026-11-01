@@ -591,7 +591,7 @@ export const itBatch2: LocalizedPage[] = [
       {
         title: "Gruppi e canali",
         paragraphs: [
-          "A ReplyLingo serve solo il file audio, quindi un vocale di una chat privata, di un gruppo o di un canale funziona allo stesso modo, purché Telegram permetta di inoltrarlo o condividerlo. In un gruppo molto attivo traduci solo quelli che ti riguardano: ognuno conta nel limite giornaliero del piano gratuito.",
+          "A ReplyLingo serve solo il file audio, quindi un vocale di una chat privata, di un gruppo o di un canale funziona allo stesso modo, purché Telegram permetta di inoltrarlo o condividerlo. In un gruppo molto attivo traduci solo quelli che ti riguardano: ognuno conta nel limite del piano gratuito.",
         ],
       },
       {
@@ -620,7 +620,7 @@ export const itBatch2: LocalizedPage[] = [
       },
       {
         q: "È gratis?",
-        a: "Puoi iniziare gratis, con un limite giornaliero di traduzioni. L'abbonamento Pro toglie il limite.",
+        a: "Puoi iniziare gratis, con 3 traduzioni incluse. L'abbonamento Pro toglie il limite.",
       },
       {
         q: "Funziona offline?",
@@ -712,7 +712,7 @@ export const itBatch2: LocalizedPage[] = [
       },
       {
         q: "È gratis?",
-        a: "Puoi iniziare gratis, con un limite giornaliero di traduzioni. L'abbonamento Pro toglie il limite.",
+        a: "Puoi iniziare gratis, con 3 traduzioni incluse. L'abbonamento Pro toglie il limite.",
       },
     ],
     related: [
@@ -798,7 +798,7 @@ export const itBatch2: LocalizedPage[] = [
       },
       {
         q: "È gratis?",
-        a: "Puoi iniziare gratis, con un limite giornaliero di traduzioni. L'abbonamento Pro toglie il limite.",
+        a: "Puoi iniziare gratis, con 3 traduzioni incluse. L'abbonamento Pro toglie il limite.",
       },
     ],
     related: [

@@ -137,7 +137,7 @@ const config: GuideConfig = {
     },
     {
       q: "Is it free, and does it work offline?",
-      a: "It is free to start with a daily allowance of translations, and a Pro subscription removes the limit. Translating and recording need an internet connection, but you can open the History screen offline and listen to past translations, because the audio is cached on your device.",
+      a: "It is free to start with 3 translations included, and a Pro subscription removes the limit. Translating and recording need an internet connection, but you can open the History screen offline and listen to past translations, because the audio is cached on your device.",
     },
     {
       q: "Is my voice data private?",
@@ -145,6 +145,9 @@ const config: GuideConfig = {
     },
   ],
   related: [
+    { to: "/translate-punjabi-voice-message-to-english", label: "Translate a Punjabi voice message to English" },
+    { to: "/translate-hindi-voice-message-to-english", label: "Translate a Hindi voice message to English" },
+    { to: "/translate-hindi-voice-message-to-punjabi", label: "Translate Hindi voice messages to Punjabi" },
     {
       to: "/translate-whatsapp-voice-message-to-english",
       label: "Translate a WhatsApp voice message to English",

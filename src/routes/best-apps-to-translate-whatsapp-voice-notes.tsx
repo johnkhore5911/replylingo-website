@@ -6,9 +6,9 @@ import { absoluteUrl } from "../lib/site";
 
 const config: GuideConfig = {
   path: "/best-apps-to-translate-whatsapp-voice-notes",
-  title: "Best Apps to Translate WhatsApp Voice Notes (2026) — ReplyLingo",
+  title: "Best Apps to Translate WhatsApp Voice Notes (2026)",
   description:
-    "The best apps to translate WhatsApp voice notes on iPhone and Android, compared: ReplyLingo, Transcriber for WhatsApp, Google Translate, Kaption AI and more.",
+    "The best apps to translate WhatsApp voice notes on iPhone and Android, compared: ReplyLingo, Transcriber for WhatsApp, Google Translate and more.",
   breadcrumb: "Best Apps to Translate WhatsApp Voice Notes",
   eyebrow: "Comparison",
   heading: "The best apps to translate WhatsApp voice notes",
@@ -22,7 +22,7 @@ const config: GuideConfig = {
       paragraphs: [
         "ReplyLingo is built for exactly this job. Long-press the voice note in WhatsApp, tap Share or Forward, choose ReplyLingo, and within seconds you get a transcript, a translation and the translation read aloud in your language. It detects the spoken language automatically, so you don't need to know what language the voice note is in.",
         "What sets it apart is the reply. Record your answer in your own language and ReplyLingo translates it and speaks it in the sender's language, then hands it to your share sheet so you can send it back as a voice message on WhatsApp. It works the same way for Telegram, Instagram, Messenger and any app that can share an audio file.",
-        "Platforms: iPhone and Android. Price: free to start with a daily allowance; Pro removes the limit. Privacy: your conversation history stays on your device and there is no server-side copy of your audio.",
+        "Platforms: iPhone and Android. Price: free to start with 3 translations included; Pro removes the limit. Privacy: your conversation history stays on your device and there is no server-side copy of your audio.",
       ],
       screenshot: [
         {
@@ -105,7 +105,7 @@ const config: GuideConfig = {
     },
     {
       q: "Is there a free app to translate WhatsApp voice notes?",
-      a: "Yes. ReplyLingo is free to start with a daily allowance of translations, and no sign-up is needed thanks to a guest login. Google Translate and WhatsApp's own transcripts are free too, but neither translates a received voice note directly.",
+      a: "Yes. ReplyLingo is free to start with 3 translations included, and no sign-up is needed thanks to a guest login. Google Translate and WhatsApp's own transcripts are free too, but neither translates a received voice note directly.",
     },
     {
       q: "Can WhatsApp translate voice notes by itself?",

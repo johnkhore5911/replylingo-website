@@ -209,6 +209,36 @@ const guides = [
     body: "To translate a Tagalog voice message to English, share it from Messenger, Viber or WhatsApp into ReplyLingo, an app for iPhone and Android that is free to start.",
   },
   {
+    to: "/what-is-replylingo",
+    title: "What Is ReplyLingo?",
+    body: "What the app does, who it is for, supported phones and languages, the free plan and price, limits and privacy, in one place.",
+  },
+  {
+    to: "/translate-punjabi-voice-message-to-english",
+    title: "Translate a Punjabi Voice Message to English",
+    body: "Share a Punjabi voice note from WhatsApp or Telegram to hear and read it in English, then reply in Punjabi.",
+  },
+  {
+    to: "/translate-hindi-voice-message-to-english",
+    title: "Translate a Hindi Voice Message to English",
+    body: "Understand a Hindi voice note in English, with a transcript and spoken translation, and reply by voice in Hindi.",
+  },
+  {
+    to: "/translate-hindi-voice-message-to-punjabi",
+    title: "Translate Hindi Voice Messages to Punjabi (and Back)",
+    body: "Go straight from Hindi to Punjabi, or Punjabi to Hindi, without English in between.",
+  },
+  {
+    to: "/google-translate-vs-replylingo-voice-messages",
+    title: "Google Translate vs ReplyLingo for Voice Messages",
+    body: "An honest comparison: when Google Translate is the right tool and when a received voice note needs ReplyLingo.",
+  },
+  {
+    to: "/identify-language-of-a-voice-message",
+    title: "How to Find Out What Language a Voice Message Is In",
+    body: "Share the audio to ReplyLingo and it names the spoken language, then translates it into yours.",
+  },
+  {
     to: "/translate-urdu-voice-message-to-english",
     title: "Translate an Urdu Voice Message to English",
     body: "To translate an Urdu voice message to English, share it from WhatsApp, Telegram or Instagram into ReplyLingo, an app for iPhone and Android that is free to start.",

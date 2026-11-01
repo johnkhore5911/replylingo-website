@@ -138,16 +138,18 @@ export function LocalizedGuide({
           </Reveal>
         ) : null}
 
-        <Reveal className="mt-4 text-center text-sm text-muted-foreground">
-          <a
-            href={page.enPath}
-            hrefLang="en"
-            lang="en"
-            className="font-medium text-primary underline"
-          >
-            {ui.englishVersion}
-          </a>
-        </Reveal>
+        {page.enPath ? (
+          <Reveal className="mt-4 text-center text-sm text-muted-foreground">
+            <a
+              href={page.enPath}
+              hrefLang="en"
+              lang="en"
+              className="font-medium text-primary underline"
+            >
+              {ui.englishVersion}
+            </a>
+          </Reveal>
+        ) : null}
 
         <Reveal className="surface-card bg-gradient-primary mt-10 flex flex-col items-center gap-4 p-8 text-center text-primary-foreground sm:p-10">
           <h2 className="text-2xl font-bold sm:text-3xl">{ui.ctaTitle}</h2>

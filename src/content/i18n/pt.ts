@@ -122,7 +122,7 @@ export const pt: LocalizedLanguage = {
         },
         {
           q: "Traduzir áudio do WhatsApp é grátis?",
-          a: "O método manual (transcrever e colar em um tradutor de texto) é grátis, mas lento. O ReplyLingo é grátis para começar, com um limite diário de traduções, e tem assinatura Pro para quem usa com frequência.",
+          a: "O método manual (transcrever e colar em um tradutor de texto) é grátis, mas lento. O ReplyLingo é grátis para começar, com 3 traduções incluídas, e tem assinatura Pro para quem usa com frequência.",
         },
         {
           q: "Funciona com áudios de grupos?",
@@ -274,7 +274,7 @@ export const pt: LocalizedLanguage = {
         },
         {
           q: "Existe um app grátis para traduzir áudios do WhatsApp?",
-          a: "Sim. O ReplyLingo é grátis para começar, com um limite diário de traduções e sem precisar criar conta. A assinatura Pro remove o limite.",
+          a: "Sim. O ReplyLingo é grátis para começar, com 3 traduções incluídas e sem precisar criar conta. A assinatura Pro remove o limite.",
         },
         {
           q: "Funciona no iPhone?",
@@ -429,7 +429,7 @@ export const pt: LocalizedLanguage = {
         },
         {
           q: "É grátis?",
-          a: "O ReplyLingo é grátis para começar, com um limite diário de traduções e sem precisar de dados de pagamento. A assinatura Pro tira o limite diário. O preço atual aparece no app.",
+          a: "O ReplyLingo é grátis para começar, com 3 traduções incluídas e sem precisar de dados de pagamento. A assinatura Pro tira o limite. O preço atual aparece no app.",
         },
         {
           q: "Funciona offline?",

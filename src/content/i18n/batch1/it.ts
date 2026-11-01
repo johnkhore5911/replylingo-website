@@ -186,7 +186,7 @@ export const itBatch1: LocalizedPage[] = [
       },
       {
         q: "È gratis?",
-        a: "ReplyLingo è gratuito per iniziare, con un numero giornaliero di traduzioni e senza dati di pagamento. L'abbonamento Pro toglie il limite giornaliero. Il prezzo attuale è visibile nell'app.",
+        a: "ReplyLingo è gratuito per iniziare, con 3 traduzioni incluse e senza dati di pagamento. L'abbonamento Pro toglie il limite. Il prezzo attuale è visibile nell'app.",
       },
       {
         q: "Quali lingue sono supportate?",
@@ -394,7 +394,7 @@ export const itBatch1: LocalizedPage[] = [
       },
       {
         q: "È gratis?",
-        a: "ReplyLingo è gratuito per iniziare, con un numero giornaliero di traduzioni e senza dati di pagamento. L'abbonamento Pro toglie il limite giornaliero. Il prezzo attuale è visibile nell'app.",
+        a: "ReplyLingo è gratuito per iniziare, con 3 traduzioni incluse e senza dati di pagamento. L'abbonamento Pro toglie il limite. Il prezzo attuale è visibile nell'app.",
       },
       {
         q: "Posso tradurre il mio vocale prima di inviarlo?",

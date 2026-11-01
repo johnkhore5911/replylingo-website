@@ -11,6 +11,7 @@ export const LANGUAGE_LINKS = [
   { lang: "pt", locale: "pt-BR", name: "Português" },
   { lang: "tr", locale: "tr", name: "Türkçe" },
   { lang: "pl", locale: "pl", name: "Polski" },
+  { lang: "ar", locale: "ar", name: "العربية" },
 ] as const;
 
 export function isLocalizedPrefix(segment: string): boolean {

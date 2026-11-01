@@ -6,7 +6,7 @@ import { APP_SCREEN } from "../content/appScreens";
 
 const config: GuideConfig = {
   path: "/translate-telegram-voice-message",
-  title: "Translate Telegram Voice Messages — ReplyLingo",
+  title: "Telegram Voice Message Translator: Translate Voice Notes",
   description:
     "Translate Telegram voice messages on iPhone or Android. Share them into ReplyLingo to hear and read them in your language, then reply by voice.",
   breadcrumb: "Translate Telegram Voice Messages",
@@ -87,7 +87,7 @@ const config: GuideConfig = {
       title: "Does it work for group chats and channels?",
       paragraphs: [
         "Yes. ReplyLingo only needs the audio file, so a voice message from a private chat, a group or a channel works the same way. If Telegram lets you forward or share the voice message, you can translate it.",
-        "In a busy group where several people send voice messages, translate only the ones you need. Each shared message is translated on its own, and counts toward your daily allowance on the free plan.",
+        "In a busy group where several people send voice messages, translate only the ones you need. Each shared message is translated on its own, and uses part of your 3 free translations on the free plan.",
       ],
     },
     {
@@ -152,7 +152,7 @@ const config: GuideConfig = {
     },
     {
       q: "Is translating Telegram voice messages free?",
-      a: "ReplyLingo is free to start with a daily allowance of translations. A Pro subscription removes the daily limit for people who translate voice messages often.",
+      a: "ReplyLingo is free to start with 3 translations included. A Pro subscription removes the limit for people who translate voice messages often.",
     },
     {
       q: "Does it work offline?",

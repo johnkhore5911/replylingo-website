@@ -119,7 +119,7 @@ export const ptBatch3: LocalizedPage[] = [
       },
       {
         q: "É de graça?",
-        a: "Dá para começar de graça, com uma quantidade diária de traduções. A assinatura Pro tira o limite diário.",
+        a: "Dá para começar de graça, com 3 traduções incluídas. A assinatura Pro tira o limite.",
       },
     ],
     related: [

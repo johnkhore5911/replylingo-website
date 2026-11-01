@@ -121,7 +121,7 @@ export const it: LocalizedLanguage = {
         },
         {
           q: "È gratis?",
-          a: "Il metodo manuale è gratis ma lento. ReplyLingo è gratis per iniziare, con un limite giornaliero di traduzioni, e ha un abbonamento Pro per chi lo usa spesso.",
+          a: "Il metodo manuale è gratis ma lento. ReplyLingo è gratis per iniziare, con 3 traduzioni incluse, e ha un abbonamento Pro per chi lo usa spesso.",
         },
         {
           q: "Funziona con i vocali dei gruppi?",
@@ -269,7 +269,7 @@ export const it: LocalizedLanguage = {
         },
         {
           q: "Esiste un'app gratuita per tradurre i vocali WhatsApp?",
-          a: "Sì. ReplyLingo è gratuita per iniziare, con un limite giornaliero di traduzioni e senza bisogno di account. L'abbonamento Pro elimina il limite.",
+          a: "Sì. ReplyLingo è gratuita per iniziare, con 3 traduzioni incluse e senza bisogno di account. L'abbonamento Pro elimina il limite.",
         },
         {
           q: "Funziona su iPhone?",
@@ -424,7 +424,7 @@ export const it: LocalizedLanguage = {
         },
         {
           q: "È gratis?",
-          a: "ReplyLingo è gratis per iniziare, con un limite giornaliero di traduzioni e senza dati di pagamento. Un abbonamento Pro toglie il limite giornaliero. Il prezzo attuale è mostrato nell’app.",
+          a: "ReplyLingo è gratis per iniziare, con 3 traduzioni incluse e senza dati di pagamento. Un abbonamento Pro toglie il limite. Il prezzo attuale è mostrato nell’app.",
         },
         {
           q: "Funziona offline?",

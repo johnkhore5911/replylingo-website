@@ -109,7 +109,7 @@ export const esBatch3: LocalizedPage[] = [
       },
       {
         q: "¿Es gratis?",
-        a: "ReplyLingo se puede empezar a usar gratis, con un número diario de traducciones. La suscripción Pro quita el límite diario.",
+        a: "ReplyLingo se puede empezar a usar gratis, con 3 traducciones incluidas. La suscripción Pro quita el límite.",
       },
     ],
     related: [

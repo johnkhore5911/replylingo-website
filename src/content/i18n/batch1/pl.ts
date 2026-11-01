@@ -186,7 +186,7 @@ export const plBatch1: LocalizedPage[] = [
       },
       {
         q: "Czy to jest darmowe?",
-        a: "Z ReplyLingo można zacząć za darmo, z dziennym limitem tłumaczeń i bez podawania danych płatniczych. Subskrypcja Pro znosi dzienny limit. Aktualna cena jest w aplikacji.",
+        a: "Z ReplyLingo można zacząć za darmo, z 3 tłumaczeniami w zestawie i bez podawania danych płatniczych. Subskrypcja Pro znosi limit. Aktualna cena jest w aplikacji.",
       },
       {
         q: "Jakie języki są obsługiwane?",
@@ -395,7 +395,7 @@ export const plBatch1: LocalizedPage[] = [
       },
       {
         q: "Czy to jest darmowe?",
-        a: "Z ReplyLingo można zacząć za darmo, z dziennym limitem tłumaczeń i bez podawania danych płatniczych. Subskrypcja Pro znosi dzienny limit. Aktualna cena jest w aplikacji.",
+        a: "Z ReplyLingo można zacząć za darmo, z 3 tłumaczeniami w zestawie i bez podawania danych płatniczych. Subskrypcja Pro znosi limit. Aktualna cena jest w aplikacji.",
       },
       {
         q: "Czy mogę przetłumaczyć własną wiadomość głosową przed wysłaniem?",

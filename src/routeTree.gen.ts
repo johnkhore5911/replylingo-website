@@ -15,8 +15,10 @@ import { Route as BestWhatsappVoiceMessageTranslatorRouteImport } from './routes
 import { Route as CanWhatsappTranslateVoiceMessagesRouteImport } from './routes/can-whatsapp-translate-voice-messages'
 import { Route as DeleteAccountRouteImport } from './routes/delete-account'
 import { Route as FreeVoiceMessageTranslatorAppRouteImport } from './routes/free-voice-message-translator-app'
+import { Route as GoogleTranslateVsReplylingoVoiceMessagesRouteImport } from './routes/google-translate-vs-replylingo-voice-messages'
 import { Route as GuidesRouteImport } from './routes/guides'
 import { Route as HowToTranslateAVoiceMessageRouteImport } from './routes/how-to-translate-a-voice-message'
+import { Route as IdentifyLanguageOfAVoiceMessageRouteImport } from './routes/identify-language-of-a-voice-message'
 import { Route as PrivacyRouteImport } from './routes/privacy'
 import { Route as ReplyToVoiceMessageInAnotherLanguageRouteImport } from './routes/reply-to-voice-message-in-another-language'
 import { Route as ReplylingoVsWhatlingoVsTranscriberForWhatsappRouteImport } from './routes/replylingo-vs-whatlingo-vs-transcriber-for-whatsapp'
@@ -36,12 +38,15 @@ import { Route as TranslateEnglishVoiceMessageToTurkishRouteImport } from './rou
 import { Route as TranslateFrenchVoiceMessageToEnglishRouteImport } from './routes/translate-french-voice-message-to-english'
 import { Route as TranslateGermanVoiceMessageToEnglishRouteImport } from './routes/translate-german-voice-message-to-english'
 import { Route as TranslateHindiPunjabiVoiceMessageToEnglishRouteImport } from './routes/translate-hindi-punjabi-voice-message-to-english'
+import { Route as TranslateHindiVoiceMessageToEnglishRouteImport } from './routes/translate-hindi-voice-message-to-english'
+import { Route as TranslateHindiVoiceMessageToPunjabiRouteImport } from './routes/translate-hindi-voice-message-to-punjabi'
 import { Route as TranslateImessageAudioMessageRouteImport } from './routes/translate-imessage-audio-message'
 import { Route as TranslateInstagramVoiceMessageRouteImport } from './routes/translate-instagram-voice-message'
 import { Route as TranslateItalianVoiceMessageToEnglishRouteImport } from './routes/translate-italian-voice-message-to-english'
 import { Route as TranslateMessengerVoiceMessageRouteImport } from './routes/translate-messenger-voice-message'
 import { Route as TranslatePolishVoiceMessageToEnglishRouteImport } from './routes/translate-polish-voice-message-to-english'
 import { Route as TranslatePortugueseVoiceMessageToEnglishRouteImport } from './routes/translate-portuguese-voice-message-to-english'
+import { Route as TranslatePunjabiVoiceMessageToEnglishRouteImport } from './routes/translate-punjabi-voice-message-to-english'
 import { Route as TranslateRomanianVoiceMessageToEnglishRouteImport } from './routes/translate-romanian-voice-message-to-english'
 import { Route as TranslateRussianVoiceMessageToEnglishRouteImport } from './routes/translate-russian-voice-message-to-english'
 import { Route as TranslateSignalVoiceMessageRouteImport } from './routes/translate-signal-voice-message'
@@ -64,6 +69,7 @@ import { Route as VoiceMessageTranslatorAppIphoneAndroidRouteImport } from './ro
 import { Route as VoiceMessageTranslatorForBusinessRouteImport } from './routes/voice-message-translator-for-business'
 import { Route as VoiceMessageTranslatorForCouplesRouteImport } from './routes/voice-message-translator-for-couples'
 import { Route as VoiceMessageTranslatorForFamilyRouteImport } from './routes/voice-message-translator-for-family'
+import { Route as WhatIsReplylingoRouteImport } from './routes/what-is-replylingo'
 import { Route as WhatsappVoiceMessageToTextRouteImport } from './routes/whatsapp-voice-message-to-text'
 import { Route as WhatsappVoiceMessageTranscriptsRouteImport } from './routes/whatsapp-voice-message-transcripts'
 import { Route as LangIndexRouteImport } from './routes/$lang.index'
@@ -105,6 +111,12 @@ const FreeVoiceMessageTranslatorAppRoute =
     path: '/free-voice-message-translator-app',
     getParentRoute: () => rootRouteImport,
   } as any)
+const GoogleTranslateVsReplylingoVoiceMessagesRoute =
+  GoogleTranslateVsReplylingoVoiceMessagesRouteImport.update({
+    id: '/google-translate-vs-replylingo-voice-messages',
+    path: '/google-translate-vs-replylingo-voice-messages',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const GuidesRoute = GuidesRouteImport.update({
   id: '/guides',
   path: '/guides',
@@ -114,6 +126,12 @@ const HowToTranslateAVoiceMessageRoute =
   HowToTranslateAVoiceMessageRouteImport.update({
     id: '/how-to-translate-a-voice-message',
     path: '/how-to-translate-a-voice-message',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const IdentifyLanguageOfAVoiceMessageRoute =
+  IdentifyLanguageOfAVoiceMessageRouteImport.update({
+    id: '/identify-language-of-a-voice-message',
+    path: '/identify-language-of-a-voice-message',
     getParentRoute: () => rootRouteImport,
   } as any)
 const PrivacyRoute = PrivacyRouteImport.update({
@@ -227,6 +245,18 @@ const TranslateHindiPunjabiVoiceMessageToEnglishRoute =
     path: '/translate-hindi-punjabi-voice-message-to-english',
     getParentRoute: () => rootRouteImport,
   } as any)
+const TranslateHindiVoiceMessageToEnglishRoute =
+  TranslateHindiVoiceMessageToEnglishRouteImport.update({
+    id: '/translate-hindi-voice-message-to-english',
+    path: '/translate-hindi-voice-message-to-english',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const TranslateHindiVoiceMessageToPunjabiRoute =
+  TranslateHindiVoiceMessageToPunjabiRouteImport.update({
+    id: '/translate-hindi-voice-message-to-punjabi',
+    path: '/translate-hindi-voice-message-to-punjabi',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const TranslateImessageAudioMessageRoute =
   TranslateImessageAudioMessageRouteImport.update({
     id: '/translate-imessage-audio-message',
@@ -261,6 +291,12 @@ const TranslatePortugueseVoiceMessageToEnglishRoute =
   TranslatePortugueseVoiceMessageToEnglishRouteImport.update({
     id: '/translate-portuguese-voice-message-to-english',
     path: '/translate-portuguese-voice-message-to-english',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const TranslatePunjabiVoiceMessageToEnglishRoute =
+  TranslatePunjabiVoiceMessageToEnglishRouteImport.update({
+    id: '/translate-punjabi-voice-message-to-english',
+    path: '/translate-punjabi-voice-message-to-english',
     getParentRoute: () => rootRouteImport,
   } as any)
 const TranslateRomanianVoiceMessageToEnglishRoute =
@@ -395,6 +431,11 @@ const VoiceMessageTranslatorForFamilyRoute =
     path: '/voice-message-translator-for-family',
     getParentRoute: () => rootRouteImport,
   } as any)
+const WhatIsReplylingoRoute = WhatIsReplylingoRouteImport.update({
+  id: '/what-is-replylingo',
+  path: '/what-is-replylingo',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const WhatsappVoiceMessageToTextRoute =
   WhatsappVoiceMessageToTextRouteImport.update({
     id: '/whatsapp-voice-message-to-text',
@@ -435,8 +476,10 @@ export interface FileRoutesByFullPath {
   '/can-whatsapp-translate-voice-messages': typeof CanWhatsappTranslateVoiceMessagesRoute
   '/delete-account': typeof DeleteAccountRoute
   '/free-voice-message-translator-app': typeof FreeVoiceMessageTranslatorAppRoute
+  '/google-translate-vs-replylingo-voice-messages': typeof GoogleTranslateVsReplylingoVoiceMessagesRoute
   '/guides': typeof GuidesRoute
   '/how-to-translate-a-voice-message': typeof HowToTranslateAVoiceMessageRoute
+  '/identify-language-of-a-voice-message': typeof IdentifyLanguageOfAVoiceMessageRoute
   '/privacy': typeof PrivacyRoute
   '/reply-to-voice-message-in-another-language': typeof ReplyToVoiceMessageInAnotherLanguageRoute
   '/replylingo-vs-whatlingo-vs-transcriber-for-whatsapp': typeof ReplylingoVsWhatlingoVsTranscriberForWhatsappRoute
@@ -456,12 +499,15 @@ export interface FileRoutesByFullPath {
   '/translate-french-voice-message-to-english': typeof TranslateFrenchVoiceMessageToEnglishRoute
   '/translate-german-voice-message-to-english': typeof TranslateGermanVoiceMessageToEnglishRoute
   '/translate-hindi-punjabi-voice-message-to-english': typeof TranslateHindiPunjabiVoiceMessageToEnglishRoute
+  '/translate-hindi-voice-message-to-english': typeof TranslateHindiVoiceMessageToEnglishRoute
+  '/translate-hindi-voice-message-to-punjabi': typeof TranslateHindiVoiceMessageToPunjabiRoute
   '/translate-imessage-audio-message': typeof TranslateImessageAudioMessageRoute
   '/translate-instagram-voice-message': typeof TranslateInstagramVoiceMessageRoute
   '/translate-italian-voice-message-to-english': typeof TranslateItalianVoiceMessageToEnglishRoute
   '/translate-messenger-voice-message': typeof TranslateMessengerVoiceMessageRoute
   '/translate-polish-voice-message-to-english': typeof TranslatePolishVoiceMessageToEnglishRoute
   '/translate-portuguese-voice-message-to-english': typeof TranslatePortugueseVoiceMessageToEnglishRoute
+  '/translate-punjabi-voice-message-to-english': typeof TranslatePunjabiVoiceMessageToEnglishRoute
   '/translate-romanian-voice-message-to-english': typeof TranslateRomanianVoiceMessageToEnglishRoute
   '/translate-russian-voice-message-to-english': typeof TranslateRussianVoiceMessageToEnglishRoute
   '/translate-signal-voice-message': typeof TranslateSignalVoiceMessageRoute
@@ -484,6 +530,7 @@ export interface FileRoutesByFullPath {
   '/voice-message-translator-for-business': typeof VoiceMessageTranslatorForBusinessRoute
   '/voice-message-translator-for-couples': typeof VoiceMessageTranslatorForCouplesRoute
   '/voice-message-translator-for-family': typeof VoiceMessageTranslatorForFamilyRoute
+  '/what-is-replylingo': typeof WhatIsReplylingoRoute
   '/whatsapp-voice-message-to-text': typeof WhatsappVoiceMessageToTextRoute
   '/whatsapp-voice-message-transcripts': typeof WhatsappVoiceMessageTranscriptsRoute
   '/$lang/$slug': typeof LangSlugRoute
@@ -498,8 +545,10 @@ export interface FileRoutesByTo {
   '/can-whatsapp-translate-voice-messages': typeof CanWhatsappTranslateVoiceMessagesRoute
   '/delete-account': typeof DeleteAccountRoute
   '/free-voice-message-translator-app': typeof FreeVoiceMessageTranslatorAppRoute
+  '/google-translate-vs-replylingo-voice-messages': typeof GoogleTranslateVsReplylingoVoiceMessagesRoute
   '/guides': typeof GuidesRoute
   '/how-to-translate-a-voice-message': typeof HowToTranslateAVoiceMessageRoute
+  '/identify-language-of-a-voice-message': typeof IdentifyLanguageOfAVoiceMessageRoute
   '/privacy': typeof PrivacyRoute
   '/reply-to-voice-message-in-another-language': typeof ReplyToVoiceMessageInAnotherLanguageRoute
   '/replylingo-vs-whatlingo-vs-transcriber-for-whatsapp': typeof ReplylingoVsWhatlingoVsTranscriberForWhatsappRoute
@@ -519,12 +568,15 @@ export interface FileRoutesByTo {
   '/translate-french-voice-message-to-english': typeof TranslateFrenchVoiceMessageToEnglishRoute
   '/translate-german-voice-message-to-english': typeof TranslateGermanVoiceMessageToEnglishRoute
   '/translate-hindi-punjabi-voice-message-to-english': typeof TranslateHindiPunjabiVoiceMessageToEnglishRoute
+  '/translate-hindi-voice-message-to-english': typeof TranslateHindiVoiceMessageToEnglishRoute
+  '/translate-hindi-voice-message-to-punjabi': typeof TranslateHindiVoiceMessageToPunjabiRoute
   '/translate-imessage-audio-message': typeof TranslateImessageAudioMessageRoute
   '/translate-instagram-voice-message': typeof TranslateInstagramVoiceMessageRoute
   '/translate-italian-voice-message-to-english': typeof TranslateItalianVoiceMessageToEnglishRoute
   '/translate-messenger-voice-message': typeof TranslateMessengerVoiceMessageRoute
   '/translate-polish-voice-message-to-english': typeof TranslatePolishVoiceMessageToEnglishRoute
   '/translate-portuguese-voice-message-to-english': typeof TranslatePortugueseVoiceMessageToEnglishRoute
+  '/translate-punjabi-voice-message-to-english': typeof TranslatePunjabiVoiceMessageToEnglishRoute
   '/translate-romanian-voice-message-to-english': typeof TranslateRomanianVoiceMessageToEnglishRoute
   '/translate-russian-voice-message-to-english': typeof TranslateRussianVoiceMessageToEnglishRoute
   '/translate-signal-voice-message': typeof TranslateSignalVoiceMessageRoute
@@ -547,6 +599,7 @@ export interface FileRoutesByTo {
   '/voice-message-translator-for-business': typeof VoiceMessageTranslatorForBusinessRoute
   '/voice-message-translator-for-couples': typeof VoiceMessageTranslatorForCouplesRoute
   '/voice-message-translator-for-family': typeof VoiceMessageTranslatorForFamilyRoute
+  '/what-is-replylingo': typeof WhatIsReplylingoRoute
   '/whatsapp-voice-message-to-text': typeof WhatsappVoiceMessageToTextRoute
   '/whatsapp-voice-message-transcripts': typeof WhatsappVoiceMessageTranscriptsRoute
   '/$lang/$slug': typeof LangSlugRoute
@@ -562,8 +615,10 @@ export interface FileRoutesById {
   '/can-whatsapp-translate-voice-messages': typeof CanWhatsappTranslateVoiceMessagesRoute
   '/delete-account': typeof DeleteAccountRoute
   '/free-voice-message-translator-app': typeof FreeVoiceMessageTranslatorAppRoute
+  '/google-translate-vs-replylingo-voice-messages': typeof GoogleTranslateVsReplylingoVoiceMessagesRoute
   '/guides': typeof GuidesRoute
   '/how-to-translate-a-voice-message': typeof HowToTranslateAVoiceMessageRoute
+  '/identify-language-of-a-voice-message': typeof IdentifyLanguageOfAVoiceMessageRoute
   '/privacy': typeof PrivacyRoute
   '/reply-to-voice-message-in-another-language': typeof ReplyToVoiceMessageInAnotherLanguageRoute
   '/replylingo-vs-whatlingo-vs-transcriber-for-whatsapp': typeof ReplylingoVsWhatlingoVsTranscriberForWhatsappRoute
@@ -583,12 +638,15 @@ export interface FileRoutesById {
   '/translate-french-voice-message-to-english': typeof TranslateFrenchVoiceMessageToEnglishRoute
   '/translate-german-voice-message-to-english': typeof TranslateGermanVoiceMessageToEnglishRoute
   '/translate-hindi-punjabi-voice-message-to-english': typeof TranslateHindiPunjabiVoiceMessageToEnglishRoute
+  '/translate-hindi-voice-message-to-english': typeof TranslateHindiVoiceMessageToEnglishRoute
+  '/translate-hindi-voice-message-to-punjabi': typeof TranslateHindiVoiceMessageToPunjabiRoute
   '/translate-imessage-audio-message': typeof TranslateImessageAudioMessageRoute
   '/translate-instagram-voice-message': typeof TranslateInstagramVoiceMessageRoute
   '/translate-italian-voice-message-to-english': typeof TranslateItalianVoiceMessageToEnglishRoute
   '/translate-messenger-voice-message': typeof TranslateMessengerVoiceMessageRoute
   '/translate-polish-voice-message-to-english': typeof TranslatePolishVoiceMessageToEnglishRoute
   '/translate-portuguese-voice-message-to-english': typeof TranslatePortugueseVoiceMessageToEnglishRoute
+  '/translate-punjabi-voice-message-to-english': typeof TranslatePunjabiVoiceMessageToEnglishRoute
   '/translate-romanian-voice-message-to-english': typeof TranslateRomanianVoiceMessageToEnglishRoute
   '/translate-russian-voice-message-to-english': typeof TranslateRussianVoiceMessageToEnglishRoute
   '/translate-signal-voice-message': typeof TranslateSignalVoiceMessageRoute
@@ -611,6 +669,7 @@ export interface FileRoutesById {
   '/voice-message-translator-for-business': typeof VoiceMessageTranslatorForBusinessRoute
   '/voice-message-translator-for-couples': typeof VoiceMessageTranslatorForCouplesRoute
   '/voice-message-translator-for-family': typeof VoiceMessageTranslatorForFamilyRoute
+  '/what-is-replylingo': typeof WhatIsReplylingoRoute
   '/whatsapp-voice-message-to-text': typeof WhatsappVoiceMessageToTextRoute
   '/whatsapp-voice-message-transcripts': typeof WhatsappVoiceMessageTranscriptsRoute
   '/$lang/$slug': typeof LangSlugRoute
@@ -627,8 +686,10 @@ export interface FileRouteTypes {
     | '/can-whatsapp-translate-voice-messages'
     | '/delete-account'
     | '/free-voice-message-translator-app'
+    | '/google-translate-vs-replylingo-voice-messages'
     | '/guides'
     | '/how-to-translate-a-voice-message'
+    | '/identify-language-of-a-voice-message'
     | '/privacy'
     | '/reply-to-voice-message-in-another-language'
     | '/replylingo-vs-whatlingo-vs-transcriber-for-whatsapp'
@@ -648,12 +709,15 @@ export interface FileRouteTypes {
     | '/translate-french-voice-message-to-english'
     | '/translate-german-voice-message-to-english'
     | '/translate-hindi-punjabi-voice-message-to-english'
+    | '/translate-hindi-voice-message-to-english'
+    | '/translate-hindi-voice-message-to-punjabi'
     | '/translate-imessage-audio-message'
     | '/translate-instagram-voice-message'
     | '/translate-italian-voice-message-to-english'
     | '/translate-messenger-voice-message'
     | '/translate-polish-voice-message-to-english'
     | '/translate-portuguese-voice-message-to-english'
+    | '/translate-punjabi-voice-message-to-english'
     | '/translate-romanian-voice-message-to-english'
     | '/translate-russian-voice-message-to-english'
     | '/translate-signal-voice-message'
@@ -676,6 +740,7 @@ export interface FileRouteTypes {
     | '/voice-message-translator-for-business'
     | '/voice-message-translator-for-couples'
     | '/voice-message-translator-for-family'
+    | '/what-is-replylingo'
     | '/whatsapp-voice-message-to-text'
     | '/whatsapp-voice-message-transcripts'
     | '/$lang/$slug'
@@ -690,8 +755,10 @@ export interface FileRouteTypes {
     | '/can-whatsapp-translate-voice-messages'
     | '/delete-account'
     | '/free-voice-message-translator-app'
+    | '/google-translate-vs-replylingo-voice-messages'
     | '/guides'
     | '/how-to-translate-a-voice-message'
+    | '/identify-language-of-a-voice-message'
     | '/privacy'
     | '/reply-to-voice-message-in-another-language'
     | '/replylingo-vs-whatlingo-vs-transcriber-for-whatsapp'
@@ -711,12 +778,15 @@ export interface FileRouteTypes {
     | '/translate-french-voice-message-to-english'
     | '/translate-german-voice-message-to-english'
     | '/translate-hindi-punjabi-voice-message-to-english'
+    | '/translate-hindi-voice-message-to-english'
+    | '/translate-hindi-voice-message-to-punjabi'
     | '/translate-imessage-audio-message'
     | '/translate-instagram-voice-message'
     | '/translate-italian-voice-message-to-english'
     | '/translate-messenger-voice-message'
     | '/translate-polish-voice-message-to-english'
     | '/translate-portuguese-voice-message-to-english'
+    | '/translate-punjabi-voice-message-to-english'
     | '/translate-romanian-voice-message-to-english'
     | '/translate-russian-voice-message-to-english'
     | '/translate-signal-voice-message'
@@ -739,6 +809,7 @@ export interface FileRouteTypes {
     | '/voice-message-translator-for-business'
     | '/voice-message-translator-for-couples'
     | '/voice-message-translator-for-family'
+    | '/what-is-replylingo'
     | '/whatsapp-voice-message-to-text'
     | '/whatsapp-voice-message-transcripts'
     | '/$lang/$slug'
@@ -753,8 +824,10 @@ export interface FileRouteTypes {
     | '/can-whatsapp-translate-voice-messages'
     | '/delete-account'
     | '/free-voice-message-translator-app'
+    | '/google-translate-vs-replylingo-voice-messages'
     | '/guides'
     | '/how-to-translate-a-voice-message'
+    | '/identify-language-of-a-voice-message'
     | '/privacy'
     | '/reply-to-voice-message-in-another-language'
     | '/replylingo-vs-whatlingo-vs-transcriber-for-whatsapp'
@@ -774,12 +847,15 @@ export interface FileRouteTypes {
     | '/translate-french-voice-message-to-english'
     | '/translate-german-voice-message-to-english'
     | '/translate-hindi-punjabi-voice-message-to-english'
+    | '/translate-hindi-voice-message-to-english'
+    | '/translate-hindi-voice-message-to-punjabi'
     | '/translate-imessage-audio-message'
     | '/translate-instagram-voice-message'
     | '/translate-italian-voice-message-to-english'
     | '/translate-messenger-voice-message'
     | '/translate-polish-voice-message-to-english'
     | '/translate-portuguese-voice-message-to-english'
+    | '/translate-punjabi-voice-message-to-english'
     | '/translate-romanian-voice-message-to-english'
     | '/translate-russian-voice-message-to-english'
     | '/translate-signal-voice-message'
@@ -802,6 +878,7 @@ export interface FileRouteTypes {
     | '/voice-message-translator-for-business'
     | '/voice-message-translator-for-couples'
     | '/voice-message-translator-for-family'
+    | '/what-is-replylingo'
     | '/whatsapp-voice-message-to-text'
     | '/whatsapp-voice-message-transcripts'
     | '/$lang/$slug'
@@ -817,8 +894,10 @@ export interface RootRouteChildren {
   CanWhatsappTranslateVoiceMessagesRoute: typeof CanWhatsappTranslateVoiceMessagesRoute
   DeleteAccountRoute: typeof DeleteAccountRoute
   FreeVoiceMessageTranslatorAppRoute: typeof FreeVoiceMessageTranslatorAppRoute
+  GoogleTranslateVsReplylingoVoiceMessagesRoute: typeof GoogleTranslateVsReplylingoVoiceMessagesRoute
   GuidesRoute: typeof GuidesRoute
   HowToTranslateAVoiceMessageRoute: typeof HowToTranslateAVoiceMessageRoute
+  IdentifyLanguageOfAVoiceMessageRoute: typeof IdentifyLanguageOfAVoiceMessageRoute
   PrivacyRoute: typeof PrivacyRoute
   ReplyToVoiceMessageInAnotherLanguageRoute: typeof ReplyToVoiceMessageInAnotherLanguageRoute
   ReplylingoVsWhatlingoVsTranscriberForWhatsappRoute: typeof ReplylingoVsWhatlingoVsTranscriberForWhatsappRoute
@@ -838,12 +917,15 @@ export interface RootRouteChildren {
   TranslateFrenchVoiceMessageToEnglishRoute: typeof TranslateFrenchVoiceMessageToEnglishRoute
   TranslateGermanVoiceMessageToEnglishRoute: typeof TranslateGermanVoiceMessageToEnglishRoute
   TranslateHindiPunjabiVoiceMessageToEnglishRoute: typeof TranslateHindiPunjabiVoiceMessageToEnglishRoute
+  TranslateHindiVoiceMessageToEnglishRoute: typeof TranslateHindiVoiceMessageToEnglishRoute
+  TranslateHindiVoiceMessageToPunjabiRoute: typeof TranslateHindiVoiceMessageToPunjabiRoute
   TranslateImessageAudioMessageRoute: typeof TranslateImessageAudioMessageRoute
   TranslateInstagramVoiceMessageRoute: typeof TranslateInstagramVoiceMessageRoute
   TranslateItalianVoiceMessageToEnglishRoute: typeof TranslateItalianVoiceMessageToEnglishRoute
   TranslateMessengerVoiceMessageRoute: typeof TranslateMessengerVoiceMessageRoute
   TranslatePolishVoiceMessageToEnglishRoute: typeof TranslatePolishVoiceMessageToEnglishRoute
   TranslatePortugueseVoiceMessageToEnglishRoute: typeof TranslatePortugueseVoiceMessageToEnglishRoute
+  TranslatePunjabiVoiceMessageToEnglishRoute: typeof TranslatePunjabiVoiceMessageToEnglishRoute
   TranslateRomanianVoiceMessageToEnglishRoute: typeof TranslateRomanianVoiceMessageToEnglishRoute
   TranslateRussianVoiceMessageToEnglishRoute: typeof TranslateRussianVoiceMessageToEnglishRoute
   TranslateSignalVoiceMessageRoute: typeof TranslateSignalVoiceMessageRoute
@@ -866,6 +948,7 @@ export interface RootRouteChildren {
   VoiceMessageTranslatorForBusinessRoute: typeof VoiceMessageTranslatorForBusinessRoute
   VoiceMessageTranslatorForCouplesRoute: typeof VoiceMessageTranslatorForCouplesRoute
   VoiceMessageTranslatorForFamilyRoute: typeof VoiceMessageTranslatorForFamilyRoute
+  WhatIsReplylingoRoute: typeof WhatIsReplylingoRoute
   WhatsappVoiceMessageToTextRoute: typeof WhatsappVoiceMessageToTextRoute
   WhatsappVoiceMessageTranscriptsRoute: typeof WhatsappVoiceMessageTranscriptsRoute
   LangSlugRoute: typeof LangSlugRoute
@@ -918,6 +1001,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof FreeVoiceMessageTranslatorAppRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/google-translate-vs-replylingo-voice-messages': {
+      id: '/google-translate-vs-replylingo-voice-messages'
+      path: '/google-translate-vs-replylingo-voice-messages'
+      fullPath: '/google-translate-vs-replylingo-voice-messages'
+      preLoaderRoute: typeof GoogleTranslateVsReplylingoVoiceMessagesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/guides': {
       id: '/guides'
       path: '/guides'
@@ -930,6 +1020,13 @@ declare module '@tanstack/react-router' {
       path: '/how-to-translate-a-voice-message'
       fullPath: '/how-to-translate-a-voice-message'
       preLoaderRoute: typeof HowToTranslateAVoiceMessageRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/identify-language-of-a-voice-message': {
+      id: '/identify-language-of-a-voice-message'
+      path: '/identify-language-of-a-voice-message'
+      fullPath: '/identify-language-of-a-voice-message'
+      preLoaderRoute: typeof IdentifyLanguageOfAVoiceMessageRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/privacy': {
@@ -1065,6 +1162,20 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof TranslateHindiPunjabiVoiceMessageToEnglishRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/translate-hindi-voice-message-to-english': {
+      id: '/translate-hindi-voice-message-to-english'
+      path: '/translate-hindi-voice-message-to-english'
+      fullPath: '/translate-hindi-voice-message-to-english'
+      preLoaderRoute: typeof TranslateHindiVoiceMessageToEnglishRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/translate-hindi-voice-message-to-punjabi': {
+      id: '/translate-hindi-voice-message-to-punjabi'
+      path: '/translate-hindi-voice-message-to-punjabi'
+      fullPath: '/translate-hindi-voice-message-to-punjabi'
+      preLoaderRoute: typeof TranslateHindiVoiceMessageToPunjabiRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/translate-imessage-audio-message': {
       id: '/translate-imessage-audio-message'
       path: '/translate-imessage-audio-message'
@@ -1105,6 +1216,13 @@ declare module '@tanstack/react-router' {
       path: '/translate-portuguese-voice-message-to-english'
       fullPath: '/translate-portuguese-voice-message-to-english'
       preLoaderRoute: typeof TranslatePortugueseVoiceMessageToEnglishRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/translate-punjabi-voice-message-to-english': {
+      id: '/translate-punjabi-voice-message-to-english'
+      path: '/translate-punjabi-voice-message-to-english'
+      fullPath: '/translate-punjabi-voice-message-to-english'
+      preLoaderRoute: typeof TranslatePunjabiVoiceMessageToEnglishRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/translate-romanian-voice-message-to-english': {
@@ -1261,6 +1379,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof VoiceMessageTranslatorForFamilyRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/what-is-replylingo': {
+      id: '/what-is-replylingo'
+      path: '/what-is-replylingo'
+      fullPath: '/what-is-replylingo'
+      preLoaderRoute: typeof WhatIsReplylingoRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/whatsapp-voice-message-to-text': {
       id: '/whatsapp-voice-message-to-text'
       path: '/whatsapp-voice-message-to-text'
@@ -1316,8 +1441,11 @@ const rootRouteChildren: RootRouteChildren = {
     CanWhatsappTranslateVoiceMessagesRoute,
   DeleteAccountRoute: DeleteAccountRoute,
   FreeVoiceMessageTranslatorAppRoute: FreeVoiceMessageTranslatorAppRoute,
+  GoogleTranslateVsReplylingoVoiceMessagesRoute:
+    GoogleTranslateVsReplylingoVoiceMessagesRoute,
   GuidesRoute: GuidesRoute,
   HowToTranslateAVoiceMessageRoute: HowToTranslateAVoiceMessageRoute,
+  IdentifyLanguageOfAVoiceMessageRoute: IdentifyLanguageOfAVoiceMessageRoute,
   PrivacyRoute: PrivacyRoute,
   ReplyToVoiceMessageInAnotherLanguageRoute:
     ReplyToVoiceMessageInAnotherLanguageRoute,
@@ -1352,6 +1480,10 @@ const rootRouteChildren: RootRouteChildren = {
     TranslateGermanVoiceMessageToEnglishRoute,
   TranslateHindiPunjabiVoiceMessageToEnglishRoute:
     TranslateHindiPunjabiVoiceMessageToEnglishRoute,
+  TranslateHindiVoiceMessageToEnglishRoute:
+    TranslateHindiVoiceMessageToEnglishRoute,
+  TranslateHindiVoiceMessageToPunjabiRoute:
+    TranslateHindiVoiceMessageToPunjabiRoute,
   TranslateImessageAudioMessageRoute: TranslateImessageAudioMessageRoute,
   TranslateInstagramVoiceMessageRoute: TranslateInstagramVoiceMessageRoute,
   TranslateItalianVoiceMessageToEnglishRoute:
@@ -1361,6 +1493,8 @@ const rootRouteChildren: RootRouteChildren = {
     TranslatePolishVoiceMessageToEnglishRoute,
   TranslatePortugueseVoiceMessageToEnglishRoute:
     TranslatePortugueseVoiceMessageToEnglishRoute,
+  TranslatePunjabiVoiceMessageToEnglishRoute:
+    TranslatePunjabiVoiceMessageToEnglishRoute,
   TranslateRomanianVoiceMessageToEnglishRoute:
     TranslateRomanianVoiceMessageToEnglishRoute,
   TranslateRussianVoiceMessageToEnglishRoute:
@@ -1396,6 +1530,7 @@ const rootRouteChildren: RootRouteChildren = {
     VoiceMessageTranslatorForBusinessRoute,
   VoiceMessageTranslatorForCouplesRoute: VoiceMessageTranslatorForCouplesRoute,
   VoiceMessageTranslatorForFamilyRoute: VoiceMessageTranslatorForFamilyRoute,
+  WhatIsReplylingoRoute: WhatIsReplylingoRoute,
   WhatsappVoiceMessageToTextRoute: WhatsappVoiceMessageToTextRoute,
   WhatsappVoiceMessageTranscriptsRoute: WhatsappVoiceMessageTranscriptsRoute,
   LangSlugRoute: LangSlugRoute,

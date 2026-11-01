@@ -1,4 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { absoluteUrl } from "../lib/site";
+import { hreflangSet } from "../content/i18n";
 import { GuideTemplate, guideHead, type GuideConfig } from "../components/site/GuideTemplate";
 import { APP_SCREEN } from "../content/appScreens";
 
@@ -74,7 +76,7 @@ const config: GuideConfig = {
     {
       title: "What it costs and what it uses",
       paragraphs: [
-        "ReplyLingo is free to start on both platforms, with a daily allowance of translations. A Pro subscription removes the daily limit if you translate voice messages every day. The current price is shown in the app.",
+        "ReplyLingo is free to start on both platforms, with 3 translations included. A Pro subscription removes the limit if you translate voice messages every day. The current price is shown in the app.",
         "Your conversation history stays on your device, and ReplyLingo doesn't keep a server-side copy of your audio, transcripts or translations. Voice data goes to OpenAI and Google Cloud only while a translation is being processed, which is also why you need an internet connection.",
       ],
     },
@@ -98,8 +100,8 @@ const config: GuideConfig = {
       ["Languages", "100+", "100+"],
       [
         "Cost",
-        "Free to start, Pro removes the daily limit",
-        "Free to start, Pro removes the daily limit",
+        "Free to start, Pro removes the limit",
+        "Free to start, Pro removes the limit",
       ],
     ],
   },
@@ -156,6 +158,15 @@ const config: GuideConfig = {
 };
 
 export const Route = createFileRoute("/voice-message-translator-app-iphone-android")({
-  head: () => guideHead(config),
+  head: () => {
+    const head = guideHead(config);
+    return {
+      ...head,
+      links: [
+        ...head.links,
+        ...hreflangSet(absoluteUrl, "/voice-message-translator-app-iphone-android"),
+      ],
+    };
+  },
   component: () => <GuideTemplate config={config} />,
 });

@@ -6,14 +6,14 @@ const config: GuideConfig = {
   path: "/free-voice-message-translator-app",
   title: "Free Voice Message Translator App — ReplyLingo",
   description:
-    "Free voice message translator app for iPhone and Android: ReplyLingo gives a daily allowance of translations in 100+ languages.",
+    "Free voice message translator app for iPhone and Android: ReplyLingo gives 3 translations included in 100+ languages.",
   breadcrumb: "Free Voice Message Translator App",
   eyebrow: "Guide",
   heading: "A free voice message translator app",
   subtitle:
     "What you can translate for free, what costs money, and the honest trade-offs between the free options.",
   shortAnswer:
-    "Yes, there is a free voice message translator app: ReplyLingo is free to start on iPhone and Android, with a daily allowance of translations at no cost and no payment details needed. It covers 100+ languages and gives you a transcript, a spoken translation and the ability to reply by voice. A Pro subscription removes the daily limit for people who use it every day.",
+    "Yes, there is a free voice message translator app: ReplyLingo is free to start on iPhone and Android, with 3 translations included at no cost and no payment details needed. It covers 100+ languages and gives you a transcript, a spoken translation and the ability to reply by voice. A Pro subscription removes the limit for people who use it every day.",
   sections: [
     {
       title: "Is there a free voice message translator app?",
@@ -25,11 +25,12 @@ const config: GuideConfig = {
     {
       title: "What you get for free",
       bullets: [
-        "A daily allowance of voice message translations, with no payment details needed to start.",
+        "3 free translations to start, with no payment details needed. They are a one-time allowance and do not reset. A voice note you share costs half a translation and a reply you record costs one.",
         "Automatic detection of the spoken language, across 100+ languages.",
         "A written transcript plus a natural voice reading the translation aloud.",
         "The ability to record a reply in your own language and have it translated and spoken in theirs.",
-        "Works with WhatsApp, Telegram, Instagram, Messenger, iMessage and any app that can share an audio file.",
+        "Works with WhatsApp, Telegram, iMessage, Signal and any app that lets you share or save the voice message as an audio file. Instagram, Messenger and Viber need a workaround, which our guides explain.",
+        "On the free plan, a reply you record ends with a short spoken ReplyLingo tag. Pro removes it.",
         "A History screen with your past translations, which you can open offline and play back.",
       ],
     },
@@ -58,8 +59,8 @@ const config: GuideConfig = {
     {
       title: "When Pro makes sense",
       paragraphs: [
-        "The free allowance covers occasional voice notes, such as a message from a relative now and then. If you talk to someone in another language every day, the daily limit is the thing you will hit, and Pro removes it.",
-        "You can keep using the app for free and upgrade only if you find you need to. Free with a daily limit; Pro removes the limit. See the current price in the app. Nothing is charged unless you choose to subscribe.",
+        "The 3 free translations are enough to try the app on real messages: a voice note you share costs half a translation and a reply you record costs one. If you talk to someone in another language regularly, you will use them up, and Pro removes the limit.",
+        "Start free and upgrade only if you want to keep translating after the 3 free translations. Pro removes the limit. The current price is shown in the app before you subscribe, and nothing is charged unless you choose to.",
       ],
     },
     {
@@ -90,7 +91,7 @@ const config: GuideConfig = {
     rows: [
       [
         "ReplyLingo",
-        "Free to start, daily allowance; Pro removes the limit",
+        "Free to start, 3 translations included; Pro removes the limit",
         "Yes, 100+ languages, with spoken playback and voice replies",
         "Share the audio, a few seconds",
       ],
@@ -127,7 +128,7 @@ const config: GuideConfig = {
   faqs: [
     {
       q: "Is there a free app to translate voice messages?",
-      a: "Yes. ReplyLingo is free to start on iPhone and Android, with a daily allowance of voice message translations and no payment details needed. A Pro subscription removes the daily limit.",
+      a: "Yes. ReplyLingo is free to start on iPhone and Android, with 3 voice message translations included and no payment details needed. A Pro subscription removes the limit.",
     },
     {
       q: "Do I need to create an account?",
@@ -135,7 +136,7 @@ const config: GuideConfig = {
     },
     {
       q: "What happens when I use up the free allowance?",
-      a: "You can wait for the daily allowance to reset or upgrade to Pro, which removes the limit. Nothing is charged unless you choose to subscribe.",
+      a: "The free translations do not reset, so to keep translating you upgrade to Pro, which removes the limit. Nothing is charged unless you choose to subscribe.",
     },
     {
       q: "Which languages are supported for free?",

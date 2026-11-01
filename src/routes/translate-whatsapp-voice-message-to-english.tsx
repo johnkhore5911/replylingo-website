@@ -37,7 +37,7 @@ const faqs = [
   },
   {
     q: "Is translating a voice note to English free?",
-    a: "ReplyLingo works free for a daily allowance of translations, with a Pro subscription for people who translate frequently.",
+    a: "ReplyLingo works free for your first 3 translations, with a Pro subscription for people who translate frequently.",
   },
 ] as const;
 

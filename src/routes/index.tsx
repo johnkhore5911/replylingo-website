@@ -17,7 +17,7 @@ import { APP_SCREEN } from "../content/appScreens";
 
 const title = "ReplyLingo: WhatsApp Voice Message Translator App";
 const description =
-  "ReplyLingo is the AI voice message translator for WhatsApp. Understand any voice note in 100+ languages and reply back in your own, instantly — free to start.";
+  "ReplyLingo is the AI voice message translator for WhatsApp. Understand any voice note in 100+ languages and reply in your own. Free to start.";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -196,7 +196,7 @@ const faqs = [
   },
   {
     q: "Is ReplyLingo free?",
-    a: "Yes — ReplyLingo works free with a daily allowance of translations. A Pro subscription removes the daily limit for people who use it often. Current pricing is shown in the app.",
+    a: "Yes — ReplyLingo works free with 3 translations included. A Pro subscription removes the limit for people who use it often. Current pricing is shown in the app.",
   },
   {
     q: "Can I reply back through WhatsApp too?",
