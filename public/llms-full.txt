@@ -471,3 +471,15 @@ Share the voice message to ReplyLingo: it detects the spoken language automatica
 - [Privacy Policy](https://www.replylingo.com/privacy) — data handling for voice, transcripts and translations.
 - [Terms of Service](https://www.replylingo.com/terms) — subscription terms and acceptable use.
 - [Delete Account](https://www.replylingo.com/delete-account) — how to request account and data deletion.
+
+## ReplyLingo Pricing: Free Credits, Free Trial, Plans — https://www.replylingo.com/pricing
+
+ReplyLingo is free to start: every new user gets 3 free credits with no payment details. A shared voice note costs half a credit and a recorded reply costs one; the credits are a one-time allowance. ReplyLingo Pro removes the limit, as a monthly or yearly subscription with a 3-day free trial for eligible new subscribers. Prices vary by country and are shown in the app before subscribing. Cancel in App Store or Google Play subscription settings; refunds go through Apple or Google. On the free plan a recorded reply ends with a short spoken ReplyLingo tag, which Pro removes.
+
+## Languages ReplyLingo Supports — https://www.replylingo.com/languages
+
+The app's language list has 50 languages: Europe (English, Spanish, French, German, Italian, Portuguese, Russian, Ukrainian, Dutch, Polish, Swedish, Norwegian, Danish, Finnish, Greek, Czech, Hungarian, Romanian, Bulgarian, Serbian, Catalan, Basque, Irish, Icelandic), Middle East (Arabic, Hebrew, Persian, Turkish), South Asia (Hindi, Punjabi, Bengali, Gujarati, Marathi, Tamil, Telugu, Kannada, Malayalam, Urdu), East Asia (Chinese, Japanese, Korean), Southeast Asia (Vietnamese, Thai, Indonesian, Malay, Filipino) and Africa (Swahili, Amharic, Zulu, Afrikaans). The language of an incoming voice message is detected automatically.
+
+## ReplyLingo FAQ — https://www.replylingo.com/faq
+
+Twenty questions answered: what ReplyLingo is, whether it is free, the free trial, Pro price (varies by country), cancelling, refunds (via Apple/Google), supported apps, sharing a voice note on iPhone and Android, languages, automatic detection, accuracy, offline use (not offline), privacy, accounts (guest allowed), message length (about 3 minutes), voice replies, reading the transcript, live calls (not supported) and whether WhatsApp can translate voice messages itself (it cannot).

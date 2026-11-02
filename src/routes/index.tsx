@@ -148,7 +148,7 @@ const gallery = [
   {
     src: "/screenshots/100plus-languages.webp",
     alt: "ReplyLingo supporting over 100 languages",
-    caption: "100+ languages, and growing every update.",
+    caption: "Translate into 100+ languages, with voice replies in 55.",
   },
 ] as const;
 
@@ -274,7 +274,7 @@ function Index() {
               </span>
               <span className="inline-flex items-center gap-1.5">
                 <Sparkles className="h-3.5 w-3.5 text-primary" aria-hidden="true" />
-                100+ languages
+                Translate into 100+ languages, voice replies in 55
               </span>
             </motion.div>
           </div>

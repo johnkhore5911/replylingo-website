@@ -190,7 +190,7 @@ export const esBatch1: LocalizedPage[] = [
       },
       {
         q: "¿Qué idiomas admite?",
-        a: "Más de 100 idiomas, y detecta el idioma hablado automáticamente. En algunos idiomas obtienes el texto traducido sin versión hablada.",
+        a: "Más de 100 idiomas, y detecta el idioma hablado automáticamente. La respuesta hablada está disponible en 55 de ellos; en el resto recibes el texto traducido.",
       },
       {
         q: "¿Funciona sin conexión?",
@@ -284,7 +284,7 @@ export const esBatch1: LocalizedPage[] = [
       },
       {
         q: "¿Qué idiomas admite?",
-        a: "Más de 100 idiomas, y detecta el idioma hablado automáticamente. En algunos idiomas obtienes el texto traducido sin versión hablada.",
+        a: "Más de 100 idiomas, y detecta el idioma hablado automáticamente. La respuesta hablada está disponible en 55 de ellos; en el resto recibes el texto traducido.",
       },
       {
         q: "¿Es lo bastante privado para mensajes personales?",
@@ -390,7 +390,7 @@ export const esBatch1: LocalizedPage[] = [
       },
       {
         q: "¿Necesito saber el idioma del audio?",
-        a: "No. ReplyLingo detecta el idioma hablado automáticamente y admite más de 100 idiomas. En algunos idiomas obtienes el texto traducido sin versión hablada.",
+        a: "No. ReplyLingo detecta el idioma hablado automáticamente y admite más de 100 idiomas. La respuesta hablada está disponible en 55 de ellos; en el resto recibes el texto traducido.",
       },
       {
         q: "¿Es gratis?",

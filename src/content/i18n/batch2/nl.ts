@@ -328,7 +328,7 @@ export const nlBatch2: LocalizedPage[] = [
       },
       {
         q: "Begrijpt ReplyLingo Pools of Oekraïens?",
-        a: "ReplyLingo ondersteunt meer dan 100 talen en herkent zelf de taal van de audio. Bij sommige talen krijg je de vertaaltekst zonder gesproken versie.",
+        a: "ReplyLingo ondersteunt meer dan 100 talen en herkent zelf de taal van de audio. Het gesproken antwoord is er in 55 daarvan; bij de rest krijg je de vertaalde tekst.",
       },
       {
         q: "Is het privé?",
@@ -616,7 +616,7 @@ export const nlBatch2: LocalizedPage[] = [
       },
       {
         q: "Welke talen worden ondersteund?",
-        a: "Meer dan 100, de gesproken taal wordt automatisch herkend. Bij sommige talen krijg je de vertaaltekst zonder gesproken versie.",
+        a: "Meer dan 100, de gesproken taal wordt automatisch herkend. Het gesproken antwoord is er in 55 daarvan; bij de rest krijg je de vertaalde tekst.",
       },
       {
         q: "Is het gratis?",

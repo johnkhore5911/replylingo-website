@@ -150,7 +150,7 @@ const config: GuideConfig = {
     },
     {
       q: "Do I need to know the language of the voice message?",
-      a: "No. ReplyLingo detects the spoken language automatically and supports 100+ languages. For some languages you get the translated text without a spoken version.",
+      a: "No. ReplyLingo detects the spoken language automatically and supports 100+ languages. Voice replies are available in 55 of them; in the others you get the translated text.",
     },
     {
       q: "Is it free?",

@@ -214,6 +214,21 @@ const guides = [
     body: "What the app does, who it is for, supported phones and languages, the free plan and price, limits and privacy, in one place.",
   },
   {
+    to: "/pricing",
+    title: "ReplyLingo Pricing and Free Trial",
+    body: "3 free credits, a 3-day free trial, monthly and yearly plans, and how to cancel. Prices vary by country and are shown in the app.",
+  },
+  {
+    to: "/languages",
+    title: "Languages ReplyLingo Supports",
+    body: "The full list of 50 languages in the app, grouped by region, and how language detection works.",
+  },
+  {
+    to: "/faq",
+    title: "ReplyLingo FAQ: 20 Questions Answered",
+    body: "Is it free, is it private, which apps work, how accurate is it, and how to share a voice note on iPhone or Android.",
+  },
+  {
     to: "/translate-punjabi-voice-message-to-english",
     title: "Translate a Punjabi Voice Message to English",
     body: "Share a Punjabi voice note from WhatsApp or Telegram to hear and read it in English, then reply in Punjabi.",

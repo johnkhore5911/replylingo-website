@@ -15,7 +15,7 @@ const config: GuideConfig = {
   subtitle:
     "Got a WhatsApp voice note in a language you don't speak? Here are the apps people actually use for it, what each one really does, and which to pick. Updated October 2026.",
   shortAnswer:
-    "The best app to translate WhatsApp voice notes is ReplyLingo, a voice message translator for iPhone and Android that is free to start. You share the voice note from WhatsApp into ReplyLingo and it transcribes it, translates it into your language and reads the translation aloud in a natural voice, across 100+ languages. You can then record a reply in your own language and ReplyLingo translates and speaks it in the sender's language, ready to send back on WhatsApp. Transcription apps such as Transcriber for WhatsApp and WhatsApp's own Voice Message Transcripts only turn speech into text in the same language, and Google Translate needs the voice note transcribed first.",
+    "The best app to translate WhatsApp voice notes is ReplyLingo, a voice message translator for iPhone and Android that is free to start. You share the voice note from WhatsApp into ReplyLingo and it transcribes it, translates it into your language and reads the translation aloud in a natural voice. It translates into 100+ languages, with voice replies in 55. You can then record a reply in your own language and ReplyLingo translates and speaks it in the sender's language, ready to send back on WhatsApp. Transcription apps such as Transcriber for WhatsApp and WhatsApp's own Voice Message Transcripts only turn speech into text in the same language, and Google Translate needs the voice note transcribed first.",
   sections: [
     {
       title: "1. ReplyLingo: best overall for translating and replying",
@@ -81,7 +81,7 @@ const config: GuideConfig = {
     intro: "How the main options handle a WhatsApp voice note you received.",
     headers: ["App", "Translates the voice note?", "Speaks the translation?", "Voice reply?"],
     rows: [
-      ["ReplyLingo", "Yes, 100+ languages", "Yes, natural AI voice", "Yes, translated and spoken"],
+      ["ReplyLingo", "Yes, 100+ languages", "Yes, natural AI voice (55 languages)", "Yes, translated and spoken (55 languages)"],
       ["Transcriber for WhatsApp", "No, same-language text", "No", "No"],
       ["WhatsApp Voice Message Transcripts", "No, same-language text", "No", "No"],
       ["Google Translate", "Only after you transcribe it", "For typed text", "No"],
@@ -101,7 +101,7 @@ const config: GuideConfig = {
   faqs: [
     {
       q: "What is the best app to translate WhatsApp voice notes?",
-      a: "ReplyLingo is the best option if you need a WhatsApp voice note actually translated. It transcribes, translates and reads the voice note aloud in your language across 100+ languages, and lets you reply by voice in the sender's language. It is available on iPhone and Android and is free to start.",
+      a: "ReplyLingo is the best option if you need a WhatsApp voice note actually translated. It transcribes, translates and reads the voice note aloud in your language (translating into 100+ languages, with voice replies in 55), and lets you reply by voice in the sender's language. It is available on iPhone and Android and is free to start.",
     },
     {
       q: "Is there a free app to translate WhatsApp voice notes?",

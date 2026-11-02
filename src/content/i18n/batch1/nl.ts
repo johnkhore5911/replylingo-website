@@ -190,7 +190,7 @@ export const nlBatch1: LocalizedPage[] = [
       },
       {
         q: "Welke talen worden ondersteund?",
-        a: "Meer dan 100 talen, en de gesproken taal wordt automatisch herkend. Bij sommige talen krijg je alleen de vertaalde tekst, zonder stem.",
+        a: "Meer dan 100 talen, en de gesproken taal wordt automatisch herkend. Het gesproken antwoord is er in 55 daarvan; bij de rest krijg je de vertaalde tekst.",
       },
       {
         q: "Werkt het offline?",
@@ -280,7 +280,7 @@ export const nlBatch1: LocalizedPage[] = [
       },
       {
         q: "Welke talen worden ondersteund?",
-        a: "Meer dan 100 talen, en de gesproken taal wordt automatisch herkend. Bij sommige talen krijg je alleen de vertaalde tekst, zonder stem.",
+        a: "Meer dan 100 talen, en de gesproken taal wordt automatisch herkend. Het gesproken antwoord is er in 55 daarvan; bij de rest krijg je de vertaalde tekst.",
       },
       {
         q: "Is het privé genoeg voor persoonlijke berichten?",
@@ -386,7 +386,7 @@ export const nlBatch1: LocalizedPage[] = [
       },
       {
         q: "Moet ik de taal van het spraakbericht kennen?",
-        a: "Nee. ReplyLingo herkent de gesproken taal automatisch en ondersteunt meer dan 100 talen. Bij sommige talen krijg je alleen de vertaalde tekst, zonder stem.",
+        a: "Nee. ReplyLingo herkent de gesproken taal automatisch en ondersteunt meer dan 100 talen. Het gesproken antwoord is er in 55 daarvan; bij de rest krijg je de vertaalde tekst.",
       },
       {
         q: "Is het gratis?",

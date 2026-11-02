@@ -129,7 +129,7 @@ const config: GuideConfig = {
     },
     {
       q: "Which languages does it support?",
-      a: "ReplyLingo supports 100+ languages and detects the spoken language automatically. For some languages you get the translated text without a spoken version.",
+      a: "ReplyLingo supports 100+ languages and detects the spoken language automatically. Voice replies are available in 55 of them; in the others you get the translated text.",
     },
     {
       q: "Is it free?",

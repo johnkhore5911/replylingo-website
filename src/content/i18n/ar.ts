@@ -1,4 +1,5 @@
 import type { LocalizedLanguage } from "./types";
+import { arBatch6 } from "./batch6/ar";
 
 // Arabic (right-to-left). Written natively for Arabic speakers, not translated word for word.
 // Slugs are transliterated because URLs here are lowercase ASCII. In-app labels used below
@@ -65,7 +66,7 @@ export const ar: LocalizedLanguage = {
     },
     {
       q: "ما اللغات المدعومة؟",
-      a: "أكثر من 100 لغة، ويكتشف التطبيق لغة الرسالة تلقائياً. في بعض اللغات تحصل على النص المترجم دون صوت.",
+      a: "يمكنك الترجمة إلى أكثر من 100 لغة، والرد الصوتي متاح في 55 منها، وفي الباقي تحصل على النص المترجم. ويكتشف التطبيق لغة الرسالة تلقائياً.",
     },
     {
       q: "هل أحتاج إلى حساب؟",
@@ -427,5 +428,6 @@ export const ar: LocalizedLanguage = {
         "tarjamat-rasala-sawtiya-arabiya-ila-alenjliziya",
       ],
     },
+    ...arBatch6,
   ],
 };

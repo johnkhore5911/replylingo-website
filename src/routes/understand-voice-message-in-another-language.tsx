@@ -23,7 +23,7 @@ const faqs = [
   },
   {
     q: "How many languages does ReplyLingo understand?",
-    a: "More than 100. For some languages you may get only the translated text, without a spoken version.",
+    a: "Translate into 100+ languages, with voice replies in 55. In the other languages you get the translated text.",
   },
   {
     q: "Does it work with apps other than WhatsApp?",

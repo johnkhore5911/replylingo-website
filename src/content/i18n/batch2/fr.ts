@@ -328,7 +328,7 @@ export const frBatch2: LocalizedPage[] = [
       },
       {
         q: "ReplyLingo comprend-il le roumain ou l'ukrainien ?",
-        a: "ReplyLingo gère plus de 100 langues et détecte seul la langue de l'audio. Pour certaines langues, vous recevez le texte de la traduction sans version parlée.",
+        a: "ReplyLingo gère plus de 100 langues et détecte seul la langue de l'audio. La réponse parlée est disponible dans 55 d'entre elles ; pour les autres, vous recevez le texte traduit.",
       },
       {
         q: "Est-ce confidentiel ?",
@@ -616,7 +616,7 @@ export const frBatch2: LocalizedPage[] = [
       },
       {
         q: "Quelles langues sont prises en charge ?",
-        a: "Plus de 100, avec détection automatique de la langue parlée. Pour certaines langues, vous recevez le texte de la traduction sans version parlée.",
+        a: "Plus de 100, avec détection automatique de la langue parlée. La réponse parlée est disponible dans 55 d'entre elles ; pour les autres, vous recevez le texte traduit.",
       },
       {
         q: "Est-ce gratuit ?",

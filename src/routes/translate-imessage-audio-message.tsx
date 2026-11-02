@@ -29,7 +29,7 @@ const config: GuideConfig = {
     ],
   },
   shortAnswer:
-    "To translate an iMessage audio message on iPhone, share the audio message from the Messages app into ReplyLingo, a voice message translator for iPhone that is free to start. ReplyLingo transcribes the audio, translates it into your language and reads the translation aloud in a few seconds, in 100+ languages. You can then record a reply in your own language and ReplyLingo translates and speaks it in the other person's language, ready to send back in Messages.",
+    "To translate an iMessage audio message on iPhone, share the audio message from the Messages app into ReplyLingo, a voice message translator for iPhone that is free to start. ReplyLingo transcribes the audio, translates it into your language and reads the translation aloud in a few seconds. It translates into 100+ languages, with voice replies in 55. You can then record a reply in your own language and ReplyLingo translates and speaks it in the other person's language, ready to send back in Messages.",
   sections: [
     {
       title: "Can iPhone translate audio messages by itself?",

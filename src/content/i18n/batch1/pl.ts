@@ -190,7 +190,7 @@ export const plBatch1: LocalizedPage[] = [
       },
       {
         q: "Jakie języki są obsługiwane?",
-        a: "Ponad 100 języków, a język nagrania jest rozpoznawany automatycznie. Dla niektórych języków dostajesz samo tłumaczenie w tekście, bez wersji mówionej.",
+        a: "Ponad 100 języków, a język nagrania jest rozpoznawany automatycznie. Odpowiedź głosowa jest dostępna w 55 z nich; w pozostałych dostajesz przetłumaczony tekst.",
       },
       {
         q: "Czy działa offline?",
@@ -284,7 +284,7 @@ export const plBatch1: LocalizedPage[] = [
       },
       {
         q: "Jakie języki są obsługiwane?",
-        a: "Ponad 100 języków, a język nagrania jest rozpoznawany automatycznie. Dla niektórych języków dostajesz samo tłumaczenie w tekście, bez wersji mówionej.",
+        a: "Ponad 100 języków, a język nagrania jest rozpoznawany automatycznie. Odpowiedź głosowa jest dostępna w 55 z nich; w pozostałych dostajesz przetłumaczony tekst.",
       },
       {
         q: "Czy to wystarczająco prywatne dla osobistych wiadomości?",
@@ -391,7 +391,7 @@ export const plBatch1: LocalizedPage[] = [
       },
       {
         q: "Czy muszę znać język głosówki?",
-        a: "Nie. ReplyLingo rozpoznaje język nagrania automatycznie i obsługuje ponad 100 języków. Dla niektórych języków dostajesz samo tłumaczenie w tekście, bez wersji mówionej.",
+        a: "Nie. ReplyLingo rozpoznaje język nagrania automatycznie i obsługuje ponad 100 języków. Odpowiedź głosowa jest dostępna w 55 z nich; w pozostałych dostajesz przetłumaczony tekst.",
       },
       {
         q: "Czy to jest darmowe?",

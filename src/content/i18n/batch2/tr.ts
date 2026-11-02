@@ -328,7 +328,7 @@ export const trBatch2: LocalizedPage[] = [
       },
       {
         q: "ReplyLingo Ukraynaca veya Bulgarca anlar mı?",
-        a: "ReplyLingo 100'den fazla dili destekler ve sesin dilini kendisi algılar. Bazı dillerde çeviri metnini sesli sürüm olmadan alırsınız.",
+        a: "ReplyLingo 100'den fazla dili destekler ve sesin dilini kendisi algılar. Sesli yanıt 55 tanesinde var; diğerlerinde çevrilmiş metni alırsınız.",
       },
       {
         q: "Gizli mi?",
@@ -616,7 +616,7 @@ export const trBatch2: LocalizedPage[] = [
       },
       {
         q: "Hangi diller destekleniyor?",
-        a: "100'den fazla; konuşulan dil otomatik algılanır. Bazı dillerde çeviri metnini sesli sürüm olmadan alırsınız.",
+        a: "100'den fazla; konuşulan dil otomatik algılanır. Sesli yanıt 55 tanesinde var; diğerlerinde çevrilmiş metni alırsınız.",
       },
       {
         q: "Ücretsiz mi?",

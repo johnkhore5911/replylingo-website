@@ -328,7 +328,7 @@ export const deBatch2: LocalizedPage[] = [
       },
       {
         q: "Versteht ReplyLingo Ukrainisch oder Bulgarisch?",
-        a: "ReplyLingo unterstützt mehr als 100 Sprachen und erkennt die Sprache des Audios selbst. Bei manchen Sprachen bekommst du den Übersetzungstext ohne gesprochene Version.",
+        a: "ReplyLingo unterstützt mehr als 100 Sprachen und erkennt die Sprache des Audios selbst. Die gesprochene Antwort gibt es in 55 davon; bei den übrigen bekommst du den Text der Übersetzung.",
       },
       {
         q: "Ist das privat?",
@@ -616,7 +616,7 @@ export const deBatch2: LocalizedPage[] = [
       },
       {
         q: "Welche Sprachen werden unterstützt?",
-        a: "Mehr als 100, die gesprochene Sprache wird automatisch erkannt. Bei manchen Sprachen bekommst du den Übersetzungstext ohne gesprochene Version.",
+        a: "Mehr als 100, die gesprochene Sprache wird automatisch erkannt. Die gesprochene Antwort gibt es in 55 davon; bei den übrigen bekommst du den Text der Übersetzung.",
       },
       {
         q: "Ist das kostenlos?",

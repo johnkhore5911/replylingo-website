@@ -1,5 +1,6 @@
 import type { LocalizedLanguage } from "./types";
 import { ptBatch1 } from "./batch1/pt";
+import { ptBatch6 } from "./batch6/pt";
 import { ptBatch2 } from "./batch2/pt";
 import { ptBatch3 } from "./batch3/pt";
 
@@ -437,7 +438,7 @@ export const pt: LocalizedLanguage = {
         },
         {
           q: "Quais idiomas são aceitos?",
-          a: "Mais de 100 idiomas, com detecção automática do idioma falado. Em alguns idiomas você recebe o texto da tradução, sem versão falada.",
+          a: "Mais de 100 idiomas, com detecção automática do idioma falado. A resposta falada está disponível em 55 deles; nos demais você recebe o texto traduzido.",
         },
         {
           q: "É privado?",
@@ -460,5 +461,6 @@ export const pt: LocalizedLanguage = {
     ...ptBatch1,
     ...ptBatch2,
     ...ptBatch3,
+    ...ptBatch6,
   ],
 };

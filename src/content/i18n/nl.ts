@@ -1,5 +1,6 @@
 import type { LocalizedLanguage } from "./types";
 import { nlBatch1 } from "./batch1/nl";
+import { nlBatch6 } from "./batch6/nl";
 import { nlBatch2 } from "./batch2/nl";
 import { nlBatch3 } from "./batch3/nl";
 import { nlBatch4 } from "./batch4/nl";
@@ -45,7 +46,7 @@ export const nl: LocalizedLanguage = {
     },
     {
       q: "Welke talen worden ondersteund?",
-      a: "Meer dan 100 talen. Bij sommige krijg je alleen de vertaalde tekst, zonder stem.",
+      a: "Meer dan 100 talen. Het gesproken antwoord is er in 55 daarvan; bij de rest krijg je de vertaalde tekst.",
     },
     {
       q: "Heb ik een account nodig?",
@@ -194,7 +195,7 @@ export const nl: LocalizedLanguage = {
         },
         {
           q: "Hoeveel talen begrijpt ReplyLingo?",
-          a: "Meer dan 100. Bij sommige talen krijg je mogelijk alleen de vertaalde tekst, zonder stem.",
+          a: "Meer dan 100. Het gesproken antwoord is er in 55 daarvan; bij de rest krijg je de vertaalde tekst.",
         },
         {
           q: "Werkt het ook met andere apps dan WhatsApp?",
@@ -433,7 +434,7 @@ export const nl: LocalizedLanguage = {
         },
         {
           q: "Welke talen worden ondersteund?",
-          a: "Meer dan 100 talen, en de gesproken taal wordt automatisch herkend. Bij sommige talen krijg je de tekst van de vertaling zonder gesproken versie.",
+          a: "Meer dan 100 talen, en de gesproken taal wordt automatisch herkend. Het gesproken antwoord is er in 55 daarvan; bij de rest krijg je de vertaalde tekst.",
         },
         {
           q: "Is het privé?",
@@ -457,5 +458,6 @@ export const nl: LocalizedLanguage = {
     ...nlBatch2,
     ...nlBatch3,
     ...nlBatch4,
+    ...nlBatch6,
   ],
 };

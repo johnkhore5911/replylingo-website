@@ -328,7 +328,7 @@ export const esBatch2: LocalizedPage[] = [
       },
       {
         q: "¿ReplyLingo entiende búlgaro, rumano o ucraniano?",
-        a: "ReplyLingo admite más de 100 idiomas y detecta solo el idioma del audio. En algunos idiomas recibes el texto de la traducción sin versión hablada.",
+        a: "ReplyLingo admite más de 100 idiomas y detecta solo el idioma del audio. La respuesta hablada está disponible en 55 de ellos; en el resto recibes el texto traducido.",
       },
       {
         q: "¿Es privado?",
@@ -616,7 +616,7 @@ export const esBatch2: LocalizedPage[] = [
       },
       {
         q: "¿Qué idiomas admite?",
-        a: "Más de 100, y detecta solo el idioma del audio. En algunos idiomas recibes el texto de la traducción sin versión hablada.",
+        a: "Más de 100, y detecta solo el idioma del audio. La respuesta hablada está disponible en 55 de ellos; en el resto recibes el texto traducido.",
       },
       {
         q: "¿Es gratis?",

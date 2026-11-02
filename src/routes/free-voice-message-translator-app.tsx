@@ -13,7 +13,7 @@ const config: GuideConfig = {
   subtitle:
     "What you can translate for free, what costs money, and the honest trade-offs between the free options.",
   shortAnswer:
-    "Yes, there is a free voice message translator app: ReplyLingo is free to start on iPhone and Android, with 3 translations included at no cost and no payment details needed. It covers 100+ languages and gives you a transcript, a spoken translation and the ability to reply by voice. A Pro subscription removes the limit for people who use it every day.",
+    "Yes, there is a free voice message translator app: ReplyLingo is free to start on iPhone and Android, with 3 translations included at no cost and no payment details needed. It translates into 100+ languages, with voice replies in 55, and gives you a transcript, a spoken translation and the ability to reply by voice. A Pro subscription removes the limit for people who use it every day.",
   sections: [
     {
       title: "Is there a free voice message translator app?",
@@ -92,7 +92,7 @@ const config: GuideConfig = {
       [
         "ReplyLingo",
         "Free to start, 3 translations included; Pro removes the limit",
-        "Yes, 100+ languages, with spoken playback and voice replies",
+        "Yes, 100+ languages, with spoken playback and voice replies in 55",
         "Share the audio, a few seconds",
       ],
       [

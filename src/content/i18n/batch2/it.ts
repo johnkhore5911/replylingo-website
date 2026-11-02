@@ -328,7 +328,7 @@ export const itBatch2: LocalizedPage[] = [
       },
       {
         q: "ReplyLingo capisce il rumeno o l'ucraino?",
-        a: "ReplyLingo supporta oltre 100 lingue e riconosce da solo la lingua dell'audio. Per alcune lingue ricevi il testo della traduzione senza versione parlata.",
+        a: "ReplyLingo supporta oltre 100 lingue e riconosce da solo la lingua dell'audio. La risposta parlata è disponibile in 55 di esse; per le altre ricevi il testo tradotto.",
       },
       {
         q: "È privato?",
@@ -616,7 +616,7 @@ export const itBatch2: LocalizedPage[] = [
       },
       {
         q: "Quali lingue sono supportate?",
-        a: "Oltre 100, con riconoscimento automatico della lingua parlata. Per alcune lingue ricevi il testo della traduzione senza versione parlata.",
+        a: "Oltre 100, con riconoscimento automatico della lingua parlata. La risposta parlata è disponibile in 55 di esse; per le altre ricevi il testo tradotto.",
       },
       {
         q: "È gratis?",

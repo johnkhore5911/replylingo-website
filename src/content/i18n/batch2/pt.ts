@@ -328,7 +328,7 @@ export const ptBatch2: LocalizedPage[] = [
       },
       {
         q: "O ReplyLingo entende ucraniano ou romeno?",
-        a: "O ReplyLingo aceita mais de 100 idiomas e detecta sozinho o idioma do áudio. Em alguns idiomas você recebe o texto da tradução sem versão falada.",
+        a: "O ReplyLingo aceita mais de 100 idiomas e detecta sozinho o idioma do áudio. A resposta falada está disponível em 55 deles; nos demais você recebe o texto traduzido.",
       },
       {
         q: "É privado?",
@@ -616,7 +616,7 @@ export const ptBatch2: LocalizedPage[] = [
       },
       {
         q: "Quais idiomas são aceitos?",
-        a: "Mais de 100, com detecção automática do idioma falado. Em alguns idiomas você recebe o texto da tradução sem versão falada.",
+        a: "Mais de 100, com detecção automática do idioma falado. A resposta falada está disponível em 55 deles; nos demais você recebe o texto traduzido.",
       },
       {
         q: "É grátis?",

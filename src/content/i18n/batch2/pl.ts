@@ -328,7 +328,7 @@ export const plBatch2: LocalizedPage[] = [
       },
       {
         q: "Czy ReplyLingo rozumie ukraiński?",
-        a: "ReplyLingo obsługuje ponad 100 języków i sam rozpoznaje język nagrania. W niektórych językach dostajesz tekst tłumaczenia bez wersji mówionej.",
+        a: "ReplyLingo obsługuje ponad 100 języków i sam rozpoznaje język nagrania. Odpowiedź głosowa jest dostępna w 55 z nich; w pozostałych dostajesz przetłumaczony tekst.",
       },
       {
         q: "Czy to jest prywatne?",
@@ -616,7 +616,7 @@ export const plBatch2: LocalizedPage[] = [
       },
       {
         q: "Jakie języki są obsługiwane?",
-        a: "Ponad 100 języków, a język nagrania jest rozpoznawany automatycznie. W niektórych językach dostajesz tekst tłumaczenia bez wersji mówionej.",
+        a: "Ponad 100 języków, a język nagrania jest rozpoznawany automatycznie. Odpowiedź głosowa jest dostępna w 55 z nich; w pozostałych dostajesz przetłumaczony tekst.",
       },
       {
         q: "Czy to jest darmowe?",

@@ -1,5 +1,6 @@
 import type { LocalizedLanguage } from "./types";
 import { deBatch1 } from "./batch1/de";
+import { deBatch6 } from "./batch6/de";
 import { deBatch2 } from "./batch2/de";
 import { deBatch3 } from "./batch3/de";
 import { deBatch4 } from "./batch4/de";
@@ -500,7 +501,7 @@ export const de: LocalizedLanguage = {
         },
         {
           q: "Welche Sprachen werden unterstützt?",
-          a: "Über 100 Sprachen, und die gesprochene Sprache wird automatisch erkannt. Bei manchen Sprachen erhältst du den Text der Übersetzung ohne gesprochene Version.",
+          a: "Über 100 Sprachen, und die gesprochene Sprache wird automatisch erkannt. Die gesprochene Antwort gibt es in 55 davon; bei den übrigen bekommst du den Text der Übersetzung.",
         },
         {
           q: "Ist es privat?",
@@ -524,5 +525,6 @@ export const de: LocalizedLanguage = {
     ...deBatch2,
     ...deBatch3,
     ...deBatch4,
+    ...deBatch6,
   ],
 };

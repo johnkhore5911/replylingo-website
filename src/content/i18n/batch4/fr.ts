@@ -79,7 +79,7 @@ export const frBatch4: LocalizedPage[] = [
       {
         title: "Langues, limites et prix",
         bullets: [
-          "Plus de 100 langues, détectées automatiquement. Pour quelques langues, vous obtenez le texte traduit sans version parlée.",
+          "Plus de 100 langues, détectées automatiquement. La réponse parlée est disponible dans 55 d'entre elles ; pour les autres, vous recevez le texte traduit.",
           "Gratuit pour commencer : 3 traductions incluses, sans coordonnées de paiement. Un vocal partagé coûte une demi-traduction, une réponse enregistrée une entière. L'abonnement Pro supprime la limite.",
           "Il faut une connexion internet pour traduire ou enregistrer. L'historique reste consultable hors connexion.",
           "La voix de la réponse est générée par ordinateur : ce n'est pas un enregistrement de votre propre voix.",

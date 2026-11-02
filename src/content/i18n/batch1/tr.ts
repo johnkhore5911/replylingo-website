@@ -190,7 +190,7 @@ export const trBatch1: LocalizedPage[] = [
       },
       {
         q: "Hangi diller destekleniyor?",
-        a: "100'den fazla dil desteklenir ve konuşulan dil otomatik tanınır. Bazı dillerde sesli sürüm olmadan yalnızca çevrilmiş metin alırsınız.",
+        a: "100'den fazla dil desteklenir ve konuşulan dil otomatik tanınır. Sesli yanıt 55 tanesinde var; diğerlerinde çevrilmiş metni alırsınız.",
       },
       {
         q: "Çevrimdışı çalışır mı?",
@@ -284,7 +284,7 @@ export const trBatch1: LocalizedPage[] = [
       },
       {
         q: "Hangi diller destekleniyor?",
-        a: "100'den fazla dil desteklenir ve konuşulan dil otomatik tanınır. Bazı dillerde sesli sürüm olmadan yalnızca çevrilmiş metin alırsınız.",
+        a: "100'den fazla dil desteklenir ve konuşulan dil otomatik tanınır. Sesli yanıt 55 tanesinde var; diğerlerinde çevrilmiş metni alırsınız.",
       },
       {
         q: "Kişisel mesajlar için yeterince gizli mi?",
@@ -390,7 +390,7 @@ export const trBatch1: LocalizedPage[] = [
       },
       {
         q: "Sesli mesajın dilini bilmem gerekir mi?",
-        a: "Hayır. ReplyLingo konuşulan dili otomatik tanır ve 100'den fazla dili destekler. Bazı dillerde sesli sürüm olmadan yalnızca çevrilmiş metin alırsınız.",
+        a: "Hayır. ReplyLingo konuşulan dili otomatik tanır ve 100'den fazla dili destekler. Sesli yanıt 55 tanesinde var; diğerlerinde çevrilmiş metni alırsınız.",
       },
       {
         q: "Ücretsiz mi?",

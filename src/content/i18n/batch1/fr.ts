@@ -190,7 +190,7 @@ export const frBatch1: LocalizedPage[] = [
       },
       {
         q: "Quelles langues sont prises en charge ?",
-        a: "Plus de 100 langues, et la langue parlée est détectée automatiquement. Pour certaines langues, vous obtenez le texte traduit sans version parlée.",
+        a: "Plus de 100 langues, et la langue parlée est détectée automatiquement. La réponse parlée est disponible dans 55 d'entre elles ; pour les autres, vous recevez le texte traduit.",
       },
       {
         q: "Cela fonctionne-t-il hors connexion ?",
@@ -284,7 +284,7 @@ export const frBatch1: LocalizedPage[] = [
       },
       {
         q: "Quelles langues sont prises en charge ?",
-        a: "Plus de 100 langues, et la langue parlée est détectée automatiquement. Pour certaines langues, vous obtenez le texte traduit sans version parlée.",
+        a: "Plus de 100 langues, et la langue parlée est détectée automatiquement. La réponse parlée est disponible dans 55 d'entre elles ; pour les autres, vous recevez le texte traduit.",
       },
       {
         q: "Est-ce assez privé pour des messages personnels ?",
@@ -390,7 +390,7 @@ export const frBatch1: LocalizedPage[] = [
       },
       {
         q: "Dois-je connaître la langue du vocal ?",
-        a: "Non. ReplyLingo détecte automatiquement la langue parlée et prend en charge plus de 100 langues. Pour certaines langues, vous obtenez le texte traduit sans version parlée.",
+        a: "Non. ReplyLingo détecte automatiquement la langue parlée et prend en charge plus de 100 langues. La réponse parlée est disponible dans 55 d'entre elles ; pour les autres, vous recevez le texte traduit.",
       },
       {
         q: "Est-ce gratuit ?",

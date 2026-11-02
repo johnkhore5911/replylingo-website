@@ -1,5 +1,6 @@
 import type { LocalizedLanguage } from "./types";
 import { itBatch1 } from "./batch1/it";
+import { itBatch6 } from "./batch6/it";
 import { itBatch2 } from "./batch2/it";
 import { itBatch3 } from "./batch3/it";
 
@@ -44,7 +45,7 @@ export const it: LocalizedLanguage = {
     },
     {
       q: "Quali lingue sono supportate?",
-      a: "Oltre 100 lingue. Per alcune ottieni solo il testo della traduzione, senza voce.",
+      a: "Oltre 100 lingue. La risposta parlata è disponibile in 55 di esse; per le altre ricevi il testo tradotto.",
     },
     {
       q: "Serve un account?",
@@ -193,7 +194,7 @@ export const it: LocalizedLanguage = {
         },
         {
           q: "Quante lingue capisce ReplyLingo?",
-          a: "Oltre 100. Per alcune lingue potresti ottenere solo il testo della traduzione, senza voce.",
+          a: "Oltre 100. La risposta parlata è disponibile in 55 di esse; per le altre ricevi il testo tradotto.",
         },
         {
           q: "Funziona anche con altre app oltre a WhatsApp?",
@@ -432,7 +433,7 @@ export const it: LocalizedLanguage = {
         },
         {
           q: "Quali lingue supporta?",
-          a: "Più di 100 lingue, con riconoscimento automatico della lingua parlata. Per alcune lingue ricevi il testo della traduzione senza versione parlata.",
+          a: "Più di 100 lingue, con riconoscimento automatico della lingua parlata. La risposta parlata è disponibile in 55 di esse; per le altre ricevi il testo tradotto.",
         },
         {
           q: "È privato?",
@@ -455,5 +456,6 @@ export const it: LocalizedLanguage = {
     ...itBatch1,
     ...itBatch2,
     ...itBatch3,
+    ...itBatch6,
   ],
 };

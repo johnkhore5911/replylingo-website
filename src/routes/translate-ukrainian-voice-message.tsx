@@ -15,7 +15,7 @@ const config: GuideConfig = {
   subtitle:
     "For employers, landlords, teachers, hosts, colleagues and friends who get voice notes in Ukrainian or Russian and need to understand and answer them.",
   shortAnswer:
-    "To translate a Ukrainian voice message, share the voice note from WhatsApp, Telegram, Viber or any app into ReplyLingo, an app for iPhone and Android that is free to start. ReplyLingo detects whether it is Ukrainian or Russian, transcribes it, translates it into your language (English, Polish, German or 100+ others) and reads the translation aloud. You can then record a reply in your own language and ReplyLingo speaks it in Ukrainian.",
+    "To translate a Ukrainian voice message, share the voice note from WhatsApp, Telegram, Viber or any app into ReplyLingo, an app for iPhone and Android that is free to start. ReplyLingo detects whether it is Ukrainian or Russian, transcribes it, translates it into your language (English, Polish, German or 100+ others, with voice replies in 55 of them) and reads the translation aloud. You can then record a reply in your own language and ReplyLingo speaks it in Ukrainian.",
   sections: [
     {
       title: "Why Ukrainian voice notes are hard to deal with",

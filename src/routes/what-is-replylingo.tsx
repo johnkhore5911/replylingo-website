@@ -89,7 +89,7 @@ const config: GuideConfig = {
     {
       title: "Languages",
       paragraphs: [
-        "ReplyLingo supports 100+ languages for translation and detects the spoken language automatically. For a few languages you get the translated text without a spoken version. The app's own screens are translated into many languages, including Arabic, French, German, Hindi, Italian, Dutch, Polish, Portuguese, Punjabi, Spanish, Turkish and Urdu.",
+        "ReplyLingo translates into 100+ languages (110 in the app's language list) and detects the spoken language automatically. Voice replies are available in 55 of them; in the others you get the translated text. The app's own screens are translated into many languages, including Arabic, French, German, Hindi, Italian, Dutch, Polish, Portuguese, Punjabi, Spanish, Turkish and Urdu.",
         "You choose the language you want translations in under Preferred Translation Language in Settings.",
       ],
     },
