@@ -77,6 +77,7 @@ import { Route as WhatsappVoiceMessageToTextRouteImport } from './routes/whatsap
 import { Route as WhatsappVoiceMessageTranscriptsRouteImport } from './routes/whatsapp-voice-message-transcripts'
 import { Route as LangIndexRouteImport } from './routes/$lang.index'
 import { Route as LangSlugRouteImport } from './routes/$lang.$slug'
+import { Route as LangPrivacyRouteImport } from './routes/$lang.privacy'
 import { Route as AdminIndexRouteImport } from './routes/admin/index'
 import { Route as AdminAnalyticsRouteImport } from './routes/admin/analytics'
 
@@ -476,6 +477,11 @@ const LangSlugRoute = LangSlugRouteImport.update({
   path: '/$lang/$slug',
   getParentRoute: () => rootRouteImport,
 } as any)
+const LangPrivacyRoute = LangPrivacyRouteImport.update({
+  id: '/$lang/privacy',
+  path: '/$lang/privacy',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const AdminIndexRoute = AdminIndexRouteImport.update({
   id: '/admin/',
   path: '/admin/',
@@ -555,6 +561,7 @@ export interface FileRoutesByFullPath {
   '/whatsapp-voice-message-to-text': typeof WhatsappVoiceMessageToTextRoute
   '/whatsapp-voice-message-transcripts': typeof WhatsappVoiceMessageTranscriptsRoute
   '/$lang/$slug': typeof LangSlugRoute
+  '/$lang/privacy': typeof LangPrivacyRoute
   '/admin/analytics': typeof AdminAnalyticsRoute
   '/$lang/': typeof LangIndexRoute
   '/admin/': typeof AdminIndexRoute
@@ -627,6 +634,7 @@ export interface FileRoutesByTo {
   '/whatsapp-voice-message-to-text': typeof WhatsappVoiceMessageToTextRoute
   '/whatsapp-voice-message-transcripts': typeof WhatsappVoiceMessageTranscriptsRoute
   '/$lang/$slug': typeof LangSlugRoute
+  '/$lang/privacy': typeof LangPrivacyRoute
   '/admin/analytics': typeof AdminAnalyticsRoute
   '/$lang': typeof LangIndexRoute
   '/admin': typeof AdminIndexRoute
@@ -700,6 +708,7 @@ export interface FileRoutesById {
   '/whatsapp-voice-message-to-text': typeof WhatsappVoiceMessageToTextRoute
   '/whatsapp-voice-message-transcripts': typeof WhatsappVoiceMessageTranscriptsRoute
   '/$lang/$slug': typeof LangSlugRoute
+  '/$lang/privacy': typeof LangPrivacyRoute
   '/admin/analytics': typeof AdminAnalyticsRoute
   '/$lang/': typeof LangIndexRoute
   '/admin/': typeof AdminIndexRoute
@@ -774,6 +783,7 @@ export interface FileRouteTypes {
     | '/whatsapp-voice-message-to-text'
     | '/whatsapp-voice-message-transcripts'
     | '/$lang/$slug'
+    | '/$lang/privacy'
     | '/admin/analytics'
     | '/$lang/'
     | '/admin/'
@@ -846,6 +856,7 @@ export interface FileRouteTypes {
     | '/whatsapp-voice-message-to-text'
     | '/whatsapp-voice-message-transcripts'
     | '/$lang/$slug'
+    | '/$lang/privacy'
     | '/admin/analytics'
     | '/$lang'
     | '/admin'
@@ -918,6 +929,7 @@ export interface FileRouteTypes {
     | '/whatsapp-voice-message-to-text'
     | '/whatsapp-voice-message-transcripts'
     | '/$lang/$slug'
+    | '/$lang/privacy'
     | '/admin/analytics'
     | '/$lang/'
     | '/admin/'
@@ -991,6 +1003,7 @@ export interface RootRouteChildren {
   WhatsappVoiceMessageToTextRoute: typeof WhatsappVoiceMessageToTextRoute
   WhatsappVoiceMessageTranscriptsRoute: typeof WhatsappVoiceMessageTranscriptsRoute
   LangSlugRoute: typeof LangSlugRoute
+  LangPrivacyRoute: typeof LangPrivacyRoute
   AdminAnalyticsRoute: typeof AdminAnalyticsRoute
   LangIndexRoute: typeof LangIndexRoute
   AdminIndexRoute: typeof AdminIndexRoute
@@ -1474,6 +1487,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof LangSlugRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/$lang/privacy': {
+      id: '/$lang/privacy'
+      path: '/$lang/privacy'
+      fullPath: '/$lang/privacy'
+      preLoaderRoute: typeof LangPrivacyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/admin/': {
       id: '/admin/'
       path: '/admin'
@@ -1597,6 +1617,7 @@ const rootRouteChildren: RootRouteChildren = {
   WhatsappVoiceMessageToTextRoute: WhatsappVoiceMessageToTextRoute,
   WhatsappVoiceMessageTranscriptsRoute: WhatsappVoiceMessageTranscriptsRoute,
   LangSlugRoute: LangSlugRoute,
+  LangPrivacyRoute: LangPrivacyRoute,
   AdminAnalyticsRoute: AdminAnalyticsRoute,
   LangIndexRoute: LangIndexRoute,
   AdminIndexRoute: AdminIndexRoute,

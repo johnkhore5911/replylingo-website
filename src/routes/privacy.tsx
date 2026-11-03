@@ -1,7 +1,10 @@
-import { createFileRoute } from "@tanstack/react-router";
+import { createFileRoute, useNavigate } from "@tanstack/react-router";
+import { useEffect } from "react";
 import { Sparkles } from "lucide-react";
 import { PageHero, Prose, Section, Bullets } from "../components/site/PageShell";
 import { Reveal } from "../components/site/Reveal";
+import { PrivacyLanguageSelect } from "../components/site/PrivacyLanguageSelect";
+import { PRIVACY_STORAGE_KEY, pickPrivacyLang, privacyHreflang } from "../content/privacy/langs";
 import { absoluteUrl } from "../lib/site";
 
 const title = "Privacy Policy — ReplyLingo";
@@ -17,12 +20,28 @@ export const Route = createFileRoute("/privacy")({
       { property: "og:description", content: description },
       { property: "og:url", content: absoluteUrl("/privacy") },
     ],
-    links: [{ rel: "canonical", href: absoluteUrl("/privacy") }],
+    links: [{ rel: "canonical", href: absoluteUrl("/privacy") }, ...privacyHreflang(absoluteUrl)],
   }),
   component: PrivacyPage,
 });
 
 function PrivacyPage() {
+  const navigate = useNavigate();
+
+  // Open the policy in the visitor's browser language the first time they arrive. Client-side only
+  // (crawlers and people whose first language is English stay here), and never after the visitor has
+  // picked a language in the dropdown, English included.
+  useEffect(() => {
+    try {
+      if (window.localStorage.getItem(PRIVACY_STORAGE_KEY)) return;
+    } catch {
+      /* storage unavailable: still fine, we just redirect by browser language */
+    }
+    const preferred = navigator.languages?.length ? navigator.languages : [navigator.language];
+    const target = pickPrivacyLang(preferred);
+    if (target) navigate({ to: "/$lang/privacy", params: { lang: target }, replace: true });
+  }, [navigate]);
+
   return (
     <>
       <PageHero
@@ -32,6 +51,8 @@ function PrivacyPage() {
       />
 
       <Prose>
+        <PrivacyLanguageSelect current="en" label="Language" />
+
         <Reveal delay={0.02} className="mb-8 rounded-4xl border border-primary/25 bg-primary/5 p-6 sm:p-8">
           <div className="flex items-start gap-4">
             <span className="grid h-11 w-11 shrink-0 place-items-center rounded-2xl bg-primary/10 text-primary">

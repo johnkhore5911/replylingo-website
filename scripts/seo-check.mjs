@@ -2,9 +2,10 @@
 //   npm run seo:check
 import fs from "node:fs";
 import path from "node:path";
-import { ROOT, SITE_URL, loadContent, localizedUrls } from "./seo-lib.mjs";
+import { ROOT, SITE_URL, loadContent, loadPrivacy, localizedUrls } from "./seo-lib.mjs";
 
 const { LANGUAGES, LANGUAGE_LINKS, hreflangSet } = await loadContent();
+const { PRIVACY_LANGS, PRIVACY_DOCS } = await loadPrivacy();
 const errors = [];
 const warns = [];
 const err = (m) => errors.push(m);
@@ -98,7 +99,32 @@ const smLocs = [...sm.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
 const dup = smLocs.filter((x, i) => smLocs.indexOf(x) !== i);
 if (dup.length) err(`sitemap duplicates: ${dup.join(", ")}`);
 const codesRe = new RegExp(`^${SITE_URL}/(${LANGUAGES.map((l) => l.lang).join("|")})(/|$)`);
-const smLocalized = smLocs.filter((x) => codesRe.test(x)).sort();
+const privacyUrls = PRIVACY_LANGS.map((l) => absoluteUrl(`/${l.lang}/privacy`)).sort();
+const smLocalized = smLocs.filter((x) => codesRe.test(x) && !x.endsWith("/privacy")).sort();
+const smPrivacy = smLocs.filter((x) => x.endsWith("/privacy") && x !== absoluteUrl("/privacy")).sort();
+if (JSON.stringify(smPrivacy) !== JSON.stringify(privacyUrls))
+  err("sitemap privacy URLs differ from PRIVACY_LANGS. Run npm run seo:sync.");
+// Translated privacy policies: complete, within SEO limits, and reciprocal with /privacy.
+for (const l of PRIVACY_LANGS) {
+  const d = PRIVACY_DOCS[l.lang];
+  const at = `/${l.lang}/privacy`;
+  if (!d) { err(`${at}: no translated document`); continue; }
+  if (d.summary.points.length !== 4) err(`${at}: summary must have 4 points`);
+  if (d.sections.length !== 11) err(`${at}: expected 11 sections, got ${d.sections.length}`);
+  if (d.title.length > 60) warns.push(`${at}: title ${d.title.length} chars (>60)`);
+  if (d.description.length > 155) warns.push(`${at}: description ${d.description.length} chars (>155)`);
+  if (titles.has(d.title)) err(`${at}: duplicate title`);
+  if (descs.has(d.description)) err(`${at}: duplicate description`);
+  titles.add(d.title);
+  descs.add(d.description);
+}
+{
+  const en = fs.readFileSync(path.join(ROOT, "src/routes/privacy.tsx"), "utf8");
+  if (!en.includes("privacyHreflang(")) err("English /privacy does not emit privacyHreflang(...)");
+  const tr = fs.readFileSync(path.join(ROOT, "src/routes/$lang.privacy.tsx"), "utf8");
+  if (!tr.includes("privacyHreflang(")) err("/$lang/privacy does not emit privacyHreflang(...)");
+}
+for (const u of privacyUrls) existing.add(u.replace(SITE_URL, ""));
 const expected = all.map((u) => absoluteUrl(u.path)).sort();
 if (JSON.stringify(smLocalized) !== JSON.stringify(expected))
   err("sitemap localized URLs differ from registry. Run npm run seo:sync.");

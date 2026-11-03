@@ -14,6 +14,15 @@ export async function loadContent() {
   return { ...mod, LANGUAGE_LINKS: codes.LANGUAGE_LINKS };
 }
 
+// Languages the privacy policy is translated into (/<lang>/privacy), plus the translated docs.
+export async function loadPrivacy() {
+  const { createJiti } = await import("jiti");
+  const jiti = createJiti(import.meta.url);
+  const langs = await jiti.import(path.join(ROOT, "src/content/privacy/langs.ts"));
+  const docs = await jiti.import(path.join(ROOT, "src/content/privacy/docs.ts"));
+  return { PRIVACY_LANGS: langs.PRIVACY_LANGS, PRIVACY_DOCS: docs.PRIVACY_DOCS };
+}
+
 // Every localized URL path (hub + pages) for the registry.
 export function localizedUrls(LANGUAGES) {
   const out = [];
