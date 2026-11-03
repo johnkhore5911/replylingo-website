@@ -26,12 +26,76 @@ function PrivacyPage() {
   return (
     <>
       <PageHero
-        eyebrow="Last updated: August 2026"
+        eyebrow="Last updated: November 2026"
         title="Privacy Policy"
-        subtitle="ReplyLingo values your privacy. This policy explains exactly what data we process, who receives it, why, how long it is kept and how you can delete it or withdraw AI-processing consent."
+        subtitle="The short version: ReplyLingo never saves your audio, transcripts or translations on any server. This policy explains exactly what is processed, who receives it, why, and the small amount we keep."
       />
 
       <Prose>
+        <Reveal delay={0.02} className="mb-8 rounded-4xl border border-primary/25 bg-primary/5 p-6 sm:p-8">
+          <div className="flex items-start gap-4">
+            <span className="grid h-11 w-11 shrink-0 place-items-center rounded-2xl bg-primary/10 text-primary">
+              <Sparkles className="h-5 w-5" aria-hidden="true" />
+            </span>
+            <div className="min-w-0">
+              <h2 className="text-lg font-semibold sm:text-xl">The short version: we never save your voice</h2>
+              <ol className="mt-4 space-y-4 text-[0.975rem] leading-relaxed text-muted-foreground">
+                <li>
+                  <strong className="text-foreground">1. Your audio is never stored.</strong> When
+                  you share or record a voice message, the audio goes over an encrypted connection to{" "}
+                  <strong className="text-foreground">OpenAI</strong>, which turns it into text and
+                  translates it. ReplyLingo does not save it anywhere: not on a server, not in a
+                  database, not on disk. It exists only in memory while your request is being
+                  processed and is then gone. The same goes for the transcript, the translation and
+                  the generated voice.
+                </li>
+                <li>
+                  <strong className="text-foreground">2. The voice is generated from text, not from your recording.</strong>{" "}
+                  Only the translated text (never your audio) is sent to{" "}
+                  <strong className="text-foreground">Google Cloud Text-to-Speech</strong> to create
+                  the spoken translation, which goes straight back to your phone.
+                </li>
+                <li>
+                  <strong className="text-foreground">3. Your history stays on your phone.</strong>{" "}
+                  Conversations are kept only on your own device. There is no copy on our servers, so
+                  there is nothing for us to read, sell or lose.
+                </li>
+                <li>
+                  <strong className="text-foreground">4. Beyond basic sign-in details, the only thing we keep is usage, to prevent abuse.</strong>{" "}
+                  If you sign in with Apple or Google we keep your basic sign-in details; guests have none. On top of that we keep only a counter: your account ID, how many free translations have been
+                  used, your subscription status and a hashed device identifier, so free credits
+                  cannot be abused. That is all. None of it contains audio, text or what you said.
+                </li>
+              </ol>
+              <p className="mt-4 text-sm leading-relaxed text-muted-foreground">
+                For full transparency, OpenAI and Google process the data to return your result under
+                their own terms. OpenAI states that it does not train its models on API data and
+                does not retain audio sent for transcription; text sent for translation may be held
+                by OpenAI for up to 30 days for abuse monitoring under its standard terms, and Google
+                states that it does not log the text sent to Cloud Text-to-Speech. See{" "}
+                <a
+                  className="font-medium text-primary underline"
+                  href="https://developers.openai.com/api/docs/guides/your-data"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  OpenAI's data controls
+                </a>{" "}
+                and{" "}
+                <a
+                  className="font-medium text-primary underline"
+                  href="https://docs.cloud.google.com/text-to-speech/docs/data-logging"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Google's data logging policy
+                </a>
+                . Their practices are as published by them in November 2026 and may change.
+              </p>
+            </div>
+          </div>
+        </Reveal>
+
         <Section title="Introduction">
           <p>ReplyLingo values your privacy.</p>
           <p>
@@ -46,25 +110,6 @@ function PrivacyPage() {
             processing in detail.
           </p>
         </Section>
-
-        <Reveal delay={0.04} className="mb-5 rounded-4xl border border-primary/25 bg-primary/5 p-6 sm:p-8">
-          <div className="flex items-start gap-4">
-            <span className="grid h-11 w-11 shrink-0 place-items-center rounded-2xl bg-primary/10 text-primary">
-              <Sparkles className="h-5 w-5" aria-hidden="true" />
-            </span>
-            <div className="min-w-0">
-              <h2 className="text-lg font-semibold sm:text-xl">AI processing in short</h2>
-              <p className="mt-2 text-[0.975rem] leading-relaxed text-muted-foreground">
-                When you use ReplyLingo's translation features, your voice recordings, shared audio,
-                transcripts and translation text may be sent over a secure connection to{" "}
-                <strong className="text-foreground">OpenAI</strong> (speech-to-text and AI
-                translation) and <strong className="text-foreground">Google Cloud</strong>{" "}
-                (text-to-speech). This data leaves your device only to perform the translation you
-                requested.
-              </p>
-            </div>
-          </div>
-        </Reveal>
 
         <Section title="1. Information We Collect — Voice and Audio Data" delay={0.04}>
           <p>
@@ -249,7 +294,9 @@ function PrivacyPage() {
             items={[
               "Original voice recordings and shared audio: kept on your device as part of your conversation history; not retained on a ReplyLingo server.",
               "Transcripts, translations and generated audio: kept on your device as part of your conversation history; not retained on a ReplyLingo server.",
-              "Data sent to OpenAI or Google Cloud: transmitted only for the duration of the request needed to return your result, and retained by ReplyLingo only for as long as necessary to provide the requested functionality.",
+              "Data sent to OpenAI or Google Cloud: ReplyLingo does not retain it. Audio, transcripts, translations and generated voice are held in memory only while your request is processed and are never written to disk or to a database.",
+              "Usage records (account ID, translation counters, subscription status, a hashed device identifier, and technical call logs that contain only the provider name, timing and success): kept to enforce free limits and prevent abuse. They contain no audio and no text.",
+              "The only audio on ReplyLingo servers is ReplyLingo's own pre-generated sample voices and the short \"Sent with ReplyLingo\" tag, never anyone's recordings.",
               "Account information (name, email, authentication identifier from Apple or Google sign in): retained while your account exists, and deleted when you request account deletion.",
             ]}
           />
@@ -315,7 +362,8 @@ function PrivacyPage() {
         <Section title="Data Security" delay={0.04}>
           <p>
             We use industry standard security practices. Data transmitted to AI providers is sent
-            over encrypted connections.
+            over encrypted connections. Audio is processed in memory and is never written to disk or
+            to a database, so there is no stored recording that could be leaked.
           </p>
         </Section>
 
