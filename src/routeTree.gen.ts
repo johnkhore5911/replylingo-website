@@ -21,6 +21,7 @@ import { Route as GuidesRouteImport } from './routes/guides'
 import { Route as HowToTranslateAVoiceMessageRouteImport } from './routes/how-to-translate-a-voice-message'
 import { Route as IdentifyLanguageOfAVoiceMessageRouteImport } from './routes/identify-language-of-a-voice-message'
 import { Route as LanguagesRouteImport } from './routes/languages'
+import { Route as MultilingualVoicemailGreetingRouteImport } from './routes/multilingual-voicemail-greeting'
 import { Route as PricingRouteImport } from './routes/pricing'
 import { Route as PrivacyRouteImport } from './routes/privacy'
 import { Route as ReplyToVoiceMessageInAnotherLanguageRouteImport } from './routes/reply-to-voice-message-in-another-language'
@@ -72,7 +73,9 @@ import { Route as VoiceMessageTranslatorAppIphoneAndroidRouteImport } from './ro
 import { Route as VoiceMessageTranslatorForBusinessRouteImport } from './routes/voice-message-translator-for-business'
 import { Route as VoiceMessageTranslatorForCouplesRouteImport } from './routes/voice-message-translator-for-couples'
 import { Route as VoiceMessageTranslatorForFamilyRouteImport } from './routes/voice-message-translator-for-family'
+import { Route as VoiceTranslatorAppRouteImport } from './routes/voice-translator-app'
 import { Route as WhatIsReplylingoRouteImport } from './routes/what-is-replylingo'
+import { Route as WhatlingoAlternativeRouteImport } from './routes/whatlingo-alternative'
 import { Route as WhatsappVoiceMessageToTextRouteImport } from './routes/whatsapp-voice-message-to-text'
 import { Route as WhatsappVoiceMessageTranscriptsRouteImport } from './routes/whatsapp-voice-message-transcripts'
 import { Route as LangIndexRouteImport } from './routes/$lang.index'
@@ -148,6 +151,12 @@ const LanguagesRoute = LanguagesRouteImport.update({
   path: '/languages',
   getParentRoute: () => rootRouteImport,
 } as any)
+const MultilingualVoicemailGreetingRoute =
+  MultilingualVoicemailGreetingRouteImport.update({
+    id: '/multilingual-voicemail-greeting',
+    path: '/multilingual-voicemail-greeting',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const PricingRoute = PricingRouteImport.update({
   id: '/pricing',
   path: '/pricing',
@@ -450,9 +459,19 @@ const VoiceMessageTranslatorForFamilyRoute =
     path: '/voice-message-translator-for-family',
     getParentRoute: () => rootRouteImport,
   } as any)
+const VoiceTranslatorAppRoute = VoiceTranslatorAppRouteImport.update({
+  id: '/voice-translator-app',
+  path: '/voice-translator-app',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const WhatIsReplylingoRoute = WhatIsReplylingoRouteImport.update({
   id: '/what-is-replylingo',
   path: '/what-is-replylingo',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const WhatlingoAlternativeRoute = WhatlingoAlternativeRouteImport.update({
+  id: '/whatlingo-alternative',
+  path: '/whatlingo-alternative',
   getParentRoute: () => rootRouteImport,
 } as any)
 const WhatsappVoiceMessageToTextRoute =
@@ -506,6 +525,7 @@ export interface FileRoutesByFullPath {
   '/how-to-translate-a-voice-message': typeof HowToTranslateAVoiceMessageRoute
   '/identify-language-of-a-voice-message': typeof IdentifyLanguageOfAVoiceMessageRoute
   '/languages': typeof LanguagesRoute
+  '/multilingual-voicemail-greeting': typeof MultilingualVoicemailGreetingRoute
   '/pricing': typeof PricingRoute
   '/privacy': typeof PrivacyRoute
   '/reply-to-voice-message-in-another-language': typeof ReplyToVoiceMessageInAnotherLanguageRoute
@@ -557,7 +577,9 @@ export interface FileRoutesByFullPath {
   '/voice-message-translator-for-business': typeof VoiceMessageTranslatorForBusinessRoute
   '/voice-message-translator-for-couples': typeof VoiceMessageTranslatorForCouplesRoute
   '/voice-message-translator-for-family': typeof VoiceMessageTranslatorForFamilyRoute
+  '/voice-translator-app': typeof VoiceTranslatorAppRoute
   '/what-is-replylingo': typeof WhatIsReplylingoRoute
+  '/whatlingo-alternative': typeof WhatlingoAlternativeRoute
   '/whatsapp-voice-message-to-text': typeof WhatsappVoiceMessageToTextRoute
   '/whatsapp-voice-message-transcripts': typeof WhatsappVoiceMessageTranscriptsRoute
   '/$lang/$slug': typeof LangSlugRoute
@@ -579,6 +601,7 @@ export interface FileRoutesByTo {
   '/how-to-translate-a-voice-message': typeof HowToTranslateAVoiceMessageRoute
   '/identify-language-of-a-voice-message': typeof IdentifyLanguageOfAVoiceMessageRoute
   '/languages': typeof LanguagesRoute
+  '/multilingual-voicemail-greeting': typeof MultilingualVoicemailGreetingRoute
   '/pricing': typeof PricingRoute
   '/privacy': typeof PrivacyRoute
   '/reply-to-voice-message-in-another-language': typeof ReplyToVoiceMessageInAnotherLanguageRoute
@@ -630,7 +653,9 @@ export interface FileRoutesByTo {
   '/voice-message-translator-for-business': typeof VoiceMessageTranslatorForBusinessRoute
   '/voice-message-translator-for-couples': typeof VoiceMessageTranslatorForCouplesRoute
   '/voice-message-translator-for-family': typeof VoiceMessageTranslatorForFamilyRoute
+  '/voice-translator-app': typeof VoiceTranslatorAppRoute
   '/what-is-replylingo': typeof WhatIsReplylingoRoute
+  '/whatlingo-alternative': typeof WhatlingoAlternativeRoute
   '/whatsapp-voice-message-to-text': typeof WhatsappVoiceMessageToTextRoute
   '/whatsapp-voice-message-transcripts': typeof WhatsappVoiceMessageTranscriptsRoute
   '/$lang/$slug': typeof LangSlugRoute
@@ -653,6 +678,7 @@ export interface FileRoutesById {
   '/how-to-translate-a-voice-message': typeof HowToTranslateAVoiceMessageRoute
   '/identify-language-of-a-voice-message': typeof IdentifyLanguageOfAVoiceMessageRoute
   '/languages': typeof LanguagesRoute
+  '/multilingual-voicemail-greeting': typeof MultilingualVoicemailGreetingRoute
   '/pricing': typeof PricingRoute
   '/privacy': typeof PrivacyRoute
   '/reply-to-voice-message-in-another-language': typeof ReplyToVoiceMessageInAnotherLanguageRoute
@@ -704,7 +730,9 @@ export interface FileRoutesById {
   '/voice-message-translator-for-business': typeof VoiceMessageTranslatorForBusinessRoute
   '/voice-message-translator-for-couples': typeof VoiceMessageTranslatorForCouplesRoute
   '/voice-message-translator-for-family': typeof VoiceMessageTranslatorForFamilyRoute
+  '/voice-translator-app': typeof VoiceTranslatorAppRoute
   '/what-is-replylingo': typeof WhatIsReplylingoRoute
+  '/whatlingo-alternative': typeof WhatlingoAlternativeRoute
   '/whatsapp-voice-message-to-text': typeof WhatsappVoiceMessageToTextRoute
   '/whatsapp-voice-message-transcripts': typeof WhatsappVoiceMessageTranscriptsRoute
   '/$lang/$slug': typeof LangSlugRoute
@@ -728,6 +756,7 @@ export interface FileRouteTypes {
     | '/how-to-translate-a-voice-message'
     | '/identify-language-of-a-voice-message'
     | '/languages'
+    | '/multilingual-voicemail-greeting'
     | '/pricing'
     | '/privacy'
     | '/reply-to-voice-message-in-another-language'
@@ -779,7 +808,9 @@ export interface FileRouteTypes {
     | '/voice-message-translator-for-business'
     | '/voice-message-translator-for-couples'
     | '/voice-message-translator-for-family'
+    | '/voice-translator-app'
     | '/what-is-replylingo'
+    | '/whatlingo-alternative'
     | '/whatsapp-voice-message-to-text'
     | '/whatsapp-voice-message-transcripts'
     | '/$lang/$slug'
@@ -801,6 +832,7 @@ export interface FileRouteTypes {
     | '/how-to-translate-a-voice-message'
     | '/identify-language-of-a-voice-message'
     | '/languages'
+    | '/multilingual-voicemail-greeting'
     | '/pricing'
     | '/privacy'
     | '/reply-to-voice-message-in-another-language'
@@ -852,7 +884,9 @@ export interface FileRouteTypes {
     | '/voice-message-translator-for-business'
     | '/voice-message-translator-for-couples'
     | '/voice-message-translator-for-family'
+    | '/voice-translator-app'
     | '/what-is-replylingo'
+    | '/whatlingo-alternative'
     | '/whatsapp-voice-message-to-text'
     | '/whatsapp-voice-message-transcripts'
     | '/$lang/$slug'
@@ -874,6 +908,7 @@ export interface FileRouteTypes {
     | '/how-to-translate-a-voice-message'
     | '/identify-language-of-a-voice-message'
     | '/languages'
+    | '/multilingual-voicemail-greeting'
     | '/pricing'
     | '/privacy'
     | '/reply-to-voice-message-in-another-language'
@@ -925,7 +960,9 @@ export interface FileRouteTypes {
     | '/voice-message-translator-for-business'
     | '/voice-message-translator-for-couples'
     | '/voice-message-translator-for-family'
+    | '/voice-translator-app'
     | '/what-is-replylingo'
+    | '/whatlingo-alternative'
     | '/whatsapp-voice-message-to-text'
     | '/whatsapp-voice-message-transcripts'
     | '/$lang/$slug'
@@ -948,6 +985,7 @@ export interface RootRouteChildren {
   HowToTranslateAVoiceMessageRoute: typeof HowToTranslateAVoiceMessageRoute
   IdentifyLanguageOfAVoiceMessageRoute: typeof IdentifyLanguageOfAVoiceMessageRoute
   LanguagesRoute: typeof LanguagesRoute
+  MultilingualVoicemailGreetingRoute: typeof MultilingualVoicemailGreetingRoute
   PricingRoute: typeof PricingRoute
   PrivacyRoute: typeof PrivacyRoute
   ReplyToVoiceMessageInAnotherLanguageRoute: typeof ReplyToVoiceMessageInAnotherLanguageRoute
@@ -999,7 +1037,9 @@ export interface RootRouteChildren {
   VoiceMessageTranslatorForBusinessRoute: typeof VoiceMessageTranslatorForBusinessRoute
   VoiceMessageTranslatorForCouplesRoute: typeof VoiceMessageTranslatorForCouplesRoute
   VoiceMessageTranslatorForFamilyRoute: typeof VoiceMessageTranslatorForFamilyRoute
+  VoiceTranslatorAppRoute: typeof VoiceTranslatorAppRoute
   WhatIsReplylingoRoute: typeof WhatIsReplylingoRoute
+  WhatlingoAlternativeRoute: typeof WhatlingoAlternativeRoute
   WhatsappVoiceMessageToTextRoute: typeof WhatsappVoiceMessageToTextRoute
   WhatsappVoiceMessageTranscriptsRoute: typeof WhatsappVoiceMessageTranscriptsRoute
   LangSlugRoute: typeof LangSlugRoute
@@ -1093,6 +1133,13 @@ declare module '@tanstack/react-router' {
       path: '/languages'
       fullPath: '/languages'
       preLoaderRoute: typeof LanguagesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/multilingual-voicemail-greeting': {
+      id: '/multilingual-voicemail-greeting'
+      path: '/multilingual-voicemail-greeting'
+      fullPath: '/multilingual-voicemail-greeting'
+      preLoaderRoute: typeof MultilingualVoicemailGreetingRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/pricing': {
@@ -1452,11 +1499,25 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof VoiceMessageTranslatorForFamilyRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/voice-translator-app': {
+      id: '/voice-translator-app'
+      path: '/voice-translator-app'
+      fullPath: '/voice-translator-app'
+      preLoaderRoute: typeof VoiceTranslatorAppRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/what-is-replylingo': {
       id: '/what-is-replylingo'
       path: '/what-is-replylingo'
       fullPath: '/what-is-replylingo'
       preLoaderRoute: typeof WhatIsReplylingoRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/whatlingo-alternative': {
+      id: '/whatlingo-alternative'
+      path: '/whatlingo-alternative'
+      fullPath: '/whatlingo-alternative'
+      preLoaderRoute: typeof WhatlingoAlternativeRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/whatsapp-voice-message-to-text': {
@@ -1528,6 +1589,7 @@ const rootRouteChildren: RootRouteChildren = {
   HowToTranslateAVoiceMessageRoute: HowToTranslateAVoiceMessageRoute,
   IdentifyLanguageOfAVoiceMessageRoute: IdentifyLanguageOfAVoiceMessageRoute,
   LanguagesRoute: LanguagesRoute,
+  MultilingualVoicemailGreetingRoute: MultilingualVoicemailGreetingRoute,
   PricingRoute: PricingRoute,
   PrivacyRoute: PrivacyRoute,
   ReplyToVoiceMessageInAnotherLanguageRoute:
@@ -1613,7 +1675,9 @@ const rootRouteChildren: RootRouteChildren = {
     VoiceMessageTranslatorForBusinessRoute,
   VoiceMessageTranslatorForCouplesRoute: VoiceMessageTranslatorForCouplesRoute,
   VoiceMessageTranslatorForFamilyRoute: VoiceMessageTranslatorForFamilyRoute,
+  VoiceTranslatorAppRoute: VoiceTranslatorAppRoute,
   WhatIsReplylingoRoute: WhatIsReplylingoRoute,
+  WhatlingoAlternativeRoute: WhatlingoAlternativeRoute,
   WhatsappVoiceMessageToTextRoute: WhatsappVoiceMessageToTextRoute,
   WhatsappVoiceMessageTranscriptsRoute: WhatsappVoiceMessageTranscriptsRoute,
   LangSlugRoute: LangSlugRoute,

@@ -1,4 +1,5 @@
 import type { LocalizedLanguage } from "./types";
+import { trBatch7 } from "./batch7/tr";
 import { trBatch1 } from "./batch1/tr";
 import { trBatch6 } from "./batch6/tr";
 import { trBatch2 } from "./batch2/tr";
@@ -457,5 +458,6 @@ export const tr: LocalizedLanguage = {
     ...trBatch2,
     ...trBatch3,
     ...trBatch6,
+    ...trBatch7,
   ],
 };

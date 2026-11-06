@@ -1,4 +1,5 @@
 import type { LocalizedLanguage } from "./types";
+import { ruBatch7 } from "./batch7/ru";
 
 // Russian. Written natively for Russian speakers, not translated word for word.
 // In-app labels used below ("Поделиться", "Показать оригинал", "Язык перевода", "История",
@@ -280,5 +281,6 @@ export const ru: LocalizedLanguage = {
       ],
       related: ["perevesti-golosovoe-soobshchenie-whatsapp", "ponyat-golosovoe-soobshchenie-na-drugom-yazyke"],
     },
+    ...ruBatch7,
   ],
 };

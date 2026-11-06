@@ -1,4 +1,5 @@
 import type { LocalizedLanguage } from "./types";
+import { plBatch7 } from "./batch7/pl";
 import { plBatch1 } from "./batch1/pl";
 import { plBatch6 } from "./batch6/pl";
 import { plBatch2 } from "./batch2/pl";
@@ -524,5 +525,6 @@ export const pl: LocalizedLanguage = {
     ...plBatch2,
     ...plBatch3,
     ...plBatch6,
+    ...plBatch7,
   ],
 };

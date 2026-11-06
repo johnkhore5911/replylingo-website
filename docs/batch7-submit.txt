@@ -1,0 +1,133 @@
+REPLYLINGO - SEO BATCH 7 - SUBMISSION NOTES
+Generated 2026-11-06. 56 new URLs (English 3, localized 53). Nothing here has been pushed yet.
+
+======================================================================
+1. NEW URLS, GROUPED BY LANGUAGE
+======================================================================
+
+--- English (3) ---
+https://www.replylingo.com/multilingual-voicemail-greeting
+https://www.replylingo.com/voice-translator-app
+https://www.replylingo.com/whatlingo-alternative
+
+--- Español (es) (3) ---
+https://www.replylingo.com/es/alternativa-a-whatlingo
+https://www.replylingo.com/es/mensaje-buzon-de-voz-varios-idiomas
+https://www.replylingo.com/es/traductor-de-voz
+
+--- Français (fr) (2) ---
+https://www.replylingo.com/fr/alternative-a-whatlingo
+https://www.replylingo.com/fr/message-repondeur-multilingue
+
+--- Deutsch (de) (3) ---
+https://www.replylingo.com/de/mehrsprachige-mailbox-ansage
+https://www.replylingo.com/de/sprachuebersetzer-app
+https://www.replylingo.com/de/whatlingo-alternative
+
+--- Italiano (it) (3) ---
+https://www.replylingo.com/it/alternativa-a-whatlingo
+https://www.replylingo.com/it/messaggio-segreteria-telefonica-multilingue
+https://www.replylingo.com/it/traduttore-vocale
+
+--- Nederlands (nl) (3) ---
+https://www.replylingo.com/nl/spraakvertaler
+https://www.replylingo.com/nl/voicemailbericht-in-meerdere-talen
+https://www.replylingo.com/nl/whatlingo-alternatief
+
+--- Português (pt) (3) ---
+https://www.replylingo.com/pt/alternativa-ao-whatlingo
+https://www.replylingo.com/pt/mensagem-de-caixa-postal-em-varios-idiomas
+https://www.replylingo.com/pt/tradutor-de-voz
+
+--- Polski (pl) (3) ---
+https://www.replylingo.com/pl/alternatywa-dla-whatlingo
+https://www.replylingo.com/pl/powitanie-poczty-glosowej-w-wielu-jezykach
+https://www.replylingo.com/pl/tlumacz-glosowy
+
+--- Türkçe (tr) (3) ---
+https://www.replylingo.com/tr/cok-dilli-telesekreter-mesaji
+https://www.replylingo.com/tr/sesli-cevirmen
+https://www.replylingo.com/tr/whatlingo-alternatifi
+
+--- العربية (ar) (8) ---
+https://www.replylingo.com/ar/badil-whatlingo
+https://www.replylingo.com/ar/mutarjim-lilalaqa-ala-masafa
+https://www.replylingo.com/ar/mutarjim-sawti
+https://www.replylingo.com/ar/risalat-albarid-alsawti-bi-aktar-min-lugha
+https://www.replylingo.com/ar/tarjamat-rasala-sawtiya-instagram
+https://www.replylingo.com/ar/tarjamat-rasala-sawtiya-messenger
+https://www.replylingo.com/ar/tarjamat-rasala-sawtiya-telegram
+https://www.replylingo.com/ar/tarjamat-rasala-whatsapp-sawtiya-android
+
+--- Русский (ru) (11) ---
+https://www.replylingo.com/ru/alternativa-whatlingo
+https://www.replylingo.com/ru/golosovoe-whatsapp-v-tekst
+https://www.replylingo.com/ru/golosovoy-perevodchik
+https://www.replylingo.com/ru/kak-perevesti-golosovoe-soobshchenie
+https://www.replylingo.com/ru/mnogoyazychnoe-privetstvie-avtootvetchika
+https://www.replylingo.com/ru/otvetit-na-golosovoe-na-drugom-yazyke
+https://www.replylingo.com/ru/perevesti-golosovoe-instagram
+https://www.replylingo.com/ru/perevesti-golosovoe-messenger
+https://www.replylingo.com/ru/perevesti-golosovoe-telegram
+https://www.replylingo.com/ru/perevesti-golosovoe-whatsapp-android
+https://www.replylingo.com/ru/perevodchik-dlya-otnosheniy-na-rasstoyanii
+
+--- Українська (uk) (11) ---
+https://www.replylingo.com/uk/alternatyva-whatlingo
+https://www.replylingo.com/uk/bahatomovne-povidomlennia-avtovidpovidacha
+https://www.replylingo.com/uk/holosove-whatsapp-u-tekst
+https://www.replylingo.com/uk/holosovyi-perekladach
+https://www.replylingo.com/uk/perekladach-dlia-stosunkiv-na-vidstani
+https://www.replylingo.com/uk/pereklasty-holosove-instagram
+https://www.replylingo.com/uk/pereklasty-holosove-messenger
+https://www.replylingo.com/uk/pereklasty-holosove-telegram
+https://www.replylingo.com/uk/pereklasty-holosove-whatsapp-android
+https://www.replylingo.com/uk/vidpovisty-na-holosove-inshoiu-movoiu
+https://www.replylingo.com/uk/yak-pereklasty-holosove-povidomlennia
+
+Not new URLs, but their content changed (new links to the pages above), so their sitemap
+<lastmod> moved and IndexNow will include them: the language hubs /fr /de /it /nl /pt /pl /tr /ar /ru /uk.
+Existing pages also gained extra hreflang alternates (ar, ru, uk) where a new language version of the
+same topic now exists. Nothing else on them changed.
+
+======================================================================
+2. GOOGLE SEARCH CONSOLE
+======================================================================
+a) Sitemaps -> "Add a new sitemap" -> enter: sitemap.xml  (full URL: https://www.replylingo.com/sitemap.xml) -> Submit.
+   If it is already listed, open it and press the resubmit/refresh option so Google re-reads it.
+   Wait until the push is live and the new URLs load (HTTP 200) before doing this.
+
+b) URL Inspection -> paste each URL below, press Enter, wait for the result, then click "Request indexing".
+   Do them one by one (about 10 per day is the safe quota). Order = most important first (9 pages; /fr/traducteur-vocal was dropped so it does not compete with /fr/traducteur-vocal-messages-vocaux):
+
+    1. https://www.replylingo.com/voice-translator-app
+    2. https://www.replylingo.com/multilingual-voicemail-greeting
+    3. https://www.replylingo.com/whatlingo-alternative
+    4. https://www.replylingo.com/fr/message-repondeur-multilingue
+    5. https://www.replylingo.com/es/traductor-de-voz
+    6. https://www.replylingo.com/de/sprachuebersetzer-app
+    7. https://www.replylingo.com/pt/tradutor-de-voz
+    8. https://www.replylingo.com/es/mensaje-buzon-de-voz-varios-idiomas
+    9. https://www.replylingo.com/ar/mutarjim-sawti
+
+   The rest are discovered through the sitemap and through the internal links (related guides, the
+   /guides page, the footer and the language hubs). Request more later if you want to speed them up.
+
+======================================================================
+3. BING
+======================================================================
+a) Bing Webmaster Tools -> Sitemaps -> Submit sitemap -> https://www.replylingo.com/sitemap.xml (resubmit if present).
+b) IndexNow runs automatically on push (.github/workflows/indexnow.yml). It sends only the new or changed URLs
+   (66 for this batch: the 56 new pages + 10 language hubs), in groups of 10 with a pause, so nothing needs to be run manually.
+   (Optional check before the push: npm run indexnow -- --dry-run --base=HEAD)
+
+======================================================================
+4. NOT CREATED IN THIS BATCH / FOR NEXT TIME
+======================================================================
+- No "translate X voice message to English" language-pair pages were created (as requested).
+- Part B gap analysis against the sitemap (8 listed topics): es, fr, de, it, nl, pt, tr, pl already had ALL 8 topics
+  (including Instagram in fr/pt/es and voice-to-text in nl/pl/it/de), and Arabic already had "how to translate a voice
+  message". The real gaps were: Arabic 5 (Instagram, Messenger, Telegram, long-distance relationship, Android),
+  Russian 8 and Ukrainian 8. All 21 were created.
+- Possible next batch: the other existing topics still missing in ru/uk/ar (iPhone, Viber, Signal, iMessage, audio file or
+  voice memo, family translator), plus pricing / languages / FAQ pages for ar, ru and uk.

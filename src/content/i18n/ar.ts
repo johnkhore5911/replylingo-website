@@ -1,4 +1,5 @@
 import type { LocalizedLanguage } from "./types";
+import { arBatch7 } from "./batch7/ar";
 import { arBatch6 } from "./batch6/ar";
 
 // Arabic (right-to-left). Written natively for Arabic speakers, not translated word for word.
@@ -429,5 +430,6 @@ export const ar: LocalizedLanguage = {
       ],
     },
     ...arBatch6,
+    ...arBatch7,
   ],
 };

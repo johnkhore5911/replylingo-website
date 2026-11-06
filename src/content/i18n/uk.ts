@@ -1,4 +1,5 @@
 import type { LocalizedLanguage } from "./types";
+import { ukBatch7 } from "./batch7/uk";
 
 // Ukrainian. Written natively for Ukrainian speakers, not translated word for word.
 // The app has no Ukrainian interface yet (its menus exist in 20 languages, not including Ukrainian),
@@ -280,5 +281,6 @@ export const uk: LocalizedLanguage = {
       ],
       related: ["pereklasty-holosove-povidomlennia-whatsapp", "zrozumity-holosove-povidomlennia-inshoiu-movoiu"],
     },
+    ...ukBatch7,
   ],
 };

@@ -152,4 +152,16 @@ export const GUIDE_LINKS = [
     to: "/translate-english-voice-message-to-polish",
     label: "Translate English Voice Messages to Polish",
   },
+  {
+    to: "/voice-translator-app",
+    label: "Voice Translator App",
+  },
+  {
+    to: "/multilingual-voicemail-greeting",
+    label: "Multilingual Voicemail Greeting",
+  },
+  {
+    to: "/whatlingo-alternative",
+    label: "WhatLingo Alternative",
+  },
 ] as const;

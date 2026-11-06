@@ -308,6 +308,21 @@ const guides = [
     title: "Translate English Voice Messages to Polish",
     body: "To translate an English voice message to Polish, share it from WhatsApp, Telegram or any app into ReplyLingo, an app for iPhone and Android that is free to start.",
   },
+  {
+    to: "/voice-translator-app",
+    title: "Voice Translator App",
+    body: "How a voice translator turns a voice message into your language and speaks your reply in theirs.",
+  },
+  {
+    to: "/multilingual-voicemail-greeting",
+    title: "Multilingual Voicemail Greeting",
+    body: "Make the same voicemail greeting in several languages without speaking them.",
+  },
+  {
+    to: "/whatlingo-alternative",
+    title: "WhatLingo Alternative",
+    body: "A factual comparison of ReplyLingo and WhatLingo: voice replies, trials and who should choose which.",
+  },
 ] as const;
 
 export const Route = createFileRoute("/guides")({
