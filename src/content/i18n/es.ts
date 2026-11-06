@@ -19,9 +19,9 @@ export const es: LocalizedLanguage = {
     ctaSubtitle: "Gratis para empezar. Sin necesidad de cuenta.",
     hubTitle: "ReplyLingo: traductor de audios de WhatsApp",
     hubSubtitle:
-      "Entiende cualquier audio en otro idioma y responde con tu voz en el tuyo. Comparte el audio con ReplyLingo y te lo transcribe, traduce y lee en voz alta en segundos.",
+      "Entiende cualquier audio en otro idioma y responde con tu voz en el tuyo. Por ejemplo, para traducir de inglés a español un mensaje de voz, compártelo con ReplyLingo y te lo transcribe, traduce y lee en voz alta en segundos.",
     hubDescription:
-      "Traduce un audio de WhatsApp en segundos: compártelo con ReplyLingo, lee y escucha la traducción y responde con tu voz. Para iPhone y Android.",
+      "Traduce un audio de WhatsApp en segundos: compártelo con ReplyLingo y responde con tu voz. Traduce de inglés a español en voz. iPhone y Android.",
     hubGuidesHeading: "Guías en español",
     languageName: "Español",
     appStore: "Descargar en App Store",
