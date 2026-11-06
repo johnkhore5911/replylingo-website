@@ -1,7 +1,8 @@
-# Submits the sitemap to IndexNow (Bing etc.) after every push to main.
-# Lovable/your host deploys on push; the script waits (up to 15 min) until the
-# new deploy is serving the key file before it submits. Run it by hand from the
-# Actions tab too ("Run workflow").
+# Tells IndexNow (Bing etc.) about the pages ADDED OR CHANGED by a push to main.
+# It compares public/sitemap.xml with the version from before the push and submits
+# only new / changed-<lastmod> URLs, 10 per request with a pause between requests.
+# It never submits the whole site. The script waits (up to 15 min) until the new
+# deploy is serving the key file before it submits.
 name: IndexNow
 
 on:
@@ -9,8 +10,12 @@ on:
     branches: [main]
     paths:
       - "public/sitemap.xml"
-      - "src/**"
   workflow_dispatch:
+    inputs:
+      base:
+        description: "Git ref to compare the sitemap with (default: previous commit)"
+        required: false
+        default: ""
 
 jobs:
   submit:
@@ -18,9 +23,13 @@ jobs:
     timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0 # need the previous commit's sitemap.xml
       - uses: actions/setup-node@v4
         with:
           node-version: 22
       # indexnow.mjs only uses Node built-ins, so no `npm install` is needed
       # (a failed package download can't break the submission).
       - run: npm run indexnow
+        env:
+          INDEXNOW_BASE: ${{ github.event.inputs.base || github.event.before }}
