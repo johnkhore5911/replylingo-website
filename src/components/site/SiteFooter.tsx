@@ -92,6 +92,20 @@ export function SiteFooter() {
               className="h-auto w-[180px] max-w-full sm:w-[244px]"
             />
           </a>
+          <a
+            href="https://fazier.com"
+            target="_blank"
+            rel="noopener"
+            className="inline-block max-w-full"
+          >
+            <img
+              src="https://fazier.com/api/v1/public/badges/launch_badges.svg?badge_type=launched&theme=light"
+              alt="Fazier badge"
+              width="120"
+              loading="lazy"
+              className="h-auto w-[120px] max-w-full"
+            />
+          </a>
         </div>
 
         <div className="mt-8 flex flex-col gap-1 border-t border-border/70 pt-6 text-xs text-muted-foreground">
