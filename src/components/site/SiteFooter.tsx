@@ -106,6 +106,21 @@ export function SiteFooter() {
               className="h-auto w-[120px] max-w-full"
             />
           </a>
+          <a
+            href="https://startupbase.io/products/replylingo?utm_source=startupbase&utm_medium=badge&utm_campaign=launch-badge-light"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-block max-w-full"
+          >
+            <img
+              src="https://statics.startupbase.io/site/badges/launched-on-sb.svg"
+              alt="Launched on StartupBase"
+              width="206"
+              height="55"
+              loading="lazy"
+              style={{ height: 55, width: "auto" }}
+            />
+          </a>
         </div>
 
         <div className="mt-8 flex flex-col gap-1 border-t border-border/70 pt-6 text-xs text-muted-foreground">
