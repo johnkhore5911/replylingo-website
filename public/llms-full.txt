@@ -233,6 +233,22 @@ Viber translates text but its Help Center does not say it covers voice messages;
 
 Signal has no translation but lets you save a voice message (iPhone: chat settings, All Media, Audio, share icon, Save Audio; Android: Shared media, Audio, three dots, Save). Share the saved file to ReplyLingo. Saved copies are outside Signal's end-to-end encryption.
 
+## Translate a Snapchat Voice Message — https://www.replylingo.com/translate-snapchat-voice-message
+
+Snapchat does not translate chat voice notes and we could not confirm a Save or Share button for a received one. Ask the sender to resend it as a WhatsApp or Telegram voice message, or record it as it plays and share the recording to ReplyLingo.
+
+## Translate a Discord Voice Message — https://www.replylingo.com/translate-discord-voice-message
+
+Discord voice messages have no translate button and, as far as we could confirm, no built-in download in the mobile app. Ask for a resend as a WhatsApp or Telegram voice message or an audio file, or record it as it plays and share it to ReplyLingo.
+
+## Translate a LINE Voice Message — https://www.replylingo.com/translate-line-voice-message
+
+LINE has no translation for received voice messages. Some guides describe saving one through Keep (Save to device); if your version shows it, share the file to ReplyLingo, otherwise ask for a resend or record it as it plays.
+
+## Translate a WeChat Voice Message — https://www.replylingo.com/translate-wechat-voice-message
+
+WeChat can turn a voice message into text in your account language but does not translate it, and we could not confirm an official way to save a received one as a file. Ask for a resend through WhatsApp or Telegram, or record it as it plays, then share it to ReplyLingo.
+
 ## Translate a Voice Memo or Audio File — https://www.replylingo.com/translate-audio-file-or-voice-memo
 
 Share a Voice Memos recording, a recorder-app file or an email attachment to ReplyLingo on iPhone (one file at a time) or Android. Clips of about three minutes work best; a longer m4a must be trimmed first, and WAV, MP3 and Ogg are cut to the first three minutes.

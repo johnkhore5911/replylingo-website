@@ -149,6 +149,26 @@ const guides = [
     body: "Save the audio from Signal on iPhone or Android, then translate it.",
   },
   {
+    to: "/translate-snapchat-voice-message",
+    title: "Translate a Snapchat Voice Message",
+    body: "Snapchat has no translation for voice notes; resend via WhatsApp/Telegram or record playback, then share to ReplyLingo.",
+  },
+  {
+    to: "/translate-discord-voice-message",
+    title: "Translate a Discord Voice Message",
+    body: "Discord has no translation or confirmed mobile download for voice messages; resend as audio or record playback, then share to ReplyLingo.",
+  },
+  {
+    to: "/translate-line-voice-message",
+    title: "Translate a LINE Voice Message",
+    body: "LINE has no voice translation; some guides describe saving via Keep, otherwise resend or record playback, then share to ReplyLingo.",
+  },
+  {
+    to: "/translate-wechat-voice-message",
+    title: "Translate a WeChat Voice Message",
+    body: "WeChat converts voice to text in one language but does not translate it; resend or record playback, then share to ReplyLingo.",
+  },
+  {
     to: "/translate-audio-file-or-voice-memo",
     title: "Translate a Voice Memo or Audio File",
     body: "Share a Voice Memos recording, a recorder file or an email attachment into ReplyLingo.",

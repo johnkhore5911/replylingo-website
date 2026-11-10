@@ -75,6 +75,10 @@
 - [Translate a Facebook Messenger Voice Message](https://www.replylingo.com/translate-messenger-voice-message): Messenger can transcribe a received voice message (touch and hold, Transcribe) in a listed set of languages, same-language only. Forward keeps it inside Messenger and no Save option is documented, so use a resend or a recording of the playback with ReplyLingo.
 - [Translate a Viber Voice Message](https://www.replylingo.com/translate-viber-voice-message): Viber translates text but its Help Center does not say it covers voice messages; Viber Plus offers same-language voice to text on iOS only. Voice messages received on Viber for computer are saved in a media folder; copy the file to your phone or ask for a resend, then share it to ReplyLingo.
 - [Translate a Signal Voice Message](https://www.replylingo.com/translate-signal-voice-message): Signal has no translation but lets you save a voice message (iPhone: chat settings, All Media, Audio, share icon, Save Audio; Android: Shared media, Audio, three dots, Save). Share the saved file to ReplyLingo. Saved copies are outside Signal's end-to-end encryption.
+- [Translate a Snapchat Voice Message](https://www.replylingo.com/translate-snapchat-voice-message): Snapchat does not translate chat voice notes and we could not confirm a Save or Share button for a received one. Ask the sender to resend it as a WhatsApp or Telegram voice message, or record it as it plays and share the recording to ReplyLingo.
+- [Translate a Discord Voice Message](https://www.replylingo.com/translate-discord-voice-message): Discord voice messages have no translate button and, as far as we could confirm, no built-in download in the mobile app. Ask for a resend as a WhatsApp or Telegram voice message or an audio file, or record it as it plays and share it to ReplyLingo.
+- [Translate a LINE Voice Message](https://www.replylingo.com/translate-line-voice-message): LINE has no translation for received voice messages. Some guides describe saving one through Keep (Save to device); if your version shows it, share the file to ReplyLingo, otherwise ask for a resend or record it as it plays.
+- [Translate a WeChat Voice Message](https://www.replylingo.com/translate-wechat-voice-message): WeChat can turn a voice message into text in your account language but does not translate it, and we could not confirm an official way to save a received one as a file. Ask for a resend through WhatsApp or Telegram, or record it as it plays, then share it to ReplyLingo.
 - [Translate a Voice Memo or Audio File](https://www.replylingo.com/translate-audio-file-or-voice-memo): Share a Voice Memos recording, a recorder-app file or an email attachment to ReplyLingo on iPhone (one file at a time) or Android. Clips of about three minutes work best; a longer m4a must be trimmed first, and WAV, MP3 and Ogg are cut to the first three minutes.
 - [Translate a Polish Voice Message to English](https://www.replylingo.com/translate-polish-voice-message-to-english): To translate a Polish voice message to English, share it from WhatsApp, Messenger or Telegram into ReplyLingo, an app for iPhone and Android that is free to start. ReplyLingo detects Polish, transcribes the audio, translates it into English and reads the English aloud in a few seconds. You can then record a reply in English and ReplyLingo translates it and speaks it in Polish, ready to send back.
 - [Translate an Arabic Voice Message to English](https://www.replylingo.com/translate-arabic-voice-message-to-english): To translate an Arabic voice message to English, share it from WhatsApp, Telegram or Instagram into ReplyLingo, an app for iPhone and Android that is free to start. ReplyLingo detects Arabic, transcribes the audio, translates it into English and reads the English aloud in a few seconds. You can then record a reply in English and ReplyLingo translates it and speaks it in Arabic, ready to send back.
@@ -134,6 +138,10 @@ The same guides, written natively for each language (English equivalents are lin
 - [Traductor de voz: app para audios en 100+ idiomas](https://www.replylingo.com/es/traductor-de-voz): Un traductor de voz para iPhone y Android: traduce un audio a tu idioma y responde con tu voz en el suyo. 100+ idiomas y créditos gratis para probar.
 - [Mensaje de buzón de voz en varios idiomas — ReplyLingo](https://www.replylingo.com/es/mensaje-buzon-de-voz-varios-idiomas): Cómo crear un saludo de buzón de voz en varios idiomas: lo grabas en el tuyo, eliges el idioma y la app genera el audio traducido.
 - [Alternativa a WhatLingo: ReplyLingo para audios](https://www.replylingo.com/es/alternativa-a-whatlingo): ¿Buscas una alternativa a WhatLingo? Comparación honesta: qué hace cada app con los audios, cómo se responde y cuánto dura la prueba gratuita.
+- [Traducir un audio de Snapchat — ReplyLingo](https://www.replylingo.com/es/traducir-audio-de-snapchat): Snapchat no traduce las notas de voz del chat. Qué ofrece la app y cómo traducir un audio de Snapchat con ReplyLingo en iPhone o Android.
+- [Traducir un audio de Discord — ReplyLingo](https://www.replylingo.com/es/traducir-audio-de-discord): Los mensajes de voz de Discord no tienen botón de traducir. Qué ofrece Discord y cómo traducir un audio de Discord con ReplyLingo.
+- [Traducir un audio de LINE — ReplyLingo](https://www.replylingo.com/es/traducir-audio-de-line): LINE no tiene botón para traducir mensajes de voz. Qué ofrece LINE y cómo traducir un audio de LINE con ReplyLingo en iPhone o Android.
+- [Traducir un audio de WeChat — ReplyLingo](https://www.replylingo.com/es/traducir-audio-de-wechat): WeChat puede pasar un mensaje de voz a texto, pero no traducirlo. Qué ofrece WeChat y cómo traducir un audio de WeChat con ReplyLingo.
 
 ### Français (fr)
 - [ReplyLingo : traducteur de messages vocaux WhatsApp](https://www.replylingo.com/fr): Traduisez un message vocal WhatsApp en quelques secondes : partagez-le avec ReplyLingo, lisez et écoutez la traduction, puis répondez à voix haute.
@@ -164,6 +172,10 @@ The same guides, written natively for each language (English equivalents are lin
 - [FAQ ReplyLingo : prix, confidentialité, apps, précision](https://www.replylingo.com/fr/faq): 20 réponses sur ReplyLingo : gratuité, confidentialité, apps compatibles, précision, hors ligne, remboursement et partage d'un vocal sur iPhone ou Android.
 - [Message de répondeur multilingue — ReplyLingo](https://www.replylingo.com/fr/message-repondeur-multilingue): Créez un message de répondeur multilingue : enregistrez-le dans votre langue, choisissez la langue cible et obtenez l’audio traduit.
 - [Alternative à WhatLingo : ReplyLingo pour les vocaux](https://www.replylingo.com/fr/alternative-a-whatlingo): Une alternative à WhatLingo ? Comparaison factuelle : ce que fait chaque appli avec les vocaux, comment on répond et la durée de l’essai gratuit.
+- [Traduire un message vocal Snapchat — ReplyLingo](https://www.replylingo.com/fr/traduire-message-vocal-snapchat): Snapchat ne traduit pas les notes vocales du chat. Ce que propose l'appli et comment traduire un vocal Snapchat avec ReplyLingo sur iPhone ou Android.
+- [Traduire un message vocal Discord — ReplyLingo](https://www.replylingo.com/fr/traduire-message-vocal-discord): Les messages vocaux Discord n'ont pas de bouton traduire. Ce que propose Discord et comment traduire un vocal Discord avec ReplyLingo.
+- [Traduire un message vocal LINE — ReplyLingo](https://www.replylingo.com/fr/traduire-message-vocal-line): LINE n'a pas de bouton pour traduire les messages vocaux. Ce que propose LINE et comment traduire un vocal LINE avec ReplyLingo sur iPhone ou Android.
+- [Traduire un message vocal WeChat — ReplyLingo](https://www.replylingo.com/fr/traduire-message-vocal-wechat): WeChat peut convertir un vocal en texte mais pas le traduire. Ce que propose WeChat et comment traduire un vocal WeChat avec ReplyLingo.
 
 ### Deutsch (de)
 - [ReplyLingo: WhatsApp-Sprachnachrichten übersetzen](https://www.replylingo.com/de): ReplyLingo übersetzt WhatsApp-Sprachnachrichten per KI auf iPhone und Android. Anhören, verstehen und per Sprache antworten.
@@ -194,6 +206,10 @@ The same guides, written natively for each language (English equivalents are lin
 - [Sprachübersetzer-App: Sprachnachrichten in 100+ Sprachen](https://www.replylingo.com/de/sprachuebersetzer-app): Sprachübersetzer für iPhone und Android: übersetzt eine Sprachnachricht in Ihre Sprache und antwortet per Stimme in ihrer. 100+ Sprachen, kostenlos testen.
 - [Mehrsprachige Mailbox-Ansage erstellen — ReplyLingo](https://www.replylingo.com/de/mehrsprachige-mailbox-ansage): Mailbox-Ansage in mehreren Sprachen: in Ihrer Sprache aufnehmen, Zielsprache wählen und das übersetzte Audio erhalten. Ohne andere Sprachen zu sprechen.
 - [WhatLingo-Alternative: ReplyLingo für Sprachnachrichten](https://www.replylingo.com/de/whatlingo-alternative): Eine WhatLingo-Alternative gesucht? Sachlicher Vergleich: Was jede App mit Sprachnachrichten macht, wie man antwortet und wie lang die Testphase ist.
+- [Snapchat-Sprachnachricht übersetzen — ReplyLingo](https://www.replylingo.com/de/snapchat-sprachnachricht-uebersetzen): Snapchat übersetzt Sprachnotizen im Chat nicht. Was die App bietet und wie du eine Snapchat-Sprachnachricht mit ReplyLingo übersetzt.
+- [Discord-Sprachnachricht übersetzen — ReplyLingo](https://www.replylingo.com/de/discord-sprachnachricht-uebersetzen): Discord-Sprachnachrichten haben keine Übersetzen-Taste. Was Discord bietet und wie du eine Discord-Sprachnachricht mit ReplyLingo übersetzt.
+- [LINE-Sprachnachricht übersetzen — ReplyLingo](https://www.replylingo.com/de/line-sprachnachricht-uebersetzen): LINE hat keine Taste zum Übersetzen von Sprachnachrichten. Was LINE bietet und wie du eine LINE-Sprachnachricht mit ReplyLingo übersetzt.
+- [WeChat-Sprachnachricht übersetzen — ReplyLingo](https://www.replylingo.com/de/wechat-sprachnachricht-uebersetzen): WeChat wandelt Sprachnachrichten in Text um, übersetzt sie aber nicht. Was WeChat bietet und wie du eine WeChat-Sprachnachricht mit ReplyLingo übersetzt.
 
 ### Italiano (it)
 - [ReplyLingo in italiano: traduci i vocali di WhatsApp](https://www.replylingo.com/it): ReplyLingo traduce i vocali di WhatsApp con l’IA su iPhone e Android. Ascolta la traduzione e rispondi a voce nella lingua dell’altra persona.
@@ -221,6 +237,10 @@ The same guides, written natively for each language (English equivalents are lin
 - [Traduttore vocale: app per vocali in 100+ lingue](https://www.replylingo.com/it/traduttore-vocale): Un traduttore vocale per iPhone e Android: traduce un messaggio vocale nella tua lingua e risponde a voce nella sua. 100+ lingue, crediti gratis.
 - [Messaggio di segreteria multilingue — ReplyLingo](https://www.replylingo.com/it/messaggio-segreteria-telefonica-multilingue): Come creare un messaggio di segreteria telefonica in più lingue: lo registri nella tua, scegli la lingua e ottieni l’audio tradotto.
 - [Alternativa a WhatLingo: ReplyLingo per i vocali](https://www.replylingo.com/it/alternativa-a-whatlingo): Cerchi un’alternativa a WhatLingo? Confronto onesto: cosa fa ciascuna app con i vocali, come si risponde e quanto dura la prova gratuita.
+- [Tradurre un vocale di Snapchat — ReplyLingo](https://www.replylingo.com/it/tradurre-vocale-snapchat): Snapchat non traduce le note vocali della chat. Cosa offre l'app e come tradurre un vocale di Snapchat con ReplyLingo su iPhone o Android.
+- [Tradurre un vocale di Discord — ReplyLingo](https://www.replylingo.com/it/tradurre-vocale-discord): I messaggi vocali di Discord non hanno un pulsante Traduci. Cosa offre Discord e come tradurre un vocale di Discord con ReplyLingo.
+- [Tradurre un vocale di LINE — ReplyLingo](https://www.replylingo.com/it/tradurre-vocale-line): LINE non ha un pulsante per tradurre i messaggi vocali. Cosa offre LINE e come tradurre un vocale di LINE con ReplyLingo su iPhone o Android.
+- [Tradurre un vocale di WeChat — ReplyLingo](https://www.replylingo.com/it/tradurre-vocale-wechat): WeChat può trasformare un vocale in testo ma non tradurlo. Cosa offre WeChat e come tradurre un vocale di WeChat con ReplyLingo.
 
 ### Nederlands (nl)
 - [ReplyLingo: WhatsApp-spraakberichten vertalen](https://www.replylingo.com/nl): ReplyLingo vertaalt WhatsApp-spraakberichten met AI op iPhone en Android. Luister naar de vertaling en antwoord met je stem.
@@ -250,6 +270,10 @@ The same guides, written natively for each language (English equivalents are lin
 - [Spraakvertaler: app voor spraakberichten in 100+ talen](https://www.replylingo.com/nl/spraakvertaler): Een spraakvertaler voor iPhone en Android: vertaalt een spraakbericht naar jouw taal en antwoordt met je stem in de hunne. 100+ talen, gratis proberen.
 - [Voicemailbericht in meerdere talen maken — ReplyLingo](https://www.replylingo.com/nl/voicemailbericht-in-meerdere-talen): Een voicemailbegroeting in meerdere talen maken: spreek hem in je eigen taal in, kies de doeltaal en krijg de vertaalde audio.
 - [WhatLingo-alternatief: ReplyLingo voor spraakberichten](https://www.replylingo.com/nl/whatlingo-alternatief): Op zoek naar een WhatLingo-alternatief? Een eerlijke vergelijking: wat elke app met spraakberichten doet, hoe je antwoordt en hoe lang de proef duurt.
+- [Snapchat-spraakbericht vertalen — ReplyLingo](https://www.replylingo.com/nl/snapchat-spraakbericht-vertalen): Snapchat vertaalt spraaknotities in de chat niet. Wat de app wel biedt en hoe je een Snapchat-spraakbericht vertaalt met ReplyLingo.
+- [Discord-spraakbericht vertalen — ReplyLingo](https://www.replylingo.com/nl/discord-spraakbericht-vertalen): Discord-spraakberichten hebben geen vertaalknop. Wat Discord biedt en hoe je een Discord-spraakbericht vertaalt met ReplyLingo.
+- [LINE-spraakbericht vertalen — ReplyLingo](https://www.replylingo.com/nl/line-spraakbericht-vertalen): LINE heeft geen knop om spraakberichten te vertalen. Wat LINE biedt en hoe je een LINE-spraakbericht vertaalt met ReplyLingo op iPhone of Android.
+- [WeChat-spraakbericht vertalen — ReplyLingo](https://www.replylingo.com/nl/wechat-spraakbericht-vertalen): WeChat zet spraakberichten om in tekst maar vertaalt ze niet. Wat WeChat biedt en hoe je een WeChat-spraakbericht vertaalt met ReplyLingo.
 
 ### Português (pt-BR)
 - [ReplyLingo em português — traduza áudios do WhatsApp](https://www.replylingo.com/pt): O ReplyLingo traduz áudios do WhatsApp com IA no iPhone e no Android. Receba o áudio, ouça a tradução e responda por voz no idioma da outra pessoa.
@@ -277,6 +301,10 @@ The same guides, written natively for each language (English equivalents are lin
 - [Tradutor de voz: app para áudios em 100+ idiomas](https://www.replylingo.com/pt/tradutor-de-voz): Um tradutor de voz para iPhone e Android: traduz um áudio para o seu idioma e responde com voz no idioma dele. 100+ idiomas e créditos grátis para testar.
 - [Mensagem de caixa postal em vários idiomas — ReplyLingo](https://www.replylingo.com/pt/mensagem-de-caixa-postal-em-varios-idiomas): Como criar uma saudação de caixa postal em vários idiomas: grave no seu, escolha o idioma e receba o áudio traduzido. Sem precisar falar outras línguas.
 - [Alternativa ao WhatLingo: ReplyLingo para áudios](https://www.replylingo.com/pt/alternativa-ao-whatlingo): Procurando uma alternativa ao WhatLingo? Comparação honesta: o que cada app faz com áudios, como se responde e quanto dura o teste grátis.
+- [Traduzir um áudio do Snapchat — ReplyLingo](https://www.replylingo.com/pt/traduzir-audio-do-snapchat): O Snapchat não traduz notas de voz do chat. O que o app oferece e como traduzir um áudio do Snapchat com o ReplyLingo no iPhone ou Android.
+- [Traduzir um áudio do Discord — ReplyLingo](https://www.replylingo.com/pt/traduzir-audio-do-discord): As mensagens de voz do Discord não têm botão de traduzir. O que o Discord oferece e como traduzir um áudio do Discord com o ReplyLingo.
+- [Traduzir um áudio do LINE — ReplyLingo](https://www.replylingo.com/pt/traduzir-audio-do-line): O LINE não tem botão para traduzir mensagens de voz. O que o LINE oferece e como traduzir um áudio do LINE com o ReplyLingo no iPhone ou Android.
+- [Traduzir um áudio do WeChat — ReplyLingo](https://www.replylingo.com/pt/traduzir-audio-do-wechat): O WeChat converte mensagem de voz em texto, mas não traduz. O que o WeChat oferece e como traduzir um áudio do WeChat com o ReplyLingo.
 
 ### Türkçe (tr)
 - [ReplyLingo Türkçe: WhatsApp sesli mesajlarını çevirin](https://www.replylingo.com/tr): ReplyLingo, WhatsApp sesli mesajlarını yapay zekayla iPhone ve Android’de çevirir. Çeviriyi dinleyin, karşınızdakinin dilinde sesli yanıt verin.
@@ -384,6 +412,54 @@ The same guides, written natively for each language (English equivalents are lin
 - [Переклад голосового WhatsApp на Android](https://www.replylingo.com/uk/pereklasty-holosove-whatsapp-android): Ані Android, ані WhatsApp не перекладають голосові. Поділіться записом із ReplyLingo з меню Android, прочитайте переклад і дайте голосову відповідь.
 - [Як перекласти голосове повідомлення з будь-якого застосунку](https://www.replylingo.com/uk/yak-pereklasty-holosove-povidomlennia): Як перекласти голосове повідомлення з WhatsApp, Telegram, iMessage чи будь-якого застосунку: поділіться аудіо з ReplyLingo й читайте своєю мовою.
 - [Як відповісти на голосове іншою мовою](https://www.replylingo.com/uk/vidpovisty-na-holosove-inshoiu-movoiu): Запишіть відповідь своєю мовою й надішліть її голосовим мовою співрозмовника. Як відповісти на голосове повідомлення іншою мовою з ReplyLingo.
+
+### 日本語 (ja)
+- [ReplyLingo:WhatsAppのボイスメッセージ翻訳アプリ](https://www.replylingo.com/ja): WhatsAppのボイスメッセージをReplyLingoで翻訳。翻訳を読んで聞いて、相手の言語の音声で返信できます。iPhoneとAndroidに対応。
+- [WhatsAppのボイスメッセージを翻訳 — ReplyLingo](https://www.replylingo.com/ja/whatsapp-boisu-messeji-honyaku): WhatsAppにはボイスメッセージの翻訳機能がありません。ReplyLingoに共有すれば、iPhoneでもAndroidでも翻訳を読んで聞き、音声で返信できます。
+- [外国語のボイスメッセージを理解する — ReplyLingo](https://www.replylingo.com/ja/gaikokugo-boisu-messeji-rikai): 知らない言語のボイスメッセージが届いたら、ReplyLingoに共有。日本語の翻訳を数秒で読んで聞けて、そのまま音声で返信もできます。
+- [WhatsAppボイスメッセージ翻訳アプリのおすすめ](https://www.replylingo.com/ja/whatsapp-boisu-honyaku-osusume-apuri): WhatsAppのボイスメッセージを翻訳できるアプリは? ReplyLingo、WhatsAppの文字起こし、翻訳アプリの違いを、iPhoneとAndroid向けに比べます。
+
+### 한국어 (ko)
+- [ReplyLingo: WhatsApp 음성 메시지 번역 앱](https://www.replylingo.com/ko): WhatsApp 음성 메시지를 ReplyLingo로 번역하세요. 번역을 읽고 들은 뒤 상대의 언어로 음성 답장을 보낼 수 있습니다. iPhone과 Android 지원.
+- [WhatsApp 음성 메시지 번역하기 — ReplyLingo](https://www.replylingo.com/ko/whatsapp-eumseong-mesiji-beonyeok): WhatsApp은 음성 메시지를 번역해 주지 않습니다. ReplyLingo에 공유하면 iPhone과 Android에서 번역을 읽고 들으며 음성으로 답장할 수 있습니다.
+- [다른 언어의 음성 메시지 이해하기 — ReplyLingo](https://www.replylingo.com/ko/daleun-eoneo-eumseong-mesiji-ihae): 모르는 언어의 음성 메시지를 받았다면 ReplyLingo에 공유하세요. 한국어 번역을 몇 초 만에 읽고 들을 수 있고, 음성으로 답장도 할 수 있습니다.
+- [WhatsApp 음성 메시지 번역 앱 추천 — ReplyLingo](https://www.replylingo.com/ko/whatsapp-eumseong-beonyeok-chucheon-aep): WhatsApp 음성 메시지를 번역하는 앱은? ReplyLingo, WhatsApp 텍스트 변환, 번역 앱의 차이를 iPhone과 Android 기준으로 비교합니다.
+
+### Bahasa Indonesia (id)
+- [ReplyLingo: penerjemah pesan suara WhatsApp](https://www.replylingo.com/id): Terjemahkan pesan suara WhatsApp dengan ReplyLingo: baca dan dengarkan terjemahannya, lalu balas dengan suara dalam bahasa mereka. Untuk iPhone dan Android.
+- [Terjemahkan Pesan Suara WhatsApp — ReplyLingo](https://www.replylingo.com/id/terjemahkan-pesan-suara-whatsapp): WhatsApp tidak menerjemahkan pesan suara. Bagikan ke ReplyLingo di iPhone atau Android, baca dan dengarkan terjemahannya, lalu balas dengan suara.
+- [Memahami Pesan Suara Bahasa Asing — ReplyLingo](https://www.replylingo.com/id/memahami-pesan-suara-bahasa-asing): Dapat pesan suara berbahasa asing? Bagikan ke ReplyLingo: baca dan dengarkan terjemahan bahasa Indonesia dalam hitungan detik, lalu balas dengan suara.
+- [Aplikasi Terbaik Terjemahkan Pesan Suara WhatsApp](https://www.replylingo.com/id/aplikasi-terbaik-terjemahkan-vn-whatsapp): Aplikasi apa yang menerjemahkan pesan suara WhatsApp di iPhone dan Android? Perbandingan ReplyLingo, transkrip WhatsApp, dan aplikasi penerjemah.
+
+### हिन्दी (hi)
+- [ReplyLingo: WhatsApp वॉइस मैसेज ट्रांसलेटर](https://www.replylingo.com/hi): ReplyLingo से WhatsApp वॉइस मैसेज का अनुवाद करें: अनुवाद पढ़ें और सुनें, फिर सामने वाले की भाषा में आवाज़ में जवाब दें। iPhone और Android के लिए।
+- [WhatsApp वॉइस मैसेज का अनुवाद — ReplyLingo](https://www.replylingo.com/hi/whatsapp-voice-message-anuvad): WhatsApp खुद वॉइस मैसेज का अनुवाद नहीं करता। ReplyLingo में शेयर करें, iPhone या Android पर अनुवाद पढ़ें, सुनें और आवाज़ में जवाब दें।
+- [दूसरी भाषा का वॉइस मैसेज समझें — ReplyLingo](https://www.replylingo.com/hi/dusri-bhasha-ka-voice-message-samjhen): दूसरी भाषा में वॉइस मैसेज आया है? ReplyLingo में शेयर करें: हिन्दी अनुवाद कुछ सेकंड में पढ़ें और सुनें, और आवाज़ में जवाब भी दें।
+- [WhatsApp वॉइस मैसेज अनुवाद का सबसे अच्छा ऐप](https://www.replylingo.com/hi/whatsapp-voice-message-ke-liye-sabse-accha-app): WhatsApp वॉइस मैसेज का अनुवाद करने वाला कौन-सा ऐप सही है? iPhone और Android पर ReplyLingo, WhatsApp ट्रांसक्रिप्ट और ट्रांसलेटर ऐप की तुलना।
+
+### 简体中文 (zh-Hans)
+- [ReplyLingo:WhatsApp 语音消息翻译应用](https://www.replylingo.com/zh): 用 ReplyLingo 翻译 WhatsApp 语音消息:阅读并收听翻译,再用对方的语言语音回复。支持 iPhone 和 Android。
+- [翻译 WhatsApp 语音消息 — ReplyLingo](https://www.replylingo.com/zh/fanyi-whatsapp-yuyin-xiaoxi): WhatsApp 本身不能翻译语音消息。分享给 ReplyLingo,在 iPhone 或 Android 上阅读并收听翻译,还能用语音回复。
+- [听懂外语语音消息 — ReplyLingo](https://www.replylingo.com/zh/ting-dong-waiyu-yuyin-xiaoxi): 收到听不懂的外语语音?分享给 ReplyLingo,几秒钟就能读到、听到中文翻译,还能直接用语音回复。
+- [翻译 WhatsApp 语音的最佳应用 — ReplyLingo](https://www.replylingo.com/zh/whatsapp-yuyin-fanyi-zuijia-yingyong): 哪个应用能翻译 WhatsApp 语音消息?比较 ReplyLingo、WhatsApp 语音转文字和翻译软件在 iPhone 与 Android 上的区别。
+
+### বাংলা (bn)
+- [ReplyLingo: WhatsApp ভয়েস মেসেজ অনুবাদক](https://www.replylingo.com/bn): ReplyLingo দিয়ে WhatsApp ভয়েস মেসেজ অনুবাদ করুন: অনুবাদ পড়ুন ও শুনুন, তারপর অপর পক্ষের ভাষায় ভয়েসে উত্তর দিন। iPhone ও Android-এর জন্য।
+- [WhatsApp ভয়েস মেসেজ অনুবাদ — ReplyLingo](https://www.replylingo.com/bn/whatsapp-voice-message-onubad): WhatsApp নিজে ভয়েস মেসেজ অনুবাদ করে না। ReplyLingo-তে শেয়ার করে iPhone বা Android-এ অনুবাদ পড়ুন, শুনুন এবং ভয়েসে উত্তর দিন।
+- [অন্য ভাষার ভয়েস মেসেজ বুঝুন — ReplyLingo](https://www.replylingo.com/bn/onno-bhashar-voice-message-bujhun): অন্য ভাষায় ভয়েস মেসেজ এসেছে? ReplyLingo-তে শেয়ার করুন: বাংলা অনুবাদ কয়েক সেকেন্ডে পড়ুন ও শুনুন, আর ভয়েসেই উত্তর দিন।
+- [WhatsApp ভয়েস মেসেজ অনুবাদের সেরা অ্যাপ](https://www.replylingo.com/bn/whatsapp-voice-message-onubader-sera-app): WhatsApp ভয়েস মেসেজ অনুবাদের কোন অ্যাপ ভালো? iPhone ও Android-এ ReplyLingo, WhatsApp-এর ট্রান্সক্রিপ্ট ও অনুবাদক অ্যাপের তুলনা।
+
+### فارسی (fa)
+- [ReplyLingo: مترجم پیام صوتی واتساپ](https://www.replylingo.com/fa): پیام‌های صوتی واتساپ را با ReplyLingo ترجمه کنید: ترجمه را بخوانید و بشنوید و به زبان طرف مقابل با صدا پاسخ دهید. برای آیفون و اندروید.
+- [ترجمهٔ پیام صوتی واتساپ — ReplyLingo](https://www.replylingo.com/fa/tarjome-payam-sawti-whatsapp): واتساپ خودش پیام صوتی را ترجمه نمی‌کند. آن را با ReplyLingo به اشتراک بگذارید، ترجمه را بخوانید و بشنوید و با صدا پاسخ دهید.
+- [فهمیدن پیام صوتی به زبان دیگر — ReplyLingo](https://www.replylingo.com/fa/fahm-payam-sawti-be-zaban-digar): پیام صوتی به زبان دیگری رسیده؟ آن را با ReplyLingo به اشتراک بگذارید: ترجمهٔ فارسی را در چند ثانیه بخوانید و بشنوید و با صدا پاسخ دهید.
+- [بهترین برنامه ترجمهٔ پیام صوتی واتساپ](https://www.replylingo.com/fa/behtarin-barname-tarjome-payam-sawti-whatsapp): کدام برنامه پیام صوتی واتساپ را ترجمه می‌کند؟ مقایسهٔ ReplyLingo، رونویسی واتساپ و برنامه‌های مترجم برای آیفون و اندروید.
+
+### اردو (ur)
+- [ReplyLingo: WhatsApp وائس میسج ٹرانسلیٹر](https://www.replylingo.com/ur): ReplyLingo سے WhatsApp وائس میسج کا ترجمہ کریں: ترجمہ پڑھیں اور سنیں، پھر سامنے والے کی زبان میں آواز میں جواب دیں۔ iPhone اور Android کے لیے۔
+- [WhatsApp وائس میسج کا ترجمہ — ReplyLingo](https://www.replylingo.com/ur/whatsapp-voice-message-ka-tarjuma): WhatsApp خود وائس میسج کا ترجمہ نہیں کرتا۔ ReplyLingo میں شیئر کریں، ترجمہ پڑھیں اور سنیں، اور آواز میں جواب دیں۔
+- [دوسری زبان کا وائس میسج سمجھیں — ReplyLingo](https://www.replylingo.com/ur/dusri-zaban-ka-voice-message-samjhein): دوسری زبان میں وائس میسج آیا ہے؟ ReplyLingo میں شیئر کریں: اردو ترجمہ چند سیکنڈ میں پڑھیں اور سنیں، اور آواز میں جواب بھی دیں۔
+- [WhatsApp وائس میسج ترجمے کی بہترین ایپ](https://www.replylingo.com/ur/whatsapp-voice-message-ke-liye-behtareen-app): WhatsApp وائس میسج کا ترجمہ کرنے والی کون سی ایپ بہتر ہے؟ iPhone اور Android پر ReplyLingo، WhatsApp ٹرانسکرپٹ اور ٹرانسلیٹر ایپس کا موازنہ۔
 <!-- localized:end -->
 
 ## Optional

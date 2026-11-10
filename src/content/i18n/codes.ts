@@ -14,6 +14,14 @@ export const LANGUAGE_LINKS = [
   { lang: "ar", locale: "ar", name: "العربية" },
   { lang: "ru", locale: "ru", name: "Русский" },
   { lang: "uk", locale: "uk", name: "Українська" },
+  { lang: "ja", locale: "ja", name: "日本語" },
+  { lang: "ko", locale: "ko", name: "한국어" },
+  { lang: "id", locale: "id", name: "Bahasa Indonesia" },
+  { lang: "hi", locale: "hi", name: "हिन्दी" },
+  { lang: "zh", locale: "zh-Hans", name: "简体中文" },
+  { lang: "bn", locale: "bn", name: "বাংলা" },
+  { lang: "fa", locale: "fa", name: "فارسی" },
+  { lang: "ur", locale: "ur", name: "اردو" },
 ] as const;
 
 export function isLocalizedPrefix(segment: string): boolean {

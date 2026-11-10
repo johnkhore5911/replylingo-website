@@ -1,7 +1,7 @@
 {
  "https://www.replylingo.com/es": {
-  "hash": "109939a989dff0f7",
-  "lastmod": "2026-11-06"
+  "hash": "29ccbf3fb86e54d7",
+  "lastmod": "2026-11-10"
  },
  "https://www.replylingo.com/es/traducir-audio-whatsapp": {
   "hash": "d2eda719131877d9",
@@ -115,9 +115,25 @@
   "hash": "10ce3c07d9b3dbd5",
   "lastmod": "2026-11-06"
  },
+ "https://www.replylingo.com/es/traducir-audio-de-snapchat": {
+  "hash": "ae81fc42e6a0fa35",
+  "lastmod": "2026-11-10"
+ },
+ "https://www.replylingo.com/es/traducir-audio-de-discord": {
+  "hash": "abc14a8ef38ed0f4",
+  "lastmod": "2026-11-10"
+ },
+ "https://www.replylingo.com/es/traducir-audio-de-line": {
+  "hash": "dafa148c233a38c8",
+  "lastmod": "2026-11-10"
+ },
+ "https://www.replylingo.com/es/traducir-audio-de-wechat": {
+  "hash": "8879e11b28f81710",
+  "lastmod": "2026-11-10"
+ },
  "https://www.replylingo.com/fr": {
-  "hash": "34054d2e2a183add",
-  "lastmod": "2026-11-06"
+  "hash": "351821af3a439f65",
+  "lastmod": "2026-11-10"
  },
  "https://www.replylingo.com/fr/traduire-message-vocal-whatsapp": {
   "hash": "448224ce8e461cdf",
@@ -227,9 +243,25 @@
   "hash": "c81b1b46d2ab9c1c",
   "lastmod": "2026-11-06"
  },
+ "https://www.replylingo.com/fr/traduire-message-vocal-snapchat": {
+  "hash": "324a1da1533c7e82",
+  "lastmod": "2026-11-10"
+ },
+ "https://www.replylingo.com/fr/traduire-message-vocal-discord": {
+  "hash": "852a3197dec8a21d",
+  "lastmod": "2026-11-10"
+ },
+ "https://www.replylingo.com/fr/traduire-message-vocal-line": {
+  "hash": "bec7e08fb3eefedb",
+  "lastmod": "2026-11-10"
+ },
+ "https://www.replylingo.com/fr/traduire-message-vocal-wechat": {
+  "hash": "c078e3a7e393f279",
+  "lastmod": "2026-11-10"
+ },
  "https://www.replylingo.com/de": {
-  "hash": "9de3c02e5d5dfe79",
-  "lastmod": "2026-11-06"
+  "hash": "a57897a2763f13cd",
+  "lastmod": "2026-11-10"
  },
  "https://www.replylingo.com/de/whatsapp-sprachnachricht-uebersetzen": {
   "hash": "c642939422804e16",
@@ -339,9 +371,25 @@
   "hash": "83b9b5c908640e77",
   "lastmod": "2026-11-06"
  },
+ "https://www.replylingo.com/de/snapchat-sprachnachricht-uebersetzen": {
+  "hash": "825f162b9b98186d",
+  "lastmod": "2026-11-10"
+ },
+ "https://www.replylingo.com/de/discord-sprachnachricht-uebersetzen": {
+  "hash": "4a12fe8b54d775a5",
+  "lastmod": "2026-11-10"
+ },
+ "https://www.replylingo.com/de/line-sprachnachricht-uebersetzen": {
+  "hash": "2d2a6e977c88b461",
+  "lastmod": "2026-11-10"
+ },
+ "https://www.replylingo.com/de/wechat-sprachnachricht-uebersetzen": {
+  "hash": "49a58fa642a6326c",
+  "lastmod": "2026-11-10"
+ },
  "https://www.replylingo.com/it": {
-  "hash": "655adc82b91fccbc",
-  "lastmod": "2026-11-06"
+  "hash": "66bfc08bea4e9666",
+  "lastmod": "2026-11-10"
  },
  "https://www.replylingo.com/it/tradurre-messaggio-vocale-whatsapp": {
   "hash": "4587d6cb0632d6d1",
@@ -439,9 +487,25 @@
   "hash": "b3d649980c67f592",
   "lastmod": "2026-11-06"
  },
+ "https://www.replylingo.com/it/tradurre-vocale-snapchat": {
+  "hash": "f1ced1ed21f43423",
+  "lastmod": "2026-11-10"
+ },
+ "https://www.replylingo.com/it/tradurre-vocale-discord": {
+  "hash": "c7da7d16b00dd898",
+  "lastmod": "2026-11-10"
+ },
+ "https://www.replylingo.com/it/tradurre-vocale-line": {
+  "hash": "5f543efeee762611",
+  "lastmod": "2026-11-10"
+ },
+ "https://www.replylingo.com/it/tradurre-vocale-wechat": {
+  "hash": "a58c90c02fdc18c5",
+  "lastmod": "2026-11-10"
+ },
  "https://www.replylingo.com/nl": {
-  "hash": "8cdb9d0d16f68675",
-  "lastmod": "2026-11-06"
+  "hash": "4f258fb128572dda",
+  "lastmod": "2026-11-10"
  },
  "https://www.replylingo.com/nl/whatsapp-spraakbericht-vertalen": {
   "hash": "09e0042c27600ad1",
@@ -547,9 +611,25 @@
   "hash": "b9227a5868a81c2e",
   "lastmod": "2026-11-06"
  },
+ "https://www.replylingo.com/nl/snapchat-spraakbericht-vertalen": {
+  "hash": "6aaa44bc5f92870d",
+  "lastmod": "2026-11-10"
+ },
+ "https://www.replylingo.com/nl/discord-spraakbericht-vertalen": {
+  "hash": "84b3393d87a7f3b6",
+  "lastmod": "2026-11-10"
+ },
+ "https://www.replylingo.com/nl/line-spraakbericht-vertalen": {
+  "hash": "923944c4ce06ad0b",
+  "lastmod": "2026-11-10"
+ },
+ "https://www.replylingo.com/nl/wechat-spraakbericht-vertalen": {
+  "hash": "6efce2468464efbd",
+  "lastmod": "2026-11-10"
+ },
  "https://www.replylingo.com/pt": {
-  "hash": "95f9b537a1ccc71f",
-  "lastmod": "2026-11-06"
+  "hash": "ee4f4377f2bfec87",
+  "lastmod": "2026-11-10"
  },
  "https://www.replylingo.com/pt/traduzir-audio-whatsapp": {
   "hash": "9ad59b521afdab2f",
@@ -646,6 +726,22 @@
  "https://www.replylingo.com/pt/alternativa-ao-whatlingo": {
   "hash": "2ca11a78bb3c9689",
   "lastmod": "2026-11-06"
+ },
+ "https://www.replylingo.com/pt/traduzir-audio-do-snapchat": {
+  "hash": "7544c0f97d140a61",
+  "lastmod": "2026-11-10"
+ },
+ "https://www.replylingo.com/pt/traduzir-audio-do-discord": {
+  "hash": "d9b0a7930d702e64",
+  "lastmod": "2026-11-10"
+ },
+ "https://www.replylingo.com/pt/traduzir-audio-do-line": {
+  "hash": "7a74f2caca0d10e8",
+  "lastmod": "2026-11-10"
+ },
+ "https://www.replylingo.com/pt/traduzir-audio-do-wechat": {
+  "hash": "b47888419c7813fb",
+  "lastmod": "2026-11-10"
  },
  "https://www.replylingo.com/tr": {
   "hash": "332fd76d19456021",
@@ -1034,6 +1130,134 @@
  "https://www.replylingo.com/uk/vidpovisty-na-holosove-inshoiu-movoiu": {
   "hash": "7397e44143cb610e",
   "lastmod": "2026-11-06"
+ },
+ "https://www.replylingo.com/ja": {
+  "hash": "5c4031d98eff4f72",
+  "lastmod": "2026-11-10"
+ },
+ "https://www.replylingo.com/ja/whatsapp-boisu-messeji-honyaku": {
+  "hash": "cfdc6cc05ed8a76a",
+  "lastmod": "2026-11-10"
+ },
+ "https://www.replylingo.com/ja/gaikokugo-boisu-messeji-rikai": {
+  "hash": "b903310bd534e3b1",
+  "lastmod": "2026-11-10"
+ },
+ "https://www.replylingo.com/ja/whatsapp-boisu-honyaku-osusume-apuri": {
+  "hash": "81a6eb2b9eb87707",
+  "lastmod": "2026-11-10"
+ },
+ "https://www.replylingo.com/ko": {
+  "hash": "7fc7bcd4ad97f379",
+  "lastmod": "2026-11-10"
+ },
+ "https://www.replylingo.com/ko/whatsapp-eumseong-mesiji-beonyeok": {
+  "hash": "b53ea8d28fba9b7b",
+  "lastmod": "2026-11-10"
+ },
+ "https://www.replylingo.com/ko/daleun-eoneo-eumseong-mesiji-ihae": {
+  "hash": "9ca221bd36d38d45",
+  "lastmod": "2026-11-10"
+ },
+ "https://www.replylingo.com/ko/whatsapp-eumseong-beonyeok-chucheon-aep": {
+  "hash": "81c231b4f42346c0",
+  "lastmod": "2026-11-10"
+ },
+ "https://www.replylingo.com/id": {
+  "hash": "fd14b30638640f07",
+  "lastmod": "2026-11-10"
+ },
+ "https://www.replylingo.com/id/terjemahkan-pesan-suara-whatsapp": {
+  "hash": "8f9cde4ea62fe362",
+  "lastmod": "2026-11-10"
+ },
+ "https://www.replylingo.com/id/memahami-pesan-suara-bahasa-asing": {
+  "hash": "d61009da5596217d",
+  "lastmod": "2026-11-10"
+ },
+ "https://www.replylingo.com/id/aplikasi-terbaik-terjemahkan-vn-whatsapp": {
+  "hash": "14b5599412c70165",
+  "lastmod": "2026-11-10"
+ },
+ "https://www.replylingo.com/hi": {
+  "hash": "1f65b9e1dbcfb5bb",
+  "lastmod": "2026-11-10"
+ },
+ "https://www.replylingo.com/hi/whatsapp-voice-message-anuvad": {
+  "hash": "dd47411dce196794",
+  "lastmod": "2026-11-10"
+ },
+ "https://www.replylingo.com/hi/dusri-bhasha-ka-voice-message-samjhen": {
+  "hash": "eab8fc5e13f7f7e5",
+  "lastmod": "2026-11-10"
+ },
+ "https://www.replylingo.com/hi/whatsapp-voice-message-ke-liye-sabse-accha-app": {
+  "hash": "077339a3194dcf30",
+  "lastmod": "2026-11-10"
+ },
+ "https://www.replylingo.com/zh": {
+  "hash": "1616ade84bd9db9d",
+  "lastmod": "2026-11-10"
+ },
+ "https://www.replylingo.com/zh/fanyi-whatsapp-yuyin-xiaoxi": {
+  "hash": "77361d1c7d9c51ea",
+  "lastmod": "2026-11-10"
+ },
+ "https://www.replylingo.com/zh/ting-dong-waiyu-yuyin-xiaoxi": {
+  "hash": "028bc939ea0eb058",
+  "lastmod": "2026-11-10"
+ },
+ "https://www.replylingo.com/zh/whatsapp-yuyin-fanyi-zuijia-yingyong": {
+  "hash": "8dcdbb755d13d27a",
+  "lastmod": "2026-11-10"
+ },
+ "https://www.replylingo.com/bn": {
+  "hash": "d3625a0407bd81c7",
+  "lastmod": "2026-11-10"
+ },
+ "https://www.replylingo.com/bn/whatsapp-voice-message-onubad": {
+  "hash": "b8c8062f02d13177",
+  "lastmod": "2026-11-10"
+ },
+ "https://www.replylingo.com/bn/onno-bhashar-voice-message-bujhun": {
+  "hash": "3b25a57a74c78a69",
+  "lastmod": "2026-11-10"
+ },
+ "https://www.replylingo.com/bn/whatsapp-voice-message-onubader-sera-app": {
+  "hash": "9a7aa3e4e36e3fb7",
+  "lastmod": "2026-11-10"
+ },
+ "https://www.replylingo.com/fa": {
+  "hash": "a0ccf640cc44b390",
+  "lastmod": "2026-11-10"
+ },
+ "https://www.replylingo.com/fa/tarjome-payam-sawti-whatsapp": {
+  "hash": "de6c31925d2efec9",
+  "lastmod": "2026-11-10"
+ },
+ "https://www.replylingo.com/fa/fahm-payam-sawti-be-zaban-digar": {
+  "hash": "31bf1b5ab1bd2ce5",
+  "lastmod": "2026-11-10"
+ },
+ "https://www.replylingo.com/fa/behtarin-barname-tarjome-payam-sawti-whatsapp": {
+  "hash": "5d3a69394255038e",
+  "lastmod": "2026-11-10"
+ },
+ "https://www.replylingo.com/ur": {
+  "hash": "f250ba203cf90e64",
+  "lastmod": "2026-11-10"
+ },
+ "https://www.replylingo.com/ur/whatsapp-voice-message-ka-tarjuma": {
+  "hash": "c152a73adcad03df",
+  "lastmod": "2026-11-10"
+ },
+ "https://www.replylingo.com/ur/dusri-zaban-ka-voice-message-samjhein": {
+  "hash": "1eca1346a9c8ddfc",
+  "lastmod": "2026-11-10"
+ },
+ "https://www.replylingo.com/ur/whatsapp-voice-message-ke-liye-behtareen-app": {
+  "hash": "7e58c59985807d3e",
+  "lastmod": "2026-11-10"
  },
  "https://www.replylingo.com/ar/privacy": {
   "hash": "304ce1851b7d3c4a",

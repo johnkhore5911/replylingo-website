@@ -63,6 +63,10 @@ export const GUIDE_LINKS = [
   { to: "/translate-messenger-voice-message", label: "Translate a Messenger Voice Message" },
   { to: "/translate-viber-voice-message", label: "Translate a Viber Voice Message" },
   { to: "/translate-signal-voice-message", label: "Translate a Signal Voice Message" },
+  { to: "/translate-snapchat-voice-message", label: "Translate a Snapchat Voice Message" },
+  { to: "/translate-discord-voice-message", label: "Translate a Discord Voice Message" },
+  { to: "/translate-line-voice-message", label: "Translate a LINE Voice Message" },
+  { to: "/translate-wechat-voice-message", label: "Translate a WeChat Voice Message" },
   { to: "/translate-audio-file-or-voice-memo", label: "Translate a Voice Memo or Audio File" },
   {
     to: "/replylingo-vs-whatlingo-vs-transcriber-for-whatsapp",

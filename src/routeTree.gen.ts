@@ -31,6 +31,7 @@ import { Route as TermsRouteImport } from './routes/terms'
 import { Route as TranslateArabicVoiceMessageToEnglishRouteImport } from './routes/translate-arabic-voice-message-to-english'
 import { Route as TranslateAudioFileOrVoiceMemoRouteImport } from './routes/translate-audio-file-or-voice-memo'
 import { Route as TranslateChineseVoiceMessageToEnglishRouteImport } from './routes/translate-chinese-voice-message-to-english'
+import { Route as TranslateDiscordVoiceMessageRouteImport } from './routes/translate-discord-voice-message'
 import { Route as TranslateEnglishVoiceMessageToDutchRouteImport } from './routes/translate-english-voice-message-to-dutch'
 import { Route as TranslateEnglishVoiceMessageToFrenchRouteImport } from './routes/translate-english-voice-message-to-french'
 import { Route as TranslateEnglishVoiceMessageToGermanRouteImport } from './routes/translate-english-voice-message-to-german'
@@ -47,6 +48,7 @@ import { Route as TranslateHindiVoiceMessageToPunjabiRouteImport } from './route
 import { Route as TranslateImessageAudioMessageRouteImport } from './routes/translate-imessage-audio-message'
 import { Route as TranslateInstagramVoiceMessageRouteImport } from './routes/translate-instagram-voice-message'
 import { Route as TranslateItalianVoiceMessageToEnglishRouteImport } from './routes/translate-italian-voice-message-to-english'
+import { Route as TranslateLineVoiceMessageRouteImport } from './routes/translate-line-voice-message'
 import { Route as TranslateMessengerVoiceMessageRouteImport } from './routes/translate-messenger-voice-message'
 import { Route as TranslatePolishVoiceMessageToEnglishRouteImport } from './routes/translate-polish-voice-message-to-english'
 import { Route as TranslatePortugueseVoiceMessageToEnglishRouteImport } from './routes/translate-portuguese-voice-message-to-english'
@@ -54,6 +56,7 @@ import { Route as TranslatePunjabiVoiceMessageToEnglishRouteImport } from './rou
 import { Route as TranslateRomanianVoiceMessageToEnglishRouteImport } from './routes/translate-romanian-voice-message-to-english'
 import { Route as TranslateRussianVoiceMessageToEnglishRouteImport } from './routes/translate-russian-voice-message-to-english'
 import { Route as TranslateSignalVoiceMessageRouteImport } from './routes/translate-signal-voice-message'
+import { Route as TranslateSnapchatVoiceMessageRouteImport } from './routes/translate-snapchat-voice-message'
 import { Route as TranslateSpanishVoiceMessageToEnglishRouteImport } from './routes/translate-spanish-voice-message-to-english'
 import { Route as TranslateTagalogVoiceMessageToEnglishRouteImport } from './routes/translate-tagalog-voice-message-to-english'
 import { Route as TranslateTelegramVoiceMessageRouteImport } from './routes/translate-telegram-voice-message'
@@ -64,6 +67,7 @@ import { Route as TranslateViberVoiceMessageRouteImport } from './routes/transla
 import { Route as TranslateVietnameseVoiceMessageToEnglishRouteImport } from './routes/translate-vietnamese-voice-message-to-english'
 import { Route as TranslateVoiceMessageOnIphoneRouteImport } from './routes/translate-voice-message-on-iphone'
 import { Route as TranslateVoiceMessagesAnyAppRouteImport } from './routes/translate-voice-messages-any-app'
+import { Route as TranslateWechatVoiceMessageRouteImport } from './routes/translate-wechat-voice-message'
 import { Route as TranslateWhatsappVoiceMessageRouteImport } from './routes/translate-whatsapp-voice-message'
 import { Route as TranslateWhatsappVoiceMessageAndroidRouteImport } from './routes/translate-whatsapp-voice-message-android'
 import { Route as TranslateWhatsappVoiceMessageToEnglishRouteImport } from './routes/translate-whatsapp-voice-message-to-english'
@@ -207,6 +211,12 @@ const TranslateChineseVoiceMessageToEnglishRoute =
     path: '/translate-chinese-voice-message-to-english',
     getParentRoute: () => rootRouteImport,
   } as any)
+const TranslateDiscordVoiceMessageRoute =
+  TranslateDiscordVoiceMessageRouteImport.update({
+    id: '/translate-discord-voice-message',
+    path: '/translate-discord-voice-message',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const TranslateEnglishVoiceMessageToDutchRoute =
   TranslateEnglishVoiceMessageToDutchRouteImport.update({
     id: '/translate-english-voice-message-to-dutch',
@@ -303,6 +313,12 @@ const TranslateItalianVoiceMessageToEnglishRoute =
     path: '/translate-italian-voice-message-to-english',
     getParentRoute: () => rootRouteImport,
   } as any)
+const TranslateLineVoiceMessageRoute =
+  TranslateLineVoiceMessageRouteImport.update({
+    id: '/translate-line-voice-message',
+    path: '/translate-line-voice-message',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const TranslateMessengerVoiceMessageRoute =
   TranslateMessengerVoiceMessageRouteImport.update({
     id: '/translate-messenger-voice-message',
@@ -343,6 +359,12 @@ const TranslateSignalVoiceMessageRoute =
   TranslateSignalVoiceMessageRouteImport.update({
     id: '/translate-signal-voice-message',
     path: '/translate-signal-voice-message',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const TranslateSnapchatVoiceMessageRoute =
+  TranslateSnapchatVoiceMessageRouteImport.update({
+    id: '/translate-snapchat-voice-message',
+    path: '/translate-snapchat-voice-message',
     getParentRoute: () => rootRouteImport,
   } as any)
 const TranslateSpanishVoiceMessageToEnglishRoute =
@@ -403,6 +425,12 @@ const TranslateVoiceMessagesAnyAppRoute =
   TranslateVoiceMessagesAnyAppRouteImport.update({
     id: '/translate-voice-messages-any-app',
     path: '/translate-voice-messages-any-app',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const TranslateWechatVoiceMessageRoute =
+  TranslateWechatVoiceMessageRouteImport.update({
+    id: '/translate-wechat-voice-message',
+    path: '/translate-wechat-voice-message',
     getParentRoute: () => rootRouteImport,
   } as any)
 const TranslateWhatsappVoiceMessageRoute =
@@ -535,6 +563,7 @@ export interface FileRoutesByFullPath {
   '/translate-arabic-voice-message-to-english': typeof TranslateArabicVoiceMessageToEnglishRoute
   '/translate-audio-file-or-voice-memo': typeof TranslateAudioFileOrVoiceMemoRoute
   '/translate-chinese-voice-message-to-english': typeof TranslateChineseVoiceMessageToEnglishRoute
+  '/translate-discord-voice-message': typeof TranslateDiscordVoiceMessageRoute
   '/translate-english-voice-message-to-dutch': typeof TranslateEnglishVoiceMessageToDutchRoute
   '/translate-english-voice-message-to-french': typeof TranslateEnglishVoiceMessageToFrenchRoute
   '/translate-english-voice-message-to-german': typeof TranslateEnglishVoiceMessageToGermanRoute
@@ -551,6 +580,7 @@ export interface FileRoutesByFullPath {
   '/translate-imessage-audio-message': typeof TranslateImessageAudioMessageRoute
   '/translate-instagram-voice-message': typeof TranslateInstagramVoiceMessageRoute
   '/translate-italian-voice-message-to-english': typeof TranslateItalianVoiceMessageToEnglishRoute
+  '/translate-line-voice-message': typeof TranslateLineVoiceMessageRoute
   '/translate-messenger-voice-message': typeof TranslateMessengerVoiceMessageRoute
   '/translate-polish-voice-message-to-english': typeof TranslatePolishVoiceMessageToEnglishRoute
   '/translate-portuguese-voice-message-to-english': typeof TranslatePortugueseVoiceMessageToEnglishRoute
@@ -558,6 +588,7 @@ export interface FileRoutesByFullPath {
   '/translate-romanian-voice-message-to-english': typeof TranslateRomanianVoiceMessageToEnglishRoute
   '/translate-russian-voice-message-to-english': typeof TranslateRussianVoiceMessageToEnglishRoute
   '/translate-signal-voice-message': typeof TranslateSignalVoiceMessageRoute
+  '/translate-snapchat-voice-message': typeof TranslateSnapchatVoiceMessageRoute
   '/translate-spanish-voice-message-to-english': typeof TranslateSpanishVoiceMessageToEnglishRoute
   '/translate-tagalog-voice-message-to-english': typeof TranslateTagalogVoiceMessageToEnglishRoute
   '/translate-telegram-voice-message': typeof TranslateTelegramVoiceMessageRoute
@@ -568,6 +599,7 @@ export interface FileRoutesByFullPath {
   '/translate-vietnamese-voice-message-to-english': typeof TranslateVietnameseVoiceMessageToEnglishRoute
   '/translate-voice-message-on-iphone': typeof TranslateVoiceMessageOnIphoneRoute
   '/translate-voice-messages-any-app': typeof TranslateVoiceMessagesAnyAppRoute
+  '/translate-wechat-voice-message': typeof TranslateWechatVoiceMessageRoute
   '/translate-whatsapp-voice-message': typeof TranslateWhatsappVoiceMessageRoute
   '/translate-whatsapp-voice-message-android': typeof TranslateWhatsappVoiceMessageAndroidRoute
   '/translate-whatsapp-voice-message-to-english': typeof TranslateWhatsappVoiceMessageToEnglishRoute
@@ -611,6 +643,7 @@ export interface FileRoutesByTo {
   '/translate-arabic-voice-message-to-english': typeof TranslateArabicVoiceMessageToEnglishRoute
   '/translate-audio-file-or-voice-memo': typeof TranslateAudioFileOrVoiceMemoRoute
   '/translate-chinese-voice-message-to-english': typeof TranslateChineseVoiceMessageToEnglishRoute
+  '/translate-discord-voice-message': typeof TranslateDiscordVoiceMessageRoute
   '/translate-english-voice-message-to-dutch': typeof TranslateEnglishVoiceMessageToDutchRoute
   '/translate-english-voice-message-to-french': typeof TranslateEnglishVoiceMessageToFrenchRoute
   '/translate-english-voice-message-to-german': typeof TranslateEnglishVoiceMessageToGermanRoute
@@ -627,6 +660,7 @@ export interface FileRoutesByTo {
   '/translate-imessage-audio-message': typeof TranslateImessageAudioMessageRoute
   '/translate-instagram-voice-message': typeof TranslateInstagramVoiceMessageRoute
   '/translate-italian-voice-message-to-english': typeof TranslateItalianVoiceMessageToEnglishRoute
+  '/translate-line-voice-message': typeof TranslateLineVoiceMessageRoute
   '/translate-messenger-voice-message': typeof TranslateMessengerVoiceMessageRoute
   '/translate-polish-voice-message-to-english': typeof TranslatePolishVoiceMessageToEnglishRoute
   '/translate-portuguese-voice-message-to-english': typeof TranslatePortugueseVoiceMessageToEnglishRoute
@@ -634,6 +668,7 @@ export interface FileRoutesByTo {
   '/translate-romanian-voice-message-to-english': typeof TranslateRomanianVoiceMessageToEnglishRoute
   '/translate-russian-voice-message-to-english': typeof TranslateRussianVoiceMessageToEnglishRoute
   '/translate-signal-voice-message': typeof TranslateSignalVoiceMessageRoute
+  '/translate-snapchat-voice-message': typeof TranslateSnapchatVoiceMessageRoute
   '/translate-spanish-voice-message-to-english': typeof TranslateSpanishVoiceMessageToEnglishRoute
   '/translate-tagalog-voice-message-to-english': typeof TranslateTagalogVoiceMessageToEnglishRoute
   '/translate-telegram-voice-message': typeof TranslateTelegramVoiceMessageRoute
@@ -644,6 +679,7 @@ export interface FileRoutesByTo {
   '/translate-vietnamese-voice-message-to-english': typeof TranslateVietnameseVoiceMessageToEnglishRoute
   '/translate-voice-message-on-iphone': typeof TranslateVoiceMessageOnIphoneRoute
   '/translate-voice-messages-any-app': typeof TranslateVoiceMessagesAnyAppRoute
+  '/translate-wechat-voice-message': typeof TranslateWechatVoiceMessageRoute
   '/translate-whatsapp-voice-message': typeof TranslateWhatsappVoiceMessageRoute
   '/translate-whatsapp-voice-message-android': typeof TranslateWhatsappVoiceMessageAndroidRoute
   '/translate-whatsapp-voice-message-to-english': typeof TranslateWhatsappVoiceMessageToEnglishRoute
@@ -688,6 +724,7 @@ export interface FileRoutesById {
   '/translate-arabic-voice-message-to-english': typeof TranslateArabicVoiceMessageToEnglishRoute
   '/translate-audio-file-or-voice-memo': typeof TranslateAudioFileOrVoiceMemoRoute
   '/translate-chinese-voice-message-to-english': typeof TranslateChineseVoiceMessageToEnglishRoute
+  '/translate-discord-voice-message': typeof TranslateDiscordVoiceMessageRoute
   '/translate-english-voice-message-to-dutch': typeof TranslateEnglishVoiceMessageToDutchRoute
   '/translate-english-voice-message-to-french': typeof TranslateEnglishVoiceMessageToFrenchRoute
   '/translate-english-voice-message-to-german': typeof TranslateEnglishVoiceMessageToGermanRoute
@@ -704,6 +741,7 @@ export interface FileRoutesById {
   '/translate-imessage-audio-message': typeof TranslateImessageAudioMessageRoute
   '/translate-instagram-voice-message': typeof TranslateInstagramVoiceMessageRoute
   '/translate-italian-voice-message-to-english': typeof TranslateItalianVoiceMessageToEnglishRoute
+  '/translate-line-voice-message': typeof TranslateLineVoiceMessageRoute
   '/translate-messenger-voice-message': typeof TranslateMessengerVoiceMessageRoute
   '/translate-polish-voice-message-to-english': typeof TranslatePolishVoiceMessageToEnglishRoute
   '/translate-portuguese-voice-message-to-english': typeof TranslatePortugueseVoiceMessageToEnglishRoute
@@ -711,6 +749,7 @@ export interface FileRoutesById {
   '/translate-romanian-voice-message-to-english': typeof TranslateRomanianVoiceMessageToEnglishRoute
   '/translate-russian-voice-message-to-english': typeof TranslateRussianVoiceMessageToEnglishRoute
   '/translate-signal-voice-message': typeof TranslateSignalVoiceMessageRoute
+  '/translate-snapchat-voice-message': typeof TranslateSnapchatVoiceMessageRoute
   '/translate-spanish-voice-message-to-english': typeof TranslateSpanishVoiceMessageToEnglishRoute
   '/translate-tagalog-voice-message-to-english': typeof TranslateTagalogVoiceMessageToEnglishRoute
   '/translate-telegram-voice-message': typeof TranslateTelegramVoiceMessageRoute
@@ -721,6 +760,7 @@ export interface FileRoutesById {
   '/translate-vietnamese-voice-message-to-english': typeof TranslateVietnameseVoiceMessageToEnglishRoute
   '/translate-voice-message-on-iphone': typeof TranslateVoiceMessageOnIphoneRoute
   '/translate-voice-messages-any-app': typeof TranslateVoiceMessagesAnyAppRoute
+  '/translate-wechat-voice-message': typeof TranslateWechatVoiceMessageRoute
   '/translate-whatsapp-voice-message': typeof TranslateWhatsappVoiceMessageRoute
   '/translate-whatsapp-voice-message-android': typeof TranslateWhatsappVoiceMessageAndroidRoute
   '/translate-whatsapp-voice-message-to-english': typeof TranslateWhatsappVoiceMessageToEnglishRoute
@@ -766,6 +806,7 @@ export interface FileRouteTypes {
     | '/translate-arabic-voice-message-to-english'
     | '/translate-audio-file-or-voice-memo'
     | '/translate-chinese-voice-message-to-english'
+    | '/translate-discord-voice-message'
     | '/translate-english-voice-message-to-dutch'
     | '/translate-english-voice-message-to-french'
     | '/translate-english-voice-message-to-german'
@@ -782,6 +823,7 @@ export interface FileRouteTypes {
     | '/translate-imessage-audio-message'
     | '/translate-instagram-voice-message'
     | '/translate-italian-voice-message-to-english'
+    | '/translate-line-voice-message'
     | '/translate-messenger-voice-message'
     | '/translate-polish-voice-message-to-english'
     | '/translate-portuguese-voice-message-to-english'
@@ -789,6 +831,7 @@ export interface FileRouteTypes {
     | '/translate-romanian-voice-message-to-english'
     | '/translate-russian-voice-message-to-english'
     | '/translate-signal-voice-message'
+    | '/translate-snapchat-voice-message'
     | '/translate-spanish-voice-message-to-english'
     | '/translate-tagalog-voice-message-to-english'
     | '/translate-telegram-voice-message'
@@ -799,6 +842,7 @@ export interface FileRouteTypes {
     | '/translate-vietnamese-voice-message-to-english'
     | '/translate-voice-message-on-iphone'
     | '/translate-voice-messages-any-app'
+    | '/translate-wechat-voice-message'
     | '/translate-whatsapp-voice-message'
     | '/translate-whatsapp-voice-message-android'
     | '/translate-whatsapp-voice-message-to-english'
@@ -842,6 +886,7 @@ export interface FileRouteTypes {
     | '/translate-arabic-voice-message-to-english'
     | '/translate-audio-file-or-voice-memo'
     | '/translate-chinese-voice-message-to-english'
+    | '/translate-discord-voice-message'
     | '/translate-english-voice-message-to-dutch'
     | '/translate-english-voice-message-to-french'
     | '/translate-english-voice-message-to-german'
@@ -858,6 +903,7 @@ export interface FileRouteTypes {
     | '/translate-imessage-audio-message'
     | '/translate-instagram-voice-message'
     | '/translate-italian-voice-message-to-english'
+    | '/translate-line-voice-message'
     | '/translate-messenger-voice-message'
     | '/translate-polish-voice-message-to-english'
     | '/translate-portuguese-voice-message-to-english'
@@ -865,6 +911,7 @@ export interface FileRouteTypes {
     | '/translate-romanian-voice-message-to-english'
     | '/translate-russian-voice-message-to-english'
     | '/translate-signal-voice-message'
+    | '/translate-snapchat-voice-message'
     | '/translate-spanish-voice-message-to-english'
     | '/translate-tagalog-voice-message-to-english'
     | '/translate-telegram-voice-message'
@@ -875,6 +922,7 @@ export interface FileRouteTypes {
     | '/translate-vietnamese-voice-message-to-english'
     | '/translate-voice-message-on-iphone'
     | '/translate-voice-messages-any-app'
+    | '/translate-wechat-voice-message'
     | '/translate-whatsapp-voice-message'
     | '/translate-whatsapp-voice-message-android'
     | '/translate-whatsapp-voice-message-to-english'
@@ -918,6 +966,7 @@ export interface FileRouteTypes {
     | '/translate-arabic-voice-message-to-english'
     | '/translate-audio-file-or-voice-memo'
     | '/translate-chinese-voice-message-to-english'
+    | '/translate-discord-voice-message'
     | '/translate-english-voice-message-to-dutch'
     | '/translate-english-voice-message-to-french'
     | '/translate-english-voice-message-to-german'
@@ -934,6 +983,7 @@ export interface FileRouteTypes {
     | '/translate-imessage-audio-message'
     | '/translate-instagram-voice-message'
     | '/translate-italian-voice-message-to-english'
+    | '/translate-line-voice-message'
     | '/translate-messenger-voice-message'
     | '/translate-polish-voice-message-to-english'
     | '/translate-portuguese-voice-message-to-english'
@@ -941,6 +991,7 @@ export interface FileRouteTypes {
     | '/translate-romanian-voice-message-to-english'
     | '/translate-russian-voice-message-to-english'
     | '/translate-signal-voice-message'
+    | '/translate-snapchat-voice-message'
     | '/translate-spanish-voice-message-to-english'
     | '/translate-tagalog-voice-message-to-english'
     | '/translate-telegram-voice-message'
@@ -951,6 +1002,7 @@ export interface FileRouteTypes {
     | '/translate-vietnamese-voice-message-to-english'
     | '/translate-voice-message-on-iphone'
     | '/translate-voice-messages-any-app'
+    | '/translate-wechat-voice-message'
     | '/translate-whatsapp-voice-message'
     | '/translate-whatsapp-voice-message-android'
     | '/translate-whatsapp-voice-message-to-english'
@@ -995,6 +1047,7 @@ export interface RootRouteChildren {
   TranslateArabicVoiceMessageToEnglishRoute: typeof TranslateArabicVoiceMessageToEnglishRoute
   TranslateAudioFileOrVoiceMemoRoute: typeof TranslateAudioFileOrVoiceMemoRoute
   TranslateChineseVoiceMessageToEnglishRoute: typeof TranslateChineseVoiceMessageToEnglishRoute
+  TranslateDiscordVoiceMessageRoute: typeof TranslateDiscordVoiceMessageRoute
   TranslateEnglishVoiceMessageToDutchRoute: typeof TranslateEnglishVoiceMessageToDutchRoute
   TranslateEnglishVoiceMessageToFrenchRoute: typeof TranslateEnglishVoiceMessageToFrenchRoute
   TranslateEnglishVoiceMessageToGermanRoute: typeof TranslateEnglishVoiceMessageToGermanRoute
@@ -1011,6 +1064,7 @@ export interface RootRouteChildren {
   TranslateImessageAudioMessageRoute: typeof TranslateImessageAudioMessageRoute
   TranslateInstagramVoiceMessageRoute: typeof TranslateInstagramVoiceMessageRoute
   TranslateItalianVoiceMessageToEnglishRoute: typeof TranslateItalianVoiceMessageToEnglishRoute
+  TranslateLineVoiceMessageRoute: typeof TranslateLineVoiceMessageRoute
   TranslateMessengerVoiceMessageRoute: typeof TranslateMessengerVoiceMessageRoute
   TranslatePolishVoiceMessageToEnglishRoute: typeof TranslatePolishVoiceMessageToEnglishRoute
   TranslatePortugueseVoiceMessageToEnglishRoute: typeof TranslatePortugueseVoiceMessageToEnglishRoute
@@ -1018,6 +1072,7 @@ export interface RootRouteChildren {
   TranslateRomanianVoiceMessageToEnglishRoute: typeof TranslateRomanianVoiceMessageToEnglishRoute
   TranslateRussianVoiceMessageToEnglishRoute: typeof TranslateRussianVoiceMessageToEnglishRoute
   TranslateSignalVoiceMessageRoute: typeof TranslateSignalVoiceMessageRoute
+  TranslateSnapchatVoiceMessageRoute: typeof TranslateSnapchatVoiceMessageRoute
   TranslateSpanishVoiceMessageToEnglishRoute: typeof TranslateSpanishVoiceMessageToEnglishRoute
   TranslateTagalogVoiceMessageToEnglishRoute: typeof TranslateTagalogVoiceMessageToEnglishRoute
   TranslateTelegramVoiceMessageRoute: typeof TranslateTelegramVoiceMessageRoute
@@ -1028,6 +1083,7 @@ export interface RootRouteChildren {
   TranslateVietnameseVoiceMessageToEnglishRoute: typeof TranslateVietnameseVoiceMessageToEnglishRoute
   TranslateVoiceMessageOnIphoneRoute: typeof TranslateVoiceMessageOnIphoneRoute
   TranslateVoiceMessagesAnyAppRoute: typeof TranslateVoiceMessagesAnyAppRoute
+  TranslateWechatVoiceMessageRoute: typeof TranslateWechatVoiceMessageRoute
   TranslateWhatsappVoiceMessageRoute: typeof TranslateWhatsappVoiceMessageRoute
   TranslateWhatsappVoiceMessageAndroidRoute: typeof TranslateWhatsappVoiceMessageAndroidRoute
   TranslateWhatsappVoiceMessageToEnglishRoute: typeof TranslateWhatsappVoiceMessageToEnglishRoute
@@ -1205,6 +1261,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof TranslateChineseVoiceMessageToEnglishRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/translate-discord-voice-message': {
+      id: '/translate-discord-voice-message'
+      path: '/translate-discord-voice-message'
+      fullPath: '/translate-discord-voice-message'
+      preLoaderRoute: typeof TranslateDiscordVoiceMessageRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/translate-english-voice-message-to-dutch': {
       id: '/translate-english-voice-message-to-dutch'
       path: '/translate-english-voice-message-to-dutch'
@@ -1317,6 +1380,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof TranslateItalianVoiceMessageToEnglishRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/translate-line-voice-message': {
+      id: '/translate-line-voice-message'
+      path: '/translate-line-voice-message'
+      fullPath: '/translate-line-voice-message'
+      preLoaderRoute: typeof TranslateLineVoiceMessageRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/translate-messenger-voice-message': {
       id: '/translate-messenger-voice-message'
       path: '/translate-messenger-voice-message'
@@ -1364,6 +1434,13 @@ declare module '@tanstack/react-router' {
       path: '/translate-signal-voice-message'
       fullPath: '/translate-signal-voice-message'
       preLoaderRoute: typeof TranslateSignalVoiceMessageRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/translate-snapchat-voice-message': {
+      id: '/translate-snapchat-voice-message'
+      path: '/translate-snapchat-voice-message'
+      fullPath: '/translate-snapchat-voice-message'
+      preLoaderRoute: typeof TranslateSnapchatVoiceMessageRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/translate-spanish-voice-message-to-english': {
@@ -1434,6 +1511,13 @@ declare module '@tanstack/react-router' {
       path: '/translate-voice-messages-any-app'
       fullPath: '/translate-voice-messages-any-app'
       preLoaderRoute: typeof TranslateVoiceMessagesAnyAppRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/translate-wechat-voice-message': {
+      id: '/translate-wechat-voice-message'
+      path: '/translate-wechat-voice-message'
+      fullPath: '/translate-wechat-voice-message'
+      preLoaderRoute: typeof TranslateWechatVoiceMessageRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/translate-whatsapp-voice-message': {
@@ -1603,6 +1687,7 @@ const rootRouteChildren: RootRouteChildren = {
   TranslateAudioFileOrVoiceMemoRoute: TranslateAudioFileOrVoiceMemoRoute,
   TranslateChineseVoiceMessageToEnglishRoute:
     TranslateChineseVoiceMessageToEnglishRoute,
+  TranslateDiscordVoiceMessageRoute: TranslateDiscordVoiceMessageRoute,
   TranslateEnglishVoiceMessageToDutchRoute:
     TranslateEnglishVoiceMessageToDutchRoute,
   TranslateEnglishVoiceMessageToFrenchRoute:
@@ -1633,6 +1718,7 @@ const rootRouteChildren: RootRouteChildren = {
   TranslateInstagramVoiceMessageRoute: TranslateInstagramVoiceMessageRoute,
   TranslateItalianVoiceMessageToEnglishRoute:
     TranslateItalianVoiceMessageToEnglishRoute,
+  TranslateLineVoiceMessageRoute: TranslateLineVoiceMessageRoute,
   TranslateMessengerVoiceMessageRoute: TranslateMessengerVoiceMessageRoute,
   TranslatePolishVoiceMessageToEnglishRoute:
     TranslatePolishVoiceMessageToEnglishRoute,
@@ -1645,6 +1731,7 @@ const rootRouteChildren: RootRouteChildren = {
   TranslateRussianVoiceMessageToEnglishRoute:
     TranslateRussianVoiceMessageToEnglishRoute,
   TranslateSignalVoiceMessageRoute: TranslateSignalVoiceMessageRoute,
+  TranslateSnapchatVoiceMessageRoute: TranslateSnapchatVoiceMessageRoute,
   TranslateSpanishVoiceMessageToEnglishRoute:
     TranslateSpanishVoiceMessageToEnglishRoute,
   TranslateTagalogVoiceMessageToEnglishRoute:
@@ -1660,6 +1747,7 @@ const rootRouteChildren: RootRouteChildren = {
     TranslateVietnameseVoiceMessageToEnglishRoute,
   TranslateVoiceMessageOnIphoneRoute: TranslateVoiceMessageOnIphoneRoute,
   TranslateVoiceMessagesAnyAppRoute: TranslateVoiceMessagesAnyAppRoute,
+  TranslateWechatVoiceMessageRoute: TranslateWechatVoiceMessageRoute,
   TranslateWhatsappVoiceMessageRoute: TranslateWhatsappVoiceMessageRoute,
   TranslateWhatsappVoiceMessageAndroidRoute:
     TranslateWhatsappVoiceMessageAndroidRoute,

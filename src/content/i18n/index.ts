@@ -9,6 +9,14 @@ import { pl } from "./pl";
 import { ar } from "./ar";
 import { ru } from "./ru";
 import { uk } from "./uk";
+import { ja } from "./batch8/ja";
+import { ko } from "./batch8/ko";
+import { id } from "./batch8/id";
+import { hi } from "./batch8/hi";
+import { zh } from "./batch8/zh";
+import { bn } from "./batch8/bn";
+import { fa } from "./batch8/fa";
+import { ur } from "./batch8/ur";
 import type { LocalizedLanguage, LocalizedPage } from "./types";
 
 export type { LocalizedLanguage, LocalizedPage } from "./types";
@@ -16,7 +24,7 @@ export type { LocalizedLanguage, LocalizedPage } from "./types";
 // To add a language: create ./<lang>.ts, add it here and to LANGUAGE_LINKS in
 // ./codes.ts, then run `npm run seo:sync` (sitemap + llms.txt) and
 // `npm run seo:check`. To remove one, undo those steps.
-export const LANGUAGES: LocalizedLanguage[] = [es, fr, de, it, nl, pt, tr, pl, ar, ru, uk];
+export const LANGUAGES: LocalizedLanguage[] = [es, fr, de, it, nl, pt, tr, pl, ar, ru, uk, ja, ko, id, hi, zh, bn, fa, ur];
 
 export function getLanguage(lang: string): LocalizedLanguage | undefined {
   return LANGUAGES.find((l) => l.lang === lang);
