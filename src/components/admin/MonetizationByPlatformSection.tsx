@@ -34,12 +34,37 @@ const EMPTY_STATS: PlatformMonetizationStats = {
   conversionRate: 0,
 };
 
+const REASON_LABELS: Record<string, string> = {
+  already_used_trial: "already used trial",
+  offer_missing: "offer missing",
+  offer_failed_to_load: "offer failed to load",
+  eligibility_unknown: "eligibility unknown",
+  not_eligible_or_offer_missing: "not eligible / no offer",
+  unknown: "unknown",
+};
+
 const ROWS: Row[] = [
   { label: "Users (app opened)", get: (s) => s.users.toLocaleString() },
   {
     label: "Paywall views",
     get: (s) =>
       `${s.paywallViewedUsers.toLocaleString()} users / ${s.paywallViewedEvents.toLocaleString()} views`,
+  },
+  {
+    label: "Saw the free trial (of paywall viewers)",
+    get: (s) =>
+      s.trialVisibility
+        ? `${s.trialVisibility.trialShownRate.toFixed(1)}% (${s.trialVisibility.trialShown.toLocaleString()} of ${s.trialVisibility.viewers.toLocaleString()})`
+        : "—",
+  },
+  {
+    label: "Why no trial",
+    get: (s) => {
+      const reasons = Object.entries(s.trialVisibility?.notShownReasons ?? {}).sort((a, b) => b[1] - a[1]);
+      return reasons.length === 0
+        ? "—"
+        : reasons.map(([r, n]) => `${REASON_LABELS[r] ?? r}: ${n}`).join(", ");
+    },
   },
   { label: "Plan tap / checkout start", get: (s) => s.purchaseStartedUsers.toLocaleString() },
   { label: "Purchases", get: (s) => s.purchaseCompletedUsers.toLocaleString() },

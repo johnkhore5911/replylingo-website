@@ -57,6 +57,13 @@ export type SegmentStats = {
 // separate "selected a plan card" event, so they can't be split further
 // without a mobile-app change.
 export type PlatformMonetizationStats = {
+  // Paywall viewers who actually saw the free trial (null = no data yet).
+  trialVisibility?: {
+    viewers: number;
+    trialShown: number;
+    trialShownRate: number;
+    notShownReasons: Record<string, number>;
+  } | null;
   users: number;
   paywallViewedUsers: number;
   paywallViewedEvents: number;
