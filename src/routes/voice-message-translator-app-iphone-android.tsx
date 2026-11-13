@@ -76,7 +76,7 @@ const config: GuideConfig = {
     {
       title: "What it costs and what it uses",
       paragraphs: [
-        "ReplyLingo is free to start on both platforms, with 3 translations included. A Pro subscription removes the limit if you translate voice messages every day. The current price is shown in the app.",
+        "ReplyLingo is free to start on both platforms, with 3 free translations, reset every week. A Pro subscription removes the limit if you translate voice messages every day. The current price is shown in the app.",
         "Your conversation history stays on your device, and ReplyLingo doesn't keep a server-side copy of your audio, transcripts or translations. Voice data goes to OpenAI and Google Cloud only while a translation is being processed, which is also why you need an internet connection.",
       ],
     },

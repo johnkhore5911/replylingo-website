@@ -8,10 +8,10 @@ export const plBatch6: LocalizedPage[] = [
     slug: "cennik",
     enPath: "/pricing",
     navLabel: "Cennik i bezpłatny okres próbny",
-    title: "Cennik ReplyLingo: darmowe kredyty i 3 dni próbne",
+    title: "ReplyLingo: 3 darmowe tłumaczenia co tydzień, 3 dni próbne",
     description:
-      "ReplyLingo na start jest darmowe: 3 kredyty. Pro zaczyna się od 3 dni próbnych, potem plan miesięczny lub roczny. Cena zależy od kraju.",
-    h1: "Cennik ReplyLingo: darmowe kredyty, okres próbny i plany",
+      "ReplyLingo jest darmowe: 3 tłumaczenia odnawiane co tydzień. Pro zaczyna się od 3 dni próbnych, potem plan miesięczny lub roczny. Cena zależy od kraju.",
+    h1: "Cennik ReplyLingo: darmowe tłumaczenia, okres próbny i plany",
     subtitle:
       "Co jest za darmo, co dodaje Pro, jak działa 3-dniowy okres próbny i jak zrezygnować. Bez niespodzianek.",
     lastUpdated: "Ostatnia aktualizacja: listopad 2026",
@@ -22,24 +22,22 @@ export const plBatch6: LocalizedPage[] = [
       {
         title: "Krótka odpowiedź",
         paragraphs: [
-          "ReplyLingo na start jest darmowe: po instalacji dostajesz 3 darmowe kredyty i nie musisz podawać karty. Jeśli chcesz tłumaczyć bez limitu, jest ReplyLingo Pro, czyli subskrypcja miesięczna lub roczna, która dla uprawnionych nowych subskrybentów zaczyna się od 3 dni bezpłatnego okresu próbnego. Cena zależy od kraju i jest pokazywana w aplikacji, zanim wykupisz subskrypcję.",
+          "ReplyLingo na start jest darmowe: po instalacji dostajesz 3 darmowe tłumaczenia odnawiane co tydzień i nie musisz podawać karty. Jeśli chcesz tłumaczyć bez limitu, jest ReplyLingo Pro, czyli subskrypcja miesięczna lub roczna, która dla uprawnionych nowych subskrybentów zaczyna się od 3 dni bezpłatnego okresu próbnego. Cena zależy od kraju i jest pokazywana w aplikacji, zanim wykupisz subskrypcję.",
         ],
       },
       {
         title: "Co jest za darmo",
         paragraphs: [
-          "Każdy zaczyna z 3 darmowymi kredytami. To jednorazowa pula, która nie odnawia się co miesiąc, a korzystać z niej możesz jako gość albo z kontem Google lub Apple.",
+          "Każdy ma 3 darmowe tłumaczenia odnawiane co tydzień, a korzystać z nich możesz jako gość albo z kontem Google lub Apple.",
         ],
         bullets: [
-          "Wiadomość głosowa udostępniona ReplyLingo kosztuje pół kredytu, więc darmowe kredyty wystarczą na maksymalnie 6 wiadomości głosowych.",
-          "Nagrana odpowiedź kosztuje jeden kredyt, bo jest tłumaczona i wypowiadana w języku drugiej osoby.",
-          "Darmowe kredyty obejmują wszystko: wykrywanie języka, transkrypcję, tłumaczenie, tłumaczenie na głos i odpowiedź głosową.",
+          "Darmowe tłumaczenia obejmują wszystko: wykrywanie języka, transkrypcję, tłumaczenie, tłumaczenie na głos i odpowiedź głosową.",
         ],
       },
       {
         title: "ReplyLingo Pro: okres próbny, plan miesięczny i roczny",
         paragraphs: [
-          "Pro usuwa limit kredytów, więc tłumaczysz i odpowiadasz tyle, ile chcesz. Są dwa plany, rozliczane przez App Store lub Google Play:",
+          "Pro usuwa limit, więc tłumaczysz i odpowiadasz tyle, ile chcesz. Są dwa plany, rozliczane przez App Store lub Google Play:",
         ],
         bullets: [
           "Miesięczny: rozliczany co miesiąc. Najbardziej elastyczny, jeśli potrzebujesz go tylko na jakiś czas.",
@@ -68,14 +66,14 @@ export const plBatch6: LocalizedPage[] = [
       {
         title: "Darmowy i Pro w skrócie",
         paragraphs: [
-          "Darmowy: łącznie 3 kredyty, bez danych płatniczych, wszystkie funkcje. Pro: bez limitu kredytów, 3 dni próbne dla uprawnionych, potem plan miesięczny lub roczny, który możesz anulować w każdej chwili w ustawieniach sklepu. W planie darmowym nagrana odpowiedź kończy się krótką wypowiedzianą wzmianką o ReplyLingo; Pro ją usuwa.",
+          "Darmowy: łącznie 3 tłumaczenia, bez danych płatniczych, wszystkie funkcje. Pro: bez limitu, 3 dni próbne dla uprawnionych, potem plan miesięczny lub roczny, który możesz anulować w każdej chwili w ustawieniach sklepu. W planie darmowym nagrana odpowiedź kończy się krótką wypowiedzianą wzmianką o ReplyLingo; Pro ją usuwa.",
         ],
       },
     ],
     faqs: [
       {
         q: "Czy ReplyLingo jest darmowe?",
-        a: "Na start tak: 3 darmowe kredyty bez danych płatniczych, wystarczy, żeby sprawdzić aplikację na prawdziwych wiadomościach głosowych. Pro usuwa limit.",
+        a: "Na start tak: 3 darmowe tłumaczenia odnawiane co tydzień bez danych płatniczych, wystarczy, żeby sprawdzić aplikację na prawdziwych wiadomościach głosowych. Pro usuwa limit.",
       },
       {
         q: "Ile kosztuje ReplyLingo Pro?",
@@ -90,8 +88,8 @@ export const plBatch6: LocalizedPage[] = [
         a: "Miesięczny pasuje na krótki okres lub na próbę. Roczny opłaca się przy regularnym użyciu, bo aplikacja pokazuje niższą cenę w przeliczeniu na miesiąc i oszczędność.",
       },
       {
-        q: "Czy darmowe kredyty wygasają albo się odnawiają?",
-        a: "To jednorazowa pula i nie odnawia się. Gdy się skończy, aplikacja proponuje Pro.",
+        q: "Czy darmowe tłumaczenia wygasają albo się odnawiają?",
+        a: "Odnawiają się co tydzień. Jeśli wykorzystasz je przed odnowieniem, aplikacja proponuje Pro.",
       },
       {
         q: "Jak anulować okres próbny lub subskrypcję?",
@@ -134,7 +132,7 @@ export const plBatch6: LocalizedPage[] = [
     },
     otherTitle: "Języki spoza listy",
     otherParagraphs: [
-      "Powyższa lista to języki, które możesz wybrać w aplikacji. Odebrane wiadomości głosowe są rozpoznawane automatycznie i czasem mogą być w innych językach lub odmianach regionalnych, ale nie ma gwarancji: zanim zaczniesz polegać na takim wyniku, sprawdź go na prawdziwej wiadomości za swoje 3 darmowe kredyty.",
+      "Powyższa lista to języki, które możesz wybrać w aplikacji. Odebrane wiadomości głosowe są rozpoznawane automatycznie i czasem mogą być w innych językach lub odmianach regionalnych, ale nie ma gwarancji: zanim zaczniesz polegać na takim wyniku, sprawdź go na prawdziwej wiadomości za swoje 3 darmowe tłumaczenia odnawiane co tydzień.",
       "Menu i przyciski samej aplikacji są przetłumaczone na 20 języków, czyli mniejszy zestaw niż języki głosowe powyżej.",
     ],
     faqs: [
@@ -177,7 +175,7 @@ export const plBatch6: LocalizedPage[] = [
       {
         title: "Krótka odpowiedź",
         paragraphs: [
-          "ReplyLingo to aplikacja na iPhone'a i Androida, która tłumaczy wiadomości głosowe: udostępniasz wiadomość z WhatsApp, Telegrama lub innej aplikacji, a ona ją transkrybuje, tłumaczy i czyta na głos w twoim języku, po czym tłumaczy twoją nagraną odpowiedź na język nadawcy. Na start jest darmowa, z 3 kredytami i bez danych płatniczych.",
+          "ReplyLingo to aplikacja na iPhone'a i Androida, która tłumaczy wiadomości głosowe: udostępniasz wiadomość z WhatsApp, Telegrama lub innej aplikacji, a ona ją transkrybuje, tłumaczy i czyta na głos w twoim języku, po czym tłumaczy twoją nagraną odpowiedź na język nadawcy. Na start jest darmowa, z 3 darmowymi tłumaczeniami odnawianymi co tydzień i bez danych płatniczych.",
         ],
       },
       {
@@ -205,7 +203,7 @@ export const plBatch6: LocalizedPage[] = [
       },
       {
         q: "Czy ReplyLingo jest darmowe?",
-        a: "Na start tak: 3 darmowe kredyty bez danych płatniczych. Udostępniona wiadomość głosowa kosztuje pół kredytu, a nagrana odpowiedź jeden. Pro usuwa limit.",
+        a: "Na start tak: 3 darmowe tłumaczenia odnawiane co tydzień bez danych płatniczych. Pro usuwa limit.",
       },
       {
         q: "Czy jest bezpłatny okres próbny?",

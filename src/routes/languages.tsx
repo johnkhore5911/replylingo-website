@@ -48,7 +48,7 @@ const config: GuideConfig = {
     {
       title: "Languages not on the list",
       paragraphs: [
-        "The list above is what you can select in the app. Incoming voice messages are recognized automatically and can sometimes be in other languages or regional varieties as well, but coverage is not guaranteed, so test a real message with your 3 free credits before relying on it.",
+        "The list above is what you can select in the app. Incoming voice messages are recognized automatically and can sometimes be in other languages or regional varieties as well, but coverage is not guaranteed, so test a real message with your 3 free translations, reset every week, before relying on it.",
         "The app's own menus and buttons are translated into 20 languages, a smaller set than the languages above.",
       ],
     },
@@ -82,7 +82,7 @@ const config: GuideConfig = {
     { to: "/pricing", label: "Pricing and free trial" },
     { to: "/faq", label: "ReplyLingo FAQ" },
   ],
-  ctaTitle: "Try your language with 3 free credits",
+  ctaTitle: "Try your language with 3 free translations, reset every week",
 };
 
 export const Route = createFileRoute("/languages")({

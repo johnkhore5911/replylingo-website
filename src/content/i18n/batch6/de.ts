@@ -8,10 +8,10 @@ export const deBatch6: LocalizedPage[] = [
     slug: "preise",
     enPath: "/pricing",
     navLabel: "Preise und kostenlose Testphase",
-    title: "ReplyLingo Preise: Gratis-Guthaben, 3 Tage Testphase",
+    title: "ReplyLingo: 3 Gratis-Übersetzungen pro Woche, 3 Tage Test",
     description:
-      "ReplyLingo ist zum Start kostenlos mit 3 Guthaben. Pro startet mit 3 Tagen Testphase, dann monatlich oder jährlich. Preise variieren je Land.",
-    h1: "ReplyLingo Preise: Gratis-Guthaben, Testphase, Monats- und Jahresabo",
+      "ReplyLingo startet kostenlos mit 3 wöchentlich erneuerten Übersetzungen. Pro: 3 Tage Test, dann monatlich oder jährlich. Preise je nach Land.",
+    h1: "ReplyLingo Preise: kostenlose Übersetzungen, Testphase, Monats- und Jahresabo",
     subtitle:
       "Was kostenlos ist, was Pro bringt, wie die 3-tägige Testphase funktioniert und wie du kündigst. Ohne Kleingedrucktes.",
     lastUpdated: "Zuletzt aktualisiert: November 2026",
@@ -22,18 +22,16 @@ export const deBatch6: LocalizedPage[] = [
       {
         title: "Die kurze Antwort",
         paragraphs: [
-          "ReplyLingo ist zum Start kostenlos: Du bekommst 3 Gratis-Guthaben, ganz ohne Zahlungsdaten. Wer danach unbegrenzt übersetzen möchte, nutzt ReplyLingo Pro, ein Monats- oder Jahresabo, das für berechtigte Neukunden mit 3 Tagen kostenloser Testphase beginnt. Die Preise variieren je nach Land und werden dir in der App angezeigt, bevor du abonnierst.",
+          "ReplyLingo ist zum Start kostenlos: Du bekommst 3 wöchentlich erneuerte kostenlose Übersetzungen, ganz ohne Zahlungsdaten. Wer danach unbegrenzt übersetzen möchte, nutzt ReplyLingo Pro, ein Monats- oder Jahresabo, das für berechtigte Neukunden mit 3 Tagen kostenloser Testphase beginnt. Die Preise variieren je nach Land und werden dir in der App angezeigt, bevor du abonnierst.",
         ],
       },
       {
         title: "Was kostenlos ist",
         paragraphs: [
-          "Alle starten mit 3 Gratis-Guthaben. Es ist ein einmaliges Kontingent, das sich nicht jeden Monat erneuert, und du kannst es als Gast oder mit deinem Google- oder Apple-Konto nutzen.",
+          "Alle haben 3 wöchentlich erneuerte kostenlose Übersetzungen, die jede Woche erneuert werden, und du kannst sie als Gast oder mit deinem Google- oder Apple-Konto nutzen.",
         ],
         bullets: [
-          "Eine Sprachnachricht, die du mit ReplyLingo teilst, kostet ein halbes Guthaben. Mit dem Gratis-Guthaben übersetzt du also bis zu 6 Sprachnachrichten.",
-          "Eine aufgenommene Antwort kostet ein Guthaben, weil sie übersetzt und in der Sprache deines Gegenübers gesprochen wird.",
-          "Das Gratis-Guthaben umfasst alles: Spracherkennung, Transkript, Übersetzung, gesprochene Übersetzung und Sprachantwort.",
+          "Die kostenlosen Übersetzungen umfassen alles: Spracherkennung, Transkript, Übersetzung, gesprochene Übersetzung und Sprachantwort.",
         ],
       },
       {
@@ -68,14 +66,14 @@ export const deBatch6: LocalizedPage[] = [
       {
         title: "Kostenlos und Pro im Überblick",
         paragraphs: [
-          "Kostenlos: insgesamt 3 Guthaben, keine Zahlungsdaten, alle Funktionen. Pro: kein Guthabenlimit, 3 Tage Testphase für Berechtigte, danach Monats- oder Jahresabo, das du jederzeit in den Store-Einstellungen kündigen kannst. Im kostenlosen Tarif endet eine aufgenommene Antwort mit einem kurzen gesprochenen ReplyLingo-Hinweis; Pro entfernt ihn.",
+          "Kostenlos: insgesamt 3 wöchentlich erneuerte kostenlose Übersetzungen, keine Zahlungsdaten, alle Funktionen. Pro: kein Limit, 3 Tage Testphase für Berechtigte, danach Monats- oder Jahresabo, das du jederzeit in den Store-Einstellungen kündigen kannst. Im kostenlosen Tarif endet eine aufgenommene Antwort mit einem kurzen gesprochenen ReplyLingo-Hinweis; Pro entfernt ihn.",
         ],
       },
     ],
     faqs: [
       {
         q: "Ist ReplyLingo kostenlos?",
-        a: "Zum Start ja: 3 Gratis-Guthaben ohne Zahlungsdaten, genug, um es mit echten Sprachnachrichten auszuprobieren. Pro hebt das Limit auf.",
+        a: "Zum Start ja: 3 wöchentlich erneuerte kostenlose Übersetzungen ohne Zahlungsdaten, genug, um es mit echten Sprachnachrichten auszuprobieren. Pro hebt das Limit auf.",
       },
       {
         q: "Was kostet ReplyLingo Pro?",
@@ -90,8 +88,8 @@ export const deBatch6: LocalizedPage[] = [
         a: "Monatlich passt für einen kurzen Zeitraum oder zum Ausprobieren. Jährlich lohnt sich bei regelmäßiger Nutzung, denn die App zeigt einen niedrigeren Monatspreis und die Ersparnis.",
       },
       {
-        q: "Verfällt das Gratis-Guthaben oder wird es erneuert?",
-        a: "Es ist ein einmaliges Kontingent und wird nicht erneuert. Ist es aufgebraucht, schlägt die App Pro vor.",
+        q: "Verfallen die kostenlosen Übersetzungen oder werden sie erneuert?",
+        a: "Sie werden jede Woche erneuert. Sind sie vor der Erneuerung aufgebraucht, schlägt die App Pro vor.",
       },
       {
         q: "Wie kündige ich das Abo oder die Testphase?",
@@ -134,7 +132,7 @@ export const deBatch6: LocalizedPage[] = [
     },
     otherTitle: "Sprachen, die nicht auf der Liste stehen",
     otherParagraphs: [
-      "Die Liste oben ist die, die du in der App auswählen kannst. Empfangene Sprachnachrichten werden automatisch erkannt und können gelegentlich auch in anderen Sprachen oder regionalen Varianten sein, garantiert ist das aber nicht. Teste es mit einer echten Nachricht und deinem Gratis-Guthaben, bevor du dich darauf verlässt.",
+      "Die Liste oben ist die, die du in der App auswählen kannst. Empfangene Sprachnachrichten werden automatisch erkannt und können gelegentlich auch in anderen Sprachen oder regionalen Varianten sein, garantiert ist das aber nicht. Teste es mit einer echten Nachricht und deinen 3 wöchentlich erneuerten kostenlosen Übersetzungen, bevor du dich darauf verlässt.",
       "Die Menüs und Schaltflächen der App selbst sind in 20 Sprachen übersetzt, eine kleinere Auswahl als die Sprachen oben.",
     ],
     faqs: [
@@ -177,7 +175,7 @@ export const deBatch6: LocalizedPage[] = [
       {
         title: "Die kurze Antwort",
         paragraphs: [
-          "ReplyLingo ist eine iPhone- und Android-App, die Sprachnachrichten übersetzt: Du teilst die Nachricht aus WhatsApp, Telegram oder einer anderen App, und sie wird transkribiert, übersetzt und in deiner Sprache vorgelesen. Danach übersetzt ReplyLingo deine aufgenommene Antwort in die Sprache des Absenders. Zum Start ist es kostenlos, mit 3 Guthaben und ohne Zahlungsdaten.",
+          "ReplyLingo ist eine iPhone- und Android-App, die Sprachnachrichten übersetzt: Du teilst die Nachricht aus WhatsApp, Telegram oder einer anderen App, und sie wird transkribiert, übersetzt und in deiner Sprache vorgelesen. Danach übersetzt ReplyLingo deine aufgenommene Antwort in die Sprache des Absenders. Zum Start ist es kostenlos, mit 3 wöchentlich erneuerten kostenlosen Übersetzungen und ohne Zahlungsdaten.",
         ],
       },
       {
@@ -205,7 +203,7 @@ export const deBatch6: LocalizedPage[] = [
       },
       {
         q: "Ist ReplyLingo kostenlos?",
-        a: "Zum Start ja: 3 Gratis-Guthaben ohne Zahlungsdaten. Eine geteilte Sprachnachricht kostet ein halbes Guthaben, eine aufgenommene Antwort eines. Pro hebt das Limit auf.",
+        a: "Zum Start ja: 3 wöchentlich erneuerte kostenlose Übersetzungen ohne Zahlungsdaten. Pro hebt das Limit auf.",
       },
       {
         q: "Gibt es eine kostenlose Testphase?",

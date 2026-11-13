@@ -116,7 +116,7 @@ export const nlBatch3: LocalizedPage[] = [
       },
       {
         q: "Is het gratis?",
-        a: "Je kunt gratis beginnen, met 3 vertalingen inbegrepen. Met een Pro-abonnement vervalt de limiet.",
+        a: "Je kunt gratis beginnen, met 3 gratis vertalingen die elke week worden aangevuld. Met een Pro-abonnement vervalt de limiet.",
       },
     ],
     related: [

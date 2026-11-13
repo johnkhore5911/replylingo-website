@@ -163,7 +163,7 @@ const config: GuideConfig = {
     },
     {
       q: "Are these apps free?",
-      a: "None is fully free. ReplyLingo has a 3-day trial and is free to start with 3 translations included, WhatLingo has a 7-day trial, Transcriber for WhatsApp has a limited trial, and Owll lists no trial in our data. Check the App Store for current prices.",
+      a: "None is fully free. ReplyLingo has a 3-day trial and is free to start with 3 free translations, reset every week, WhatLingo has a 7-day trial, Transcriber for WhatsApp has a limited trial, and Owll lists no trial in our data. Check the App Store for current prices.",
     },
     {
       q: "Is my voice note private?",

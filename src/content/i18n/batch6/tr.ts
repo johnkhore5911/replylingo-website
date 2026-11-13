@@ -8,10 +8,10 @@ export const trBatch6: LocalizedPage[] = [
     slug: "fiyatlandirma",
     enPath: "/pricing",
     navLabel: "Fiyatlar ve ücretsiz deneme",
-    title: "ReplyLingo Fiyatları: Ücretsiz Kredi, 3 Gün Deneme",
+    title: "ReplyLingo: Haftada 3 Ücretsiz Çeviri, 3 Gün Deneme",
     description:
-      "ReplyLingo 3 ücretsiz krediyle başlar. Pro, 3 günlük ücretsiz denemeyle başlar, sonra aylık veya yıllık olur. Fiyat ülkeye göre değişir.",
-    h1: "ReplyLingo fiyatları: ücretsiz kredi, ücretsiz deneme ve planlar",
+      "ReplyLingo her hafta yenilenen 3 ücretsiz çeviriyle başlar. Pro, 3 günlük denemeyle başlar, sonra aylık veya yıllık olur. Fiyat ülkeye göre değişir.",
+    h1: "ReplyLingo fiyatları: ücretsiz çeviri, ücretsiz deneme ve planlar",
     subtitle:
       "Neyin ücretsiz olduğu, Pro'nun ne eklediği, 3 günlük denemenin nasıl işlediği ve nasıl iptal edeceğiniz. Sürpriz yok.",
     lastUpdated: "Son güncelleme: Kasım 2026",
@@ -22,24 +22,22 @@ export const trBatch6: LocalizedPage[] = [
       {
         title: "Kısa cevap",
         paragraphs: [
-          "ReplyLingo ücretsiz başlar: kurar kurmaz 3 ücretsiz kredi alırsınız ve kart bilgisi girmeniz gerekmez. Sonrasında sınırsız çeviri için ReplyLingo Pro var; uygun yeni aboneler için 3 günlük ücretsiz denemeyle başlayan aylık veya yıllık bir abonelik. Fiyat ülkeye göre değişir ve abone olmadan önce uygulamada gösterilir.",
+          "ReplyLingo ücretsiz başlar: kurar kurmaz her hafta yenilenen 3 ücretsiz çeviri alırsınız ve kart bilgisi girmeniz gerekmez. Sonrasında sınırsız çeviri için ReplyLingo Pro var; uygun yeni aboneler için 3 günlük ücretsiz denemeyle başlayan aylık veya yıllık bir abonelik. Fiyat ülkeye göre değişir ve abone olmadan önce uygulamada gösterilir.",
         ],
       },
       {
         title: "Neler ücretsiz",
         paragraphs: [
-          "Herkes 3 ücretsiz krediyle başlar. Bu tek seferlik bir haktır, her ay yenilenmez; misafir olarak ya da Google veya Apple hesabınızla kullanabilirsiniz.",
+          "Herkesin her hafta yenilenen 3 ücretsiz çevirisi vardır; misafir olarak ya da Google veya Apple hesabınızla kullanabilirsiniz.",
         ],
         bullets: [
-          "ReplyLingo ile paylaştığınız bir sesli mesaj yarım kredi harcar; yani ücretsiz kredilerle en fazla 6 sesli mesaj çevirebilirsiniz.",
-          "Kaydettiğiniz bir yanıt bir kredi harcar, çünkü karşı tarafın dilinde çevrilir ve seslendirilir.",
-          "Ücretsiz krediler her şeyi kapsar: dil algılama, yazıya dökme, çeviri, sesli çeviri ve sesli yanıt.",
+          "Ücretsiz çeviriler her şeyi kapsar: dil algılama, yazıya dökme, çeviri, sesli çeviri ve sesli yanıt.",
         ],
       },
       {
         title: "ReplyLingo Pro: ücretsiz deneme, aylık ve yıllık plan",
         paragraphs: [
-          "Pro kredi sınırını kaldırır; istediğiniz kadar çevirir ve yanıtlarsınız. Faturalaması App Store veya Google Play üzerinden yapılan iki plan vardır:",
+          "Pro sınırı kaldırır; istediğiniz kadar çevirir ve yanıtlarsınız. Faturalaması App Store veya Google Play üzerinden yapılan iki plan vardır:",
         ],
         bullets: [
           "Aylık: her ay faturalanır. Yalnızca bir süreliğine ihtiyacınız varsa en esnek seçenek.",
@@ -68,14 +66,14 @@ export const trBatch6: LocalizedPage[] = [
       {
         title: "Ücretsiz ve Pro bir bakışta",
         paragraphs: [
-          "Ücretsiz: toplam 3 kredi, ödeme bilgisi yok, tüm özellikler. Pro: kredi sınırı yok, uygunsanız 3 gün deneme, ardından mağaza ayarlarından istediğiniz an iptal edebileceğiniz aylık veya yıllık plan. Ücretsiz planda kaydettiğiniz yanıt, kısa bir sesli ReplyLingo etiketiyle biter; Pro bunu kaldırır.",
+          "Ücretsiz: toplam her hafta yenilenen 3 ücretsiz çeviri, ödeme bilgisi yok, tüm özellikler. Pro: sınır yok, uygunsanız 3 gün deneme, ardından mağaza ayarlarından istediğiniz an iptal edebileceğiniz aylık veya yıllık plan. Ücretsiz planda kaydettiğiniz yanıt, kısa bir sesli ReplyLingo etiketiyle biter; Pro bunu kaldırır.",
         ],
       },
     ],
     faqs: [
       {
         q: "ReplyLingo ücretsiz mi?",
-        a: "Başlangıç için evet: ödeme bilgisi olmadan 3 ücretsiz kredi, gerçek sesli mesajlarla denemeye yeter. Pro sınırı kaldırır.",
+        a: "Başlangıç için evet: ödeme bilgisi olmadan her hafta yenilenen 3 ücretsiz çeviri, gerçek sesli mesajlarla denemeye yeter. Pro sınırı kaldırır.",
       },
       {
         q: "ReplyLingo Pro ne kadar?",
@@ -90,8 +88,8 @@ export const trBatch6: LocalizedPage[] = [
         a: "Aylık, kısa bir dönem veya deneme için uygundur. Düzenli kullanıyorsanız yıllık daha avantajlıdır, çünkü uygulama daha düşük bir aylık karşılığı ve tasarrufu gösterir.",
       },
       {
-        q: "Ücretsiz krediler sona erer mi, yenilenir mi?",
-        a: "Tek seferlik bir haktır ve yenilenmez. Bittiğinde uygulama Pro'yu önerir.",
+        q: "Ücretsiz çeviriler sona erer mi, yenilenir mi?",
+        a: "Her hafta yenilenir. Yenilenmeden önce biterse uygulama Pro'yu önerir.",
       },
       {
         q: "Denemeyi veya aboneliği nasıl iptal ederim?",
@@ -134,7 +132,7 @@ export const trBatch6: LocalizedPage[] = [
     },
     otherTitle: "Listede olmayan diller",
     otherParagraphs: [
-      "Yukarıdaki liste, uygulamada seçebileceğiniz dillerdir. Gelen sesli mesajlar otomatik tanınır ve zaman zaman başka dillerde ya da bölgesel çeşitlerde de olabilir, ancak bu garanti değildir: güvenmeden önce 3 ücretsiz kredinizle gerçek bir mesajda deneyin.",
+      "Yukarıdaki liste, uygulamada seçebileceğiniz dillerdir. Gelen sesli mesajlar otomatik tanınır ve zaman zaman başka dillerde ya da bölgesel çeşitlerde de olabilir, ancak bu garanti değildir: güvenmeden önce her hafta yenilenen 3 ücretsiz çevirinizle gerçek bir mesajda deneyin.",
       "Uygulamanın kendi menüleri ve düğmeleri 20 dile çevrilmiştir; bu, yukarıdaki ses dillerinden daha küçük bir kümedir.",
     ],
     faqs: [
@@ -177,7 +175,7 @@ export const trBatch6: LocalizedPage[] = [
       {
         title: "Kısa cevap",
         paragraphs: [
-          "ReplyLingo, sesli mesajları çeviren bir iPhone ve Android uygulamasıdır: sesli mesajı WhatsApp'tan, Telegram'dan ya da başka bir uygulamadan paylaşırsınız; mesaj yazıya dökülür, çevrilir ve kendi dilinizde sesli okunur, ardından kaydettiğiniz yanıt gönderenin diline çevrilir. Başlangıçta ücretsizdir; 3 kredi verir ve ödeme bilgisi istemez.",
+          "ReplyLingo, sesli mesajları çeviren bir iPhone ve Android uygulamasıdır: sesli mesajı WhatsApp'tan, Telegram'dan ya da başka bir uygulamadan paylaşırsınız; mesaj yazıya dökülür, çevrilir ve kendi dilinizde sesli okunur, ardından kaydettiğiniz yanıt gönderenin diline çevrilir. Başlangıçta ücretsizdir; her hafta yenilenen 3 ücretsiz çeviri verir ve ödeme bilgisi istemez.",
         ],
       },
       {
@@ -205,7 +203,7 @@ export const trBatch6: LocalizedPage[] = [
       },
       {
         q: "ReplyLingo ücretsiz mi?",
-        a: "Başlangıç için evet: ödeme bilgisi olmadan 3 ücretsiz kredi. Paylaştığınız bir sesli mesaj yarım, kaydettiğiniz bir yanıt bir kredi harcar. Pro sınırı kaldırır.",
+        a: "Başlangıç için evet: ödeme bilgisi olmadan her hafta yenilenen 3 ücretsiz çeviri. Pro sınırı kaldırır.",
       },
       {
         q: "Ücretsiz deneme var mı?",

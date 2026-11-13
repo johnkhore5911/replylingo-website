@@ -12,7 +12,7 @@ export const esBatch7: LocalizedPage[] = [
     navLabel: "Traductor de voz: traduce audios y responde hablando",
     title: "Traductor de voz: app para audios en 100+ idiomas",
     description:
-      "Un traductor de voz para iPhone y Android: traduce un audio a tu idioma y responde con tu voz en el suyo. 100+ idiomas y créditos gratis para probar.",
+      "Traductor de voz para iPhone y Android: traduce un audio a tu idioma y responde con voz en el suyo. 100+ idiomas, 3 traducciones gratis cada semana.",
     h1: "Traductor de voz: entiende un audio y responde en su idioma",
     subtitle:
       "Un traductor de voz que trabaja con los audios que ya recibes: escucha, traduce, lee el resultado en voz alta y dice tu respuesta en el idioma del otro.",
@@ -90,7 +90,7 @@ export const esBatch7: LocalizedPage[] = [
       },
       {
         q: "¿Es gratis?",
-        a: "Puedes empezar gratis con créditos para probarlo. La suscripción Pro quita el límite y los suscriptores nuevos tienen 3 días de prueba gratuita; el precio actual aparece en la app.",
+        a: "Puedes empezar gratis con 3 traducciones gratuitas que se renuevan cada semana. La suscripción Pro quita el límite y los suscriptores nuevos tienen 3 días de prueba gratuita; el precio actual aparece en la app.",
       },
     ],
     related: ["como-traducir-un-audio", "responder-audio-en-otro-idioma", "traducir-audio-whatsapp"],
@@ -173,7 +173,7 @@ export const esBatch7: LocalizedPage[] = [
       },
       {
         q: "¿Es gratis?",
-        a: "Puedes probarlo con créditos gratis. La suscripción Pro quita el límite y los nuevos suscriptores tienen 3 días de prueba gratuita.",
+        a: "Puedes probarlo con 3 traducciones gratuitas que se renuevan cada semana. La suscripción Pro quita el límite y los nuevos suscriptores tienen 3 días de prueba gratuita.",
       },
     ],
     related: ["traductor-de-voz", "responder-audio-en-otro-idioma", "idiomas-compatibles"],
@@ -209,7 +209,7 @@ export const esBatch7: LocalizedPage[] = [
             ["Traduce audios recibidos", "Sí", "Sí"],
             ["Respuesta en audio en su idioma", "Sí (voz en 55 idiomas)", "No, las respuestas se escriben"],
             ["Idiomas", "Traduce a más de 100", "Consulta su ficha de la App Store"],
-            ["Prueba gratuita", "3 días para nuevos suscriptores, más créditos gratis", "7 días (octubre de 2026)"],
+            ["Prueba gratuita", "3 días para nuevos suscriptores, más 3 traducciones gratis que se renuevan cada semana", "7 días (octubre de 2026)"],
           ],
         },
       },

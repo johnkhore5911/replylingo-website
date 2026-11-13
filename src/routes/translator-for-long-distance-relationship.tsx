@@ -133,7 +133,7 @@ const config: GuideConfig = {
     },
     {
       q: "Is it free?",
-      a: "ReplyLingo is free to start, with 3 translations included and no payment details needed. A Pro subscription removes the limit. The current price is shown in the app.",
+      a: "ReplyLingo is free to start, with 3 free translations, reset every week, and no payment details needed. A Pro subscription removes the limit. The current price is shown in the app.",
     },
     {
       q: "Is it private enough for personal messages?",

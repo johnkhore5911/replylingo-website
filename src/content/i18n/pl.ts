@@ -123,7 +123,7 @@ export const pl: LocalizedLanguage = {
         },
         {
           q: "Czy to jest darmowe?",
-          a: "Metoda ręczna jest darmowa, ale wolna. ReplyLingo jest darmowy na start, z 3 tłumaczeniami w zestawie, a dla częstych użytkowników ma subskrypcję Pro.",
+          a: "Metoda ręczna jest darmowa, ale wolna. ReplyLingo jest darmowy na start, z 3 darmowymi tłumaczeniami odnawianymi co tydzień, a dla częstych użytkowników ma subskrypcję Pro.",
         },
         {
           q: "Czy działa z wiadomościami z grup?",
@@ -271,7 +271,7 @@ export const pl: LocalizedLanguage = {
         },
         {
           q: "Czy jest darmowa aplikacja do tłumaczenia wiadomości głosowych?",
-          a: "Tak. ReplyLingo jest darmowa na start, z 3 tłumaczeniami w zestawie i bez zakładania konta. Subskrypcja Pro znosi limit.",
+          a: "Tak. ReplyLingo jest darmowa na start, z 3 darmowymi tłumaczeniami odnawianymi co tydzień i bez zakładania konta. Subskrypcja Pro znosi limit.",
         },
         {
           q: "Czy działa na iPhonie?",
@@ -347,7 +347,7 @@ export const pl: LocalizedLanguage = {
         },
         {
           q: "Czy to jest darmowe?",
-          a: "ReplyLingo jest darmowa na start, z 3 tłumaczeniami w zestawie. Subskrypcja Pro znosi limit.",
+          a: "ReplyLingo jest darmowa na start, z 3 darmowymi tłumaczeniami odnawianymi co tydzień. Subskrypcja Pro znosi limit.",
         },
       ],
       related: [
@@ -493,7 +493,7 @@ export const pl: LocalizedLanguage = {
         },
         {
           q: "Czy to jest darmowe?",
-          a: "ReplyLingo można zacząć używać za darmo: w zestawie są 3 tłumaczenia i nie trzeba podawać danych płatniczych. Subskrypcja Pro znosi limit. Aktualną cenę zobaczysz w aplikacji.",
+          a: "ReplyLingo można zacząć używać za darmo: są 3 darmowe tłumaczenia odnawiane co tydzień i nie trzeba podawać danych płatniczych. Subskrypcja Pro znosi limit. Aktualną cenę zobaczysz w aplikacji.",
         },
         {
           q: "Czy działa offline?",

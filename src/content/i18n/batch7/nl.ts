@@ -90,7 +90,7 @@ export const nlBatch7: LocalizedPage[] = [
       },
       {
         q: "Is het gratis?",
-        a: "Je kunt gratis beginnen met tegoed om te proberen. Het Pro-abonnement heft de limiet op en nieuwe abonnees krijgen 3 dagen gratis proef; de actuele prijs staat in de app.",
+        a: "Je kunt gratis beginnen met 3 gratis vertalingen die elke week worden aangevuld. Het Pro-abonnement heft de limiet op en nieuwe abonnees krijgen 3 dagen gratis proef; de actuele prijs staat in de app.",
       },
     ],
     related: ["spraakbericht-vertalen", "antwoorden-op-spraakbericht-in-andere-taal", "whatsapp-spraakbericht-vertalen"],
@@ -173,7 +173,7 @@ export const nlBatch7: LocalizedPage[] = [
       },
       {
         q: "Is het gratis?",
-        a: "Je kunt het proberen met gratis tegoed. Het Pro-abonnement heft de limiet op en nieuwe abonnees krijgen 3 dagen gratis proef.",
+        a: "Je kunt het proberen met 3 gratis vertalingen die elke week worden aangevuld. Het Pro-abonnement heft de limiet op en nieuwe abonnees krijgen 3 dagen gratis proef.",
       },
     ],
     related: ["spraakvertaler", "antwoorden-op-spraakbericht-in-andere-taal", "ondersteunde-talen"],
@@ -209,7 +209,7 @@ export const nlBatch7: LocalizedPage[] = [
             ["Vertaalt ontvangen spraakberichten", "Ja", "Ja"],
             ["Spraakantwoord in hun taal", "Ja (stem in 55 talen)", "Nee, antwoorden worden getypt"],
             ["Talen", "Vertaalt naar meer dan 100", "Zie de App Store-pagina"],
-            ["Gratis proef", "3 dagen voor nieuwe abonnees, plus gratis tegoed", "7 dagen (oktober 2026)"],
+            ["Gratis proef", "3 dagen voor nieuwe abonnees, plus 3 gratis vertalingen die elke week worden aangevuld", "7 dagen (oktober 2026)"],
           ],
         },
       },

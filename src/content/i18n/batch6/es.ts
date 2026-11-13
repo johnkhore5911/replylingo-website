@@ -8,10 +8,10 @@ export const esBatch6: LocalizedPage[] = [
     slug: "precios",
     enPath: "/pricing",
     navLabel: "Precios y prueba gratuita",
-    title: "Precios de ReplyLingo: créditos gratis y prueba de 3 días",
+    title: "ReplyLingo: 3 traducciones gratis por semana, prueba 3 días",
     description:
-      "ReplyLingo es gratis para empezar con 3 créditos. Pro tiene 3 días de prueba gratuita y plan mensual o anual. El precio varía según el país.",
-    h1: "Precios de ReplyLingo: créditos gratis, prueba gratuita y planes",
+      "ReplyLingo es gratis con 3 traducciones que se renuevan cada semana. Pro tiene 3 días de prueba y plan mensual o anual. Precio según el país.",
+    h1: "Precios de ReplyLingo: traducciones gratis, prueba gratuita y planes",
     subtitle:
       "Qué es gratis, qué añade Pro, cómo funciona la prueba de 3 días y cómo cancelar. Sin letra pequeña.",
     lastUpdated: "Última actualización: noviembre de 2026",
@@ -22,24 +22,22 @@ export const esBatch6: LocalizedPage[] = [
       {
         title: "La respuesta corta",
         paragraphs: [
-          "ReplyLingo es gratis para empezar: al instalarlo tienes 3 créditos gratuitos y no hace falta meter ninguna tarjeta. Si quieres seguir traduciendo sin límite, ReplyLingo Pro es una suscripción mensual o anual que empieza con 3 días de prueba gratuita si cumples los requisitos. El precio varía según el país y se muestra en la app antes de suscribirte.",
+          "ReplyLingo es gratis para empezar: al instalarlo tienes 3 traducciones gratuitas que se renuevan cada semana y no hace falta meter ninguna tarjeta. Si quieres seguir traduciendo sin límite, ReplyLingo Pro es una suscripción mensual o anual que empieza con 3 días de prueba gratuita si cumples los requisitos. El precio varía según el país y se muestra en la app antes de suscribirte.",
         ],
       },
       {
         title: "Qué es gratis",
         paragraphs: [
-          "Todo el mundo empieza con 3 créditos gratuitos. Son una bolsa única, no se renuevan cada mes, y puedes usarlos como invitado o con tu cuenta de Google o Apple.",
+          "Todo el mundo tiene 3 traducciones gratuitas que se renuevan cada semana, y puedes usarlas como invitado o con tu cuenta de Google o Apple.",
         ],
         bullets: [
-          "Un audio que compartes con ReplyLingo gasta medio crédito, así que con los créditos gratuitos puedes traducir hasta 6 audios.",
-          "Una respuesta que grabas gasta un crédito, porque se traduce y se lee en el idioma de la otra persona.",
-          "Los créditos gratuitos incluyen todo: detección del idioma, transcripción, traducción, traducción en voz alta y respuesta por voz.",
+          "Las traducciones gratuitas incluyen todo: detección del idioma, transcripción, traducción, traducción en voz alta y respuesta por voz.",
         ],
       },
       {
         title: "ReplyLingo Pro: prueba gratuita, plan mensual y plan anual",
         paragraphs: [
-          "Pro quita el límite de créditos para que traduzcas y respondas cuanto quieras. Hay dos planes, que cobran la App Store o Google Play:",
+          "Pro quita el límite para que traduzcas y respondas cuanto quieras. Hay dos planes, que cobran la App Store o Google Play:",
         ],
         bullets: [
           "Mensual: se cobra cada mes. Es lo más flexible si solo lo necesitas una temporada.",
@@ -68,14 +66,14 @@ export const esBatch6: LocalizedPage[] = [
       {
         title: "Gratis y Pro, de un vistazo",
         paragraphs: [
-          "Gratis: 3 créditos en total, sin datos de pago, con todas las funciones. Pro: sin límite de créditos, con 3 días de prueba si cumples los requisitos y después plan mensual o anual, que puedes cancelar cuando quieras en los ajustes de la tienda. En el plan gratuito, la respuesta que grabas termina con una breve etiqueta hablada de ReplyLingo; Pro la quita.",
+          "Gratis: 3 traducciones en total, sin datos de pago, con todas las funciones. Pro: sin límite, con 3 días de prueba si cumples los requisitos y después plan mensual o anual, que puedes cancelar cuando quieras en los ajustes de la tienda. En el plan gratuito, la respuesta que grabas termina con una breve etiqueta hablada de ReplyLingo; Pro la quita.",
         ],
       },
     ],
     faqs: [
       {
         q: "¿ReplyLingo es gratis?",
-        a: "Es gratis para empezar. Tienes 3 créditos gratuitos sin datos de pago, suficientes para probarlo con audios reales. Pro quita el límite.",
+        a: "Es gratis para empezar. Tienes 3 traducciones gratuitas que se renuevan cada semana sin datos de pago, suficientes para probarlo con audios reales. Pro quita el límite.",
       },
       {
         q: "¿Cuánto cuesta ReplyLingo Pro?",
@@ -90,8 +88,8 @@ export const esBatch6: LocalizedPage[] = [
         a: "El mensual va bien para una temporada corta o para probar. El anual compensa si lo usas con frecuencia, porque la app muestra un equivalente mensual más bajo y el ahorro frente al plan mensual.",
       },
       {
-        q: "¿Los créditos gratuitos caducan o se renuevan?",
-        a: "Son una bolsa única y no se renuevan. Cuando se acaban, la app te propone empezar Pro.",
+        q: "¿Las traducciones gratuitas caducan o se renuevan?",
+        a: "Se renuevan cada semana. Si las gastas antes de la renovación, la app te propone empezar Pro.",
       },
       {
         q: "¿Cómo cancelo la suscripción o la prueba?",
@@ -134,7 +132,7 @@ export const esBatch6: LocalizedPage[] = [
     },
     otherTitle: "Idiomas que no están en la lista",
     otherParagraphs: [
-      "La lista de arriba es la que puedes elegir en la app. Los audios que recibes se reconocen automáticamente y a veces pueden venir en otros idiomas o variedades regionales, pero no está garantizado: prueba con un audio real usando tus 3 créditos gratuitos antes de fiarte.",
+      "La lista de arriba es la que puedes elegir en la app. Los audios que recibes se reconocen automáticamente y a veces pueden venir en otros idiomas o variedades regionales, pero no está garantizado: prueba con un audio real usando tus 3 traducciones gratuitas que se renuevan cada semana antes de fiarte.",
       "Los menús y botones de la propia app están traducidos a 20 idiomas, un conjunto menor que el de los idiomas de voz de arriba.",
     ],
     faqs: [
@@ -177,7 +175,7 @@ export const esBatch6: LocalizedPage[] = [
       {
         title: "La respuesta corta",
         paragraphs: [
-          "ReplyLingo es una app para iPhone y Android que traduce audios: compartes el audio desde WhatsApp, Telegram u otra app y te lo transcribe, traduce y lee en voz alta en tu idioma; después traduce tu respuesta grabada al idioma de quien te escribió. Es gratis para empezar, con 3 créditos y sin datos de pago.",
+          "ReplyLingo es una app para iPhone y Android que traduce audios: compartes el audio desde WhatsApp, Telegram u otra app y te lo transcribe, traduce y lee en voz alta en tu idioma; después traduce tu respuesta grabada al idioma de quien te escribió. Es gratis para empezar, con 3 traducciones gratuitas que se renuevan cada semana y sin datos de pago.",
         ],
       },
       {
@@ -205,7 +203,7 @@ export const esBatch6: LocalizedPage[] = [
       },
       {
         q: "¿ReplyLingo es gratis?",
-        a: "Es gratis para empezar. Tienes 3 créditos sin datos de pago. Un audio que compartes gasta medio crédito y una respuesta que grabas, uno. Pro quita el límite.",
+        a: "Es gratis para empezar. Tienes 3 traducciones gratuitas que se renuevan cada semana sin datos de pago. Pro quita el límite.",
       },
       {
         q: "¿Hay prueba gratuita?",

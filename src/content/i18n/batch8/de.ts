@@ -59,7 +59,7 @@ const B: AppsBundle = {
     },
     {
       q: "Ist der Einstieg kostenlos?",
-      a: "Ja. Du startest mit 3 kostenlosen Credits, ohne Karte. Eine geteilte Sprachnachricht kostet einen halben Credit, eine aufgenommene Antwort einen; mit Pro entfällt das Limit.",
+      a: "Ja. Du startest mit 3 wöchentlich erneuerten kostenlosen Übersetzungen, ohne Karte; mit Pro entfällt das Limit.",
     },
   ],
   waLabel: "WhatsApp-Sprachnachricht übersetzen",

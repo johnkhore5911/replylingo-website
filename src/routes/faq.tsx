@@ -17,7 +17,7 @@ const config: GuideConfig = {
   published: "2026-11-02",
   modified: "2026-11-02",
   shortAnswer:
-    "ReplyLingo is a voice message translator for iPhone and Android. You share a voice note into it, from WhatsApp, Telegram or another app, and it transcribes, translates and reads it aloud in your language, then translates your recorded reply into the sender's language. It is free to start with 3 credits and needs no payment details.",
+    "ReplyLingo is a voice message translator for iPhone and Android. You share a voice note into it, from WhatsApp, Telegram or another app, and it transcribes, translates and reads it aloud in your language, then translates your recorded reply into the sender's language. It is free to start with 3 free translations, reset every week, and needs no payment details.",
   sections: [
     {
       title: "How to share a voice note into ReplyLingo",
@@ -55,7 +55,7 @@ const config: GuideConfig = {
     },
     {
       q: "Is ReplyLingo free?",
-      a: "It is free to start. You get 3 free credits with no payment details. A voice note you share costs half a credit and a reply you record costs one. Pro removes the limit.",
+      a: "It is free to start. You get 3 free translations, reset every week, with no payment details. Pro removes the limit.",
     },
     {
       q: "Is there a free trial?",

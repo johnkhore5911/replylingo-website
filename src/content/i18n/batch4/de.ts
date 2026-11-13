@@ -15,7 +15,7 @@ const steps = (lang: string, noun: string) => [
 const faqShared = [
   {
     q: "Kostet das etwas?",
-    a: "ReplyLingo ist kostenlos zum Starten, mit 3 enthaltenen Übersetzungen und ohne Zahlungsdaten. Eine geteilte Sprachnachricht kostet eine halbe Übersetzung, eine aufgenommene Antwort eine ganze. Ein Pro-Abo hebt das Limit auf. Den aktuellen Preis siehst du in der App.",
+    a: "ReplyLingo ist kostenlos zum Starten, mit 3 wöchentlich erneuerten kostenlosen Übersetzungen und ohne Zahlungsdaten. Ein Pro-Abo hebt das Limit auf. Den aktuellen Preis siehst du in der App.",
   },
   {
     q: "Wie lang darf die Sprachnachricht sein?",

@@ -620,7 +620,7 @@ export const ptBatch2: LocalizedPage[] = [
       },
       {
         q: "É grátis?",
-        a: "Você pode começar de graça, com 3 traduções incluídas. A assinatura Pro remove o limite.",
+        a: "Você pode começar de graça, com 3 traduções grátis que renovam toda semana. A assinatura Pro remove o limite.",
       },
       {
         q: "Funciona offline?",
@@ -712,7 +712,7 @@ export const ptBatch2: LocalizedPage[] = [
       },
       {
         q: "É grátis?",
-        a: "Você pode começar de graça, com 3 traduções incluídas. A assinatura Pro remove o limite.",
+        a: "Você pode começar de graça, com 3 traduções grátis que renovam toda semana. A assinatura Pro remove o limite.",
       },
     ],
     related: [
@@ -798,7 +798,7 @@ export const ptBatch2: LocalizedPage[] = [
       },
       {
         q: "É grátis?",
-        a: "Você pode começar de graça, com 3 traduções incluídas. A assinatura Pro remove o limite.",
+        a: "Você pode começar de graça, com 3 traduções grátis que renovam toda semana. A assinatura Pro remove o limite.",
       },
     ],
     related: [

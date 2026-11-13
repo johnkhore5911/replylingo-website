@@ -15,7 +15,7 @@ const steps = (lang: string) => [
 const faqShared = [
   {
     q: "¿Cuánto cuesta?",
-    a: "ReplyLingo es gratis para empezar, con 3 traducciones incluidas y sin datos de pago. Un audio que compartes cuesta media traducción y una respuesta que grabas, una entera. La suscripción Pro quita el límite. El precio actual se muestra en la app.",
+    a: "ReplyLingo es gratis para empezar, con 3 traducciones gratuitas que se renuevan cada semana y sin datos de pago. La suscripción Pro quita el límite. El precio actual se muestra en la app.",
   },
   {
     q: "¿Cuánto puede durar el audio?",

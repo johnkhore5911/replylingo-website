@@ -620,7 +620,7 @@ export const plBatch2: LocalizedPage[] = [
       },
       {
         q: "Czy to jest darmowe?",
-        a: "Można zacząć za darmo, z 3 tłumaczeniami w zestawie. Subskrypcja Pro znosi limit.",
+        a: "Można zacząć za darmo, z 3 darmowymi tłumaczeniami odnawianymi co tydzień. Subskrypcja Pro znosi limit.",
       },
       {
         q: "Czy działa offline?",
@@ -712,7 +712,7 @@ export const plBatch2: LocalizedPage[] = [
       },
       {
         q: "Czy to jest darmowe?",
-        a: "Można zacząć za darmo, z 3 tłumaczeniami w zestawie. Subskrypcja Pro znosi limit.",
+        a: "Można zacząć za darmo, z 3 darmowymi tłumaczeniami odnawianymi co tydzień. Subskrypcja Pro znosi limit.",
       },
     ],
     related: [
@@ -798,7 +798,7 @@ export const plBatch2: LocalizedPage[] = [
       },
       {
         q: "Czy to jest darmowe?",
-        a: "Można zacząć za darmo, z 3 tłumaczeniami w zestawie. Subskrypcja Pro znosi limit.",
+        a: "Można zacząć za darmo, z 3 darmowymi tłumaczeniami odnawianymi co tydzień. Subskrypcja Pro znosi limit.",
       },
     ],
     related: [

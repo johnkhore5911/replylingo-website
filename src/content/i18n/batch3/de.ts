@@ -116,7 +116,7 @@ export const deBatch3: LocalizedPage[] = [
       },
       {
         q: "Ist es kostenlos?",
-        a: "Du kannst gratis starten, mit 3 enthaltenen Übersetzungen. Das Pro-Abo hebt das Limit auf.",
+        a: "Du kannst gratis starten, mit 3 wöchentlich erneuerten kostenlosen Übersetzungen. Das Pro-Abo hebt das Limit auf.",
       },
     ],
     related: [

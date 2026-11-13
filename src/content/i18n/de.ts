@@ -125,7 +125,7 @@ export const de: LocalizedLanguage = {
         },
         {
           q: "Ist das kostenlos?",
-          a: "Der manuelle Weg ist kostenlos, aber langsam. ReplyLingo ist zum Start kostenlos, mit 3 enthaltenen Übersetzungen. Wer die App oft nutzt, kann ein Pro-Abo abschließen.",
+          a: "Der manuelle Weg ist kostenlos, aber langsam. ReplyLingo ist zum Start kostenlos, mit 3 wöchentlich erneuerten kostenlosen Übersetzungen. Wer die App oft nutzt, kann ein Pro-Abo abschließen.",
         },
         {
           q: "Funktioniert das auch bei Sprachnachrichten aus Gruppen?",
@@ -273,7 +273,7 @@ export const de: LocalizedLanguage = {
         },
         {
           q: "Gibt es eine kostenlose App zum Übersetzen von Sprachnachrichten?",
-          a: "Ja. ReplyLingo ist kostenlos zum Start, mit 3 enthaltenen Übersetzungen und ohne Konto. Das Pro-Abo hebt das Limit auf.",
+          a: "Ja. ReplyLingo ist kostenlos zum Start, mit 3 wöchentlich erneuerten kostenlosen Übersetzungen und ohne Konto. Das Pro-Abo hebt das Limit auf.",
         },
         {
           q: "Funktioniert das auf dem iPhone?",
@@ -349,7 +349,7 @@ export const de: LocalizedLanguage = {
         },
         {
           q: "Ist das kostenlos?",
-          a: "ReplyLingo ist kostenlos zum Start, mit 3 enthaltenen Übersetzungen. Das Pro-Abo hebt das Limit auf.",
+          a: "ReplyLingo ist kostenlos zum Start, mit 3 wöchentlich erneuerten kostenlosen Übersetzungen. Das Pro-Abo hebt das Limit auf.",
         },
       ],
       related: [
@@ -495,7 +495,7 @@ export const de: LocalizedLanguage = {
         },
         {
           q: "Ist es kostenlos?",
-          a: "ReplyLingo ist zum Start kostenlos, mit 3 enthaltenen Übersetzungen und ohne Zahlungsdaten. Ein Pro-Abo hebt das Limit auf. Den aktuellen Preis siehst du in der App.",
+          a: "ReplyLingo ist zum Start kostenlos, mit 3 wöchentlich erneuerten kostenlosen Übersetzungen und ohne Zahlungsdaten. Ein Pro-Abo hebt das Limit auf. Den aktuellen Preis siehst du in der App.",
         },
         {
           q: "Funktioniert es offline?",

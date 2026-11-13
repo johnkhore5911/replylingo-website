@@ -155,7 +155,7 @@ export const EN_APPS: AppsBundle = {
     },
     {
       q: "Is it free to start?",
-      a: "Yes. You start with 3 free credits and no card is needed. A voice message you share costs half a credit and a recorded reply costs one; the Pro plan removes the limit.",
+      a: "Yes. You start with 3 free translations, reset every week and no card is needed; the Pro plan removes the limit.",
     },
   ],
   waLabel: "How to translate a WhatsApp voice message",

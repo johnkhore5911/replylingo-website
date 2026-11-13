@@ -116,7 +116,7 @@ const config: GuideConfig = {
     },
     {
       q: "Is it free?",
-      a: "ReplyLingo is free to start with 3 translations included, no payment details needed. A voice note you share costs half a translation and a reply you record costs one. A Pro subscription removes the limit, and the current price is shown in the app.",
+      a: "ReplyLingo is free to start with 3 free translations, reset every week, no payment details needed. A Pro subscription removes the limit, and the current price is shown in the app.",
     },
   ],
   related: [

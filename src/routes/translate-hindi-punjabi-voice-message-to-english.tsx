@@ -180,7 +180,7 @@ const config: GuideConfig = {
     },
     {
       q: "Is it free, and does it work offline?",
-      a: "It is free to start with 3 translations included, and a Pro subscription removes the limit. Translating and recording need an internet connection, but you can open the History screen offline and listen to past translations, because the audio is cached on your device.",
+      a: "It is free to start with 3 free translations, reset every week, and a Pro subscription removes the limit. Translating and recording need an internet connection, but you can open the History screen offline and listen to past translations, because the audio is cached on your device.",
     },
     {
       q: "Is my voice data private?",

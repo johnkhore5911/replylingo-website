@@ -12,7 +12,7 @@ export const trBatch7: LocalizedPage[] = [
     navLabel: "Sesli çevirmen: sesli mesajları çevir, sesle yanıtla",
     title: "Sesli çevirmen: 100+ dilde sesli mesaj çevirisi",
     description:
-      "iPhone ve Android için sesli çevirmen: sesli mesajı kendi dilinize çevirir, yanıtınızı karşı tarafın dilinde sesle söyler. 100+ dil, ücretsiz kredi.",
+      "iPhone ve Android için sesli çevirmen: sesli mesajı dilinize çevirir, yanıtınızı karşı tarafın dilinde seslendirir. 100+ dil, haftada 3 ücretsiz çeviri.",
     h1: "Sesli çevirmen: sesli mesajı anlayın, onun dilinde yanıtlayın",
     subtitle:
       "Zaten aldığınız sesli mesajlar üzerinde çalışan bir sesli çevirmen: dinler, çevirir, sonucu sesli okur ve yanıtınızı karşı tarafın dilinde söyler.",
@@ -209,7 +209,7 @@ export const trBatch7: LocalizedPage[] = [
             ["Gelen sesli mesajları çevirir", "Evet", "Evet"],
             ["Karşı tarafın dilinde sesli yanıt", "Evet (55 dilde ses)", "Hayır, yanıtlar yazılır"],
             ["Diller", "100’den fazla dile çevirir", "App Store sayfasına bakın"],
-            ["Ücretsiz deneme", "Yeni abonelere 3 gün, ayrıca ücretsiz kredi", "7 gün (Ekim 2026)"],
+            ["Ücretsiz deneme", "Yeni abonelere 3 gün, ayrıca her hafta yenilenen 3 ücretsiz çeviri", "7 gün (Ekim 2026)"],
           ],
         },
       },

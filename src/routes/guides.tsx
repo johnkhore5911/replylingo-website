@@ -64,6 +64,11 @@ const guides = [
     body: "For employers, landlords, teachers and friends who get voice notes in Ukrainian or Russian.",
   },
   {
+    to: "/replylingo-vs-sayvo",
+    title: "ReplyLingo vs Sayvo",
+    body: "A fair side-by-side of two voice message translators: languages, voice replies, video and text, free plans and privacy.",
+  },
+  {
     to: "/best-whatsapp-voice-message-translator",
     title: "WhatsApp Voice Message Translator App",
     body: "ReplyLingo as a WhatsApp voice message translator: what it does, how to tell a real translator from a transcription tool, and 5 questions to ask before choosing one.",
@@ -236,7 +241,7 @@ const guides = [
   {
     to: "/pricing",
     title: "ReplyLingo Pricing and Free Trial",
-    body: "3 free credits, a 3-day free trial, monthly and yearly plans, and how to cancel. Prices vary by country and are shown in the app.",
+    body: "3 free translations, reset every week, a 3-day free trial, monthly and yearly plans, and how to cancel. Prices vary by country and are shown in the app.",
   },
   {
     to: "/languages",

@@ -87,7 +87,7 @@ const config: GuideConfig = {
       title: "Does it work for group chats and channels?",
       paragraphs: [
         "Yes. ReplyLingo only needs the audio file, so a voice message from a private chat, a group or a channel works the same way. If Telegram lets you forward or share the voice message, you can translate it.",
-        "In a busy group where several people send voice messages, translate only the ones you need. Each shared message is translated on its own, and uses part of your 3 free translations on the free plan.",
+        "In a busy group where several people send voice messages, translate only the ones you need. Each shared message is translated on its own, and uses part of your 3 free translations, reset every week, on the free plan.",
       ],
     },
     {
@@ -152,7 +152,7 @@ const config: GuideConfig = {
     },
     {
       q: "Is translating Telegram voice messages free?",
-      a: "ReplyLingo is free to start with 3 translations included. A Pro subscription removes the limit for people who translate voice messages often.",
+      a: "ReplyLingo is free to start with 3 free translations, reset every week. A Pro subscription removes the limit for people who translate voice messages often.",
     },
     {
       q: "Does it work offline?",

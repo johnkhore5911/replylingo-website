@@ -12,7 +12,7 @@ export const plBatch7: LocalizedPage[] = [
     navLabel: "Tłumacz głosowy: tłumacz głosówki i odpowiadaj głosem",
     title: "Tłumacz głosowy: aplikacja do głosówek w 100+ językach",
     description:
-      "Tłumacz głosowy na iPhone’a i Androida: tłumaczy głosówkę na Twój język i odpowiada głosem w jego języku. Ponad 100 języków, darmowe kredyty na próbę.",
+      "Tłumacz głosowy na iPhone’a i Androida: tłumaczy głosówkę na Twój język i odpowiada głosem w jego. Ponad 100 języków, 3 darmowe tłumaczenia co tydzień.",
     h1: "Tłumacz głosowy: zrozum głosówkę i odpowiedz w jej języku",
     subtitle:
       "Tłumacz głosowy działający na głosówkach, które i tak dostajesz: słucha, tłumaczy, czyta wynik na głos i wypowiada Twoją odpowiedź w języku rozmówcy.",
@@ -90,7 +90,7 @@ export const plBatch7: LocalizedPage[] = [
       },
       {
         q: "Czy jest za darmo?",
-        a: "Możesz zacząć za darmo z kredytami na próbę. Subskrypcja Pro znosi limit, a nowi subskrybenci mają 3 dni bezpłatnego okresu próbnego; aktualna cena jest widoczna w aplikacji.",
+        a: "Możesz zacząć za darmo z 3 darmowymi tłumaczeniami odnawianymi co tydzień. Subskrypcja Pro znosi limit, a nowi subskrybenci mają 3 dni bezpłatnego okresu próbnego; aktualna cena jest widoczna w aplikacji.",
       },
     ],
     related: ["jak-przetlumaczyc-wiadomosc-glosowa", "odpowiedz-na-wiadomosc-glosowa-w-innym-jezyku", "tlumaczenie-wiadomosci-glosowej-whatsapp"],
@@ -173,7 +173,7 @@ export const plBatch7: LocalizedPage[] = [
       },
       {
         q: "Czy to jest darmowe?",
-        a: "Możesz spróbować z darmowymi kredytami. Subskrypcja Pro znosi limit, a nowi subskrybenci mają 3 dni bezpłatnego okresu próbnego.",
+        a: "Możesz spróbować z 3 darmowymi tłumaczeniami odnawianymi co tydzień. Subskrypcja Pro znosi limit, a nowi subskrybenci mają 3 dni bezpłatnego okresu próbnego.",
       },
     ],
     related: ["tlumacz-glosowy", "odpowiedz-na-wiadomosc-glosowa-w-innym-jezyku", "obslugiwane-jezyki"],
@@ -209,7 +209,7 @@ export const plBatch7: LocalizedPage[] = [
             ["Tłumaczy otrzymane głosówki", "Tak", "Tak"],
             ["Odpowiedź głosowa w jego języku", "Tak (głos w 55 językach)", "Nie, odpowiedzi się wpisuje"],
             ["Języki", "Tłumaczy na ponad 100", "Zobacz stronę w App Store"],
-            ["Okres próbny", "3 dni dla nowych subskrybentów, plus darmowe kredyty", "7 dni (październik 2026)"],
+            ["Okres próbny", "3 dni dla nowych subskrybentów, plus 3 darmowe tłumaczenia odnawiane co tydzień", "7 dni (październik 2026)"],
           ],
         },
       },

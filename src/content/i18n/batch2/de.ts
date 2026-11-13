@@ -620,7 +620,7 @@ export const deBatch2: LocalizedPage[] = [
       },
       {
         q: "Ist das kostenlos?",
-        a: "Du kannst kostenlos starten, mit 3 enthaltenen Übersetzungen. Das Pro-Abo hebt das Limit auf.",
+        a: "Du kannst kostenlos starten, mit 3 wöchentlich erneuerten kostenlosen Übersetzungen. Das Pro-Abo hebt das Limit auf.",
       },
       {
         q: "Funktioniert es offline?",
@@ -712,7 +712,7 @@ export const deBatch2: LocalizedPage[] = [
       },
       {
         q: "Ist das kostenlos?",
-        a: "Du kannst kostenlos starten, mit 3 enthaltenen Übersetzungen. Das Pro-Abo hebt das Limit auf.",
+        a: "Du kannst kostenlos starten, mit 3 wöchentlich erneuerten kostenlosen Übersetzungen. Das Pro-Abo hebt das Limit auf.",
       },
     ],
     related: [
@@ -798,7 +798,7 @@ export const deBatch2: LocalizedPage[] = [
       },
       {
         q: "Ist das kostenlos?",
-        a: "Du kannst kostenlos starten, mit 3 enthaltenen Übersetzungen. Das Pro-Abo hebt das Limit auf.",
+        a: "Du kannst kostenlos starten, mit 3 wöchentlich erneuerten kostenlosen Übersetzungen. Das Pro-Abo hebt das Limit auf.",
       },
     ],
     related: [

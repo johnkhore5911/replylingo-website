@@ -186,7 +186,7 @@ export const deBatch1: LocalizedPage[] = [
       },
       {
         q: "Ist es kostenlos?",
-        a: "ReplyLingo ist kostenlos zum Starten, mit 3 enthaltenen Übersetzungen und ohne Zahlungsdaten. Ein Pro-Abo hebt das Limit auf. Den aktuellen Preis siehst du in der App.",
+        a: "ReplyLingo ist kostenlos zum Starten, mit 3 wöchentlich erneuerten kostenlosen Übersetzungen und ohne Zahlungsdaten. Ein Pro-Abo hebt das Limit auf. Den aktuellen Preis siehst du in der App.",
       },
       {
         q: "Welche Sprachen werden unterstützt?",
@@ -394,7 +394,7 @@ export const deBatch1: LocalizedPage[] = [
       },
       {
         q: "Ist es kostenlos?",
-        a: "ReplyLingo ist kostenlos zum Starten, mit 3 enthaltenen Übersetzungen und ohne Zahlungsdaten. Ein Pro-Abo hebt das Limit auf. Den aktuellen Preis siehst du in der App.",
+        a: "ReplyLingo ist kostenlos zum Starten, mit 3 wöchentlich erneuerten kostenlosen Übersetzungen und ohne Zahlungsdaten. Ein Pro-Abo hebt das Limit auf. Den aktuellen Preis siehst du in der App.",
       },
       {
         q: "Kann ich meine eigene Sprachnachricht vor dem Senden übersetzen?",

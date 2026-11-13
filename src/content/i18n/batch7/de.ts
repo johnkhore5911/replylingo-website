@@ -90,7 +90,7 @@ export const deBatch7: LocalizedPage[] = [
       },
       {
         q: "Ist die App kostenlos?",
-        a: "Sie können kostenlos mit Testguthaben starten. Das Pro-Abo hebt das Limit auf, und neue Abonnenten erhalten 3 Tage kostenlos; den aktuellen Preis zeigt die App an.",
+        a: "Sie können kostenlos mit 3 wöchentlich erneuerten kostenlosen Übersetzungen starten. Das Pro-Abo hebt das Limit auf, und neue Abonnenten erhalten 3 Tage kostenlos; den aktuellen Preis zeigt die App an.",
       },
     ],
     related: ["sprachnachricht-uebersetzen", "auf-sprachnachricht-in-anderer-sprache-antworten", "whatsapp-sprachnachricht-uebersetzen"],
@@ -173,7 +173,7 @@ export const deBatch7: LocalizedPage[] = [
       },
       {
         q: "Kostet das etwas?",
-        a: "Sie können mit kostenlosem Guthaben testen. Das Pro-Abo hebt das Limit auf, und neue Abonnenten haben 3 Tage kostenlos.",
+        a: "Sie können es mit 3 wöchentlich erneuerten kostenlosen Übersetzungen testen. Das Pro-Abo hebt das Limit auf, und neue Abonnenten haben 3 Tage kostenlos.",
       },
     ],
     related: ["sprachuebersetzer-app", "auf-sprachnachricht-in-anderer-sprache-antworten", "unterstuetzte-sprachen"],
@@ -209,7 +209,7 @@ export const deBatch7: LocalizedPage[] = [
             ["Übersetzt erhaltene Sprachnachrichten", "Ja", "Ja"],
             ["Sprachantwort in ihrer Sprache", "Ja (Stimme in 55 Sprachen)", "Nein, Antworten werden getippt"],
             ["Sprachen", "Übersetzt in über 100", "Siehe App-Store-Eintrag"],
-            ["Testphase", "3 Tage für neue Abonnenten, dazu Gratis-Guthaben", "7 Tage (Stand Oktober 2026)"],
+            ["Testphase", "3 Tage für neue Abonnenten, dazu 3 wöchentlich erneuerte kostenlose Übersetzungen", "7 Tage (Stand Oktober 2026)"],
           ],
         },
       },

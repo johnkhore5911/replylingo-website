@@ -186,7 +186,7 @@ export const ptBatch1: LocalizedPage[] = [
       },
       {
         q: "É gratuito?",
-        a: "O ReplyLingo é gratuito para começar, com 3 traduções incluídas e sem dados de pagamento. A assinatura Pro tira o limite. O preço atual aparece no app.",
+        a: "O ReplyLingo é gratuito para começar, com 3 traduções grátis que renovam toda semana e sem dados de pagamento. A assinatura Pro tira o limite. O preço atual aparece no app.",
       },
       {
         q: "Quais idiomas são aceitos?",
@@ -394,7 +394,7 @@ export const ptBatch1: LocalizedPage[] = [
       },
       {
         q: "É gratuito?",
-        a: "O ReplyLingo é gratuito para começar, com 3 traduções incluídas e sem dados de pagamento. A assinatura Pro tira o limite. O preço atual aparece no app.",
+        a: "O ReplyLingo é gratuito para começar, com 3 traduções grátis que renovam toda semana e sem dados de pagamento. A assinatura Pro tira o limite. O preço atual aparece no app.",
       },
       {
         q: "Posso traduzir meu próprio áudio antes de enviar?",

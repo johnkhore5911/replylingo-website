@@ -8,10 +8,10 @@ export const nlBatch6: LocalizedPage[] = [
     slug: "prijzen",
     enPath: "/pricing",
     navLabel: "Prijzen en gratis proefperiode",
-    title: "ReplyLingo prijzen: gratis tegoed en 3 dagen proberen",
+    title: "ReplyLingo: 3 gratis vertalingen per week, 3 dagen proef",
     description:
-      "ReplyLingo is gratis om te starten met 3 tegoeden. Pro begint met 3 dagen proefperiode, daarna maand- of jaarabonnement. Prijs verschilt per land.",
-    h1: "ReplyLingo prijzen: gratis tegoed, proefperiode en abonnementen",
+      "ReplyLingo is gratis: 3 vertalingen die elke week worden aangevuld. Pro begint met 3 dagen proef, daarna maand- of jaarabonnement.",
+    h1: "ReplyLingo prijzen: gratis vertalingen, proefperiode en abonnementen",
     subtitle:
       "Wat gratis is, wat Pro toevoegt, hoe de proefperiode van 3 dagen werkt en hoe je opzegt. Zonder addertjes.",
     lastUpdated: "Laatst bijgewerkt: november 2026",
@@ -22,18 +22,16 @@ export const nlBatch6: LocalizedPage[] = [
       {
         title: "Het korte antwoord",
         paragraphs: [
-          "ReplyLingo is gratis om te starten: je krijgt 3 gratis tegoeden en hoeft geen betaalgegevens in te voeren. Wil je daarna onbeperkt vertalen, dan is er ReplyLingo Pro, een maand- of jaarabonnement dat voor nieuwe abonnees die hiervoor in aanmerking komen begint met 3 dagen gratis proberen. De prijs verschilt per land en staat in de app voordat je je abonneert.",
+          "ReplyLingo is gratis om te starten: je krijgt 3 gratis vertalingen die elke week worden aangevuld en hoeft geen betaalgegevens in te voeren. Wil je daarna onbeperkt vertalen, dan is er ReplyLingo Pro, een maand- of jaarabonnement dat voor nieuwe abonnees die hiervoor in aanmerking komen begint met 3 dagen gratis proberen. De prijs verschilt per land en staat in de app voordat je je abonneert.",
         ],
       },
       {
         title: "Wat gratis is",
         paragraphs: [
-          "Iedereen begint met 3 gratis tegoeden. Dat is een eenmalige hoeveelheid die niet elke maand wordt aangevuld, en je kunt ze gebruiken als gast of met je Google- of Apple-account.",
+          "Iedereen heeft 3 gratis vertalingen die elke week worden aangevuld, en je kunt ze gebruiken als gast of met je Google- of Apple-account.",
         ],
         bullets: [
-          "Een spraakbericht dat je met ReplyLingo deelt kost een half tegoed, dus met het gratis tegoed vertaal je maximaal 6 spraakberichten.",
-          "Een antwoord dat je opneemt kost één tegoed, omdat het wordt vertaald en uitgesproken in de taal van de ander.",
-          "Het gratis tegoed omvat alles: taalherkenning, transcriptie, vertaling, uitgesproken vertaling en spraakantwoord.",
+          "De gratis vertalingen omvatten alles: taalherkenning, transcriptie, vertaling, uitgesproken vertaling en spraakantwoord.",
         ],
       },
       {
@@ -68,14 +66,14 @@ export const nlBatch6: LocalizedPage[] = [
       {
         title: "Gratis en Pro in één oogopslag",
         paragraphs: [
-          "Gratis: 3 tegoeden in totaal, geen betaalgegevens, alle functies. Pro: geen tegoedlimiet, 3 dagen proberen als je in aanmerking komt, daarna maand- of jaarabonnement dat je altijd kunt opzeggen in de winkelinstellingen. In het gratis abonnement eindigt een opgenomen antwoord met een korte gesproken ReplyLingo-tag; Pro haalt die weg.",
+          "Gratis: 3 vertalingen in totaal, geen betaalgegevens, alle functies. Pro: geen limiet, 3 dagen proberen als je in aanmerking komt, daarna maand- of jaarabonnement dat je altijd kunt opzeggen in de winkelinstellingen. In het gratis abonnement eindigt een opgenomen antwoord met een korte gesproken ReplyLingo-tag; Pro haalt die weg.",
         ],
       },
     ],
     faqs: [
       {
         q: "Is ReplyLingo gratis?",
-        a: "Om te starten wel: 3 gratis tegoeden zonder betaalgegevens, genoeg om het met echte spraakberichten te proberen. Pro haalt de limiet weg.",
+        a: "Om te starten wel: 3 gratis vertalingen die elke week worden aangevuld zonder betaalgegevens, genoeg om het met echte spraakberichten te proberen. Pro haalt de limiet weg.",
       },
       {
         q: "Wat kost ReplyLingo Pro?",
@@ -90,8 +88,8 @@ export const nlBatch6: LocalizedPage[] = [
         a: "Maandelijks past bij een korte periode of om te proberen. Jaarlijks loont bij regelmatig gebruik, want de app toont een lager maandbedrag en de besparing.",
       },
       {
-        q: "Vervalt het gratis tegoed of wordt het aangevuld?",
-        a: "Het is een eenmalige hoeveelheid en wordt niet aangevuld. Is het op, dan stelt de app Pro voor.",
+        q: "Vervallen de gratis vertalingen of worden ze aangevuld?",
+        a: "Ze worden elke week aangevuld. Zijn ze op voor de aanvulling, dan stelt de app Pro voor.",
       },
       {
         q: "Hoe zeg ik de proefperiode of het abonnement op?",
@@ -134,7 +132,7 @@ export const nlBatch6: LocalizedPage[] = [
     },
     otherTitle: "Talen die niet op de lijst staan",
     otherParagraphs: [
-      "De lijst hierboven is wat je in de app kunt kiezen. Ontvangen spraakberichten worden automatisch herkend en kunnen soms ook in andere talen of regionale varianten zijn, maar dat is niet gegarandeerd: test het met een echt bericht en je 3 gratis tegoeden voordat je erop vertrouwt.",
+      "De lijst hierboven is wat je in de app kunt kiezen. Ontvangen spraakberichten worden automatisch herkend en kunnen soms ook in andere talen of regionale varianten zijn, maar dat is niet gegarandeerd: test het met een echt bericht en je 3 gratis vertalingen die elke week worden aangevuld voordat je erop vertrouwt.",
       "De menu's en knoppen van de app zelf zijn vertaald in 20 talen, een kleinere set dan de spraaktalen hierboven.",
     ],
     faqs: [
@@ -177,7 +175,7 @@ export const nlBatch6: LocalizedPage[] = [
       {
         title: "Het korte antwoord",
         paragraphs: [
-          "ReplyLingo is een app voor iPhone en Android die spraakberichten vertaalt: je deelt het bericht vanuit WhatsApp, Telegram of een andere app, en het wordt getranscribeerd, vertaald en in jouw taal voorgelezen. Daarna vertaalt ReplyLingo je opgenomen antwoord naar de taal van de afzender. Het is gratis om te starten, met 3 tegoeden en zonder betaalgegevens.",
+          "ReplyLingo is een app voor iPhone en Android die spraakberichten vertaalt: je deelt het bericht vanuit WhatsApp, Telegram of een andere app, en het wordt getranscribeerd, vertaald en in jouw taal voorgelezen. Daarna vertaalt ReplyLingo je opgenomen antwoord naar de taal van de afzender. Het is gratis om te starten, met 3 gratis vertalingen die elke week worden aangevuld en zonder betaalgegevens.",
         ],
       },
       {
@@ -205,7 +203,7 @@ export const nlBatch6: LocalizedPage[] = [
       },
       {
         q: "Is ReplyLingo gratis?",
-        a: "Om te starten wel: 3 gratis tegoeden zonder betaalgegevens. Een gedeeld spraakbericht kost een half tegoed, een opgenomen antwoord één. Pro haalt de limiet weg.",
+        a: "Om te starten wel: 3 gratis vertalingen die elke week worden aangevuld zonder betaalgegevens. Pro haalt de limiet weg.",
       },
       {
         q: "Is er een gratis proefperiode?",

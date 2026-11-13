@@ -96,7 +96,7 @@ const config: GuideConfig = {
     {
       title: "Price and free plan",
       bullets: [
-        "Free to start: you get 3 free translations with no payment details. They are a one-time allowance and do not reset. A voice note you share costs half a translation and a reply you record costs one.",
+        "Free to start: you get 3 free translations, reset every week, with no payment details.",
         "On the free plan, a reply you record ends with a short spoken ReplyLingo tag. Pro removes it.",
         "Pro is a subscription, billed through the App Store or Google Play. It removes the free limit. The current price, and any free trial available to you, is shown in the app before you subscribe, and it can differ by country.",
         "You can cancel at any time in your App Store or Google Play subscription settings.",
@@ -137,7 +137,7 @@ const config: GuideConfig = {
     },
     {
       q: "Is ReplyLingo free?",
-      a: "It is free to start: you get 3 free translations with no payment details, and they do not reset. A voice note you share costs half a translation and a reply you record costs one. A Pro subscription removes the limit, and the current price is shown in the app.",
+      a: "It is free to start: you get 3 free translations, reset every week, with no payment details. A Pro subscription removes the limit, and the current price is shown in the app.",
     },
     {
       q: "Does ReplyLingo work with WhatsApp?",

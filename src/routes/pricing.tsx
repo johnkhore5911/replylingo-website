@@ -1,16 +1,17 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { absoluteUrl } from "../lib/site";
+import { softwareApplicationLd } from "../lib/appSchema";
 import { hreflangSet } from "../content/i18n";
 import { GuideTemplate, guideHead, type GuideConfig } from "../components/site/GuideTemplate";
 
 const config: GuideConfig = {
   path: "/pricing",
-  title: "ReplyLingo Pricing: Free Credits, Free Trial, Plans",
+  title: "ReplyLingo Pricing: 3 Free Translations, Free Trial, Plans",
   description:
-    "ReplyLingo is free to start with 3 credits. Pro has a 3-day free trial, then monthly or yearly. Prices vary by country and are shown in the app.",
+    "ReplyLingo is free: 3 free translations, reset every week. Pro has a 3-day free trial, then monthly or yearly. Prices vary by country.",
   breadcrumb: "Pricing",
   eyebrow: "Pricing",
-  heading: "ReplyLingo pricing: free credits, free trial, monthly and yearly plans",
+  heading: "ReplyLingo pricing: free translations, free trial, monthly and yearly plans",
   subtitle:
     "What is free, what Pro adds, how the 3-day trial works and how to cancel. No surprises.",
   lastUpdated: "Last updated: November 2026",
@@ -18,24 +19,22 @@ const config: GuideConfig = {
   published: "2026-11-02",
   modified: "2026-11-02",
   shortAnswer:
-    "ReplyLingo is free to start: every new user gets 3 free credits with no payment details needed. To keep translating after that, ReplyLingo Pro is a monthly or yearly subscription that starts with a 3-day free trial for eligible new subscribers. Prices vary by country and are shown in the app before you subscribe.",
+    "ReplyLingo is free to start: every new user gets 3 free translations, reset every week, with no payment details needed. To translate without a limit, ReplyLingo Pro is a monthly or yearly subscription that starts with a 3-day free trial for eligible new subscribers. Prices vary by country and are shown in the app before you subscribe.",
   sections: [
     {
       title: "What is free",
       paragraphs: [
-        "Everyone starts with 3 free credits. They are a one-time allowance for your device and do not reset each month, and you do not need to enter a card to use them. You can continue as a guest or sign in with Google or Apple.",
+        "Everyone gets 3 free translations, reset every week, and you do not need to enter a card to use them. You can continue as a guest or sign in with Google or Apple.",
       ],
       bullets: [
-        "A voice note you share into ReplyLingo costs half a credit, so the free credits cover up to 6 shared voice notes.",
-        "A reply you record costs one credit, because it is translated and spoken back in the other person's language.",
-        "Free credits include everything the app does: language detection, transcript, translation, spoken translation and the voice reply.",
+        "Free translations include everything the app does: language detection, transcript, translation, spoken translation and the voice reply.",
         "On the free plan, a reply you record ends with a short spoken ReplyLingo tag. Pro removes it.",
       ],
     },
     {
       title: "ReplyLingo Pro: free trial, monthly and yearly",
       paragraphs: [
-        "Pro removes the credit limit so you can translate and reply as often as you like. You choose between two plans, both billed by the App Store or Google Play:",
+        "Pro removes the limit so you can translate and reply as often as you like. You choose between two plans, both billed by the App Store or Google Play:",
       ],
       bullets: [
         "Monthly: billed every month. The most flexible option if you only need it for a while.",
@@ -72,9 +71,17 @@ const config: GuideConfig = {
     minWidth: "28rem",
     headers: ["", "Free", "Pro"],
     rows: [
-      ["Cost to start", "Free, no payment details", "3-day free trial if eligible, then monthly or yearly"],
-      ["Translations", "3 credits in total", "No credit limit"],
-      ["Voice reply in their language", "Yes (costs 1 credit), ends with a short spoken ReplyLingo tag", "Yes, without the tag"],
+      [
+        "Cost to start",
+        "Free, no payment details",
+        "3-day free trial if eligible, then monthly or yearly",
+      ],
+      ["Translations", "3 free translations, reset every week", "No limit"],
+      [
+        "Voice reply in their language",
+        "Yes, ends with a short spoken ReplyLingo tag",
+        "Yes, without the tag",
+      ],
       ["Languages and features", "All of them", "All of them"],
       ["Cancel", "Nothing to cancel", "Anytime in App Store or Google Play settings"],
     ],
@@ -83,7 +90,7 @@ const config: GuideConfig = {
   faqs: [
     {
       q: "Is ReplyLingo free?",
-      a: "It is free to start. You get 3 free credits with no payment details, enough to try it on real voice messages. Pro removes the limit.",
+      a: "It is free to start. You get 3 free translations, reset every week, with no payment details, enough to try it on real voice messages. Pro removes the limit.",
     },
     {
       q: "How much does ReplyLingo Pro cost?",
@@ -98,8 +105,8 @@ const config: GuideConfig = {
       a: "Monthly suits a short stay or a trial run. Yearly suits regular use, because the app shows a lower monthly equivalent and the saving compared with paying monthly.",
     },
     {
-      q: "Do the free credits expire or reset?",
-      a: "They are a one-time allowance and do not reset. When they are used up, the app asks you to start Pro.",
+      q: "Do the free translations reset?",
+      a: "They reset every week. If you use them up before the reset, the app asks you to start Pro.",
     },
     {
       q: "How do I cancel my subscription or trial?",
@@ -116,13 +123,20 @@ const config: GuideConfig = {
     { to: "/languages", label: "Supported languages" },
     { to: "/translate-whatsapp-voice-message", label: "How to translate a WhatsApp voice message" },
   ],
-  ctaTitle: "Start free with 3 credits",
+  ctaTitle: "Start free: 3 free translations, reset every week",
 };
 
 export const Route = createFileRoute("/pricing")({
   head: () => {
     const head = guideHead(config);
-    return { ...head, links: [...head.links, ...hreflangSet(absoluteUrl, config.path)] };
+    return {
+      ...head,
+      links: [...head.links, ...hreflangSet(absoluteUrl, config.path)],
+      scripts: [
+        ...head.scripts,
+        { type: "application/ld+json", children: JSON.stringify(softwareApplicationLd()) },
+      ],
+    };
   },
   component: () => <GuideTemplate config={config} />,
 });

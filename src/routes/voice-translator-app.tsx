@@ -117,7 +117,7 @@ const config: GuideConfig = {
     {
       title: "Free to try, and what happens next",
       paragraphs: [
-        "ReplyLingo starts free with credits you can use to try it, and no payment details are needed to start. A Pro subscription removes the limit, and new subscribers get a 3-day free trial. The current price is shown in the app before you subscribe.",
+        "ReplyLingo starts free with 3 free translations, reset every week, and no payment details are needed to start. A Pro subscription removes the limit, and new subscribers get a 3-day free trial. The current price is shown in the app before you subscribe.",
       ],
       links: [
         { to: "/pricing", label: "Pricing and the free trial" },
@@ -145,7 +145,7 @@ const config: GuideConfig = {
     },
     {
       q: "Is the voice translator free?",
-      a: "You can start free with credits to try it. A Pro subscription removes the limit, and new subscribers get a 3-day free trial.",
+      a: "You can start free with 3 free translations, reset every week. A Pro subscription removes the limit, and new subscribers get a 3-day free trial.",
     },
     {
       q: "Is my voice kept?",

@@ -109,7 +109,7 @@ const config: GuideConfig = {
     },
     {
       q: "Is it free?",
-      a: "You can try it free with credits. A Pro subscription removes the limit, and new subscribers get a 3-day free trial.",
+      a: "You can try it free with 3 free translations, reset every week. A Pro subscription removes the limit, and new subscribers get a 3-day free trial.",
     },
   ],
   related: [

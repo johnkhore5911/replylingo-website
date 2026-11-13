@@ -16,7 +16,7 @@ const steps = (lang: string) => [
 const faqShared = [
   {
     q: "Combien ça coûte ?",
-    a: "ReplyLingo est gratuit pour commencer, avec 3 traductions incluses et sans coordonnées de paiement. Un vocal partagé coûte une demi-traduction et une réponse enregistrée, une entière. L'abonnement Pro supprime la limite. Le prix actuel est affiché dans l'application.",
+    a: "ReplyLingo est gratuit pour commencer, avec 3 traductions gratuites renouvelées chaque semaine et sans coordonnées de paiement. L'abonnement Pro supprime la limite. Le prix actuel est affiché dans l'application.",
   },
   {
     q: "Quelle durée maximale pour le vocal ?",
@@ -80,7 +80,7 @@ export const frBatch4: LocalizedPage[] = [
         title: "Langues, limites et prix",
         bullets: [
           "Plus de 100 langues, détectées automatiquement. La réponse parlée est disponible dans 55 d'entre elles ; pour les autres, vous recevez le texte traduit.",
-          "Gratuit pour commencer : 3 traductions incluses, sans coordonnées de paiement. Un vocal partagé coûte une demi-traduction, une réponse enregistrée une entière. L'abonnement Pro supprime la limite.",
+          "Gratuit pour commencer : 3 traductions gratuites renouvelées chaque semaine, sans coordonnées de paiement. L'abonnement Pro supprime la limite.",
           "Il faut une connexion internet pour traduire ou enregistrer. L'historique reste consultable hors connexion.",
           "La voix de la réponse est générée par ordinateur : ce n'est pas un enregistrement de votre propre voix.",
         ],

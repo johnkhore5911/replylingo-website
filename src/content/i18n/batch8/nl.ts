@@ -59,7 +59,7 @@ const B: AppsBundle = {
     },
     {
       q: "Is beginnen gratis?",
-      a: "Ja. Je begint met 3 gratis credits, zonder creditcard. Een gedeeld spraakbericht kost een half credit en een opgenomen antwoord één; met Pro vervalt de limiet.",
+      a: "Ja. Je begint met 3 gratis vertalingen die elke week worden aangevuld, zonder creditcard; met Pro vervalt de limiet.",
     },
   ],
   waLabel: "Een WhatsApp-spraakbericht vertalen",

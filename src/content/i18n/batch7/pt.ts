@@ -12,7 +12,7 @@ export const ptBatch7: LocalizedPage[] = [
     navLabel: "Tradutor de voz: traduza áudios e responda falando",
     title: "Tradutor de voz: app para áudios em 100+ idiomas",
     description:
-      "Um tradutor de voz para iPhone e Android: traduz um áudio para o seu idioma e responde com voz no idioma dele. 100+ idiomas e créditos grátis para testar.",
+      "Tradutor de voz para iPhone e Android: traduz um áudio para o seu idioma e responde com voz no dele. 100+ idiomas, 3 traduções grátis por semana.",
     h1: "Tradutor de voz: entenda um áudio e responda no idioma dele",
     subtitle:
       "Um tradutor de voz que trabalha com os áudios que você já recebe: ele ouve, traduz, lê o resultado em voz alta e fala sua resposta no idioma da outra pessoa.",
@@ -90,7 +90,7 @@ export const ptBatch7: LocalizedPage[] = [
       },
       {
         q: "É grátis?",
-        a: "Você pode começar grátis, com créditos para testar. A assinatura Pro remove o limite e novos assinantes têm 3 dias de teste grátis; o preço atual aparece no app.",
+        a: "Você pode começar grátis, com 3 traduções grátis que renovam toda semana. A assinatura Pro remove o limite e novos assinantes têm 3 dias de teste grátis; o preço atual aparece no app.",
       },
     ],
     related: ["como-traduzir-um-audio", "responder-audio-em-outro-idioma", "traduzir-audio-whatsapp"],
@@ -173,7 +173,7 @@ export const ptBatch7: LocalizedPage[] = [
       },
       {
         q: "É grátis?",
-        a: "Você pode testar com créditos grátis. A assinatura Pro remove o limite e novos assinantes têm 3 dias de teste grátis.",
+        a: "Você pode testar com 3 traduções grátis que renovam toda semana. A assinatura Pro remove o limite e novos assinantes têm 3 dias de teste grátis.",
       },
     ],
     related: ["tradutor-de-voz", "responder-audio-em-outro-idioma", "idiomas-suportados"],
@@ -209,7 +209,7 @@ export const ptBatch7: LocalizedPage[] = [
             ["Traduz áudios recebidos", "Sim", "Sim"],
             ["Resposta em áudio no idioma dele", "Sim (voz em 55 idiomas)", "Não, as respostas são digitadas"],
             ["Idiomas", "Traduz para mais de 100", "Veja a página na App Store"],
-            ["Teste grátis", "3 dias para novos assinantes, mais créditos grátis", "7 dias (outubro de 2026)"],
+            ["Teste grátis", "3 dias para novos assinantes, mais 3 traduções grátis que renovam toda semana", "7 dias (outubro de 2026)"],
           ],
         },
       },

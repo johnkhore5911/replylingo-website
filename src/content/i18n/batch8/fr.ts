@@ -59,7 +59,7 @@ const B: AppsBundle = {
     },
     {
       q: "Est-ce gratuit pour commencer ?",
-      a: "Oui. Vous démarrez avec 3 crédits gratuits, sans carte bancaire. Un vocal partagé coûte un demi-crédit et une réponse enregistrée un crédit ; l'abonnement Pro lève la limite.",
+      a: "Oui. Vous démarrez avec 3 traductions gratuites renouvelées chaque semaine, sans carte bancaire ; l'abonnement Pro lève la limite.",
     },
   ],
   waLabel: "Comment traduire un message vocal WhatsApp",

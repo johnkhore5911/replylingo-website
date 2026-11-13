@@ -620,7 +620,7 @@ export const esBatch2: LocalizedPage[] = [
       },
       {
         q: "¿Es gratis?",
-        a: "Puedes empezar gratis, con 3 traducciones incluidas. La suscripción Pro quita el límite.",
+        a: "Puedes empezar gratis, con 3 traducciones gratuitas que se renuevan cada semana. La suscripción Pro quita el límite.",
       },
       {
         q: "¿Funciona sin conexión?",
@@ -712,7 +712,7 @@ export const esBatch2: LocalizedPage[] = [
       },
       {
         q: "¿Es gratis?",
-        a: "Puedes empezar gratis, con 3 traducciones incluidas. La suscripción Pro quita el límite.",
+        a: "Puedes empezar gratis, con 3 traducciones gratuitas que se renuevan cada semana. La suscripción Pro quita el límite.",
       },
     ],
     related: [
@@ -798,7 +798,7 @@ export const esBatch2: LocalizedPage[] = [
       },
       {
         q: "¿Es gratis?",
-        a: "Puedes empezar gratis, con 3 traducciones incluidas. La suscripción Pro quita el límite.",
+        a: "Puedes empezar gratis, con 3 traducciones gratuitas que se renuevan cada semana. La suscripción Pro quita el límite.",
       },
     ],
     related: [

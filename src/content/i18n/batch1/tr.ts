@@ -186,7 +186,7 @@ export const trBatch1: LocalizedPage[] = [
       },
       {
         q: "Ücretsiz mi?",
-        a: "ReplyLingo ile başlamak ücretsizdir; 3 çeviri hakkı vardır ve ödeme bilgisi gerekmez. Pro abonelik sınırı kaldırır. Güncel fiyat uygulamada görünür.",
+        a: "ReplyLingo ile başlamak ücretsizdir; her hafta yenilenen 3 çeviri hakkı vardır ve ödeme bilgisi gerekmez. Pro abonelik sınırı kaldırır. Güncel fiyat uygulamada görünür.",
       },
       {
         q: "Hangi diller destekleniyor?",
@@ -394,7 +394,7 @@ export const trBatch1: LocalizedPage[] = [
       },
       {
         q: "Ücretsiz mi?",
-        a: "ReplyLingo ile başlamak ücretsizdir; 3 çeviri hakkı vardır ve ödeme bilgisi gerekmez. Pro abonelik sınırı kaldırır. Güncel fiyat uygulamada görünür.",
+        a: "ReplyLingo ile başlamak ücretsizdir; her hafta yenilenen 3 çeviri hakkı vardır ve ödeme bilgisi gerekmez. Pro abonelik sınırı kaldırır. Güncel fiyat uygulamada görünür.",
       },
       {
         q: "Kendi sesli mesajımı göndermeden önce çevirebilir miyim?",

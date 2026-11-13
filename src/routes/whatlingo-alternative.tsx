@@ -42,7 +42,7 @@ const config: GuideConfig = {
           ["Languages", "Translates into 100+", "See its App Store listing"],
           [
             "Free trial",
-            "3 days for new subscribers, plus free credits to try",
+            "3 days for new subscribers, plus 3 free translations, reset every week",
             "7 days (as of October 2026)",
           ],
         ],

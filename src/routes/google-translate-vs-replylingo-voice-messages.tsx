@@ -73,7 +73,7 @@ const config: GuideConfig = {
           ["Spoken translation", "For text and live speech", "Yes, for the voice message"],
           ["Voice reply in the sender's language", "No", "Yes, as a voice message to send back"],
           ["Live conversation between two people", "Yes", "No, built for recorded messages"],
-          ["Price", "Free", "3 free translations, then a Pro subscription"],
+          ["Price", "Free", "3 free translations, reset every week; Pro removes the limit"],
         ],
       },
     },
@@ -85,7 +85,7 @@ const config: GuideConfig = {
         "Both: many people keep Google Translate for text and use ReplyLingo for voice notes.",
       ],
       paragraphs: [
-        "ReplyLingo is not free forever. You get 3 free translations to try it, and after that you need a Pro subscription. If you only get a voice note once in a while and can follow some of the language, the manual route of writing out what you hear and pasting it into Google Translate costs nothing.",
+        "ReplyLingo's free plan is limited: you get 3 free translations, reset every week, and a Pro subscription removes the limit. If you only get a voice note once in a while and can follow some of the language, the manual route of writing out what you hear and pasting it into Google Translate costs nothing.",
       ],
       links: [
         { to: "/free-voice-message-translator-app", label: "Free ways to translate a voice message" },
@@ -105,7 +105,7 @@ const config: GuideConfig = {
     },
     {
       q: "Is ReplyLingo free like Google Translate?",
-      a: "Not entirely. ReplyLingo gives you 3 free translations, then needs a Pro subscription to continue. Google Translate is free.",
+      a: "Not entirely. ReplyLingo gives you 3 free translations, reset every week, and a Pro subscription removes the limit. Google Translate is free.",
     },
     {
       q: "Can I reply by voice with Google Translate?",

@@ -59,7 +59,7 @@ const B: AppsBundle = {
     },
     {
       q: "¿Es gratis para empezar?",
-      a: "Sí. Empiezas con 3 créditos gratis y sin tarjeta. Un audio que compartes cuesta medio crédito y una respuesta grabada, uno; el plan Pro quita el límite.",
+      a: "Sí. Empiezas con 3 traducciones gratis que se renuevan cada semana y sin tarjeta; el plan Pro quita el límite.",
     },
   ],
   waLabel: "Cómo traducir un audio de WhatsApp",

@@ -111,7 +111,7 @@ const config: GuideConfig = {
     },
     {
       q: "Is it free?",
-      a: "ReplyLingo is free to start with 3 translations included. A Pro subscription removes the limit.",
+      a: "ReplyLingo is free to start with 3 free translations, reset every week. A Pro subscription removes the limit.",
     },
   ],
   related: [

@@ -620,7 +620,7 @@ export const trBatch2: LocalizedPage[] = [
       },
       {
         q: "Ücretsiz mi?",
-        a: "Ücretsiz başlayabilirsiniz; 3 çeviri hakkı var. Pro aboneliği sınırı kaldırır.",
+        a: "Ücretsiz başlayabilirsiniz; her hafta yenilenen 3 çeviri hakkı var. Pro aboneliği sınırı kaldırır.",
       },
       {
         q: "Çevrimdışı çalışır mı?",
@@ -712,7 +712,7 @@ export const trBatch2: LocalizedPage[] = [
       },
       {
         q: "Ücretsiz mi?",
-        a: "Ücretsiz başlayabilirsiniz; 3 çeviri hakkı var. Pro aboneliği sınırı kaldırır.",
+        a: "Ücretsiz başlayabilirsiniz; her hafta yenilenen 3 çeviri hakkı var. Pro aboneliği sınırı kaldırır.",
       },
     ],
     related: [
@@ -798,7 +798,7 @@ export const trBatch2: LocalizedPage[] = [
       },
       {
         q: "Ücretsiz mi?",
-        a: "Ücretsiz başlayabilirsiniz; 3 çeviri hakkı var. Pro aboneliği sınırı kaldırır.",
+        a: "Ücretsiz başlayabilirsiniz; her hafta yenilenen 3 çeviri hakkı var. Pro aboneliği sınırı kaldırır.",
       },
     ],
     related: [

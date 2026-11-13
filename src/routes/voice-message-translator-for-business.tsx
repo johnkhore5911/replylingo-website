@@ -188,7 +188,7 @@ const config: GuideConfig = {
     },
     {
       q: "Is it free for business use?",
-      a: "ReplyLingo is free to start with 3 translations included. If you handle voice messages all day, a Pro subscription removes the limit.",
+      a: "ReplyLingo is free to start with 3 free translations, reset every week. If you handle voice messages all day, a Pro subscription removes the limit.",
     },
     {
       q: "Is my customers' voice data private?",

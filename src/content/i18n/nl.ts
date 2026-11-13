@@ -125,7 +125,7 @@ export const nl: LocalizedLanguage = {
         },
         {
           q: "Is het gratis?",
-          a: "De handmatige manier is gratis maar traag. ReplyLingo is gratis om te starten, met 3 vertalingen inbegrepen, en heeft een Pro-abonnement voor wie het vaak gebruikt.",
+          a: "De handmatige manier is gratis maar traag. ReplyLingo is gratis om te starten, met 3 gratis vertalingen die elke week worden aangevuld, en heeft een Pro-abonnement voor wie het vaak gebruikt.",
         },
         {
           q: "Werkt het ook met spraakberichten uit groepen?",
@@ -273,7 +273,7 @@ export const nl: LocalizedLanguage = {
         },
         {
           q: "Is er een gratis app om spraakberichten te vertalen?",
-          a: "Ja. ReplyLingo is gratis om mee te beginnen, met 3 vertalingen inbegrepen en zonder account. Met Pro vervalt de limiet.",
+          a: "Ja. ReplyLingo is gratis om mee te beginnen, met 3 gratis vertalingen die elke week worden aangevuld en zonder account. Met Pro vervalt de limiet.",
         },
         {
           q: "Werkt het op de iPhone?",
@@ -428,7 +428,7 @@ export const nl: LocalizedLanguage = {
         },
         {
           q: "Is het gratis?",
-          a: "ReplyLingo is gratis om mee te beginnen, met 3 vertalingen inbegrepen en zonder betaalgegevens. Met een Pro-abonnement vervalt de limiet. De actuele prijs zie je in de app.",
+          a: "ReplyLingo is gratis om mee te beginnen, met 3 gratis vertalingen die elke week worden aangevuld en zonder betaalgegevens. Met een Pro-abonnement vervalt de limiet. De actuele prijs zie je in de app.",
         },
         {
           q: "Werkt het offline?",

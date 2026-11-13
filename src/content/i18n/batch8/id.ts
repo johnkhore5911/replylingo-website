@@ -16,7 +16,7 @@ const STEPS = [
 
 const FAQ_PRICE = {
   q: "Berapa harga ReplyLingo?",
-  a: "Kamu bisa mulai gratis: ada 3 kredit gratis tanpa data kartu. Pesan suara yang kamu bagikan memakai setengah kredit, dan balasan yang kamu rekam memakai satu kredit. Paket Pro menghilangkan batas itu; harganya berbeda tiap negara dan ditampilkan di aplikasi sebelum berlangganan, dengan masa percobaan gratis 3 hari untuk pelanggan baru.",
+  a: "Kamu bisa mulai gratis: ada 3 terjemahan gratis yang di-reset setiap minggu tanpa data kartu. Paket Pro menghilangkan batas itu; harganya berbeda tiap negara dan ditampilkan di aplikasi sebelum berlangganan, dengan masa percobaan gratis 3 hari untuk pelanggan baru.",
 };
 
 const FAQ_LENGTH = {
@@ -61,7 +61,7 @@ export const id: LocalizedLanguage = coreLanguage({
     {
       title: "Yang perlu kamu tahu di awal",
       bullets: [
-        "Gratis untuk mulai: 3 kredit gratis, tanpa data kartu.",
+        "Gratis untuk mulai: 3 terjemahan gratis yang di-reset setiap minggu, tanpa data kartu.",
         "Aplikasi untuk iPhone dan Android; bisa langsung dipakai sebagai tamu.",
         "Tampilan aplikasi tersedia dalam bahasa Indonesia.",
         "Menerjemahkan ke 100+ bahasa, dengan balasan suara di 55 bahasa.",
@@ -245,7 +245,7 @@ export const id: LocalizedLanguage = coreLanguage({
         },
         {
           q: "Adakah aplikasi gratis untuk menerjemahkan pesan suara WhatsApp?",
-          a: "Ada. ReplyLingo gratis untuk mulai: 3 kredit gratis tanpa kartu dan tanpa daftar. Paket Pro menghilangkan batasnya.",
+          a: "Ada. ReplyLingo gratis untuk mulai: 3 terjemahan gratis yang di-reset setiap minggu tanpa kartu dan tanpa daftar. Paket Pro menghilangkan batasnya.",
         },
         {
           q: "Apakah WhatsApp menerjemahkan pesan suara sendiri?",

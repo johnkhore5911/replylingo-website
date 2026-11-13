@@ -15,7 +15,7 @@ const steps = (lang: string, noun: string) => [
 const faqShared = [
   {
     q: "Wat kost het?",
-    a: "ReplyLingo is gratis om te starten, met 3 vertalingen inbegrepen en zonder betaalgegevens. Een gedeeld spraakbericht kost een halve vertaling, een opgenomen antwoord een hele. Met een Pro-abonnement vervalt het limiet. De actuele prijs zie je in de app.",
+    a: "ReplyLingo is gratis om te starten, met 3 gratis vertalingen die elke week worden aangevuld en zonder betaalgegevens. Met een Pro-abonnement vervalt het limiet. De actuele prijs zie je in de app.",
   },
   {
     q: "Hoe lang mag het spraakbericht zijn?",

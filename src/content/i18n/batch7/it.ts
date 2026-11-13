@@ -12,7 +12,7 @@ export const itBatch7: LocalizedPage[] = [
     navLabel: "Traduttore vocale: traduci i vocali e rispondi a voce",
     title: "Traduttore vocale: app per vocali in 100+ lingue",
     description:
-      "Un traduttore vocale per iPhone e Android: traduce un messaggio vocale nella tua lingua e risponde a voce nella sua. 100+ lingue, crediti gratis.",
+      "Traduttore vocale per iPhone e Android: traduce un vocale nella tua lingua e risponde a voce nella sua. 100+ lingue, 3 traduzioni gratuite a settimana.",
     h1: "Traduttore vocale: capisci un vocale e rispondi nella sua lingua",
     subtitle:
       "Un traduttore vocale che lavora sui vocali che ricevi già: ascolta, traduce, legge il risultato ad alta voce e pronuncia la tua risposta nella lingua dell’altro.",
@@ -90,7 +90,7 @@ export const itBatch7: LocalizedPage[] = [
       },
       {
         q: "È gratis?",
-        a: "Puoi iniziare gratis con crediti per provare. L’abbonamento Pro toglie il limite e i nuovi abbonati hanno 3 giorni di prova gratuita; il prezzo attuale è mostrato nell’app.",
+        a: "Puoi iniziare gratis con 3 traduzioni gratuite che si rinnovano ogni settimana. L’abbonamento Pro toglie il limite e i nuovi abbonati hanno 3 giorni di prova gratuita; il prezzo attuale è mostrato nell’app.",
       },
     ],
     related: ["come-tradurre-un-messaggio-vocale", "rispondere-a-un-vocale-in-un-altra-lingua", "tradurre-messaggio-vocale-whatsapp"],
@@ -173,7 +173,7 @@ export const itBatch7: LocalizedPage[] = [
       },
       {
         q: "È gratis?",
-        a: "Puoi provarlo con crediti gratuiti. L’abbonamento Pro toglie il limite e i nuovi abbonati hanno 3 giorni di prova gratuita.",
+        a: "Puoi provarlo con 3 traduzioni gratuite che si rinnovano ogni settimana. L’abbonamento Pro toglie il limite e i nuovi abbonati hanno 3 giorni di prova gratuita.",
       },
     ],
     related: ["traduttore-vocale", "rispondere-a-un-vocale-in-un-altra-lingua", "lingue-supportate"],
@@ -209,7 +209,7 @@ export const itBatch7: LocalizedPage[] = [
             ["Traduce i vocali ricevuti", "Sì", "Sì"],
             ["Risposta vocale nella sua lingua", "Sì (voce in 55 lingue)", "No, le risposte si scrivono"],
             ["Lingue", "Traduce in oltre 100", "Vedi la scheda su App Store"],
-            ["Prova gratuita", "3 giorni per i nuovi abbonati, più crediti gratis", "7 giorni (ottobre 2026)"],
+            ["Prova gratuita", "3 giorni per i nuovi abbonati, più 3 traduzioni gratuite che si rinnovano ogni settimana", "7 giorni (ottobre 2026)"],
           ],
         },
       },

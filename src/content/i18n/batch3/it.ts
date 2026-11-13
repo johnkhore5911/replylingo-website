@@ -115,7 +115,7 @@ export const itBatch3: LocalizedPage[] = [
       },
       {
         q: "È gratis?",
-        a: "Si può iniziare gratis, con 3 traduzioni incluse. L'abbonamento Pro toglie il limite.",
+        a: "Si può iniziare gratis, con 3 traduzioni gratuite che si rinnovano ogni settimana. L'abbonamento Pro toglie il limite.",
       },
     ],
     related: [

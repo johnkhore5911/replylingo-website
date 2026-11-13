@@ -123,7 +123,7 @@ export const tr: LocalizedLanguage = {
         },
         {
           q: "Ücretsiz mi?",
-          a: "Elle yöntem ücretsizdir ama yavaştır. ReplyLingo ücretsiz başlar, 3 çeviri hakkı vardır; sık kullananlar için Pro abonelik sunar.",
+          a: "Elle yöntem ücretsizdir ama yavaştır. ReplyLingo ücretsiz başlar, her hafta yenilenen 3 çeviri hakkı vardır; sık kullananlar için Pro abonelik sunar.",
         },
         {
           q: "Grup sohbetlerindeki sesli mesajlarla da çalışır mı?",
@@ -271,7 +271,7 @@ export const tr: LocalizedLanguage = {
         },
         {
           q: "Sesli mesaj çevirmek için ücretsiz bir uygulama var mı?",
-          a: "Evet. ReplyLingo ücretsiz başlanır; 3 çeviri hakkı vardır ve hesap açman gerekmez. Pro abonelik sınırı kaldırır.",
+          a: "Evet. ReplyLingo ücretsiz başlanır; her hafta yenilenen 3 çeviri hakkı vardır ve hesap açman gerekmez. Pro abonelik sınırı kaldırır.",
         },
         {
           q: "iPhone'da çalışıyor mu?",
@@ -426,7 +426,7 @@ export const tr: LocalizedLanguage = {
         },
         {
           q: "Ücretsiz mi?",
-          a: "ReplyLingo ile ücretsiz başlayabilirsiniz: 3 çeviri hakkı vardır ve ödeme bilgisi gerekmez. Pro abonelik sınırı kaldırır. Güncel fiyat uygulamada gösterilir.",
+          a: "ReplyLingo ile ücretsiz başlayabilirsiniz: her hafta yenilenen 3 çeviri hakkı vardır ve ödeme bilgisi gerekmez. Pro abonelik sınırı kaldırır. Güncel fiyat uygulamada gösterilir.",
         },
         {
           q: "Çevrimdışı çalışır mı?",

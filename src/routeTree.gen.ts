@@ -25,6 +25,7 @@ import { Route as MultilingualVoicemailGreetingRouteImport } from './routes/mult
 import { Route as PricingRouteImport } from './routes/pricing'
 import { Route as PrivacyRouteImport } from './routes/privacy'
 import { Route as ReplyToVoiceMessageInAnotherLanguageRouteImport } from './routes/reply-to-voice-message-in-another-language'
+import { Route as ReplylingoVsSayvoRouteImport } from './routes/replylingo-vs-sayvo'
 import { Route as ReplylingoVsWhatlingoVsTranscriberForWhatsappRouteImport } from './routes/replylingo-vs-whatlingo-vs-transcriber-for-whatsapp'
 import { Route as SupportRouteImport } from './routes/support'
 import { Route as TermsRouteImport } from './routes/terms'
@@ -177,6 +178,11 @@ const ReplyToVoiceMessageInAnotherLanguageRoute =
     path: '/reply-to-voice-message-in-another-language',
     getParentRoute: () => rootRouteImport,
   } as any)
+const ReplylingoVsSayvoRoute = ReplylingoVsSayvoRouteImport.update({
+  id: '/replylingo-vs-sayvo',
+  path: '/replylingo-vs-sayvo',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ReplylingoVsWhatlingoVsTranscriberForWhatsappRoute =
   ReplylingoVsWhatlingoVsTranscriberForWhatsappRouteImport.update({
     id: '/replylingo-vs-whatlingo-vs-transcriber-for-whatsapp',
@@ -557,6 +563,7 @@ export interface FileRoutesByFullPath {
   '/pricing': typeof PricingRoute
   '/privacy': typeof PrivacyRoute
   '/reply-to-voice-message-in-another-language': typeof ReplyToVoiceMessageInAnotherLanguageRoute
+  '/replylingo-vs-sayvo': typeof ReplylingoVsSayvoRoute
   '/replylingo-vs-whatlingo-vs-transcriber-for-whatsapp': typeof ReplylingoVsWhatlingoVsTranscriberForWhatsappRoute
   '/support': typeof SupportRoute
   '/terms': typeof TermsRoute
@@ -637,6 +644,7 @@ export interface FileRoutesByTo {
   '/pricing': typeof PricingRoute
   '/privacy': typeof PrivacyRoute
   '/reply-to-voice-message-in-another-language': typeof ReplyToVoiceMessageInAnotherLanguageRoute
+  '/replylingo-vs-sayvo': typeof ReplylingoVsSayvoRoute
   '/replylingo-vs-whatlingo-vs-transcriber-for-whatsapp': typeof ReplylingoVsWhatlingoVsTranscriberForWhatsappRoute
   '/support': typeof SupportRoute
   '/terms': typeof TermsRoute
@@ -718,6 +726,7 @@ export interface FileRoutesById {
   '/pricing': typeof PricingRoute
   '/privacy': typeof PrivacyRoute
   '/reply-to-voice-message-in-another-language': typeof ReplyToVoiceMessageInAnotherLanguageRoute
+  '/replylingo-vs-sayvo': typeof ReplylingoVsSayvoRoute
   '/replylingo-vs-whatlingo-vs-transcriber-for-whatsapp': typeof ReplylingoVsWhatlingoVsTranscriberForWhatsappRoute
   '/support': typeof SupportRoute
   '/terms': typeof TermsRoute
@@ -800,6 +809,7 @@ export interface FileRouteTypes {
     | '/pricing'
     | '/privacy'
     | '/reply-to-voice-message-in-another-language'
+    | '/replylingo-vs-sayvo'
     | '/replylingo-vs-whatlingo-vs-transcriber-for-whatsapp'
     | '/support'
     | '/terms'
@@ -880,6 +890,7 @@ export interface FileRouteTypes {
     | '/pricing'
     | '/privacy'
     | '/reply-to-voice-message-in-another-language'
+    | '/replylingo-vs-sayvo'
     | '/replylingo-vs-whatlingo-vs-transcriber-for-whatsapp'
     | '/support'
     | '/terms'
@@ -960,6 +971,7 @@ export interface FileRouteTypes {
     | '/pricing'
     | '/privacy'
     | '/reply-to-voice-message-in-another-language'
+    | '/replylingo-vs-sayvo'
     | '/replylingo-vs-whatlingo-vs-transcriber-for-whatsapp'
     | '/support'
     | '/terms'
@@ -1041,6 +1053,7 @@ export interface RootRouteChildren {
   PricingRoute: typeof PricingRoute
   PrivacyRoute: typeof PrivacyRoute
   ReplyToVoiceMessageInAnotherLanguageRoute: typeof ReplyToVoiceMessageInAnotherLanguageRoute
+  ReplylingoVsSayvoRoute: typeof ReplylingoVsSayvoRoute
   ReplylingoVsWhatlingoVsTranscriberForWhatsappRoute: typeof ReplylingoVsWhatlingoVsTranscriberForWhatsappRoute
   SupportRoute: typeof SupportRoute
   TermsRoute: typeof TermsRoute
@@ -1217,6 +1230,13 @@ declare module '@tanstack/react-router' {
       path: '/reply-to-voice-message-in-another-language'
       fullPath: '/reply-to-voice-message-in-another-language'
       preLoaderRoute: typeof ReplyToVoiceMessageInAnotherLanguageRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/replylingo-vs-sayvo': {
+      id: '/replylingo-vs-sayvo'
+      path: '/replylingo-vs-sayvo'
+      fullPath: '/replylingo-vs-sayvo'
+      preLoaderRoute: typeof ReplylingoVsSayvoRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/replylingo-vs-whatlingo-vs-transcriber-for-whatsapp': {
@@ -1678,6 +1698,7 @@ const rootRouteChildren: RootRouteChildren = {
   PrivacyRoute: PrivacyRoute,
   ReplyToVoiceMessageInAnotherLanguageRoute:
     ReplyToVoiceMessageInAnotherLanguageRoute,
+  ReplylingoVsSayvoRoute: ReplylingoVsSayvoRoute,
   ReplylingoVsWhatlingoVsTranscriberForWhatsappRoute:
     ReplylingoVsWhatlingoVsTranscriberForWhatsappRoute,
   SupportRoute: SupportRoute,

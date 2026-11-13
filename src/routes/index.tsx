@@ -1,6 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { motion } from "motion/react";
-import { Mic, Languages, Send, Lock, Sparkles } from "lucide-react";
+import { Share2, Languages, Check } from "lucide-react";
 import {
   Accordion,
   AccordionContent,
@@ -11,6 +11,7 @@ import { Reveal } from "../components/site/Reveal";
 import { DownloadButtons } from "../components/site/DownloadButtons";
 import { HeroVideo } from "../components/site/HeroVideo";
 import { absoluteUrl } from "../lib/site";
+import { softwareApplicationLd } from "../lib/appSchema";
 import { LANGUAGES, hreflangSet } from "../content/i18n";
 import { GUIDE_LINKS } from "../content/guides";
 import { APP_SCREEN } from "../content/appScreens";
@@ -32,35 +33,7 @@ export const Route = createFileRoute("/")({
     scripts: [
       {
         type: "application/ld+json",
-        children: JSON.stringify({
-          "@context": "https://schema.org",
-          "@type": ["MobileApplication", "SoftwareApplication"],
-          name: "ReplyLingo",
-          alternateName: "ReplyLingo WhatsApp Voice Message Translator",
-          operatingSystem: "iOS, Android",
-          applicationCategory: "UtilitiesApplication",
-          description:
-            "ReplyLingo translates WhatsApp voice messages with AI, so you can understand any voice message and reply in your own language.",
-          url: absoluteUrl("/"),
-          image: absoluteUrl("/og-image.jpg"),
-          screenshot: absoluteUrl("/screenshots/hero-app-preview2.webp"),
-          inLanguage: ["en", ...LANGUAGES.map((l) => l.locale)],
-          featureList: [
-            "Translates WhatsApp voice messages shared from the share sheet",
-            "Detects the spoken language automatically",
-            "Shows the original transcript next to the translation",
-            "Reads the translation aloud",
-            "Reply by voice: your reply is translated and spoken in the sender's language",
-            "Translate into 100+ languages, with voice replies in 55",
-            "No account needed: continue as a guest",
-            "Conversation history stays on your device",
-          ],
-          offers: { "@type": "Offer", price: "0", priceCurrency: "USD", category: "Freemium" },
-          downloadUrl: [
-            "https://apps.apple.com/app/id6796236720",
-            "https://play.google.com/store/apps/details?id=com.johnnykhore.replylingo",
-          ],
-        }),
+        children: JSON.stringify(softwareApplicationLd()),
       },
       {
         type: "application/ld+json",
@@ -93,67 +66,48 @@ export const Route = createFileRoute("/")({
   component: Index,
 });
 
+// The single row of short facts shown under the download buttons.
 const quickFacts = [
   "100+ languages",
   "Voice replies in 55",
-  "WhatsApp, Telegram, Signal and any app",
-  "iPhone and Android",
+  "WhatsApp, Telegram, Signal & any app",
   "No account needed",
-  "Free to start",
-] as const;
-
-const features = [
-  {
-    title: "Share straight from WhatsApp",
-    body: "Press and hold the voice message, tap Share and choose ReplyLingo. Telegram, Signal and any app that can share an audio file work the same way.",
-  },
-  {
-    title: "Language detected for you",
-    body: "You never have to pick the sender's language. ReplyLingo detects it automatically.",
-  },
-  {
-    title: "Original next to the translation",
-    body: "Read the translation, and switch on Show original to see the transcript in the language that was spoken.",
-  },
-  {
-    title: "Translation read aloud",
-    body: "Listen to the translation instead of reading it. The voice is synthetic, not the sender's or your own.",
-  },
-  {
-    title: "Reply by voice in their language",
-    body: "Record your reply in your language, preview the translated voice, and send it back in the same chat.",
-  },
-  {
-    title: "100+ languages, replies in 55",
-    body: "Translate into 100+ languages. Spoken voice replies are available in 55; other languages return translated text.",
-  },
-  {
-    title: "No account needed",
-    body: "Continue as a guest. Signing in with Google or Apple is optional.",
-  },
-  {
-    title: "History stays on your phone",
-    body: "Replay past translations and copy transcripts from History. ReplyLingo keeps no server-side copy of your conversations.",
-  },
+  "3 free translations, reset every week",
 ] as const;
 
 const steps = [
   {
-    icon: Mic,
-    title: "Receive a voice message",
-    body: "Get a voice note in a language you don't speak — from WhatsApp or anywhere else.",
+    icon: Share2,
+    title: "Share the voice note to ReplyLingo",
+    body: "Press and hold the voice message in WhatsApp, Telegram or any app, tap Share and choose ReplyLingo.",
   },
   {
     icon: Languages,
-    title: "ReplyLingo translates it",
-    body: "AI transcribes, translates and reads it back to you in seconds, in your language.",
-  },
-  {
-    icon: Send,
-    title: "Reply in your own language",
-    body: "Record your reply and ReplyLingo translates your voice back for them to hear.",
+    title: "Read or listen, then reply in their language",
+    body: "Read the translation or hear it read aloud. Record your reply and ReplyLingo speaks it in their language.",
   },
 ] as const;
+
+const whyReplyLingo: readonly {
+  text: string;
+  link?: { to: "/translate-hindi-punjabi-voice-message-to-english"; label: string };
+}[] = [
+  { text: "100+ languages to translate into." },
+  { text: "Reply by voice: you speak your language, they hear theirs (55 languages)." },
+  { text: "Reads the translation aloud." },
+  { text: "See the original next to the translation." },
+  { text: "Voice notes up to about 3 minutes." },
+  {
+    text: "Works with Hindi, Punjabi and Urdu voice notes.",
+    link: {
+      to: "/translate-hindi-punjabi-voice-message-to-english",
+      label: "Hindi and Punjabi guide",
+    },
+  },
+  {
+    text: "No account needed. History stays on your phone, with no server copy of your conversations.",
+  },
+];
 
 const realScreens = [
   {
@@ -213,6 +167,21 @@ const homeGuides = [
     body: "What WhatsApp's own translation does and doesn't cover, and the 3 real ways to translate a voice note.",
   },
   {
+    to: "/replylingo-vs-sayvo",
+    title: "ReplyLingo vs Sayvo",
+    body: "A fair side-by-side of two voice message translators, and who should pick which.",
+  },
+  {
+    to: "/best-apps-to-translate-whatsapp-voice-notes",
+    title: "Best Apps to Translate WhatsApp Voice Notes",
+    body: "ReplyLingo, Sayvo, Transcriber for WhatsApp, Google Translate and more, compared.",
+  },
+  {
+    to: "/translate-hindi-punjabi-voice-message-to-english",
+    title: "Hindi and Punjabi Voice Messages",
+    body: "Translate a Hindi or Punjabi voice note to English, or Hindi to Punjabi, and reply by voice.",
+  },
+  {
     to: "/voice-message-translator-for-couples",
     title: "For Long-Distance Couples",
     body: "Dating or married across a language gap? Keep voice notes flowing naturally, in both your languages.",
@@ -234,7 +203,7 @@ const homeGuides = [
   },
   {
     to: "/best-whatsapp-voice-message-translator",
-    title: "How to Pick the Best Voice Translator",
+    title: "WhatsApp Voice Message Translator",
     body: "What separates a real translator from a transcription tool, and 5 questions to ask before choosing one.",
   },
 ] as const;
@@ -262,7 +231,7 @@ const faqs = [
   },
   {
     q: "Is ReplyLingo free?",
-    a: "Yes. ReplyLingo is free to start with 3 free credits and no payment details: translating a voice note you share costs half a credit, and a reply you record costs one. A Pro subscription removes the limit. Current pricing is shown in the app.",
+    a: "Yes. ReplyLingo is free to start with 3 free translations, reset every week, and no payment details. A Pro subscription removes the limit. Current pricing is shown in the app.",
   },
   {
     q: "Can I reply back through WhatsApp too?",
@@ -297,7 +266,7 @@ function Index() {
               transition={{ duration: 0.5 }}
               className="mb-4 inline-flex rounded-full border border-border bg-card px-3.5 py-1.5 text-xs font-semibold tracking-wide text-primary uppercase"
             >
-              iOS · Android
+              ReplyLingo · iOS · Android
             </motion.p>
             <motion.h1
               initial={{ opacity: 0, y: 16 }}
@@ -305,8 +274,8 @@ function Index() {
               transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
               className="text-4xl font-bold text-balance sm:text-6xl"
             >
-              The WhatsApp voice message translator{" "}
-              <span className="text-gradient">that replies for you.</span>
+              Understand any voice message in 2 taps —{" "}
+              <span className="text-gradient">and reply in their language.</span>
             </motion.h1>
             <motion.p
               initial={{ opacity: 0, y: 16 }}
@@ -314,10 +283,8 @@ function Index() {
               transition={{ duration: 0.6, delay: 0.08, ease: [0.22, 1, 0.36, 1] }}
               className="mx-auto mt-5 max-w-xl text-base leading-relaxed text-pretty text-muted-foreground sm:text-lg lg:mx-0"
             >
-              ReplyLingo is a WhatsApp voice message translator app for iPhone and Android. Share a
-              voice note into ReplyLingo and it detects the language, shows the transcript and
-              translation, and reads it aloud. Then record your reply and ReplyLingo speaks it in
-              the sender's language.
+              Share a voice note from WhatsApp, Telegram or any app. Read it and hear it in your
+              language, then reply by voice in theirs.
             </motion.p>
 
             <motion.div
@@ -342,22 +309,6 @@ function Index() {
                 </li>
               ))}
             </ul>
-
-            <motion.div
-              initial={{ opacity: 0 }}
-              animate={{ opacity: 1 }}
-              transition={{ duration: 0.6, delay: 0.2 }}
-              className="mt-6 flex flex-wrap items-center justify-center gap-x-5 gap-y-2 text-xs font-medium text-muted-foreground lg:justify-start"
-            >
-              <span className="inline-flex items-center gap-1.5">
-                <Lock className="h-3.5 w-3.5 text-primary" aria-hidden="true" />
-                No server-side copy of your conversations
-              </span>
-              <span className="inline-flex items-center gap-1.5">
-                <Sparkles className="h-3.5 w-3.5 text-primary" aria-hidden="true" />
-                Translate into 100+ languages, voice replies in 55
-              </span>
-            </motion.div>
           </div>
 
           <motion.div
@@ -377,19 +328,22 @@ function Index() {
       </section>
 
       {/* ---------------------------------------------------------- */}
-      {/*  How it works                                               */}
+      {/*  How it works (2 steps)                                     */}
       {/* ---------------------------------------------------------- */}
-      <div className="mx-auto mb-20 max-w-5xl px-5 sm:mb-24">
+      <div className="mx-auto mb-20 max-w-4xl px-5 sm:mb-24">
         <Reveal>
           <h2 className="text-center text-2xl font-semibold sm:text-3xl">How it works</h2>
         </Reveal>
-        <div className="mt-10 grid gap-5 sm:grid-cols-3">
+        <div className="mt-10 grid gap-5 sm:grid-cols-2">
           {steps.map((step, i) => (
             <Reveal key={step.title} delay={i * 0.08}>
               <div className="surface-card flex h-full flex-col p-7">
-                <span className="bg-gradient-primary grid h-12 w-12 place-items-center rounded-2xl text-primary-foreground">
-                  <step.icon className="h-6 w-6" aria-hidden="true" />
-                </span>
+                <div className="flex items-center gap-3">
+                  <span className="bg-gradient-primary grid h-12 w-12 place-items-center rounded-2xl text-primary-foreground">
+                    <step.icon className="h-6 w-6" aria-hidden="true" />
+                  </span>
+                  <span className="text-sm font-semibold text-primary">Step {i + 1}</span>
+                </div>
                 <h3 className="mt-5 text-lg font-semibold">{step.title}</h3>
                 <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{step.body}</p>
               </div>
@@ -418,64 +372,41 @@ function Index() {
       </div>
 
       {/* ---------------------------------------------------------- */}
-      {/*  What ReplyLingo does                                       */}
+      {/*  Why ReplyLingo                                             */}
       {/* ---------------------------------------------------------- */}
-      <div className="mx-auto mb-20 max-w-5xl px-5 sm:mb-24">
-        <Reveal className="mx-auto mb-10 max-w-2xl text-center">
-          <h2 className="text-2xl font-semibold sm:text-3xl">What ReplyLingo does</h2>
-          <p className="mt-3 text-sm leading-relaxed text-muted-foreground sm:text-base">
-            ReplyLingo is built for one job: understanding a voice message in a language you don't
-            speak, and answering it by voice.
-          </p>
-        </Reveal>
-        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-          {features.map((f, i) => (
-            <Reveal key={f.title} delay={(i % 4) * 0.05}>
-              <div className="surface-card h-full p-5">
-                <h3 className="text-base font-semibold">{f.title}</h3>
-                <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{f.body}</p>
-              </div>
-            </Reveal>
-          ))}
-        </div>
-        <Reveal className="mx-auto mt-6 max-w-3xl text-center text-sm text-muted-foreground">
-          ReplyLingo translates voice messages of up to about three minutes. It needs an internet
-          connection and is not a live-call interpreter.
-        </Reveal>
-      </div>
-
       <div className="mx-auto mb-20 max-w-3xl px-5 sm:mb-24">
         <Reveal className="surface-card p-6 sm:p-8">
-          <h2 className="text-2xl font-semibold sm:text-3xl">
-            Is there an app to translate WhatsApp voice messages?
-          </h2>
-          <p className="mt-3 leading-relaxed text-muted-foreground">
-            Yes. ReplyLingo is an app that translates WhatsApp voice messages on iPhone and Android.
-            WhatsApp itself only transcribes some voice notes into the same language, so a note in a
-            language you don't speak still needs translating. ReplyLingo does the transcription, the
-            translation and the spoken reply in one step.
-          </p>
-          <p className="mt-3 text-sm text-muted-foreground">
-            Compare options in{" "}
+          <h2 className="text-2xl font-semibold sm:text-3xl">Why ReplyLingo</h2>
+          <ul className="mt-5 space-y-3">
+            {whyReplyLingo.map((item) => (
+              <li key={item.text} className="flex items-start gap-3 text-base leading-relaxed">
+                <Check className="mt-1 h-4 w-4 shrink-0 text-primary" aria-hidden="true" />
+                <span>
+                  {item.text}
+                  {item.link ? (
+                    <>
+                      {" "}
+                      <Link to={item.link.to} className="font-medium text-primary underline">
+                        {item.link.label}
+                      </Link>
+                    </>
+                  ) : null}
+                </span>
+              </li>
+            ))}
+          </ul>
+          <p className="mt-5 text-sm text-muted-foreground">
+            ReplyLingo is for voice messages, not live calls. It needs an internet connection.
+            Comparing apps? Read{" "}
+            <Link to="/replylingo-vs-sayvo" className="font-medium text-primary underline">
+              ReplyLingo vs Sayvo
+            </Link>{" "}
+            or the{" "}
             <Link
               to="/best-apps-to-translate-whatsapp-voice-notes"
               className="font-medium text-primary underline"
             >
-              the best apps to translate WhatsApp voice notes
-            </Link>
-            , read{" "}
-            <Link
-              to="/best-whatsapp-voice-message-translator"
-              className="font-medium text-primary underline"
-            >
-              what a WhatsApp voice message translator should do
-            </Link>
-            , or follow{" "}
-            <Link
-              to="/translate-whatsapp-voice-message"
-              className="font-medium text-primary underline"
-            >
-              how to translate a WhatsApp voice message step by step
+              best apps to translate WhatsApp voice notes
             </Link>
             .
           </p>

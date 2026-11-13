@@ -84,7 +84,7 @@ export const frBatch7: LocalizedPage[] = [
       },
       {
         q: "Est-ce gratuit ?",
-        a: "Vous pouvez essayer avec des crédits gratuits. L’abonnement Pro lève la limite et les nouveaux abonnés ont 3 jours d’essai gratuit.",
+        a: "Vous pouvez essayer avec 3 traductions gratuites renouvelées chaque semaine. L’abonnement Pro lève la limite et les nouveaux abonnés ont 3 jours d’essai gratuit.",
       },
     ],
     related: ["traducteur-vocal-messages-vocaux", "repondre-message-vocal-autre-langue", "langues-prises-en-charge"],
@@ -120,7 +120,7 @@ export const frBatch7: LocalizedPage[] = [
             ["Traduit les vocaux reçus", "Oui", "Oui"],
             ["Réponse vocale dans sa langue", "Oui (voix en 55 langues)", "Non, les réponses sont tapées"],
             ["Langues", "Traduit vers plus de 100", "Voir sa fiche App Store"],
-            ["Essai gratuit", "3 jours pour les nouveaux abonnés, plus des crédits offerts", "7 jours (octobre 2026)"],
+            ["Essai gratuit", "3 jours pour les nouveaux abonnés, plus 3 traductions gratuites renouvelées chaque semaine", "7 jours (octobre 2026)"],
           ],
         },
       },
