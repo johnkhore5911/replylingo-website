@@ -10,11 +10,21 @@ import { Reveal } from "../components/site/Reveal";
 import { DownloadButtons } from "../components/site/DownloadButtons";
 import { absoluteUrl } from "../lib/site";
 
-const title = "Best WhatsApp Voice Message Translator — ReplyLingo";
+const title = "WhatsApp Voice Message Translator App | ReplyLingo";
 const description =
-  "Not every WhatsApp voice translator really translates. Learn how to spot a real one, 5 questions to ask, and how ReplyLingo compares.";
+  "ReplyLingo is a WhatsApp voice message translator: it translates, reads aloud and lets you reply by voice. 5 checks to spot a real one. Free to try.";
+
+const howToSteps = [
+  "Share the voice message: in WhatsApp, press and hold it, tap Share, and choose ReplyLingo.",
+  "Read and listen: ReplyLingo shows the transcript and the translation and reads the translation aloud.",
+  "Reply by voice: record your answer in your language and share the translated voice note back in the same chat.",
+] as const;
 
 const faqs = [
+  {
+    q: "What is a WhatsApp voice message translator?",
+    a: "It is an app that takes a voice message you received on WhatsApp and gives you its meaning in your language, as text and as spoken audio. ReplyLingo does this and also lets you record a reply that is translated and spoken in the sender's language. A transcription-only tool does not count, because it keeps the original language.",
+  },
   {
     q: "Is a free WhatsApp voice translator good enough?",
     a: "Depends what 'translator' means in that case. Plenty of free tools only transcribe (speech to same-language text) rather than translate. If you don't speak the source language at all, a transcript alone won't help — check specifically for translation, not just transcription, before relying on a free tool.",
@@ -26,10 +36,6 @@ const faqs = [
   {
     q: "What actually makes ReplyLingo different from a plain transcription tool?",
     a: "ReplyLingo transcribes, translates and reads the translation aloud in a natural AI voice — and lets you record a reply that gets translated and spoken back in the sender's language. A transcription-only tool stops at step one and leaves the translating and replying to you.",
-  },
-  {
-    q: "Does ReplyLingo work on Android?",
-    a: "Yes — ReplyLingo is live on both the App Store and Google Play.",
   },
   {
     q: "Is my data safe with a voice translator app?",
@@ -48,6 +54,16 @@ export const Route = createFileRoute("/best-whatsapp-voice-message-translator")(
     ],
     links: [{ rel: "canonical", href: absoluteUrl("/best-whatsapp-voice-message-translator") }],
     scripts: [
+      {
+        type: "application/ld+json",
+        children: JSON.stringify({
+          "@context": "https://schema.org",
+          "@type": "HowTo",
+          name: "How to use a WhatsApp voice message translator",
+          description,
+          step: howToSteps.map((text, i) => ({ "@type": "HowToStep", position: i + 1, text })),
+        }),
+      },
       {
         type: "application/ld+json",
         children: JSON.stringify({
@@ -71,7 +87,7 @@ export const Route = createFileRoute("/best-whatsapp-voice-message-translator")(
             {
               "@type": "ListItem",
               position: 3,
-              name: "Best WhatsApp Voice Message Translator",
+              name: "WhatsApp Voice Message Translator",
               item: absoluteUrl("/best-whatsapp-voice-message-translator"),
             },
           ],
@@ -87,8 +103,8 @@ function BestTranslatorGuide() {
     <>
       <PageHero
         eyebrow="Guide"
-        title="How to choose the best WhatsApp voice message translator"
-        subtitle="Search for this and you'll find a mix of tools that actually translate, and tools that just transcribe. Here's how to tell the difference — and where ReplyLingo fits."
+        title="WhatsApp voice message translator: translate and reply by voice"
+        subtitle="ReplyLingo is a WhatsApp voice message translator for iPhone and Android. It translates the voice note, reads it aloud and lets you reply in the sender's language. Here is how to tell a real translator from a transcriber."
       />
 
       <Prose>
@@ -96,7 +112,36 @@ function BestTranslatorGuide() {
           <DownloadButtons />
         </Reveal>
 
-        <Section title="Most 'voice translator' tools fall into three categories">
+        <Section title="What a WhatsApp voice message translator does">
+          <p>
+            A WhatsApp voice message translator turns a voice note in a language you do not speak
+            into your language, as text and as audio. ReplyLingo is one: share the voice note into
+            the app, and it detects the language, transcribes it, translates it and reads the
+            translation aloud. iPhone and Android are both supported, and it is free to try.
+          </p>
+          <ol className="space-y-3">
+            {howToSteps.map((step, i) => (
+              <li key={step} className="flex items-start gap-3">
+                <span className="bg-gradient-primary mt-0.5 grid h-6 w-6 shrink-0 place-items-center rounded-full text-xs font-semibold text-primary-foreground">
+                  {i + 1}
+                </span>
+                <span>{step}</span>
+              </li>
+            ))}
+          </ol>
+          <p>
+            Want the full walkthrough? Read{" "}
+            <Link
+              to="/translate-whatsapp-voice-message"
+              className="font-medium text-primary underline"
+            >
+              how to translate a WhatsApp voice message step by step
+            </Link>
+            .
+          </p>
+        </Section>
+
+        <Section title="Most 'voice translator' tools fall into three categories" delay={0.04}>
           <h3 className="text-lg font-semibold text-foreground">1. WhatsApp's own transcription</h3>
           <p>
             Built in, free, but transcribes only — it turns speech into text in the same language it
@@ -201,7 +246,13 @@ function BestTranslatorGuide() {
               to="/translate-whatsapp-voice-message"
               className="font-medium text-primary underline"
             >
-              How to translate a WhatsApp voice message
+              How to translate a WhatsApp voice message (step by step)
+            </Link>
+            <Link
+              to="/best-apps-to-translate-whatsapp-voice-notes"
+              className="font-medium text-primary underline"
+            >
+              Best apps to translate WhatsApp voice notes
             </Link>
             <Link
               to="/can-whatsapp-translate-voice-messages"

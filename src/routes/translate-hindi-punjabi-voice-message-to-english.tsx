@@ -4,17 +4,40 @@ import { APP_SCREEN } from "../content/appScreens";
 
 const config: GuideConfig = {
   path: "/translate-hindi-punjabi-voice-message-to-english",
-  title: "Translate Hindi & Punjabi Voice Messages to English",
+  title: "Translate Punjabi & Hindi Voice to English | ReplyLingo",
   description:
-    "Translate a Hindi or Punjabi voice message to English. Share it into ReplyLingo for a transcript and spoken translation, then reply by voice.",
+    "Translate Punjabi or Hindi voice to English: share the voice message into ReplyLingo, read and hear it in English, then reply by voice. Free to try.",
   breadcrumb: "Translate Hindi and Punjabi Voice Messages to English",
   eyebrow: "Guide",
   heading: "Translate Hindi and Punjabi voice messages to English",
   subtitle:
     "For when a relative, friend or partner sends a voice note in Hindi or Punjabi and you need to know what it says.",
+  lastUpdated: "Last updated: November 2026",
+  howTo: {
+    name: "How to translate a Hindi or Punjabi voice message to English",
+    steps: [
+      "Share the Hindi or Punjabi voice message from WhatsApp or any app into ReplyLingo.",
+      "Read the English transcript and listen to the English translation.",
+      "Record your reply in English and send the Hindi or Punjabi voice note back in the same chat.",
+    ],
+  },
   shortAnswer:
-    "To translate Hindi and Punjabi voice messages to English, share the voice note from WhatsApp or any app into ReplyLingo on iPhone or Android. ReplyLingo detects the language, gives you an English transcript and reads the translation aloud. You can then record a reply in English and have it translated and spoken back in Hindi or Punjabi. It is free to start.",
+    "ReplyLingo translates Hindi and Punjabi voice messages into English. Share the voice note from WhatsApp or any app into ReplyLingo on iPhone or Android, and it detects the language, gives you an English transcript and reads the translation aloud. You can then record a reply in English and have it translated and spoken back in Hindi or Punjabi. It is free to try.",
   sections: [
+    {
+      title: "Translate a Punjabi or Hindi voice message to English in 3 steps",
+      numbered: true,
+      steps: [
+        {
+          heading: "From a Punjabi or Hindi voice note to English",
+          items: [
+            "Share the voice message: press and hold it in WhatsApp (or any app), tap Share, and choose ReplyLingo.",
+            "Read and listen: ReplyLingo detects whether it is Punjabi or Hindi, shows the English transcript and reads the English aloud.",
+            "Reply by voice: record your answer in English and share the Hindi or Punjabi voice note back in the same chat.",
+          ],
+        },
+      ],
+    },
     {
       title: "Why Hindi and Punjabi voice notes are tricky",
       paragraphs: [
@@ -76,6 +99,26 @@ const config: GuideConfig = {
       ],
     },
     {
+      title: "Hindi to Punjabi, or Punjabi to Hindi",
+      paragraphs: [
+        "If you want a Hindi voice message in Punjabi (or the reverse) without English in between, set Punjabi or Hindi as your Preferred Translation Language in ReplyLingo's Settings and share the voice note as usual. Our Hindi and Punjabi guide covers it step by step.",
+      ],
+      links: [
+        {
+          to: "/translate-hindi-voice-message-to-punjabi",
+          label: "Translate a Hindi voice message to Punjabi (and back)",
+        },
+        {
+          to: "/translate-whatsapp-voice-message",
+          label: "How to translate a WhatsApp voice message",
+        },
+        {
+          to: "/best-apps-to-translate-whatsapp-voice-notes",
+          label: "Best apps to translate WhatsApp voice notes",
+        },
+      ],
+    },
+    {
       title: "Other languages",
       paragraphs: [
         "ReplyLingo supports 100+ languages and detects the spoken language automatically. The same steps work for Spanish, Arabic, French, Portuguese and many others. Your conversation history stays on your device, and voice data goes to OpenAI and Google Cloud only while a translation is being processed.",
@@ -128,8 +171,8 @@ const config: GuideConfig = {
       a: "Yes. ReplyLingo translates Hindi voice messages from WhatsApp and other apps into English text and speech on both iPhone and Android.",
     },
     {
-      q: "Do I have to tell the app which language it is?",
-      a: "No. ReplyLingo detects the spoken language automatically.",
+      q: "Can I translate a Hindi voice message to Punjabi, or Punjabi to Hindi?",
+      a: "Yes. Set Punjabi (or Hindi) as your Preferred Translation Language in ReplyLingo's Settings, then share the voice message. ReplyLingo detects the spoken language and gives you the translation as text and audio, with no English in between.",
     },
     {
       q: "Can I reply in English and have it sent in Hindi or Punjabi?",

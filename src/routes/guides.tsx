@@ -65,8 +65,8 @@ const guides = [
   },
   {
     to: "/best-whatsapp-voice-message-translator",
-    title: "Best WhatsApp Voice Message Translator",
-    body: "What actually separates a real voice translator from a transcription tool, and 5 questions to ask before choosing one.",
+    title: "WhatsApp Voice Message Translator App",
+    body: "ReplyLingo as a WhatsApp voice message translator: what it does, how to tell a real translator from a transcription tool, and 5 questions to ask before choosing one.",
   },
   {
     to: "/translate-telegram-voice-message",

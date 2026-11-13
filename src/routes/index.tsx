@@ -45,6 +45,16 @@ export const Route = createFileRoute("/")({
           image: absoluteUrl("/og-image.jpg"),
           screenshot: absoluteUrl("/screenshots/hero-app-preview2.webp"),
           inLanguage: ["en", ...LANGUAGES.map((l) => l.locale)],
+          featureList: [
+            "Translates WhatsApp voice messages shared from the share sheet",
+            "Detects the spoken language automatically",
+            "Shows the original transcript next to the translation",
+            "Reads the translation aloud",
+            "Reply by voice: your reply is translated and spoken in the sender's language",
+            "Translate into 100+ languages, with voice replies in 55",
+            "No account needed: continue as a guest",
+            "Conversation history stays on your device",
+          ],
           offers: { "@type": "Offer", price: "0", priceCurrency: "USD", category: "Freemium" },
           downloadUrl: [
             "https://apps.apple.com/app/id6796236720",
@@ -82,6 +92,50 @@ export const Route = createFileRoute("/")({
   }),
   component: Index,
 });
+
+const quickFacts = [
+  "100+ languages",
+  "Voice replies in 55",
+  "WhatsApp, Telegram, Signal and any app",
+  "iPhone and Android",
+  "No account needed",
+  "Free to start",
+] as const;
+
+const features = [
+  {
+    title: "Share straight from WhatsApp",
+    body: "Press and hold the voice message, tap Share and choose ReplyLingo. Telegram, Signal and any app that can share an audio file work the same way.",
+  },
+  {
+    title: "Language detected for you",
+    body: "You never have to pick the sender's language. ReplyLingo detects it automatically.",
+  },
+  {
+    title: "Original next to the translation",
+    body: "Read the translation, and switch on Show original to see the transcript in the language that was spoken.",
+  },
+  {
+    title: "Translation read aloud",
+    body: "Listen to the translation instead of reading it. The voice is synthetic, not the sender's or your own.",
+  },
+  {
+    title: "Reply by voice in their language",
+    body: "Record your reply in your language, preview the translated voice, and send it back in the same chat.",
+  },
+  {
+    title: "100+ languages, replies in 55",
+    body: "Translate into 100+ languages. Spoken voice replies are available in 55; other languages return translated text.",
+  },
+  {
+    title: "No account needed",
+    body: "Continue as a guest. Signing in with Google or Apple is optional.",
+  },
+  {
+    title: "History stays on your phone",
+    body: "Replay past translations and copy transcripts from History. ReplyLingo keeps no server-side copy of your conversations.",
+  },
+] as const;
 
 const steps = [
   {
@@ -187,6 +241,18 @@ const homeGuides = [
 
 const faqs = [
   {
+    q: "Is there an app to translate WhatsApp voice messages?",
+    a: "Yes. ReplyLingo translates WhatsApp voice messages on iPhone and Android. Press and hold the voice message, tap Share and choose ReplyLingo. It detects the language, shows the transcript and the translation, reads the translation aloud and lets you reply by voice in the sender's language.",
+  },
+  {
+    q: "Can I see the original text next to the translation?",
+    a: "Yes. ReplyLingo shows the translation, and a Show original option displays the transcript in the language that was spoken. Past transcripts can be copied from the History tab.",
+  },
+  {
+    q: "Do I need an account?",
+    a: "No. You can continue as a guest. Signing in with Google or Apple is optional.",
+  },
+  {
     q: "Is my voice data private?",
     a: "Your conversation history stays on your device — ReplyLingo doesn't keep a server-side copy of your audio, transcripts or translations. Voice is sent to our AI providers (OpenAI and Google Cloud) only for the moment it takes to process the translation you asked for. Full details are in the Privacy Policy.",
   },
@@ -196,7 +262,7 @@ const faqs = [
   },
   {
     q: "Is ReplyLingo free?",
-    a: "Yes — ReplyLingo works free with 3 translations included. A Pro subscription removes the limit for people who use it often. Current pricing is shown in the app.",
+    a: "Yes. ReplyLingo is free to start with 3 free credits and no payment details: translating a voice note you share costs half a credit, and a reply you record costs one. A Pro subscription removes the limit. Current pricing is shown in the app.",
   },
   {
     q: "Can I reply back through WhatsApp too?",
@@ -248,9 +314,10 @@ function Index() {
               transition={{ duration: 0.6, delay: 0.08, ease: [0.22, 1, 0.36, 1] }}
               className="mx-auto mt-5 max-w-xl text-base leading-relaxed text-pretty text-muted-foreground sm:text-lg lg:mx-0"
             >
-              ReplyLingo uses AI to translate voice messages in seconds — private, accurate and
-              beautifully simple. If someone just sent you a WhatsApp voice note translated with
-              ReplyLingo, this is the app that made it happen.
+              ReplyLingo is a WhatsApp voice message translator app for iPhone and Android. Share a
+              voice note into ReplyLingo and it detects the language, shows the transcript and
+              translation, and reads it aloud. Then record your reply and ReplyLingo speaks it in
+              the sender's language.
             </motion.p>
 
             <motion.div
@@ -261,6 +328,20 @@ function Index() {
             >
               <DownloadButtons />
             </motion.div>
+
+            <ul
+              aria-label="ReplyLingo at a glance"
+              className="mt-6 flex flex-wrap justify-center gap-2 lg:justify-start"
+            >
+              {quickFacts.map((f) => (
+                <li
+                  key={f}
+                  className="rounded-full border border-border bg-card px-3 py-1 text-xs font-medium text-foreground"
+                >
+                  {f}
+                </li>
+              ))}
+            </ul>
 
             <motion.div
               initial={{ opacity: 0 }}
@@ -333,6 +414,71 @@ function Index() {
               </figcaption>
             </figure>
           ))}
+        </Reveal>
+      </div>
+
+      {/* ---------------------------------------------------------- */}
+      {/*  What ReplyLingo does                                       */}
+      {/* ---------------------------------------------------------- */}
+      <div className="mx-auto mb-20 max-w-5xl px-5 sm:mb-24">
+        <Reveal className="mx-auto mb-10 max-w-2xl text-center">
+          <h2 className="text-2xl font-semibold sm:text-3xl">What ReplyLingo does</h2>
+          <p className="mt-3 text-sm leading-relaxed text-muted-foreground sm:text-base">
+            ReplyLingo is built for one job: understanding a voice message in a language you don't
+            speak, and answering it by voice.
+          </p>
+        </Reveal>
+        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          {features.map((f, i) => (
+            <Reveal key={f.title} delay={(i % 4) * 0.05}>
+              <div className="surface-card h-full p-5">
+                <h3 className="text-base font-semibold">{f.title}</h3>
+                <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{f.body}</p>
+              </div>
+            </Reveal>
+          ))}
+        </div>
+        <Reveal className="mx-auto mt-6 max-w-3xl text-center text-sm text-muted-foreground">
+          ReplyLingo translates voice messages of up to about three minutes. It needs an internet
+          connection and is not a live-call interpreter.
+        </Reveal>
+      </div>
+
+      <div className="mx-auto mb-20 max-w-3xl px-5 sm:mb-24">
+        <Reveal className="surface-card p-6 sm:p-8">
+          <h2 className="text-2xl font-semibold sm:text-3xl">
+            Is there an app to translate WhatsApp voice messages?
+          </h2>
+          <p className="mt-3 leading-relaxed text-muted-foreground">
+            Yes. ReplyLingo is an app that translates WhatsApp voice messages on iPhone and Android.
+            WhatsApp itself only transcribes some voice notes into the same language, so a note in a
+            language you don't speak still needs translating. ReplyLingo does the transcription, the
+            translation and the spoken reply in one step.
+          </p>
+          <p className="mt-3 text-sm text-muted-foreground">
+            Compare options in{" "}
+            <Link
+              to="/best-apps-to-translate-whatsapp-voice-notes"
+              className="font-medium text-primary underline"
+            >
+              the best apps to translate WhatsApp voice notes
+            </Link>
+            , read{" "}
+            <Link
+              to="/best-whatsapp-voice-message-translator"
+              className="font-medium text-primary underline"
+            >
+              what a WhatsApp voice message translator should do
+            </Link>
+            , or follow{" "}
+            <Link
+              to="/translate-whatsapp-voice-message"
+              className="font-medium text-primary underline"
+            >
+              how to translate a WhatsApp voice message step by step
+            </Link>
+            .
+          </p>
         </Reveal>
       </div>
 

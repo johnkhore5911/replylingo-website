@@ -4,17 +4,40 @@ import { APP_SCREEN } from "../content/appScreens";
 
 const config: GuideConfig = {
   path: "/voice-message-translator-for-business",
-  title: "Voice Message Translator for Work & Business — ReplyLingo",
+  title: "Voice Message Translator for Business | ReplyLingo",
   description:
-    "Voice message translator for work: turn client, supplier and coworker voice notes into your language and reply by voice. Free to start.",
+    "Voice message translator for business: ReplyLingo turns client, supplier and team voice notes into your language and lets you reply by voice. Free to try.",
   breadcrumb: "Voice Message Translator for Work and Business",
   eyebrow: "Guide",
   heading: "Voice message translator for work and business",
   subtitle:
     "When clients, suppliers or teammates send voice notes in a language you don't speak, here's how to keep up without a translator.",
+  lastUpdated: "Last updated: November 2026",
+  howTo: {
+    name: "How to translate a voice note from a client or supplier",
+    steps: [
+      "Share the voice note from WhatsApp, Telegram or any messaging app into ReplyLingo.",
+      "Read the transcript and listen to the translation in your language.",
+      "Record your reply in your language and send the translated voice note back in the same chat.",
+    ],
+  },
   shortAnswer:
-    "ReplyLingo is a voice message translator for work and business, on iPhone and Android. Share a voice note from a client, supplier or colleague on WhatsApp or another messaging app, and ReplyLingo transcribes it, translates it into your language and reads it back. You can record your reply in your own language and have it translated and spoken in theirs. It supports 100+ languages and is free to start.",
+    "ReplyLingo is a voice message translator for business, on iPhone and Android. Share a voice note from a client, supplier or colleague on WhatsApp or another messaging app, and ReplyLingo transcribes it, translates it into your language and reads it back. You can record your reply in your own language and have it translated and spoken in theirs. It supports 100+ languages and is free to try.",
   sections: [
+    {
+      title: "Translate a client or supplier voice note in 3 steps",
+      numbered: true,
+      steps: [
+        {
+          heading: "From a foreign-language voice note to a reply",
+          items: [
+            "Share the voice note: press and hold it in WhatsApp, Telegram or any messaging app, tap Share, and choose ReplyLingo.",
+            "Read and listen: ReplyLingo detects the language, shows the transcript and reads the translation in your language.",
+            "Reply by voice: record your answer in your language, check the preview, and send the translated voice note back in the same chat.",
+          ],
+        },
+      ],
+    },
     {
       title: "Where voice notes show up at work",
       paragraphs: [
@@ -75,6 +98,26 @@ const config: GuideConfig = {
         "Repeat numbers back. Quote the quantity, date or price in your reply so the other person can correct you if something was misheard.",
         "Keep replies short and single-topic. Short voice messages translate more cleanly than long ones.",
         "Move formal commitments to writing. Use the voice note to understand and the written follow-up to agree.",
+      ],
+    },
+    {
+      title: "More guides for work conversations on WhatsApp",
+      paragraphs: [
+        "Most business voice notes arrive on WhatsApp, so the step-by-step WhatsApp guide and the app comparison are good next reads. If you reply to customers in a language you do not speak, see how replying by voice works.",
+      ],
+      links: [
+        {
+          to: "/translate-whatsapp-voice-message",
+          label: "How to translate a WhatsApp voice message",
+        },
+        {
+          to: "/best-apps-to-translate-whatsapp-voice-notes",
+          label: "Best apps to translate WhatsApp voice notes",
+        },
+        {
+          to: "/reply-to-voice-message-in-another-language",
+          label: "Reply to a voice message in another language",
+        },
       ],
     },
     {
@@ -140,8 +183,8 @@ const config: GuideConfig = {
       a: "It handles natural conversational speech well, but heavy background noise and strong accents can reduce accuracy. For contracts, prices and other critical details, confirm in writing.",
     },
     {
-      q: "How many languages does it support?",
-      a: "100+ languages, with the spoken language detected automatically.",
+      q: "Can I reply to a customer in a language I don't speak?",
+      a: "Yes. Record your reply in your own language and ReplyLingo translates it and speaks it in the language of the voice note you received. You can preview it before sending it back through the same chat.",
     },
     {
       q: "Is it free for business use?",
@@ -157,7 +200,7 @@ const config: GuideConfig = {
     { to: "/free-voice-message-translator-app", label: "A free voice message translator app" },
     {
       to: "/best-whatsapp-voice-message-translator",
-      label: "How to choose the best voice message translator",
+      label: "WhatsApp voice message translator: what to look for",
     },
   ],
   ctaTitle: "Keep business moving across languages",

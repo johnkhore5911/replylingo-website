@@ -16,7 +16,7 @@ export const GUIDE_LINKS = [
     to: "/best-apps-to-translate-whatsapp-voice-notes",
     label: "Best Apps to Translate WhatsApp Voice Notes",
   },
-  { to: "/best-whatsapp-voice-message-translator", label: "Best WhatsApp Voice Translator" },
+  { to: "/best-whatsapp-voice-message-translator", label: "WhatsApp Voice Message Translator" },
   { to: "/voice-message-translator-for-family", label: "Translator for Family" },
   { to: "/voice-message-translator-for-couples", label: "Translator for Long-Distance Couples" },
   { to: "/voice-message-translator-for-business", label: "Translator for Work & Business" },
