@@ -31,7 +31,7 @@ FAQ:
 - Can WhatsApp translate voice messages? No — voice notes are not covered by WhatsApp's translation feature, only typed text.
 - What's the fastest way to translate a WhatsApp voice note? Share it into ReplyLingo — transcribes, translates and reads it back in seconds.
 - Can I reply back in my own language and have it translate automatically? Yes, with ReplyLingo — record your reply, it's translated and spoken back in the sender's language before you send it.
-- Is translating a WhatsApp voice message free? The manual method is free but slow. ReplyLingo works free for your first 3 translations, with Pro for frequent use.
+- Is translating a WhatsApp voice message free? The manual method is free but slow. ReplyLingo is free to start with 3 free translations, reset every week; Pro removes the limit for frequent use.
 - Does this work for voice notes in group chats? Yes — share the audio from any chat, individual or group.
 - Can I translate a WhatsApp audio message the same way? Yes — "voice note" and "audio message" mean the same thing on WhatsApp.
 
@@ -45,7 +45,7 @@ FAQ:
 - Do I get English text, English audio, or both? Both — an English transcript plus a natural AI voice reading it aloud.
 - How accurate is the English translation? Built on modern AI speech/translation models; handles natural conversational speech well, though heavy background noise can reduce accuracy like any speech-to-text system.
 - Can I reply in English and have it sent in their language? Yes — record in English, ReplyLingo translates and speaks it back in the sender's language.
-- Is translating a voice note to English free? Free for your first 3 translations; Pro subscription for frequent use.
+- Is translating a voice note to English free? Free to start with 3 free translations, reset every week; Pro subscription removes the limit for frequent use.
 
 ## Translate a Voice Message from Any App — https://www.replylingo.com/translate-voice-messages-any-app
 

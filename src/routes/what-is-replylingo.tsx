@@ -18,7 +18,7 @@ const config: GuideConfig = {
   published: "2026-11-01",
   modified: "2026-11-01",
   shortAnswer:
-    "ReplyLingo is a voice message translator app for iPhone and Android. You share a voice message from WhatsApp, Telegram or any app that can share audio, and it detects the language, writes out what was said, translates it into your language and reads the translation aloud. You can then record a reply in your own language, and ReplyLingo speaks it in the sender's language so you can send it back as a voice message. It is free to start with 3 translations, and a Pro subscription removes the limit.",
+    "ReplyLingo is a voice message translator app for iPhone and Android. You share a voice message from WhatsApp, Telegram or any app that can share audio, and it detects the language, writes out what was said, translates it into your language and reads the translation aloud. You can then record a reply in your own language, and ReplyLingo speaks it in the sender's language so you can send it back as a voice message. It is free to start with 3 free translations, reset every week, and a Pro subscription removes the limit.",
   sections: [
     {
       title: "What ReplyLingo does",

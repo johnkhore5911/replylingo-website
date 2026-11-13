@@ -40,7 +40,7 @@ const faqs = [
   },
   {
     q: "Is translating a WhatsApp voice message free?",
-    a: "The manual method (transcribe it yourself, then paste into a text translator) is free but slow. ReplyLingo works free for your first 3 translations, with a Pro subscription for people who use it often.",
+    a: "The manual method (transcribe it yourself, then paste into a text translator) is free but slow. ReplyLingo is free to start with 3 free translations, reset every week, and a Pro subscription removes the limit for people who use it often.",
   },
   {
     q: "Can I translate a WhatsApp audio message the same way?",
