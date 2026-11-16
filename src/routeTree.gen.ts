@@ -27,6 +27,7 @@ import { Route as PrivacyRouteImport } from './routes/privacy'
 import { Route as ReplyToVoiceMessageInAnotherLanguageRouteImport } from './routes/reply-to-voice-message-in-another-language'
 import { Route as ReplylingoVsSayvoRouteImport } from './routes/replylingo-vs-sayvo'
 import { Route as ReplylingoVsWhatlingoVsTranscriberForWhatsappRouteImport } from './routes/replylingo-vs-whatlingo-vs-transcriber-for-whatsapp'
+import { Route as SaveVoiceMessageMessengerInstagramTelegramRouteImport } from './routes/save-voice-message-messenger-instagram-telegram'
 import { Route as SupportRouteImport } from './routes/support'
 import { Route as TermsRouteImport } from './routes/terms'
 import { Route as TranslateArabicVoiceMessageToEnglishRouteImport } from './routes/translate-arabic-voice-message-to-english'
@@ -68,6 +69,7 @@ import { Route as TranslateViberVoiceMessageRouteImport } from './routes/transla
 import { Route as TranslateVietnameseVoiceMessageToEnglishRouteImport } from './routes/translate-vietnamese-voice-message-to-english'
 import { Route as TranslateVoiceMessageOnIphoneRouteImport } from './routes/translate-voice-message-on-iphone'
 import { Route as TranslateVoiceMessagesAnyAppRouteImport } from './routes/translate-voice-messages-any-app'
+import { Route as TranslateVoicemailRouteImport } from './routes/translate-voicemail'
 import { Route as TranslateWechatVoiceMessageRouteImport } from './routes/translate-wechat-voice-message'
 import { Route as TranslateWhatsappVoiceMessageRouteImport } from './routes/translate-whatsapp-voice-message'
 import { Route as TranslateWhatsappVoiceMessageAndroidRouteImport } from './routes/translate-whatsapp-voice-message-android'
@@ -82,6 +84,7 @@ import { Route as VoiceTranslatorAppRouteImport } from './routes/voice-translato
 import { Route as WhatIsReplylingoRouteImport } from './routes/what-is-replylingo'
 import { Route as WhatlingoAlternativeRouteImport } from './routes/whatlingo-alternative'
 import { Route as WhatsappVoiceMessageToTextRouteImport } from './routes/whatsapp-voice-message-to-text'
+import { Route as WhatsappVoiceMessageTranscriptLanguageRouteImport } from './routes/whatsapp-voice-message-transcript-language'
 import { Route as WhatsappVoiceMessageTranscriptsRouteImport } from './routes/whatsapp-voice-message-transcripts'
 import { Route as LangIndexRouteImport } from './routes/$lang.index'
 import { Route as LangSlugRouteImport } from './routes/$lang.$slug'
@@ -187,6 +190,12 @@ const ReplylingoVsWhatlingoVsTranscriberForWhatsappRoute =
   ReplylingoVsWhatlingoVsTranscriberForWhatsappRouteImport.update({
     id: '/replylingo-vs-whatlingo-vs-transcriber-for-whatsapp',
     path: '/replylingo-vs-whatlingo-vs-transcriber-for-whatsapp',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const SaveVoiceMessageMessengerInstagramTelegramRoute =
+  SaveVoiceMessageMessengerInstagramTelegramRouteImport.update({
+    id: '/save-voice-message-messenger-instagram-telegram',
+    path: '/save-voice-message-messenger-instagram-telegram',
     getParentRoute: () => rootRouteImport,
   } as any)
 const SupportRoute = SupportRouteImport.update({
@@ -433,6 +442,11 @@ const TranslateVoiceMessagesAnyAppRoute =
     path: '/translate-voice-messages-any-app',
     getParentRoute: () => rootRouteImport,
   } as any)
+const TranslateVoicemailRoute = TranslateVoicemailRouteImport.update({
+  id: '/translate-voicemail',
+  path: '/translate-voicemail',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const TranslateWechatVoiceMessageRoute =
   TranslateWechatVoiceMessageRouteImport.update({
     id: '/translate-wechat-voice-message',
@@ -514,6 +528,12 @@ const WhatsappVoiceMessageToTextRoute =
     path: '/whatsapp-voice-message-to-text',
     getParentRoute: () => rootRouteImport,
   } as any)
+const WhatsappVoiceMessageTranscriptLanguageRoute =
+  WhatsappVoiceMessageTranscriptLanguageRouteImport.update({
+    id: '/whatsapp-voice-message-transcript-language',
+    path: '/whatsapp-voice-message-transcript-language',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const WhatsappVoiceMessageTranscriptsRoute =
   WhatsappVoiceMessageTranscriptsRouteImport.update({
     id: '/whatsapp-voice-message-transcripts',
@@ -565,6 +585,7 @@ export interface FileRoutesByFullPath {
   '/reply-to-voice-message-in-another-language': typeof ReplyToVoiceMessageInAnotherLanguageRoute
   '/replylingo-vs-sayvo': typeof ReplylingoVsSayvoRoute
   '/replylingo-vs-whatlingo-vs-transcriber-for-whatsapp': typeof ReplylingoVsWhatlingoVsTranscriberForWhatsappRoute
+  '/save-voice-message-messenger-instagram-telegram': typeof SaveVoiceMessageMessengerInstagramTelegramRoute
   '/support': typeof SupportRoute
   '/terms': typeof TermsRoute
   '/translate-arabic-voice-message-to-english': typeof TranslateArabicVoiceMessageToEnglishRoute
@@ -606,6 +627,7 @@ export interface FileRoutesByFullPath {
   '/translate-vietnamese-voice-message-to-english': typeof TranslateVietnameseVoiceMessageToEnglishRoute
   '/translate-voice-message-on-iphone': typeof TranslateVoiceMessageOnIphoneRoute
   '/translate-voice-messages-any-app': typeof TranslateVoiceMessagesAnyAppRoute
+  '/translate-voicemail': typeof TranslateVoicemailRoute
   '/translate-wechat-voice-message': typeof TranslateWechatVoiceMessageRoute
   '/translate-whatsapp-voice-message': typeof TranslateWhatsappVoiceMessageRoute
   '/translate-whatsapp-voice-message-android': typeof TranslateWhatsappVoiceMessageAndroidRoute
@@ -620,6 +642,7 @@ export interface FileRoutesByFullPath {
   '/what-is-replylingo': typeof WhatIsReplylingoRoute
   '/whatlingo-alternative': typeof WhatlingoAlternativeRoute
   '/whatsapp-voice-message-to-text': typeof WhatsappVoiceMessageToTextRoute
+  '/whatsapp-voice-message-transcript-language': typeof WhatsappVoiceMessageTranscriptLanguageRoute
   '/whatsapp-voice-message-transcripts': typeof WhatsappVoiceMessageTranscriptsRoute
   '/$lang/$slug': typeof LangSlugRoute
   '/$lang/privacy': typeof LangPrivacyRoute
@@ -646,6 +669,7 @@ export interface FileRoutesByTo {
   '/reply-to-voice-message-in-another-language': typeof ReplyToVoiceMessageInAnotherLanguageRoute
   '/replylingo-vs-sayvo': typeof ReplylingoVsSayvoRoute
   '/replylingo-vs-whatlingo-vs-transcriber-for-whatsapp': typeof ReplylingoVsWhatlingoVsTranscriberForWhatsappRoute
+  '/save-voice-message-messenger-instagram-telegram': typeof SaveVoiceMessageMessengerInstagramTelegramRoute
   '/support': typeof SupportRoute
   '/terms': typeof TermsRoute
   '/translate-arabic-voice-message-to-english': typeof TranslateArabicVoiceMessageToEnglishRoute
@@ -687,6 +711,7 @@ export interface FileRoutesByTo {
   '/translate-vietnamese-voice-message-to-english': typeof TranslateVietnameseVoiceMessageToEnglishRoute
   '/translate-voice-message-on-iphone': typeof TranslateVoiceMessageOnIphoneRoute
   '/translate-voice-messages-any-app': typeof TranslateVoiceMessagesAnyAppRoute
+  '/translate-voicemail': typeof TranslateVoicemailRoute
   '/translate-wechat-voice-message': typeof TranslateWechatVoiceMessageRoute
   '/translate-whatsapp-voice-message': typeof TranslateWhatsappVoiceMessageRoute
   '/translate-whatsapp-voice-message-android': typeof TranslateWhatsappVoiceMessageAndroidRoute
@@ -701,6 +726,7 @@ export interface FileRoutesByTo {
   '/what-is-replylingo': typeof WhatIsReplylingoRoute
   '/whatlingo-alternative': typeof WhatlingoAlternativeRoute
   '/whatsapp-voice-message-to-text': typeof WhatsappVoiceMessageToTextRoute
+  '/whatsapp-voice-message-transcript-language': typeof WhatsappVoiceMessageTranscriptLanguageRoute
   '/whatsapp-voice-message-transcripts': typeof WhatsappVoiceMessageTranscriptsRoute
   '/$lang/$slug': typeof LangSlugRoute
   '/$lang/privacy': typeof LangPrivacyRoute
@@ -728,6 +754,7 @@ export interface FileRoutesById {
   '/reply-to-voice-message-in-another-language': typeof ReplyToVoiceMessageInAnotherLanguageRoute
   '/replylingo-vs-sayvo': typeof ReplylingoVsSayvoRoute
   '/replylingo-vs-whatlingo-vs-transcriber-for-whatsapp': typeof ReplylingoVsWhatlingoVsTranscriberForWhatsappRoute
+  '/save-voice-message-messenger-instagram-telegram': typeof SaveVoiceMessageMessengerInstagramTelegramRoute
   '/support': typeof SupportRoute
   '/terms': typeof TermsRoute
   '/translate-arabic-voice-message-to-english': typeof TranslateArabicVoiceMessageToEnglishRoute
@@ -769,6 +796,7 @@ export interface FileRoutesById {
   '/translate-vietnamese-voice-message-to-english': typeof TranslateVietnameseVoiceMessageToEnglishRoute
   '/translate-voice-message-on-iphone': typeof TranslateVoiceMessageOnIphoneRoute
   '/translate-voice-messages-any-app': typeof TranslateVoiceMessagesAnyAppRoute
+  '/translate-voicemail': typeof TranslateVoicemailRoute
   '/translate-wechat-voice-message': typeof TranslateWechatVoiceMessageRoute
   '/translate-whatsapp-voice-message': typeof TranslateWhatsappVoiceMessageRoute
   '/translate-whatsapp-voice-message-android': typeof TranslateWhatsappVoiceMessageAndroidRoute
@@ -783,6 +811,7 @@ export interface FileRoutesById {
   '/what-is-replylingo': typeof WhatIsReplylingoRoute
   '/whatlingo-alternative': typeof WhatlingoAlternativeRoute
   '/whatsapp-voice-message-to-text': typeof WhatsappVoiceMessageToTextRoute
+  '/whatsapp-voice-message-transcript-language': typeof WhatsappVoiceMessageTranscriptLanguageRoute
   '/whatsapp-voice-message-transcripts': typeof WhatsappVoiceMessageTranscriptsRoute
   '/$lang/$slug': typeof LangSlugRoute
   '/$lang/privacy': typeof LangPrivacyRoute
@@ -811,6 +840,7 @@ export interface FileRouteTypes {
     | '/reply-to-voice-message-in-another-language'
     | '/replylingo-vs-sayvo'
     | '/replylingo-vs-whatlingo-vs-transcriber-for-whatsapp'
+    | '/save-voice-message-messenger-instagram-telegram'
     | '/support'
     | '/terms'
     | '/translate-arabic-voice-message-to-english'
@@ -852,6 +882,7 @@ export interface FileRouteTypes {
     | '/translate-vietnamese-voice-message-to-english'
     | '/translate-voice-message-on-iphone'
     | '/translate-voice-messages-any-app'
+    | '/translate-voicemail'
     | '/translate-wechat-voice-message'
     | '/translate-whatsapp-voice-message'
     | '/translate-whatsapp-voice-message-android'
@@ -866,6 +897,7 @@ export interface FileRouteTypes {
     | '/what-is-replylingo'
     | '/whatlingo-alternative'
     | '/whatsapp-voice-message-to-text'
+    | '/whatsapp-voice-message-transcript-language'
     | '/whatsapp-voice-message-transcripts'
     | '/$lang/$slug'
     | '/$lang/privacy'
@@ -892,6 +924,7 @@ export interface FileRouteTypes {
     | '/reply-to-voice-message-in-another-language'
     | '/replylingo-vs-sayvo'
     | '/replylingo-vs-whatlingo-vs-transcriber-for-whatsapp'
+    | '/save-voice-message-messenger-instagram-telegram'
     | '/support'
     | '/terms'
     | '/translate-arabic-voice-message-to-english'
@@ -933,6 +966,7 @@ export interface FileRouteTypes {
     | '/translate-vietnamese-voice-message-to-english'
     | '/translate-voice-message-on-iphone'
     | '/translate-voice-messages-any-app'
+    | '/translate-voicemail'
     | '/translate-wechat-voice-message'
     | '/translate-whatsapp-voice-message'
     | '/translate-whatsapp-voice-message-android'
@@ -947,6 +981,7 @@ export interface FileRouteTypes {
     | '/what-is-replylingo'
     | '/whatlingo-alternative'
     | '/whatsapp-voice-message-to-text'
+    | '/whatsapp-voice-message-transcript-language'
     | '/whatsapp-voice-message-transcripts'
     | '/$lang/$slug'
     | '/$lang/privacy'
@@ -973,6 +1008,7 @@ export interface FileRouteTypes {
     | '/reply-to-voice-message-in-another-language'
     | '/replylingo-vs-sayvo'
     | '/replylingo-vs-whatlingo-vs-transcriber-for-whatsapp'
+    | '/save-voice-message-messenger-instagram-telegram'
     | '/support'
     | '/terms'
     | '/translate-arabic-voice-message-to-english'
@@ -1014,6 +1050,7 @@ export interface FileRouteTypes {
     | '/translate-vietnamese-voice-message-to-english'
     | '/translate-voice-message-on-iphone'
     | '/translate-voice-messages-any-app'
+    | '/translate-voicemail'
     | '/translate-wechat-voice-message'
     | '/translate-whatsapp-voice-message'
     | '/translate-whatsapp-voice-message-android'
@@ -1028,6 +1065,7 @@ export interface FileRouteTypes {
     | '/what-is-replylingo'
     | '/whatlingo-alternative'
     | '/whatsapp-voice-message-to-text'
+    | '/whatsapp-voice-message-transcript-language'
     | '/whatsapp-voice-message-transcripts'
     | '/$lang/$slug'
     | '/$lang/privacy'
@@ -1055,6 +1093,7 @@ export interface RootRouteChildren {
   ReplyToVoiceMessageInAnotherLanguageRoute: typeof ReplyToVoiceMessageInAnotherLanguageRoute
   ReplylingoVsSayvoRoute: typeof ReplylingoVsSayvoRoute
   ReplylingoVsWhatlingoVsTranscriberForWhatsappRoute: typeof ReplylingoVsWhatlingoVsTranscriberForWhatsappRoute
+  SaveVoiceMessageMessengerInstagramTelegramRoute: typeof SaveVoiceMessageMessengerInstagramTelegramRoute
   SupportRoute: typeof SupportRoute
   TermsRoute: typeof TermsRoute
   TranslateArabicVoiceMessageToEnglishRoute: typeof TranslateArabicVoiceMessageToEnglishRoute
@@ -1096,6 +1135,7 @@ export interface RootRouteChildren {
   TranslateVietnameseVoiceMessageToEnglishRoute: typeof TranslateVietnameseVoiceMessageToEnglishRoute
   TranslateVoiceMessageOnIphoneRoute: typeof TranslateVoiceMessageOnIphoneRoute
   TranslateVoiceMessagesAnyAppRoute: typeof TranslateVoiceMessagesAnyAppRoute
+  TranslateVoicemailRoute: typeof TranslateVoicemailRoute
   TranslateWechatVoiceMessageRoute: typeof TranslateWechatVoiceMessageRoute
   TranslateWhatsappVoiceMessageRoute: typeof TranslateWhatsappVoiceMessageRoute
   TranslateWhatsappVoiceMessageAndroidRoute: typeof TranslateWhatsappVoiceMessageAndroidRoute
@@ -1110,6 +1150,7 @@ export interface RootRouteChildren {
   WhatIsReplylingoRoute: typeof WhatIsReplylingoRoute
   WhatlingoAlternativeRoute: typeof WhatlingoAlternativeRoute
   WhatsappVoiceMessageToTextRoute: typeof WhatsappVoiceMessageToTextRoute
+  WhatsappVoiceMessageTranscriptLanguageRoute: typeof WhatsappVoiceMessageTranscriptLanguageRoute
   WhatsappVoiceMessageTranscriptsRoute: typeof WhatsappVoiceMessageTranscriptsRoute
   LangSlugRoute: typeof LangSlugRoute
   LangPrivacyRoute: typeof LangPrivacyRoute
@@ -1244,6 +1285,13 @@ declare module '@tanstack/react-router' {
       path: '/replylingo-vs-whatlingo-vs-transcriber-for-whatsapp'
       fullPath: '/replylingo-vs-whatlingo-vs-transcriber-for-whatsapp'
       preLoaderRoute: typeof ReplylingoVsWhatlingoVsTranscriberForWhatsappRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/save-voice-message-messenger-instagram-telegram': {
+      id: '/save-voice-message-messenger-instagram-telegram'
+      path: '/save-voice-message-messenger-instagram-telegram'
+      fullPath: '/save-voice-message-messenger-instagram-telegram'
+      preLoaderRoute: typeof SaveVoiceMessageMessengerInstagramTelegramRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/support': {
@@ -1533,6 +1581,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof TranslateVoiceMessagesAnyAppRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/translate-voicemail': {
+      id: '/translate-voicemail'
+      path: '/translate-voicemail'
+      fullPath: '/translate-voicemail'
+      preLoaderRoute: typeof TranslateVoicemailRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/translate-wechat-voice-message': {
       id: '/translate-wechat-voice-message'
       path: '/translate-wechat-voice-message'
@@ -1631,6 +1686,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof WhatsappVoiceMessageToTextRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/whatsapp-voice-message-transcript-language': {
+      id: '/whatsapp-voice-message-transcript-language'
+      path: '/whatsapp-voice-message-transcript-language'
+      fullPath: '/whatsapp-voice-message-transcript-language'
+      preLoaderRoute: typeof WhatsappVoiceMessageTranscriptLanguageRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/whatsapp-voice-message-transcripts': {
       id: '/whatsapp-voice-message-transcripts'
       path: '/whatsapp-voice-message-transcripts'
@@ -1701,6 +1763,8 @@ const rootRouteChildren: RootRouteChildren = {
   ReplylingoVsSayvoRoute: ReplylingoVsSayvoRoute,
   ReplylingoVsWhatlingoVsTranscriberForWhatsappRoute:
     ReplylingoVsWhatlingoVsTranscriberForWhatsappRoute,
+  SaveVoiceMessageMessengerInstagramTelegramRoute:
+    SaveVoiceMessageMessengerInstagramTelegramRoute,
   SupportRoute: SupportRoute,
   TermsRoute: TermsRoute,
   TranslateArabicVoiceMessageToEnglishRoute:
@@ -1768,6 +1832,7 @@ const rootRouteChildren: RootRouteChildren = {
     TranslateVietnameseVoiceMessageToEnglishRoute,
   TranslateVoiceMessageOnIphoneRoute: TranslateVoiceMessageOnIphoneRoute,
   TranslateVoiceMessagesAnyAppRoute: TranslateVoiceMessagesAnyAppRoute,
+  TranslateVoicemailRoute: TranslateVoicemailRoute,
   TranslateWechatVoiceMessageRoute: TranslateWechatVoiceMessageRoute,
   TranslateWhatsappVoiceMessageRoute: TranslateWhatsappVoiceMessageRoute,
   TranslateWhatsappVoiceMessageAndroidRoute:
@@ -1788,6 +1853,8 @@ const rootRouteChildren: RootRouteChildren = {
   WhatIsReplylingoRoute: WhatIsReplylingoRoute,
   WhatlingoAlternativeRoute: WhatlingoAlternativeRoute,
   WhatsappVoiceMessageToTextRoute: WhatsappVoiceMessageToTextRoute,
+  WhatsappVoiceMessageTranscriptLanguageRoute:
+    WhatsappVoiceMessageTranscriptLanguageRoute,
   WhatsappVoiceMessageTranscriptsRoute: WhatsappVoiceMessageTranscriptsRoute,
   LangSlugRoute: LangSlugRoute,
   LangPrivacyRoute: LangPrivacyRoute,

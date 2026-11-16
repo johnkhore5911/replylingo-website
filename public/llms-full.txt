@@ -107,6 +107,18 @@ FAQ:
 - Does ReplyLingo work on Android? Yes — live on both the App Store and Google Play.
 - Is my data safe with a voice translator app? ReplyLingo doesn't keep a server-side copy of conversations; audio is processed transiently. Worth checking any translator's privacy policy.
 
+## Translate a Voicemail on iPhone and Android — https://www.replylingo.com/translate-voicemail
+
+How to translate a voicemail on iPhone and Android. Share the voicemail into ReplyLingo, which detects the language, transcribes, translates and reads it aloud. On Android it depends on the carrier and voicemail app; if sharing is not possible, record the playback. Voicemails over 3 minutes are trimmed to the first 3 minutes.
+
+## WhatsApp Voice Message Transcript Language — https://www.replylingo.com/whatsapp-voice-message-transcript-language
+
+A WhatsApp voice message transcript is same-language text under a voice note, with the language chosen in the chat settings; it is not a translation. To read or hear a voice note in another language, share it into ReplyLingo. Includes the Urdu meaning of the term.
+
+## Save a Voice Message from Messenger, Instagram, Telegram and WhatsApp — https://www.replylingo.com/save-voice-message-messenger-instagram-telegram
+
+WhatsApp and Telegram let you share a voice message out of the chat to ReplyLingo. Messenger and Instagram document no save or download option for a received voice message, so ask the sender to resend through another app or record the playback.
+
 ## WhatsApp Voice Message Transcripts, Explained — https://www.replylingo.com/whatsapp-voice-message-transcripts
 
 WhatsApp Voice Message Transcripts (Settings → Chats → Voice Message Transcripts) turns voice notes into text — but only in whatever language they were spoken in. A Punjabi voice note stays Punjabi text; it is not translated to English or any other language. Coverage is limited and differs between iPhone and Android. For an actual translation, use ReplyLingo instead, which transcribes and translates in one step into 100+ languages.

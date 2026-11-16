@@ -29,6 +29,9 @@ export const GUIDE_LINKS = [
     label: "Hindi & Punjabi Voice Messages to English",
   },
   { to: "/whatsapp-voice-message-transcripts", label: "WhatsApp Voice Message Transcripts" },
+  { to: "/translate-voicemail", label: "Translate a Voicemail" },
+  { to: "/whatsapp-voice-message-transcript-language", label: "WhatsApp Transcript Language" },
+  { to: "/save-voice-message-messenger-instagram-telegram", label: "Save a Voice Message from Messenger, Instagram, Telegram" },
   {
     to: "/translate-spanish-voice-message-to-english",
     label: "Translate a Spanish Voice Message to English",

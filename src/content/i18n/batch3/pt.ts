@@ -6,15 +6,15 @@ export const ptBatch3: LocalizedPage[] = [
     slug: "traduzir-audio-em-ingles-para-portugues",
     enPath: "/translate-english-voice-message-to-portuguese",
     navLabel: "Traduzir um áudio em inglês para português",
-    title: "Traduzir áudio em inglês para português — ReplyLingo",
+    title: "Tradutor de áudio inglês para português | ReplyLingo",
     description:
-      "Compartilhe um áudio em inglês do WhatsApp ou Telegram com o ReplyLingo, leia e ouça em português e responda com a sua voz. Para iPhone e Android, grátis.",
-    h1: "Como traduzir um áudio em inglês para português",
+      "Tradutor de áudio inglês para português: compartilhe um áudio com o ReplyLingo, leia e ouça em português e responda com a sua voz. Grátis.",
+    h1: "Traduzir áudio do inglês para o português: tradutor de áudio com ReplyLingo",
     subtitle:
       "Um chefe, professor, locador ou amigo manda um áudio em inglês e você perde o fio. Veja como entender em português e responder sem escrever em inglês.",
-    lastUpdated: "Última atualização: outubro de 2026",
+    lastUpdated: "Última atualização: novembro de 2026",
     published: "2026-10-28",
-    modified: "2026-10-28",
+    modified: "2026-11-16",
     howTo: {
       name: "Como traduzir um áudio em inglês para português com o ReplyLingo",
       steps: [
@@ -30,7 +30,7 @@ export const ptBatch3: LocalizedPage[] = [
       {
         title: "Resposta curta",
         paragraphs: [
-          "Compartilhe o áudio em inglês com o ReplyLingo, um app para iPhone e Android que dá para testar de graça, e em poucos segundos você lê e ouve em português. Depois grave sua resposta em português e o ReplyLingo traduz e fala em inglês, pronta para devolver na mesma conversa.",
+          "Para traduzir áudio do inglês para o português, compartilhe o áudio com o ReplyLingo, um tradutor de áudio para iPhone e Android que dá para testar de graça, e em poucos segundos você lê e ouve em português. Depois grave sua resposta em português e o ReplyLingo traduz e fala em inglês, pronta para devolver na mesma conversa.",
         ],
       },
       {

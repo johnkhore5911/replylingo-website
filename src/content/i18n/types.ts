@@ -8,7 +8,9 @@ export type LocalizedSection = {
   screenshots?: { src: string; width: number; height: number; alt: string; caption?: string }[];
   // Optional table and links shown after the text (used by the blog-style pages).
   table?: { headers: string[]; rows: string[][]; minWidth?: string };
-  links?: { href: string; label: string; external?: boolean }[];
+  // `en`: English path of the page this link points to. At load time `href` is replaced by the
+  // same-language equivalent when one exists, otherwise by the English page (see resolveEnLinks).
+  links?: { href: string; label: string; external?: boolean; en?: string }[];
 };
 
 export type LocalizedFaq = { q: string; a: string };
@@ -29,6 +31,8 @@ export type LocalizedPage = {
   faqs: LocalizedFaq[];
   // Slugs of other pages in the same language.
   related: string[];
+  // English paths whose same-language equivalents are appended to `related` at load time.
+  relatedEn?: string[];
   // Label used in the hub list and related links.
   navLabel: string;
   // Optional blog-style extras: "Last updated" line, Article/ItemList JSON-LD.

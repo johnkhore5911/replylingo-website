@@ -6,15 +6,15 @@ export const esBatch3: LocalizedPage[] = [
     slug: "traducir-audio-de-ingles-a-espanol",
     enPath: "/translate-english-voice-message-to-spanish",
     navLabel: "Traducir un audio en inglés al español",
-    title: "Traducir un audio en inglés al español — ReplyLingo",
+    title: "Traducir audio de inglés a español — traductor | ReplyLingo",
     description:
-      "Comparte un audio en inglés de WhatsApp o Telegram con ReplyLingo, léelo y escúchalo en español y responde con tu voz. Para iPhone y Android, gratis.",
-    h1: "Cómo traducir un audio en inglés al español",
+      "Traductor de inglés a español para audios: comparte un audio con ReplyLingo, léelo y escúchalo en español y responde con tu voz. Gratis.",
+    h1: "Traducir audio de inglés a español: traductor de audios con ReplyLingo",
     subtitle:
       "Un jefe, un profesor, un casero o un amigo te manda un audio en inglés y no lo captas a la primera. Así lo entiendes en español y respondes sin escribir en inglés.",
-    lastUpdated: "Última actualización: octubre de 2026",
+    lastUpdated: "Última actualización: noviembre de 2026",
     published: "2026-10-28",
-    modified: "2026-10-28",
+    modified: "2026-11-16",
     howTo: {
       name: "Cómo traducir un audio en inglés al español con ReplyLingo",
       steps: [
@@ -30,7 +30,7 @@ export const esBatch3: LocalizedPage[] = [
       {
         title: "Respuesta corta",
         paragraphs: [
-          "Comparte el audio en inglés con ReplyLingo, una app para iPhone y Android que se puede probar gratis, y en unos segundos lo verás escrito y lo oirás en español. Después grabas tu respuesta en español y ReplyLingo la traduce y la dice en inglés, lista para mandarla por el mismo chat.",
+          "Para traducir audio de inglés a español, comparte el audio con ReplyLingo, un traductor de audios para iPhone y Android que se puede probar gratis, y en unos segundos lo verás escrito y lo oirás en español. Después grabas tu respuesta en español y ReplyLingo la traduce y la dice en inglés, lista para mandarla por el mismo chat.",
         ],
       },
       {

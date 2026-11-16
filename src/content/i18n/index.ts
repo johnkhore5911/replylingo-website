@@ -17,6 +17,7 @@ import { zh } from "./batch8/zh";
 import { bn } from "./batch8/bn";
 import { fa } from "./batch8/fa";
 import { ur } from "./batch8/ur";
+import { BATCH9 } from "./batch9";
 import type { LocalizedLanguage, LocalizedPage } from "./types";
 
 export type { LocalizedLanguage, LocalizedPage } from "./types";
@@ -24,7 +25,30 @@ export type { LocalizedLanguage, LocalizedPage } from "./types";
 // To add a language: create ./<lang>.ts, add it here and to LANGUAGE_LINKS in
 // ./codes.ts, then run `npm run seo:sync` (sitemap + llms.txt) and
 // `npm run seo:check`. To remove one, undo those steps.
-export const LANGUAGES: LocalizedLanguage[] = [es, fr, de, it, nl, pt, tr, pl, ar, ru, uk, ja, ko, id, hi, zh, bn, fa, ur];
+const BASE_LANGUAGES: LocalizedLanguage[] = [es, fr, de, it, nl, pt, tr, pl, ar, ru, uk, ja, ko, id, hi, zh, bn, fa, ur];
+
+// Batch 9 pages are attached here (one file per language in ./batch9), then every `relatedEn` /
+// link `en` reference is resolved to the same-language page if it exists, else the English page.
+export const LANGUAGES: LocalizedLanguage[] = BASE_LANGUAGES.map((l) => ({
+  ...l,
+  pages: [...l.pages, ...(BATCH9[l.lang] ?? [])],
+}));
+
+for (const l of LANGUAGES) {
+  const slugFor = (enPath: string) => l.pages.find((p) => p.enPath === enPath)?.slug;
+  for (const p of l.pages) {
+    if (p.relatedEn) {
+      const extra = p.relatedEn.map(slugFor).filter((s): s is string => !!s && s !== p.slug);
+      p.related = [...new Set([...p.related, ...extra])];
+    }
+    for (const s of p.sections)
+      for (const link of s.links ?? []) {
+        if (!link.en) continue;
+        const slug = slugFor(link.en);
+        link.href = slug ? `/${l.lang}/${slug}` : link.en;
+      }
+  }
+}
 
 export function getLanguage(lang: string): LocalizedLanguage | undefined {
   return LANGUAGES.find((l) => l.lang === lang);

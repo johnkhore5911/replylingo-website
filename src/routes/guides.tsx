@@ -104,6 +104,21 @@ const guides = [
     body: "How WhatsApp's built-in transcript feature works, why it isn't translation, and what to do when it doesn't show up.",
   },
   {
+    to: "/translate-voicemail",
+    title: "Translate a Voicemail on iPhone and Android",
+    body: "Share a voicemail into ReplyLingo to read and hear it in your language, and reply by voice.",
+  },
+  {
+    to: "/whatsapp-voice-message-transcript-language",
+    title: "WhatsApp Voice Message Transcript Language",
+    body: "What a transcript is, how to change its language, and what to do when you need a translation.",
+  },
+  {
+    to: "/save-voice-message-messenger-instagram-telegram",
+    title: "Save a Voice Message from Messenger, Instagram, Telegram and WhatsApp",
+    body: "What each app lets you save or share, and the honest workaround when it does not.",
+  },
+  {
     to: "/can-whatsapp-translate-voice-messages",
     title: "Can WhatsApp Translate Voice Messages?",
     body: "What WhatsApp can and can't do with voice notes in 2026, and how to translate one and reply by voice.",

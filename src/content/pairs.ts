@@ -30,6 +30,15 @@ export type SourceLang = {
   who: string[];
   tip: string;
   faqs: { q: string; a: string }[];
+  // Optional wording overrides for pages that target specific search phrases.
+  seo?: {
+    title?: string;
+    description?: string;
+    heading?: string;
+    subtitle?: string;
+    shortAnswer?: string;
+    modified?: string;
+  };
 };
 
 export const SOURCE_LANGS: SourceLang[] = [
@@ -77,6 +86,17 @@ export const SOURCE_LANGS: SourceLang[] = [
   {
     slug: "arabic",
     name: "Arabic",
+    seo: {
+      title: "Translate Arabic Voice to English (Audio) | ReplyLingo",
+      description:
+        "Translate Arabic voice and audio to English: share an Arabic voice message into ReplyLingo, read and hear the English, and reply by voice in Arabic.",
+      heading: "Translate Arabic voice to English: Arabic audio and voice messages",
+      subtitle:
+        "Got Arabic audio you cannot follow? ReplyLingo does Arabic to English voice translation for voice messages, WhatsApp notes and audio files, and lets you answer back in Arabic.",
+      shortAnswer:
+        "To translate Arabic voice to English, share the Arabic audio from WhatsApp, Telegram or any app into ReplyLingo, an iPhone and Android app that is free to start. For Arabic audio to English, ReplyLingo detects Arabic, transcribes it, translates it into English and reads the English aloud in a few seconds, and you can then record a reply in English that it speaks back in Arabic.",
+      modified: "2026-11-16",
+    },
     appsShort: "WhatsApp or Telegram",
     apps: "WhatsApp, Telegram or Instagram",
     why: [
@@ -105,6 +125,18 @@ export const SOURCE_LANGS: SourceLang[] = [
     ],
     tip: "If the speaker mixes Arabic with English or French words, short clips give the cleanest result. Ask for a second clip if a name or number is unclear.",
     faqs: [
+      {
+        q: "How do I translate Arabic voice to English?",
+        a: "Share the Arabic voice message or audio file into ReplyLingo from WhatsApp, Telegram or your phone's share sheet. It detects Arabic, shows the English transcript and reads the English translation aloud.",
+      },
+      {
+        q: "Can I translate Arabic audio to English from a file?",
+        a: "Yes. Any Arabic audio you can share to your phone's share sheet, or add with ReplyLingo's Upload an audio file option, is handled the same way as a voice message. Audio over about three minutes is trimmed to the first three minutes.",
+      },
+      {
+        q: "Is there an Arabic to English voice translation app?",
+        a: "Yes. ReplyLingo for iPhone and Android does Arabic to English voice translation for recorded voice messages. It is not a live interpreter and needs an internet connection.",
+      },
       {
         q: "Does it understand Egyptian, Gulf, Levantine and Moroccan Arabic?",
         a: "ReplyLingo is built to handle spoken Arabic, but dialects differ a lot and accuracy can be lower on strong regional speech. We have not measured accuracy per dialect, so confirm key details with the sender.",
@@ -683,16 +715,22 @@ export function sourceGuide(l: SourceLang): GuideConfig {
   ];
   return {
     path,
-    title: `Translate ${art(n)} ${n} Voice Message to English — ReplyLingo`,
-    description: `Got ${art(n)} ${n} voice note? Share it from ${l.appsShort} into ReplyLingo to hear and read it in English, then reply in ${n}. Free to start.`,
+    title: l.seo?.title ?? `Translate ${art(n)} ${n} Voice Message to English — ReplyLingo`,
+    description:
+      l.seo?.description ??
+      `Got ${art(n)} ${n} voice note? Share it from ${l.appsShort} into ReplyLingo to hear and read it in English, then reply in ${n}. Free to start.`,
     breadcrumb: `Translate ${art(n)} ${n} Voice Message to English`,
     eyebrow: "Guide",
-    heading: `Translate ${art(n)} ${n} voice message to English`,
-    subtitle: `${art(n, true)} ${n} voice note from family, a colleague, a landlord or a supplier, and no way to follow it? Here is the quickest way to understand it and answer back.`,
-    lastUpdated: "Last updated: October 2026",
+    heading: l.seo?.heading ?? `Translate ${art(n)} ${n} voice message to English`,
+    subtitle:
+      l.seo?.subtitle ??
+      `${art(n, true)} ${n} voice note from family, a colleague, a landlord or a supplier, and no way to follow it? Here is the quickest way to understand it and answer back.`,
+    lastUpdated: l.seo?.modified ? "Last updated: November 2026" : "Last updated: October 2026",
     published: PAIR_DATE,
-    modified: PAIR_DATE,
-    shortAnswer: `To translate ${art(n)} ${n} voice message to English, share it from ${l.apps} into ReplyLingo, an app for iPhone and Android that is free to start. ReplyLingo detects ${n}, transcribes the audio, translates it into English and reads the English aloud in a few seconds. You can then record a reply in English and ReplyLingo translates it and speaks it in ${n}, ready to send back.`,
+    modified: l.seo?.modified ?? PAIR_DATE,
+    shortAnswer:
+      l.seo?.shortAnswer ??
+      `To translate ${art(n)} ${n} voice message to English, share it from ${l.apps} into ReplyLingo, an app for iPhone and Android that is free to start. ReplyLingo detects ${n}, transcribes the audio, translates it into English and reads the English aloud in a few seconds. You can then record a reply in English and ReplyLingo translates it and speaks it in ${n}, ready to send back.`,
     howTo: { name: `How to translate ${art(n)} ${n} voice message to English`, steps: howTo },
     sections: [
       {
