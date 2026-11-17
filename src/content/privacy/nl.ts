@@ -28,7 +28,7 @@ export const nl: PrivacyDoc = {
       },
       {
         lead: "Naast de basisgegevens van het inloggen bewaren we alleen het gebruik, om misbruik te voorkomen.",
-        body: "Als je inlogt met Apple of Google bewaren we je basisinloggegevens; gasten hebben die niet. Daarnaast houden we alleen een teller bij: je account-ID, hoeveel gratis vertalingen zijn gebruikt, je abonnementsstatus en een gehashte apparaat-ID, zodat het gratis tegoed niet kan worden misbruikt. Dat is alles. Niets daarvan bevat audio, tekst of wat je hebt gezegd.",
+        body: "Als je inlogt met Apple of Google bewaren we je basisinloggegevens; gasten hebben die niet. Daarnaast houden we alleen een teller bij: je account-ID, hoeveel gratis vertalingen zijn gebruikt, je abonnementsstatus en een gehashte apparaat-ID, zodat het gratis tegoed niet kan worden misbruikt. Dat is alles. Niets daarvan bevat audio, tekst of wat je hebt gezegd. Als je je account verwijdert, verwijderen we die samen met alles wat eraan gekoppeld is. We bewaren alleen de gehashte apparaat-ID en de teller voor gratis gebruik, zonder koppeling aan jou of je account, en verwijderen die na 12 maanden zonder gebruik.",
       },
     ],
     transparency: {
@@ -69,6 +69,7 @@ export const nl: PrivacyDoc = {
         "Audio, transcripties, vertalingen en gegenereerde stem: ReplyLingo bewaart ze niet. Ze staan alleen in het geheugen terwijl je verzoek wordt verwerkt en worden nooit naar schijf of een database geschreven.",
         "Gespreksgeschiedenis: wordt alleen op je eigen toestel bewaard tot je die verwijdert, de app-gegevens wist of de app verwijdert. Ze wordt niet naar ReplyLingo geüpload.",
         "Gebruiksgegevens (account-ID, vertaaltellers, abonnementsstatus, een gehashte apparaat-ID en technische logs met alleen de naam van de aanbieder, de duur en of het gelukt is): bewaard om gratis limieten af te dwingen en misbruik te voorkomen. Ze bevatten geen audio en geen tekst.",
+        "Apparaatrecord tegen misbruik (een eenrichtingshash van een apparaat-ID, een teller van de gratis vertalingen die op dat apparaat zijn gebruikt en of een eenmalige promotiebonus al is gebruikt): alleen gebruikt om gratis limieten af te dwingen en misbruik te voorkomen. Wanneer je je account verwijdert, wordt het losgekoppeld van het account en niet langer aan jou gekoppeld; het wordt niet gebruikt voor reclame of tracking en niet gedeeld. Het wordt automatisch verwijderd na 12 maanden zonder gebruik.",
         "Accountgegevens (naam en e-mail van inloggen met Apple of Google, als je dat gebruikt): bewaard zolang je account bestaat en verwijderd wanneer je het verwijdert.",
         "De enige audio op ReplyLingo-servers zijn onze vooraf gemaakte voorbeeldstemmen en de korte melding “Sent with ReplyLingo”, nooit opnamen van wie dan ook.",
       ],
@@ -105,7 +106,7 @@ export const nl: PrivacyDoc = {
         "Account: verwijder je account in de app, of mail ons op onderstaand adres om verwijdering van je account en inloggegevens te vragen.",
       ],
       paragraphs: [
-        "Omdat ReplyLingo geen kopie van je gesprekken op een server bewaart, zijn er geen gespreksgegevens die wij kunnen verwijderen. Gegevens die OpenAI of Google Cloud verwerken om een verzoek uit te voeren, vallen onder hun eigen beleid.",
+        "Omdat ReplyLingo geen kopie van je gesprekken op een server bewaart, zijn er geen gespreksgegevens die wij kunnen verwijderen. Gegevens die OpenAI of Google Cloud verwerken om een verzoek uit te voeren, vallen onder hun eigen beleid. Wanneer je account wordt verwijderd, worden het accountrecord, de inlogidentificaties, naam, e-mail en alle feedback die je hebt ingediend verwijderd. We bewaren alleen het hierboven beschreven apparaatrecord tegen misbruik (een eenrichtingshash van een apparaat-ID en een teller voor gratis gebruik, zonder koppeling aan jou of je account), zodat het verwijderen en opnieuw aanmaken van een account niet kan worden gebruikt om opnieuw gratis gebruik te krijgen; het wordt automatisch verwijderd na 12 maanden zonder gebruik.",
       ],
     },
     {

@@ -28,7 +28,7 @@ export const tr: PrivacyDoc = {
       },
       {
         lead: "Temel oturum bilgileri dışında, kötüye kullanımı önlemek için yalnızca kullanımı tutarız.",
-        body: "Apple veya Google ile giriş yaparsanız temel giriş bilgilerinizi tutarız; misafirlerin böyle bir bilgisi yoktur. Bunun dışında yalnızca bir sayaç tutarız: hesap kimliğiniz, kaç ücretsiz çeviri kullanıldığı, abonelik durumunuz ve özetlenmiş (hash) bir cihaz kimliği; böylece ücretsiz haklar kötüye kullanılamaz. Hepsi bu. Hiçbiri ses, metin ya da söylediklerinizi içermez.",
+        body: "Apple veya Google ile giriş yaparsanız temel giriş bilgilerinizi tutarız; misafirlerin böyle bir bilgisi yoktur. Bunun dışında yalnızca bir sayaç tutarız: hesap kimliğiniz, kaç ücretsiz çeviri kullanıldığı, abonelik durumunuz ve özetlenmiş (hash) bir cihaz kimliği; böylece ücretsiz haklar kötüye kullanılamaz. Hepsi bu. Hiçbiri ses, metin ya da söylediklerinizi içermez. Hesabınızı silerseniz, hesabı ve ona bağlı her şeyi kaldırırız. Yalnızca karma (hash) haline getirilmiş cihaz tanımlayıcısını ve ücretsiz kullanım sayacını, sizinle veya hesabınızla bağlantısı olmadan saklarız ve 12 ay kullanılmazsa sileriz.",
       },
     ],
     transparency: {
@@ -69,6 +69,7 @@ export const tr: PrivacyDoc = {
         "Ses, yazıya dökülmüş metinler, çeviriler ve üretilen ses: ReplyLingo bunları saklamaz. Yalnızca isteğiniz işlenirken bellekte tutulur ve asla diske ya da veritabanına yazılmaz.",
         "Sohbet geçmişi: siz silene, uygulama verilerini temizleyene veya uygulamayı kaldırana kadar yalnızca kendi cihazınızda tutulur. ReplyLingo'ya yüklenmez.",
         "Kullanım kayıtları (hesap kimliği, çeviri sayaçları, abonelik durumu, özetlenmiş bir cihaz kimliği ve yalnızca sağlayıcı adı, süre ve başarı bilgisi içeren teknik günlükler): ücretsiz limitleri uygulamak ve kötüye kullanımı önlemek için tutulur. Ses veya metin içermez.",
+        "Kötüye kullanımı önleme amaçlı cihaz kaydı (cihaz tanımlayıcısının tek yönlü özeti, o cihazda kullanılan ücretsiz çeviri sayacı ve tek seferlik promosyon bonusunun daha önce kullanılıp kullanılmadığı): yalnızca ücretsiz limitleri uygulamak ve kötüye kullanımı önlemek için kullanılır. Hesabınızı sildiğinizde hesapla bağlantısı kesilir ve artık sizinle ilişkilendirilmez; reklam veya takip için kullanılmaz ve paylaşılmaz. 12 ay kullanılmazsa otomatik olarak silinir.",
         "Hesap bilgileri (Apple veya Google ile girişten gelen ad ve e-posta, kullanıyorsanız): hesabınız var olduğu sürece tutulur ve hesabı sildiğinizde silinir.",
         "ReplyLingo sunucularındaki tek ses, önceden ürettiğimiz örnek sesler ve kısa “Sent with ReplyLingo” notudur; kimsenin kaydı asla değildir.",
       ],
@@ -105,7 +106,7 @@ export const tr: PrivacyDoc = {
         "Hesap: hesabınızı uygulamadan silin veya hesabınızın ve giriş verilerinizin silinmesini istemek için aşağıdaki adrese yazın.",
       ],
       paragraphs: [
-        "ReplyLingo sunucuda sohbetlerinizin hiçbir kopyasını tutmadığı için silebileceğimiz bir sohbet verisi yoktur. OpenAI veya Google Cloud'un bir isteği yerine getirmek için işlediği veriler kendi politikalarına tabidir.",
+        "ReplyLingo sunucuda sohbetlerinizin hiçbir kopyasını tutmadığı için silebileceğimiz bir sohbet verisi yoktur. OpenAI veya Google Cloud'un bir isteği yerine getirmek için işlediği veriler kendi politikalarına tabidir. Hesabınız silindiğinde hesap kaydı, oturum açma tanımlayıcıları, ad, e-posta ve gönderdiğiniz tüm geri bildirimler silinir. Yalnızca yukarıda açıklanan kötüye kullanımı önleme amaçlı cihaz kaydını (cihaz tanımlayıcısının tek yönlü özeti ve ücretsiz kullanım sayacı; sizinle veya hesabınızla bağlantısı yok) saklarız; böylece bir hesabı silip yeniden oluşturmak tekrar ücretsiz kullanım elde etmek için kullanılamaz. Bu kayıt 12 ay kullanılmazsa otomatik olarak silinir.",
       ],
     },
     {

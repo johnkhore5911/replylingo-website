@@ -28,7 +28,7 @@ export const pt: PrivacyDoc = {
       },
       {
         lead: "Além dos dados básicos de login, só mantemos o uso, para evitar abusos.",
-        body: "Se você entra com Apple ou Google, mantemos seus dados básicos de login; convidados não têm nenhum. Além disso, guardamos apenas um contador: o ID da sua conta, quantas traduções gratuitas foram usadas, o status da assinatura e um identificador do aparelho em formato hash, para que os créditos gratuitos não sejam abusados. É só isso. Nada disso contém áudio, texto ou o que você disse.",
+        body: "Se você entra com Apple ou Google, mantemos seus dados básicos de login; convidados não têm nenhum. Além disso, guardamos apenas um contador: o ID da sua conta, quantas traduções gratuitas foram usadas, o status da assinatura e um identificador do aparelho em formato hash, para que os créditos gratuitos não sejam abusados. É só isso. Nada disso contém áudio, texto ou o que você disse. Se você excluir sua conta, nós a removemos junto com tudo o que está ligado a ela. Mantemos apenas o identificador de dispositivo em formato hash e o contador de uso gratuito, sem vínculo com você ou sua conta, e o removemos após 12 meses sem uso.",
       },
     ],
     transparency: {
@@ -69,6 +69,7 @@ export const pt: PrivacyDoc = {
         "Áudio, transcrições, traduções e voz gerada: o ReplyLingo não os guarda. Ficam na memória apenas enquanto sua solicitação é processada e nunca são gravados em disco nem em banco de dados.",
         "Histórico de conversas: fica somente no seu aparelho até você apagá-lo, limpar os dados do app ou desinstalá-lo. Não é enviado ao ReplyLingo.",
         "Registros de uso (ID da conta, contadores de traduções, status da assinatura, um identificador do aparelho em hash e logs técnicos que contêm apenas o nome do provedor, o tempo e se deu certo): mantidos para aplicar os limites gratuitos e evitar abusos. Não contêm áudio nem texto.",
+        "Registro antiabuso do dispositivo (um hash irreversível de um identificador do dispositivo, um contador de traduções gratuitas usadas nesse dispositivo e se um bônus promocional único já foi usado): usado apenas para aplicar os limites gratuitos e evitar abusos. Quando você exclui sua conta, ele é desvinculado dela e deixa de estar associado a você; não é usado para publicidade nem rastreamento e não é compartilhado. É excluído automaticamente após 12 meses sem uso.",
         "Dados da conta (nome e e-mail do login com Apple ou Google, se você usar): mantidos enquanto sua conta existir e apagados quando você a excluir.",
         "O único áudio nos servidores do ReplyLingo são nossas vozes de exemplo geradas previamente e o breve aviso “Sent with ReplyLingo”, nunca gravações de ninguém.",
       ],
@@ -105,7 +106,7 @@ export const pt: PrivacyDoc = {
         "Conta: exclua sua conta no app, ou escreva para o e-mail abaixo para pedir a exclusão da sua conta e dos dados de login.",
       ],
       paragraphs: [
-        "Como o ReplyLingo não mantém nenhuma cópia das suas conversas em servidor, não há dados de conversas para apagarmos. Os dados que a OpenAI ou o Google Cloud processam para atender uma solicitação seguem as políticas deles.",
+        "Como o ReplyLingo não mantém nenhuma cópia das suas conversas em servidor, não há dados de conversas para apagarmos. Os dados que a OpenAI ou o Google Cloud processam para atender uma solicitação seguem as políticas deles. Quando sua conta é excluída, o registro da conta, os identificadores de login, o nome, o e-mail e qualquer feedback enviado são excluídos. Mantemos apenas o registro antiabuso do dispositivo descrito acima (um hash irreversível de um identificador do dispositivo e um contador de uso gratuito, sem vínculo com você ou sua conta), para que excluir e recriar uma conta não possa ser usado para obter uso gratuito novamente; ele é removido automaticamente após 12 meses sem uso.",
       ],
     },
     {

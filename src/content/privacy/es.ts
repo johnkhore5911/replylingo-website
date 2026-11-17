@@ -28,7 +28,7 @@ export const es: PrivacyDoc = {
       },
       {
         lead: "Además de los datos básicos de inicio de sesión, lo único que conservamos es el uso, para evitar abusos.",
-        body: "Si inicias sesión con Apple o Google, conservamos tus datos básicos de inicio de sesión; los invitados no tienen ninguno. Aparte de eso, solo guardamos un contador: tu identificador de cuenta, cuántas traducciones gratuitas has usado, el estado de tu suscripción y un identificador de dispositivo cifrado (hash), para que los créditos gratuitos no se puedan abusar. Eso es todo. Nada de ello contiene audio, texto ni lo que dijiste.",
+        body: "Si inicias sesión con Apple o Google, conservamos tus datos básicos de inicio de sesión; los invitados no tienen ninguno. Aparte de eso, solo guardamos un contador: tu identificador de cuenta, cuántas traducciones gratuitas has usado, el estado de tu suscripción y un identificador de dispositivo cifrado (hash), para que los créditos gratuitos no se puedan abusar. Eso es todo. Nada de ello contiene audio, texto ni lo que dijiste. Si eliminas tu cuenta, la borramos junto con todo lo vinculado a ella. Solo conservamos el identificador de dispositivo con hash y su contador de uso gratuito, sin vínculo contigo ni con tu cuenta, y lo eliminamos tras 12 meses sin uso.",
       },
     ],
     transparency: {
@@ -69,6 +69,7 @@ export const es: PrivacyDoc = {
         "Audio, transcripciones, traducciones y voz generada: ReplyLingo no los guarda. Se mantienen en memoria solo mientras se procesa tu solicitud y nunca se escriben en disco ni en una base de datos.",
         "Historial de conversaciones: se guarda solo en tu propio dispositivo hasta que lo borres, borres los datos de la app o la desinstales. No se sube a ReplyLingo.",
         "Registros de uso (identificador de cuenta, contadores de traducciones, estado de la suscripción, un identificador de dispositivo cifrado y registros técnicos que solo contienen el nombre del proveedor, el tiempo y si tuvo éxito): se conservan para aplicar los límites gratuitos y evitar abusos. No contienen audio ni texto.",
+        "Registro antiabuso del dispositivo (un hash irreversible de un identificador del dispositivo, un contador de traducciones gratuitas usadas en ese dispositivo y si ya se usó una bonificación promocional única): se usa solo para aplicar los límites gratuitos y prevenir abusos. Cuando eliminas tu cuenta, se desvincula de ella y deja de estar asociado a ti; no se usa para publicidad ni seguimiento y no se comparte. Se elimina automáticamente tras 12 meses sin uso.",
         "Datos de la cuenta (nombre y correo de Apple o Google, si inicias sesión con ellos): se conservan mientras exista tu cuenta y se borran cuando la eliminas.",
         "El único audio en los servidores de ReplyLingo son nuestras voces de muestra generadas de antemano y la breve etiqueta «Sent with ReplyLingo», nunca grabaciones de nadie.",
       ],
@@ -105,7 +106,7 @@ export const es: PrivacyDoc = {
         "Cuenta: elimina tu cuenta desde la app o escríbenos al correo de abajo para pedir que borremos tu cuenta y tus datos de inicio de sesión.",
       ],
       paragraphs: [
-        "Como ReplyLingo no guarda ninguna copia de tus conversaciones en un servidor, no hay datos de conversaciones que podamos borrar. Los datos que OpenAI o Google Cloud procesan para atender una solicitud se rigen por sus propias políticas.",
+        "Como ReplyLingo no guarda ninguna copia de tus conversaciones en un servidor, no hay datos de conversaciones que podamos borrar. Los datos que OpenAI o Google Cloud procesan para atender una solicitud se rigen por sus propias políticas. Cuando se elimina tu cuenta, se borran el registro de la cuenta, los identificadores de inicio de sesión, el nombre, el correo y cualquier comentario que hayas enviado. Lo único que conservamos es el registro antiabuso del dispositivo descrito arriba (un hash irreversible de un identificador del dispositivo y un contador de uso gratuito, sin vínculo contigo ni con tu cuenta), para que borrar y volver a crear una cuenta no sirva para obtener uso gratuito de nuevo; se elimina automáticamente tras 12 meses sin uso.",
       ],
     },
     {

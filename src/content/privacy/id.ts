@@ -28,7 +28,7 @@ export const id: PrivacyDoc = {
       },
       {
         lead: "Selain data dasar untuk masuk, satu-satunya yang kami simpan adalah penggunaan, untuk mencegah penyalahgunaan.",
-        body: "Jika Anda masuk dengan Apple atau Google, kami menyimpan data dasar masuk Anda; tamu tidak punya. Selain itu kami hanya menyimpan penghitung: ID akun Anda, berapa terjemahan gratis yang sudah dipakai, status langganan, dan pengenal perangkat yang di-hash, agar kredit gratis tidak bisa disalahgunakan. Hanya itu. Tidak ada yang berisi audio, teks, atau apa yang Anda katakan.",
+        body: "Jika Anda masuk dengan Apple atau Google, kami menyimpan data dasar masuk Anda; tamu tidak punya. Selain itu kami hanya menyimpan penghitung: ID akun Anda, berapa terjemahan gratis yang sudah dipakai, status langganan, dan pengenal perangkat yang di-hash, agar kredit gratis tidak bisa disalahgunakan. Hanya itu. Tidak ada yang berisi audio, teks, atau apa yang Anda katakan. Jika Anda menghapus akun, kami menghapusnya beserta semua yang terkait. Kami hanya menyimpan pengenal perangkat yang di-hash dan penghitung penggunaan gratisnya, tanpa kaitan dengan Anda atau akun Anda, dan menghapusnya setelah 12 bulan tanpa penggunaan.",
       },
     ],
     transparency: {
@@ -69,6 +69,7 @@ export const id: PrivacyDoc = {
         "Audio, transkrip, terjemahan, dan suara yang dihasilkan: ReplyLingo tidak menyimpannya. Semuanya hanya ada di memori selama permintaan Anda diproses dan tidak pernah ditulis ke disk atau database.",
         "Riwayat percakapan: hanya disimpan di perangkat Anda sendiri sampai Anda menghapusnya, menghapus data aplikasi, atau menghapus instalasi aplikasi. Tidak diunggah ke ReplyLingo.",
         "Catatan penggunaan (ID akun, penghitung terjemahan, status langganan, pengenal perangkat yang di-hash, dan log teknis yang hanya berisi nama penyedia, waktu, dan keberhasilan): disimpan untuk menerapkan batas gratis dan mencegah penyalahgunaan. Tidak berisi audio maupun teks.",
+        "Catatan perangkat antipenyalahgunaan (hash satu arah dari pengenal perangkat, penghitung terjemahan gratis yang digunakan di perangkat itu, dan apakah bonus promosi satu kali sudah dipakai): hanya digunakan untuk menegakkan batas gratis dan mencegah penyalahgunaan. Saat Anda menghapus akun, catatan ini dilepas dari akun dan tidak lagi terkait dengan Anda; tidak digunakan untuk iklan atau pelacakan dan tidak dibagikan. Catatan ini dihapus otomatis setelah 12 bulan tanpa penggunaan.",
         "Data akun (nama dan email dari masuk dengan Apple atau Google, jika Anda menggunakannya): disimpan selama akun Anda ada dan dihapus saat Anda menghapus akun.",
         "Satu-satunya audio di server ReplyLingo adalah suara contoh yang kami buat sebelumnya dan penanda singkat “Sent with ReplyLingo”, tidak pernah rekaman siapa pun.",
       ],
@@ -105,7 +106,7 @@ export const id: PrivacyDoc = {
         "Akun: hapus akun Anda di aplikasi, atau kirim email ke alamat di bawah untuk meminta penghapusan akun dan data masuk Anda.",
       ],
       paragraphs: [
-        "Karena ReplyLingo tidak menyimpan salinan percakapan Anda di server, tidak ada data percakapan yang bisa kami hapus. Data yang diproses OpenAI atau Google Cloud untuk memenuhi permintaan tunduk pada kebijakan mereka sendiri.",
+        "Karena ReplyLingo tidak menyimpan salinan percakapan Anda di server, tidak ada data percakapan yang bisa kami hapus. Data yang diproses OpenAI atau Google Cloud untuk memenuhi permintaan tunduk pada kebijakan mereka sendiri. Saat akun Anda dihapus, data akun, pengenal masuk, nama, email, dan semua masukan yang Anda kirim ikut dihapus. Satu-satunya yang kami simpan adalah catatan perangkat antipenyalahgunaan yang dijelaskan di atas (hash satu arah dari pengenal perangkat dan penghitung penggunaan gratis, tanpa kaitan dengan Anda atau akun Anda), agar menghapus lalu membuat ulang akun tidak bisa dipakai untuk mendapatkan penggunaan gratis lagi; catatan ini dihapus otomatis setelah 12 bulan tanpa penggunaan.",
       ],
     },
     {

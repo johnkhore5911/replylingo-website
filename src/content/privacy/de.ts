@@ -28,7 +28,7 @@ export const de: PrivacyDoc = {
       },
       {
         lead: "Außer den grundlegenden Anmeldedaten behalten wir nur die Nutzung, um Missbrauch zu verhindern.",
-        body: "Wenn du dich mit Apple oder Google anmeldest, behalten wir deine grundlegenden Anmeldedaten; Gäste haben keine. Darüber hinaus speichern wir nur einen Zähler: deine Konto-ID, wie viele kostenlose Übersetzungen genutzt wurden, deinen Abostatus und eine gehashte Gerätekennung, damit das Gratis-Guthaben nicht missbraucht werden kann. Mehr nicht. Nichts davon enthält Audio, Text oder das, was du gesagt hast.",
+        body: "Wenn du dich mit Apple oder Google anmeldest, behalten wir deine grundlegenden Anmeldedaten; Gäste haben keine. Darüber hinaus speichern wir nur einen Zähler: deine Konto-ID, wie viele kostenlose Übersetzungen genutzt wurden, deinen Abostatus und eine gehashte Gerätekennung, damit das Gratis-Guthaben nicht missbraucht werden kann. Mehr nicht. Nichts davon enthält Audio, Text oder das, was du gesagt hast. Wenn du dein Konto löschst, entfernen wir es und alles, was damit verbunden ist. Wir behalten nur die gehashte Gerätekennung und ihren Zähler für kostenlose Nutzung, ohne Verbindung zu dir oder deinem Konto, und löschen sie nach 12 Monaten ohne Nutzung.",
       },
     ],
     transparency: {
@@ -69,6 +69,7 @@ export const de: PrivacyDoc = {
         "Audio, Transkripte, Übersetzungen und erzeugte Stimme: ReplyLingo speichert sie nicht. Sie liegen nur im Arbeitsspeicher, solange deine Anfrage verarbeitet wird, und werden nie auf Datenträger oder in eine Datenbank geschrieben.",
         "Gesprächsverlauf: wird nur auf deinem eigenen Gerät gespeichert, bis du ihn löschst, die App-Daten löschst oder die App deinstallierst. Er wird nicht zu ReplyLingo hochgeladen.",
         "Nutzungsdaten (Konto-ID, Übersetzungszähler, Abostatus, eine gehashte Gerätekennung und technische Protokolle, die nur Anbietername, Dauer und Erfolg enthalten): werden gespeichert, um Gratis-Limits durchzusetzen und Missbrauch zu verhindern. Sie enthalten weder Audio noch Text.",
+        "Geräte-Datensatz gegen Missbrauch (ein Einweg-Hash einer Gerätekennung, ein Zähler der auf diesem Gerät genutzten kostenlosen Übersetzungen und ob ein einmaliger Aktionsbonus bereits genutzt wurde): wird nur verwendet, um Gratis-Limits durchzusetzen und Missbrauch zu verhindern. Wenn du dein Konto löschst, wird er vom Konto getrennt und ist nicht mehr mit dir verbunden; er wird weder für Werbung oder Tracking verwendet noch weitergegeben. Er wird nach 12 Monaten ohne Nutzung automatisch gelöscht.",
         "Kontodaten (Name und E-Mail aus der Apple- oder Google-Anmeldung, falls du sie nutzt): werden gespeichert, solange dein Konto besteht, und gelöscht, wenn du es löschst.",
         "Das einzige Audio auf ReplyLingo-Servern sind unsere vorab erzeugten Beispielstimmen und der kurze Hinweis „Sent with ReplyLingo“, nie Aufnahmen von Nutzern.",
       ],
@@ -105,7 +106,7 @@ export const de: PrivacyDoc = {
         "Konto: lösche dein Konto in der App oder schreibe uns an die unten stehende Adresse, um die Löschung deines Kontos und deiner Anmeldedaten zu beantragen.",
       ],
       paragraphs: [
-        "Da ReplyLingo keine Kopie deiner Gespräche auf einem Server hält, gibt es keine Gesprächsdaten, die wir löschen könnten. Daten, die OpenAI oder Google Cloud zur Erfüllung einer Anfrage verarbeiten, unterliegen deren eigenen Richtlinien.",
+        "Da ReplyLingo keine Kopie deiner Gespräche auf einem Server hält, gibt es keine Gesprächsdaten, die wir löschen könnten. Daten, die OpenAI oder Google Cloud zur Erfüllung einer Anfrage verarbeiten, unterliegen deren eigenen Richtlinien. Wenn dein Konto gelöscht wird, werden der Kontodatensatz, die Anmeldekennungen, Name, E-Mail und alle von dir gesendeten Rückmeldungen gelöscht. Wir behalten nur den oben beschriebenen Geräte-Datensatz gegen Missbrauch (einen Einweg-Hash einer Gerätekennung und einen Zähler für kostenlose Nutzung, ohne Verbindung zu dir oder deinem Konto), damit durch Löschen und Neuanlegen eines Kontos keine erneute kostenlose Nutzung erlangt werden kann; er wird nach 12 Monaten ohne Nutzung automatisch entfernt.",
       ],
     },
     {

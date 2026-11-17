@@ -28,7 +28,7 @@ export const pl: PrivacyDoc = {
       },
       {
         lead: "Poza podstawowymi danymi logowania zachowujemy tylko dane o użyciu, aby zapobiegać nadużyciom.",
-        body: "Jeśli logujesz się przez Apple lub Google, zachowujemy twoje podstawowe dane logowania; goście ich nie mają. Poza tym trzymamy tylko licznik: identyfikator konta, ile darmowych tłumaczeń wykorzystano, status subskrypcji i zahaszowany identyfikator urządzenia, aby darmowych kredytów nie dało się nadużywać. To wszystko. Nic z tego nie zawiera nagrań, tekstu ani tego, co powiedziałeś.",
+        body: "Jeśli logujesz się przez Apple lub Google, zachowujemy twoje podstawowe dane logowania; goście ich nie mają. Poza tym trzymamy tylko licznik: identyfikator konta, ile darmowych tłumaczeń wykorzystano, status subskrypcji i zahaszowany identyfikator urządzenia, aby darmowych kredytów nie dało się nadużywać. To wszystko. Nic z tego nie zawiera nagrań, tekstu ani tego, co powiedziałeś. Jeśli usuniesz konto, usuniemy je wraz ze wszystkim, co jest z nim powiązane. Zachowujemy tylko zahaszowany identyfikator urządzenia i jego licznik bezpłatnego użycia, bez powiązania z Tobą ani Twoim kontem, i usuwamy go po 12 miesiącach bez użycia.",
       },
     ],
     transparency: {
@@ -69,6 +69,7 @@ export const pl: PrivacyDoc = {
         "Nagrania, transkrypcje, tłumaczenia i wygenerowany głos: ReplyLingo ich nie zapisuje. Są w pamięci tylko podczas przetwarzania twojego żądania i nigdy nie są zapisywane na dysku ani w bazie danych.",
         "Historia rozmów: przechowywana tylko na twoim urządzeniu, dopóki jej nie usuniesz, nie wyczyścisz danych aplikacji lub nie odinstalujesz aplikacji. Nie jest wysyłana do ReplyLingo.",
         "Dane o użyciu (identyfikator konta, liczniki tłumaczeń, status subskrypcji, zahaszowany identyfikator urządzenia i logi techniczne zawierające tylko nazwę dostawcy, czas i powodzenie): zachowywane, by egzekwować darmowe limity i zapobiegać nadużyciom. Nie zawierają nagrań ani tekstu.",
+        "Rekord urządzenia chroniący przed nadużyciami (jednokierunkowy skrót identyfikatora urządzenia, licznik bezpłatnych tłumaczeń wykorzystanych na tym urządzeniu oraz informacja, czy jednorazowy bonus promocyjny został już wykorzystany): używany wyłącznie do egzekwowania bezpłatnych limitów i zapobiegania nadużyciom. Po usunięciu konta zostaje odłączony od konta i nie jest już z Tobą powiązany; nie jest używany do reklam ani śledzenia i nie jest udostępniany. Jest automatycznie usuwany po 12 miesiącach bez użycia.",
         "Dane konta (imię i e-mail z logowania przez Apple lub Google, jeśli z niego korzystasz): zachowywane, dopóki istnieje konto, i usuwane po jego usunięciu.",
         "Jedyny dźwięk na serwerach ReplyLingo to nasze wcześniej wygenerowane głosy próbne i krótka zapowiedź „Sent with ReplyLingo”, nigdy czyjeś nagrania.",
       ],
@@ -105,7 +106,7 @@ export const pl: PrivacyDoc = {
         "Konto: usuń konto w aplikacji albo napisz na poniższy adres, prosząc o usunięcie konta i danych logowania.",
       ],
       paragraphs: [
-        "Ponieważ ReplyLingo nie przechowuje żadnej kopii twoich rozmów na serwerze, nie ma danych rozmów, które moglibyśmy usunąć. Dane przetwarzane przez OpenAI lub Google Cloud w celu realizacji żądania podlegają ich własnym politykom.",
+        "Ponieważ ReplyLingo nie przechowuje żadnej kopii twoich rozmów na serwerze, nie ma danych rozmów, które moglibyśmy usunąć. Dane przetwarzane przez OpenAI lub Google Cloud w celu realizacji żądania podlegają ich własnym politykom. Po usunięciu konta usuwane są rekord konta, identyfikatory logowania, imię, adres e-mail oraz wszelkie przesłane przez Ciebie opinie. Zachowujemy tylko opisany wyżej rekord urządzenia chroniący przed nadużyciami (jednokierunkowy skrót identyfikatora urządzenia i licznik bezpłatnego użycia, bez powiązania z Tobą ani Twoim kontem), aby usunięcie i ponowne utworzenie konta nie pozwalało ponownie uzyskać bezpłatnego użycia; jest on automatycznie usuwany po 12 miesiącach bez użycia.",
       ],
     },
     {

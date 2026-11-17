@@ -107,6 +107,22 @@ function DeleteAccountPage() {
           </p>
         </Section>
 
+        <Section title="What we keep, and why" delay={0.04}>
+          <p>
+            To stop free usage from being obtained again by deleting and re-creating an account, we
+            keep one anti-abuse record per device: a one-way hash of a device identifier, a counter of
+            free translations used on that device, and whether a one-time promotional bonus was
+            already used.
+          </p>
+          <Bullets
+            items={[
+              "It is not linked to you or to the account you deleted, and contains no name, email, audio or text",
+              "It is used only to enforce free limits and prevent abuse, never for advertising or tracking, and is never shared",
+              "It is deleted automatically after 12 months without use",
+            ]}
+          />
+        </Section>
+
         <Section title="Contact" delay={0.04}>
           <p className="font-semibold text-foreground">John Khore</p>
           <div className="grid gap-3 sm:grid-cols-2">

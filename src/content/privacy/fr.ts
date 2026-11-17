@@ -28,7 +28,7 @@ export const fr: PrivacyDoc = {
       },
       {
         lead: "Hormis les informations de connexion de base, nous ne gardons que l'usage, pour éviter les abus.",
-        body: "Si vous vous connectez avec Apple ou Google, nous conservons vos informations de connexion de base ; les invités n'en ont aucune. En plus, nous gardons seulement un compteur : votre identifiant de compte, le nombre de traductions gratuites utilisées, l'état de votre abonnement et un identifiant d'appareil haché, afin que les crédits gratuits ne puissent pas être détournés. C'est tout. Rien de cela ne contient d'audio, de texte ni ce que vous avez dit.",
+        body: "Si vous vous connectez avec Apple ou Google, nous conservons vos informations de connexion de base ; les invités n'en ont aucune. En plus, nous gardons seulement un compteur : votre identifiant de compte, le nombre de traductions gratuites utilisées, l'état de votre abonnement et un identifiant d'appareil haché, afin que les crédits gratuits ne puissent pas être détournés. C'est tout. Rien de cela ne contient d'audio, de texte ni ce que vous avez dit. Si vous supprimez votre compte, nous le supprimons ainsi que tout ce qui y est lié. Nous ne conservons que l'identifiant d'appareil haché et son compteur d'utilisation gratuite, sans lien avec vous ni avec votre compte, et nous le supprimons après 12 mois sans utilisation.",
       },
     ],
     transparency: {
@@ -69,6 +69,7 @@ export const fr: PrivacyDoc = {
         "Audio, transcriptions, traductions et voix générée : ReplyLingo ne les conserve pas. Ils restent en mémoire uniquement pendant le traitement de votre demande et ne sont jamais écrits sur disque ni dans une base de données.",
         "Historique des conversations : conservé uniquement sur votre appareil jusqu'à ce que vous le supprimiez, effaciez les données de l'app ou la désinstalliez. Il n'est pas envoyé à ReplyLingo.",
         "Données d'usage (identifiant de compte, compteurs de traductions, état de l'abonnement, identifiant d'appareil haché, journaux techniques ne contenant que le nom du prestataire, la durée et le succès) : conservées pour appliquer les limites gratuites et éviter les abus. Elles ne contiennent ni audio ni texte.",
+        "Enregistrement antiabus de l'appareil (un hachage irréversible d'un identifiant d'appareil, un compteur de traductions gratuites utilisées sur cet appareil et l'indication qu'un bonus promotionnel unique a déjà été utilisé) : utilisé uniquement pour appliquer les limites gratuites et prévenir les abus. Lorsque vous supprimez votre compte, il est dissocié du compte et n'est plus lié à vous ; il n'est utilisé ni pour la publicité ni pour le suivi, et n'est pas partagé. Il est supprimé automatiquement après 12 mois sans utilisation.",
         "Informations de compte (nom et e-mail issus de la connexion Apple ou Google, si vous l'utilisez) : conservées tant que votre compte existe et supprimées quand vous le supprimez.",
         "Les seuls audios présents sur les serveurs de ReplyLingo sont nos voix d'exemple pré-générées et la courte mention « Sent with ReplyLingo », jamais les enregistrements de quiconque.",
       ],
@@ -105,7 +106,7 @@ export const fr: PrivacyDoc = {
         "Compte : supprimez votre compte dans l'app, ou écrivez-nous à l'adresse ci-dessous pour demander la suppression de votre compte et de vos données de connexion.",
       ],
       paragraphs: [
-        "Comme ReplyLingo ne garde aucune copie de vos conversations sur un serveur, il n'y a pas de données de conversation à supprimer de notre côté. Les données traitées par OpenAI ou Google Cloud pour répondre à une demande relèvent de leurs propres politiques.",
+        "Comme ReplyLingo ne garde aucune copie de vos conversations sur un serveur, il n'y a pas de données de conversation à supprimer de notre côté. Les données traitées par OpenAI ou Google Cloud pour répondre à une demande relèvent de leurs propres politiques. Lorsque votre compte est supprimé, l'enregistrement du compte, les identifiants de connexion, le nom, l'e-mail et les retours que vous avez envoyés sont supprimés. Nous ne conservons que l'enregistrement antiabus de l'appareil décrit ci-dessus (un hachage irréversible d'un identifiant d'appareil et un compteur d'utilisation gratuite, sans lien avec vous ni avec votre compte), afin que supprimer puis recréer un compte ne permette pas d'obtenir à nouveau un usage gratuit ; il est supprimé automatiquement après 12 mois sans utilisation.",
       ],
     },
     {

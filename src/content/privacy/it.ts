@@ -28,7 +28,7 @@ export const it: PrivacyDoc = {
       },
       {
         lead: "Oltre ai dati di accesso di base, conserviamo solo l'utilizzo, per prevenire gli abusi.",
-        body: "Se accedi con Apple o Google conserviamo i tuoi dati di accesso di base; gli ospiti non ne hanno. In più teniamo solo un contatore: il tuo ID account, quante traduzioni gratuite hai usato, lo stato dell'abbonamento e un identificatore del dispositivo in forma di hash, così i crediti gratuiti non possono essere sfruttati abusivamente. Tutto qui. Niente di questo contiene audio, testo o ciò che hai detto.",
+        body: "Se accedi con Apple o Google conserviamo i tuoi dati di accesso di base; gli ospiti non ne hanno. In più teniamo solo un contatore: il tuo ID account, quante traduzioni gratuite hai usato, lo stato dell'abbonamento e un identificatore del dispositivo in forma di hash, così i crediti gratuiti non possono essere sfruttati abusivamente. Tutto qui. Niente di questo contiene audio, testo o ciò che hai detto. Se elimini il tuo account, lo rimuoviamo insieme a tutto ciò che vi è collegato. Conserviamo solo l'identificativo del dispositivo in forma di hash e il relativo contatore di uso gratuito, senza alcun collegamento a te o al tuo account, e lo eliminiamo dopo 12 mesi senza utilizzo.",
       },
     ],
     transparency: {
@@ -69,6 +69,7 @@ export const it: PrivacyDoc = {
         "Audio, trascrizioni, traduzioni e voce generata: ReplyLingo non li conserva. Restano in memoria solo mentre la tua richiesta viene elaborata e non vengono mai scritti su disco né in un database.",
         "Cronologia delle conversazioni: conservata solo sul tuo dispositivo finché non la elimini, non cancelli i dati dell'app o non la disinstalli. Non viene caricata su ReplyLingo.",
         "Dati di utilizzo (ID account, contatori delle traduzioni, stato dell'abbonamento, un identificatore del dispositivo in forma di hash e log tecnici con solo nome del fornitore, durata ed esito): conservati per applicare i limiti gratuiti e prevenire gli abusi. Non contengono audio né testo.",
+        "Registro antiabuso del dispositivo (un hash irreversibile di un identificativo del dispositivo, un contatore delle traduzioni gratuite usate su quel dispositivo e se un bonus promozionale una tantum è già stato usato): usato solo per applicare i limiti gratuiti e prevenire abusi. Quando elimini il tuo account viene scollegato dall'account e non è più associato a te; non è usato per pubblicità o tracciamento e non viene condiviso. Viene eliminato automaticamente dopo 12 mesi senza utilizzo.",
         "Dati dell'account (nome ed email dall'accesso con Apple o Google, se lo usi): conservati finché esiste il tuo account e cancellati quando lo elimini.",
         "L'unico audio sui server di ReplyLingo sono le nostre voci di esempio pre-generate e la breve dicitura «Sent with ReplyLingo», mai registrazioni di qualcuno.",
       ],
@@ -105,7 +106,7 @@ export const it: PrivacyDoc = {
         "Account: elimina il tuo account nell'app, oppure scrivici all'indirizzo qui sotto per chiedere la cancellazione dell'account e dei dati di accesso.",
       ],
       paragraphs: [
-        "Poiché ReplyLingo non tiene alcuna copia delle tue conversazioni su un server, non ci sono dati di conversazione da cancellare. I dati elaborati da OpenAI o Google Cloud per soddisfare una richiesta sono regolati dalle loro politiche.",
+        "Poiché ReplyLingo non tiene alcuna copia delle tue conversazioni su un server, non ci sono dati di conversazione da cancellare. I dati elaborati da OpenAI o Google Cloud per soddisfare una richiesta sono regolati dalle loro politiche. Quando il tuo account viene eliminato, vengono cancellati il record dell'account, gli identificativi di accesso, il nome, l'e-mail e qualsiasi feedback inviato. Conserviamo solo il registro antiabuso del dispositivo descritto sopra (un hash irreversibile di un identificativo del dispositivo e un contatore di uso gratuito, senza collegamento a te o al tuo account), in modo che eliminare e ricreare un account non permetta di ottenere di nuovo uso gratuito; viene rimosso automaticamente dopo 12 mesi senza utilizzo.",
       ],
     },
     {

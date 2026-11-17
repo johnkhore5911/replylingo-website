@@ -86,6 +86,9 @@ function PrivacyPage() {
                   If you sign in with Apple or Google we keep your basic sign-in details; guests have none. On top of that we keep only a counter: your account ID, how many free translations have been
                   used, your subscription status and a hashed device identifier, so free credits
                   cannot be abused. That is all. None of it contains audio, text or what you said.
+                  If you delete your account, we remove it and everything tied to it. We keep only the
+                  hashed device identifier and its free-usage counter, with no link to you or your
+                  account, and remove it after 12 months without use.
                 </li>
               </ol>
               <p className="mt-4 text-sm leading-relaxed text-muted-foreground">
@@ -317,6 +320,7 @@ function PrivacyPage() {
               "Transcripts, translations and generated audio: kept on your device as part of your conversation history; not retained on a ReplyLingo server.",
               "Data sent to OpenAI or Google Cloud: ReplyLingo does not retain it. Audio, transcripts, translations and generated voice are held in memory only while your request is processed and are never written to disk or to a database.",
               "Usage records (account ID, translation counters, subscription status, a hashed device identifier, and technical call logs that contain only the provider name, timing and success): kept to enforce free limits and prevent abuse. They contain no audio and no text.",
+              "Anti-abuse device record (a one-way hash of a device identifier, a counter of free translations used on that device, and whether a one-time promotional bonus was already used): used only to enforce free limits and prevent abuse, for app functionality and security only. When you delete your account it is unlinked from the account and no longer tied to you; it is not used for advertising or tracking and is not shared. It is automatically deleted after 12 months without use.",
               "The only audio on ReplyLingo servers is ReplyLingo's own pre-generated sample voices and the short \"Sent with ReplyLingo\" tag, never anyone's recordings.",
               "Account information (name, email, authentication identifier from Apple or Google sign in): retained while your account exists, and deleted when you request account deletion.",
             ]}
@@ -337,7 +341,12 @@ function PrivacyPage() {
           />
           <p>
             Because ReplyLingo does not retain your audio, transcripts or translations on a server,
-            there is no server-side conversation data for us to delete. Data processed by OpenAI,
+            there is no server-side conversation data for us to delete. When your account is deleted,
+            the account record, sign-in identifiers, name, email and any feedback you submitted are
+            deleted. The only thing we keep is the anti-abuse device record described in section 6
+            (a one-way hash of a device identifier and a free-usage counter, with no link to you or your
+            account), so that deleting and re-creating an account cannot be used to obtain free usage
+            again; it is removed automatically after 12 months without use. Data processed by OpenAI,
             or Google Cloud as part of fulfilling a request is handled under their own
             policies and is outside ReplyLingo's direct control; we cannot promise deletion of
             information we do not hold.
