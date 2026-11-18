@@ -11,6 +11,7 @@
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as BestAppsToTranslateWhatsappVoiceNotesRouteImport } from './routes/best-apps-to-translate-whatsapp-voice-notes'
+import { Route as BestIphoneAppToTranslateVoiceMessagesRouteImport } from './routes/best-iphone-app-to-translate-voice-messages'
 import { Route as BestWhatsappVoiceMessageTranslatorRouteImport } from './routes/best-whatsapp-voice-message-translator'
 import { Route as CanWhatsappTranslateVoiceMessagesRouteImport } from './routes/can-whatsapp-translate-voice-messages'
 import { Route as DeleteAccountRouteImport } from './routes/delete-account'
@@ -101,6 +102,12 @@ const BestAppsToTranslateWhatsappVoiceNotesRoute =
   BestAppsToTranslateWhatsappVoiceNotesRouteImport.update({
     id: '/best-apps-to-translate-whatsapp-voice-notes',
     path: '/best-apps-to-translate-whatsapp-voice-notes',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const BestIphoneAppToTranslateVoiceMessagesRoute =
+  BestIphoneAppToTranslateVoiceMessagesRouteImport.update({
+    id: '/best-iphone-app-to-translate-voice-messages',
+    path: '/best-iphone-app-to-translate-voice-messages',
     getParentRoute: () => rootRouteImport,
   } as any)
 const BestWhatsappVoiceMessageTranslatorRoute =
@@ -569,6 +576,7 @@ const AdminAnalyticsRoute = AdminAnalyticsRouteImport.update({
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/best-apps-to-translate-whatsapp-voice-notes': typeof BestAppsToTranslateWhatsappVoiceNotesRoute
+  '/best-iphone-app-to-translate-voice-messages': typeof BestIphoneAppToTranslateVoiceMessagesRoute
   '/best-whatsapp-voice-message-translator': typeof BestWhatsappVoiceMessageTranslatorRoute
   '/can-whatsapp-translate-voice-messages': typeof CanWhatsappTranslateVoiceMessagesRoute
   '/delete-account': typeof DeleteAccountRoute
@@ -653,6 +661,7 @@ export interface FileRoutesByFullPath {
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/best-apps-to-translate-whatsapp-voice-notes': typeof BestAppsToTranslateWhatsappVoiceNotesRoute
+  '/best-iphone-app-to-translate-voice-messages': typeof BestIphoneAppToTranslateVoiceMessagesRoute
   '/best-whatsapp-voice-message-translator': typeof BestWhatsappVoiceMessageTranslatorRoute
   '/can-whatsapp-translate-voice-messages': typeof CanWhatsappTranslateVoiceMessagesRoute
   '/delete-account': typeof DeleteAccountRoute
@@ -738,6 +747,7 @@ export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
   '/best-apps-to-translate-whatsapp-voice-notes': typeof BestAppsToTranslateWhatsappVoiceNotesRoute
+  '/best-iphone-app-to-translate-voice-messages': typeof BestIphoneAppToTranslateVoiceMessagesRoute
   '/best-whatsapp-voice-message-translator': typeof BestWhatsappVoiceMessageTranslatorRoute
   '/can-whatsapp-translate-voice-messages': typeof CanWhatsappTranslateVoiceMessagesRoute
   '/delete-account': typeof DeleteAccountRoute
@@ -824,6 +834,7 @@ export interface FileRouteTypes {
   fullPaths:
     | '/'
     | '/best-apps-to-translate-whatsapp-voice-notes'
+    | '/best-iphone-app-to-translate-voice-messages'
     | '/best-whatsapp-voice-message-translator'
     | '/can-whatsapp-translate-voice-messages'
     | '/delete-account'
@@ -908,6 +919,7 @@ export interface FileRouteTypes {
   to:
     | '/'
     | '/best-apps-to-translate-whatsapp-voice-notes'
+    | '/best-iphone-app-to-translate-voice-messages'
     | '/best-whatsapp-voice-message-translator'
     | '/can-whatsapp-translate-voice-messages'
     | '/delete-account'
@@ -992,6 +1004,7 @@ export interface FileRouteTypes {
     | '__root__'
     | '/'
     | '/best-apps-to-translate-whatsapp-voice-notes'
+    | '/best-iphone-app-to-translate-voice-messages'
     | '/best-whatsapp-voice-message-translator'
     | '/can-whatsapp-translate-voice-messages'
     | '/delete-account'
@@ -1077,6 +1090,7 @@ export interface FileRouteTypes {
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   BestAppsToTranslateWhatsappVoiceNotesRoute: typeof BestAppsToTranslateWhatsappVoiceNotesRoute
+  BestIphoneAppToTranslateVoiceMessagesRoute: typeof BestIphoneAppToTranslateVoiceMessagesRoute
   BestWhatsappVoiceMessageTranslatorRoute: typeof BestWhatsappVoiceMessageTranslatorRoute
   CanWhatsappTranslateVoiceMessagesRoute: typeof CanWhatsappTranslateVoiceMessagesRoute
   DeleteAccountRoute: typeof DeleteAccountRoute
@@ -1173,6 +1187,13 @@ declare module '@tanstack/react-router' {
       path: '/best-apps-to-translate-whatsapp-voice-notes'
       fullPath: '/best-apps-to-translate-whatsapp-voice-notes'
       preLoaderRoute: typeof BestAppsToTranslateWhatsappVoiceNotesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/best-iphone-app-to-translate-voice-messages': {
+      id: '/best-iphone-app-to-translate-voice-messages'
+      path: '/best-iphone-app-to-translate-voice-messages'
+      fullPath: '/best-iphone-app-to-translate-voice-messages'
+      preLoaderRoute: typeof BestIphoneAppToTranslateVoiceMessagesRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/best-whatsapp-voice-message-translator': {
@@ -1742,6 +1763,8 @@ const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   BestAppsToTranslateWhatsappVoiceNotesRoute:
     BestAppsToTranslateWhatsappVoiceNotesRoute,
+  BestIphoneAppToTranslateVoiceMessagesRoute:
+    BestIphoneAppToTranslateVoiceMessagesRoute,
   BestWhatsappVoiceMessageTranslatorRoute:
     BestWhatsappVoiceMessageTranslatorRoute,
   CanWhatsappTranslateVoiceMessagesRoute:

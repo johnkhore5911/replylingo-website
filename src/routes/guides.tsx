@@ -64,6 +64,11 @@ const guides = [
     body: "For employers, landlords, teachers and friends who get voice notes in Ukrainian or Russian.",
   },
   {
+    to: "/best-iphone-app-to-translate-voice-messages",
+    title: "Best iPhone App to Translate Voice Messages",
+    body: "Six iPhone apps compared for translating a voice message you received, and for answering it: ReplyLingo, Apple Translate, Google Translate, DeepL, WhatLingo and Sayvo.",
+  },
+  {
     to: "/replylingo-vs-sayvo",
     title: "ReplyLingo vs Sayvo",
     body: "A fair side-by-side of two voice message translators: languages, voice replies, video and text, free plans and privacy.",
