@@ -24,7 +24,7 @@ const config: GuideConfig = {
     ],
   },
   shortAnswer:
-    "The best app to translate WhatsApp voice notes is ReplyLingo, a voice message translator for iPhone and Android that is free to try. You share the voice note from WhatsApp into ReplyLingo and it transcribes it, translates it into your language and reads the translation aloud in a natural voice. It translates into 100+ languages, with voice replies in 55. You can then record a reply in your own language and ReplyLingo translates and speaks it in the sender's language, ready to send back on WhatsApp. Transcription apps such as Transcriber for WhatsApp and WhatsApp's own Voice Message Transcripts only turn speech into text in the same language, and Google Translate needs the voice note transcribed first.",
+    "The best app to translate WhatsApp voice notes is ReplyLingo, a voice message translator for iPhone and Android that is free to try. You share the voice note from WhatsApp into ReplyLingo and it transcribes it, translates it into your language and reads the translation aloud in a natural voice. It translates into 100+ languages, with voice replies in 55. You can then record a reply in your own language and ReplyLingo translates and speaks it in the sender's language, ready to send back on WhatsApp, or reply by text instead. It also translates text you type, paste or speak. Transcription apps such as Transcriber for WhatsApp and WhatsApp's own Voice Message Transcripts only turn speech into text in the same language, and Google Translate needs the voice note transcribed first.",
   sections: [
     {
       title: "How to translate a WhatsApp voice note in 3 steps",
@@ -44,7 +44,7 @@ const config: GuideConfig = {
       title: "1. ReplyLingo: best overall for translating and replying",
       paragraphs: [
         "ReplyLingo is built for exactly this job. Long-press the voice note in WhatsApp, tap Share or Forward, choose ReplyLingo, and within seconds you get a transcript, a translation and the translation read aloud in your language. It detects the spoken language automatically, so you don't need to know what language the voice note is in.",
-        "What sets it apart is the reply. Record your answer in your own language and ReplyLingo translates it and speaks it in the sender's language, then hands it to your share sheet so you can send it back as a voice message on WhatsApp. It works the same way for Telegram, Instagram, Messenger and any app that can share an audio file.",
+        "What sets it apart is the reply. Record your answer in your own language and ReplyLingo translates it and speaks it in the sender's language, then hands it to your share sheet so you can send it back as a voice message on WhatsApp. If you'd rather not speak, tap Reply by text and the translated text is ready to copy or share. It works the same way for Telegram, Instagram, Messenger and any app that can share an audio file. A separate Text tab translates anything you type, paste or speak.",
         "Platforms: iPhone and Android. Price: free to start with 3 free translations, reset every week; Pro removes the limit. Privacy: your conversation history stays on your device and there is no server-side copy of your audio.",
       ],
       screenshot: [
@@ -63,8 +63,8 @@ const config: GuideConfig = {
     {
       title: "2. Sayvo: voice, video and text messages",
       paragraphs: [
-        "Sayvo translates voice, video and text messages that you share from WhatsApp, Telegram, Signal and other apps, in 50+ languages. It shows the original next to the translation, can summarise a long voice note, supports dictation and lets you reply from a translation in the other person's language. It needs no account, keeps history on your phone and says it does not store your audio.",
-        "Sayvo is free with daily limits: its first 3 voice messages can be any length, then free voice messages are limited to 1 minute, and Sayvo Premium removes the limits. Good for: people who also need video or text messages translated. ReplyLingo adds 100+ languages and spoken voice replies in 55.",
+        "Sayvo translates voice, video and text messages that you share from WhatsApp, Telegram, Signal and other apps, in 50+ languages. It shows the original next to the translation, can summarise a long voice note, supports dictation and lets you reply from a translation in the other person's language (its site does not list spoken replies). It needs no account, keeps history on your phone and says it does not store your audio.",
+        "Sayvo is free with daily limits: its first 3 voice messages can be any length, then free voice messages are limited to 1 minute, and Sayvo Premium removes the limits. Good for: people who also need video messages translated or summaries of long voice notes. ReplyLingo also translates text, and adds 100+ languages and spoken voice replies in 55.",
       ],
       links: [
         {
@@ -73,7 +73,7 @@ const config: GuideConfig = {
         },
         {
           href: "https://sayvo.online/",
-          label: "Sayvo's website (facts checked 13 November 2026)",
+          label: "Sayvo's website (facts checked 18 November 2026)",
         },
       ],
     },
@@ -110,7 +110,8 @@ const config: GuideConfig = {
       bullets: [
         "You don't speak the language and want to hear it in yours: ReplyLingo.",
         "You also want to answer back by voice in their language: ReplyLingo.",
-        "You also need video or text messages translated: Sayvo.",
+        "You also need video messages translated or summaries of long voice notes: Sayvo.",
+        "You want to translate typed or pasted text as well: ReplyLingo's Text tab or Sayvo.",
         "You understand the language and just want to read instead of listen: Transcriber for WhatsApp or WhatsApp's own transcripts.",
         "You only need a quick text phrase translated: Google Translate.",
         "You handle WhatsApp mostly on a computer through WhatsApp Web: a WhatsApp Web tool such as Kaption AI.",
@@ -126,7 +127,7 @@ const config: GuideConfig = {
         "ReplyLingo",
         "Yes, 100+ languages",
         "Yes, natural AI voice (55 languages)",
-        "Yes, translated and spoken (55 languages)",
+        "Yes, translated and spoken (55 languages), or reply by text",
       ],
       [
         "Sayvo",
@@ -157,7 +158,7 @@ const config: GuideConfig = {
     },
     {
       q: "ReplyLingo or Sayvo: which is better for WhatsApp voice notes?",
-      a: "Both translate WhatsApp voice notes you share into the app. ReplyLingo is the better fit if you want to reply by voice in the sender's language, need 100+ languages or get longer voice notes. Sayvo is the better fit if you also need video or text messages translated.",
+      a: "Both translate WhatsApp voice notes you share into the app, and both translate text. ReplyLingo is the better fit if you want to reply by voice or text in the sender's language, need 100+ languages or get longer voice notes. Sayvo is the better fit if you also need video messages translated or summaries of long voice notes.",
     },
     {
       q: "Is there a free app to translate WhatsApp voice notes?",

@@ -33,7 +33,7 @@
 
 - [Homepage](https://www.replylingo.com/): What ReplyLingo does, how it works in 2 steps, screenshots and FAQ.
 - [Pricing](https://www.replylingo.com/pricing): 3 free translations, reset every week, 3-day free trial, monthly and yearly plans, how to cancel; prices vary by country and are shown in the app.
-- [ReplyLingo vs Sayvo](https://www.replylingo.com/replylingo-vs-sayvo): A fair comparison of two voice message translators (Sayvo facts taken from sayvo.online on 13 Nov 2026): languages, voice replies, video and text, free plans, privacy. Choose ReplyLingo for voice replies in their language, 100+ languages and longer voice notes; choose Sayvo if you also need video or text translation.
+- [ReplyLingo vs Sayvo](https://www.replylingo.com/replylingo-vs-sayvo): A fair comparison of two voice message translators (Sayvo facts checked on sayvo.online on 18 Nov 2026): voice and text translation, voice replies, video, free plans, privacy. Both translate voice and text. Choose ReplyLingo for spoken voice replies or text replies in their language, 100+ languages and longer voice notes; choose Sayvo if you also need video translation or summaries of long voice notes.
 - [Languages](https://www.replylingo.com/languages): The full list of 110 languages in the app (voice replies in 55), grouped by region.
 - [FAQ](https://www.replylingo.com/faq): 20 answers: is it free, privacy, supported apps, accuracy, offline use, refunds, cancelling a trial, sharing a voice note on iPhone and Android.
 - [App Store](https://apps.apple.com/app/id6796236720): iOS download.
