@@ -69,6 +69,16 @@ const guides = [
     body: "Six iPhone apps compared for translating a voice message you received, and for answering it: ReplyLingo, Apple Translate, Google Translate, DeepL, WhatLingo and Sayvo.",
   },
   {
+    to: "/replylingo-vs-vocalingo",
+    title: "ReplyLingo vs VocaLingo",
+    body: "A fair side-by-side of two voice message translators: voice replies, voice cloning, free plan, account, price and privacy.",
+  },
+  {
+    to: "/are-voice-message-translator-apps-safe",
+    title: "Are Voice Message Translator Apps Safe?",
+    body: "What happens to your audio in a voice translator app, five questions to ask before you install one, and how ReplyLingo handles your data.",
+  },
+  {
     to: "/replylingo-vs-sayvo",
     title: "ReplyLingo vs Sayvo",
     body: "A fair side-by-side of two voice message translators: languages, voice replies, video and text, free plans and privacy.",

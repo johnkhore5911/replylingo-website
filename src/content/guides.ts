@@ -22,6 +22,11 @@ export const GUIDE_LINKS = [
     label: "Best iPhone App to Translate Voice Messages",
   },
   { to: "/replylingo-vs-sayvo", label: "ReplyLingo vs Sayvo" },
+  { to: "/replylingo-vs-vocalingo", label: "ReplyLingo vs VocaLingo" },
+  {
+    to: "/are-voice-message-translator-apps-safe",
+    label: "Are Voice Message Translator Apps Safe?",
+  },
   { to: "/voice-message-translator-for-family", label: "Translator for Family" },
   { to: "/voice-message-translator-for-couples", label: "Translator for Long-Distance Couples" },
   { to: "/voice-message-translator-for-business", label: "Translator for Work & Business" },
