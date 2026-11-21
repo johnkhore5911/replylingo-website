@@ -1,7 +1,7 @@
 {
  "https://www.replylingo.com/es": {
-  "hash": "25d0ff3e62b7b908",
-  "lastmod": "2026-11-20"
+  "hash": "4d22b551bb794607",
+  "lastmod": "2026-11-21"
  },
  "https://www.replylingo.com/es/traducir-audio-whatsapp": {
   "hash": "4a6efc00f9da841f",
@@ -155,9 +155,21 @@
   "hash": "5334e42da7395e85",
   "lastmod": "2026-11-20"
  },
+ "https://www.replylingo.com/es/traducir-audio-de-frances-a-espanol": {
+  "hash": "200ea5d9e39ad55d",
+  "lastmod": "2026-11-21"
+ },
+ "https://www.replylingo.com/es/traducir-audio-de-rumano-a-espanol": {
+  "hash": "5135bdc832e1593b",
+  "lastmod": "2026-11-21"
+ },
+ "https://www.replylingo.com/es/traducir-audio-de-chino-a-espanol": {
+  "hash": "61d0b2338ff2782e",
+  "lastmod": "2026-11-21"
+ },
  "https://www.replylingo.com/fr": {
-  "hash": "6dfadc12462b8544",
-  "lastmod": "2026-11-20"
+  "hash": "a95e10784142fd95",
+  "lastmod": "2026-11-21"
  },
  "https://www.replylingo.com/fr/traduire-message-vocal-whatsapp": {
   "hash": "642f1d6620c402d5",
@@ -310,6 +322,18 @@
  "https://www.replylingo.com/fr/traducteur-vocal-anglais-francais": {
   "hash": "1cb00611ee76ad1d",
   "lastmod": "2026-11-20"
+ },
+ "https://www.replylingo.com/fr/traduire-message-vocal-portugais-en-francais": {
+  "hash": "537e6b22c741891c",
+  "lastmod": "2026-11-21"
+ },
+ "https://www.replylingo.com/fr/traduire-message-vocal-turc-en-francais": {
+  "hash": "4a2c4bec19db8b45",
+  "lastmod": "2026-11-21"
+ },
+ "https://www.replylingo.com/fr/traduire-message-vocal-chinois-en-francais": {
+  "hash": "c4331ee78d15d973",
+  "lastmod": "2026-11-21"
  },
  "https://www.replylingo.com/de": {
   "hash": "00bef66232ad79b1",
@@ -752,8 +776,8 @@
   "lastmod": "2026-11-20"
  },
  "https://www.replylingo.com/pt": {
-  "hash": "c8164d8f186d36f0",
-  "lastmod": "2026-11-20"
+  "hash": "f6b90e5ca550847d",
+  "lastmod": "2026-11-21"
  },
  "https://www.replylingo.com/pt/traduzir-audio-whatsapp": {
   "hash": "0354e9225e25d551",
@@ -890,6 +914,18 @@
  "https://www.replylingo.com/pt/apps-traduzir-audios-sao-seguros": {
   "hash": "4992430f177eba46",
   "lastmod": "2026-11-20"
+ },
+ "https://www.replylingo.com/pt/traduzir-audio-de-espanhol-para-portugues": {
+  "hash": "de489f289409020e",
+  "lastmod": "2026-11-21"
+ },
+ "https://www.replylingo.com/pt/traduzir-audio-de-frances-para-portugues": {
+  "hash": "bf1d18c814321d6f",
+  "lastmod": "2026-11-21"
+ },
+ "https://www.replylingo.com/pt/traduzir-audio-de-ucraniano-para-portugues": {
+  "hash": "ca585f104b93b29a",
+  "lastmod": "2026-11-21"
  },
  "https://www.replylingo.com/tr": {
   "hash": "85ab739c788162f9",
@@ -1144,8 +1180,8 @@
   "lastmod": "2026-11-20"
  },
  "https://www.replylingo.com/ar": {
-  "hash": "11e6858d048ef53c",
-  "lastmod": "2026-11-20"
+  "hash": "1eeadff88b510117",
+  "lastmod": "2026-11-21"
  },
  "https://www.replylingo.com/ar/tarjamat-rasael-whatsapp-alsawtiya": {
   "hash": "80859e201e81b86c",
@@ -1230,6 +1266,22 @@
  "https://www.replylingo.com/ar/hal-tatbiqat-tarjamat-alrasael-alsawtiya-amina": {
   "hash": "60b7a10fe1d20f57",
   "lastmod": "2026-11-20"
+ },
+ "https://www.replylingo.com/ar/tarjamat-rasala-sawtiya-inglizia-ila-arabia": {
+  "hash": "445eecfaa2b2dfeb",
+  "lastmod": "2026-11-21"
+ },
+ "https://www.replylingo.com/ar/tarjamat-rasala-sawtiya-faransia-ila-arabia": {
+  "hash": "1abf43509ec02597",
+  "lastmod": "2026-11-21"
+ },
+ "https://www.replylingo.com/ar/tarjamat-rasala-sawtiya-turkia-ila-arabia": {
+  "hash": "9e4c5317caab5c6c",
+  "lastmod": "2026-11-21"
+ },
+ "https://www.replylingo.com/ar/tarjamat-rasala-sawtiya-urdu-ila-arabia": {
+  "hash": "6f6e6846394178a0",
+  "lastmod": "2026-11-21"
  },
  "https://www.replylingo.com/ru": {
   "hash": "f2beae173b106566",

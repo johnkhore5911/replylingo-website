@@ -20,6 +20,7 @@ import { ur } from "./batch8/ur";
 import { BATCH9 } from "./batch9";
 import { BATCH10 } from "./batch10";
 import { BATCH11 } from "./batch11";
+import { BATCH12 } from "./batch12";
 import type { LocalizedLanguage, LocalizedPage } from "./types";
 
 export type { LocalizedLanguage, LocalizedPage } from "./types";
@@ -33,7 +34,13 @@ const BASE_LANGUAGES: LocalizedLanguage[] = [es, fr, de, it, nl, pt, tr, pl, ar,
 // link `en` reference is resolved to the same-language page if it exists, else the English page.
 export const LANGUAGES: LocalizedLanguage[] = BASE_LANGUAGES.map((l) => ({
   ...l,
-  pages: [...l.pages, ...(BATCH9[l.lang] ?? []), ...(BATCH10[l.lang] ?? []), ...(BATCH11[l.lang] ?? [])],
+  pages: [
+    ...l.pages,
+    ...(BATCH9[l.lang] ?? []),
+    ...(BATCH10[l.lang] ?? []),
+    ...(BATCH11[l.lang] ?? []),
+    ...(BATCH12[l.lang] ?? []),
+  ],
 }));
 
 for (const l of LANGUAGES) {
