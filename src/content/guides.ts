@@ -39,6 +39,9 @@ export const GUIDE_LINKS = [
   },
   { to: "/whatsapp-voice-message-transcripts", label: "WhatsApp Voice Message Transcripts" },
   { to: "/translate-voicemail", label: "Translate a Voicemail" },
+  { to: "/can-chatgpt-translate-voice-messages", label: "Can ChatGPT Translate Voice Messages?" },
+  { to: "/translate-long-voice-message", label: "Translate a Long Voice Message" },
+  { to: "/how-accurate-is-voice-message-translation", label: "How Accurate Is Voice Message Translation?" },
   { to: "/whatsapp-voice-message-transcript-language", label: "WhatsApp Transcript Language" },
   { to: "/save-voice-message-messenger-instagram-telegram", label: "Save a Voice Message from Messenger, Instagram, Telegram" },
   {

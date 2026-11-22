@@ -124,6 +124,21 @@ const guides = [
     body: "Share a voicemail into ReplyLingo to read and hear it in your language, and reply by voice.",
   },
   {
+    to: "/can-chatgpt-translate-voice-messages",
+    title: "Can ChatGPT Translate a Voice Message?",
+    body: "What ChatGPT can and cannot do with a voice note, and a faster way with ReplyLingo.",
+  },
+  {
+    to: "/translate-long-voice-message",
+    title: "How to Translate a Long Voice Message",
+    body: "What happens past 3 minutes and how to get the whole message translated.",
+  },
+  {
+    to: "/how-accurate-is-voice-message-translation",
+    title: "How Accurate Is Voice Message Translation?",
+    body: "What affects accuracy and how to check a translation.",
+  },
+  {
     to: "/whatsapp-voice-message-transcript-language",
     title: "WhatsApp Voice Message Transcript Language",
     body: "What a transcript is, how to change its language, and what to do when you need a translation.",

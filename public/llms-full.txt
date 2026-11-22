@@ -139,6 +139,18 @@ FAQ:
 
 How to translate a voicemail on iPhone and Android. Share the voicemail into ReplyLingo, which detects the language, transcribes, translates and reads it aloud. On Android it depends on the carrier and voicemail app; if sharing is not possible, record the playback. Voicemails over 3 minutes are trimmed to the first 3 minutes.
 
+## Can ChatGPT Translate a Voice Message? — https://www.replylingo.com/can-chatgpt-translate-voice-messages
+
+Can ChatGPT translate a WhatsApp voice message? ChatGPT handles text well but the audio is locked inside the chat app; ReplyLingo takes the voice message straight from the share sheet, translates it, reads it aloud and lets you reply by voice.
+
+## How to Translate a Long Voice Message — https://www.replylingo.com/translate-long-voice-message
+
+ReplyLingo translates the first 3 minutes of a voice message and trims the rest. To translate a longer message, split the audio into parts of up to 3 minutes or ask the sender for shorter notes, then share each part.
+
+## How Accurate Is Voice Message Translation? — https://www.replylingo.com/how-accurate-is-voice-message-translation
+
+Voice message translation is usually accurate enough to follow the main message when audio is clear; noise, accents, slang, mixed languages, names and numbers lower accuracy. ReplyLingo shows the original transcript beside the translation so you can check.
+
 ## WhatsApp Voice Message Transcript Language — https://www.replylingo.com/whatsapp-voice-message-transcript-language
 
 A WhatsApp voice message transcript is same-language text under a voice note, with the language chosen in the chat settings; it is not a translation. To read or hear a voice note in another language, share it into ReplyLingo. Includes the Urdu meaning of the term.
