@@ -156,6 +156,14 @@ export function trackLanding(): void {
   if (existing && !utmSource) return;
 
   const source = utmSource?.trim().toLowerCase() || referrerHost() || "direct";
+
+  // The mobile app's Settings/Auth screens open /privacy (and /<lang>/privacy)
+  // with no utm and no referrer. Those are existing users, not prospects, so
+  // counting them as "direct" visitors would dilute the store-click rate.
+  const isAppPrivacyOpen =
+    source === "direct" && /^(\/[a-z]{2})?\/privacy\/?$/.test(url.pathname);
+  if (isAppPrivacyOpen) return;
+
   const attribution: Attribution = {
     channel: source === "direct" ? "direct" : classifyChannel(source),
     source,
