@@ -69,6 +69,26 @@ const guides = [
     body: "Six iPhone apps compared for translating a voice message you received, and for answering it: ReplyLingo, Apple Translate, Google Translate, DeepL, WhatLingo and Sayvo.",
   },
   {
+    to: "/replylingo-vs-hearless",
+    title: "ReplyLingo vs Hearless: Translate or Transcribe Voice Notes?",
+    body: "Hearless writes a voice note out as text; ReplyLingo translates it and lets you answer. Which one fits?",
+  },
+  {
+    to: "/replylingo-vs-microsoft-translator",
+    title: "ReplyLingo vs Microsoft Translator for Voice Messages",
+    body: "A free all-round translator versus a voice message translator you answer from.",
+  },
+  {
+    to: "/replylingo-vs-notta",
+    title: "ReplyLingo vs Notta: Voice Messages or Meeting Transcripts?",
+    body: "Meeting transcripts or chat voice notes: which tool fits your voice notes?",
+  },
+  {
+    to: "/replylingo-vs-spiik",
+    title: "ReplyLingo vs Spiik: Voice Messages or Voice Recorder?",
+    body: "A voice recorder for Apple devices versus a translator for voice messages you receive.",
+  },
+  {
     to: "/replylingo-vs-vocalingo",
     title: "ReplyLingo vs VocaLingo",
     body: "A fair side-by-side of two voice message translators: voice replies, voice cloning, free plan, account, price and privacy.",

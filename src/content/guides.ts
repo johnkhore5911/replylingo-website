@@ -23,6 +23,10 @@ export const GUIDE_LINKS = [
   },
   { to: "/replylingo-vs-sayvo", label: "ReplyLingo vs Sayvo" },
   { to: "/replylingo-vs-vocalingo", label: "ReplyLingo vs VocaLingo" },
+  { to: "/replylingo-vs-hearless", label: "ReplyLingo vs Hearless" },
+  { to: "/replylingo-vs-microsoft-translator", label: "ReplyLingo vs Microsoft Translator" },
+  { to: "/replylingo-vs-notta", label: "ReplyLingo vs Notta" },
+  { to: "/replylingo-vs-spiik", label: "ReplyLingo vs Spiik" },
   {
     to: "/are-voice-message-translator-apps-safe",
     label: "Are Voice Message Translator Apps Safe?",

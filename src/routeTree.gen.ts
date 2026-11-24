@@ -29,7 +29,11 @@ import { Route as MultilingualVoicemailGreetingRouteImport } from './routes/mult
 import { Route as PricingRouteImport } from './routes/pricing'
 import { Route as PrivacyRouteImport } from './routes/privacy'
 import { Route as ReplyToVoiceMessageInAnotherLanguageRouteImport } from './routes/reply-to-voice-message-in-another-language'
+import { Route as ReplylingoVsHearlessRouteImport } from './routes/replylingo-vs-hearless'
+import { Route as ReplylingoVsMicrosoftTranslatorRouteImport } from './routes/replylingo-vs-microsoft-translator'
+import { Route as ReplylingoVsNottaRouteImport } from './routes/replylingo-vs-notta'
 import { Route as ReplylingoVsSayvoRouteImport } from './routes/replylingo-vs-sayvo'
+import { Route as ReplylingoVsSpiikRouteImport } from './routes/replylingo-vs-spiik'
 import { Route as ReplylingoVsVocalingoRouteImport } from './routes/replylingo-vs-vocalingo'
 import { Route as ReplylingoVsWhatlingoVsTranscriberForWhatsappRouteImport } from './routes/replylingo-vs-whatlingo-vs-transcriber-for-whatsapp'
 import { Route as SaveVoiceMessageMessengerInstagramTelegramRouteImport } from './routes/save-voice-message-messenger-instagram-telegram'
@@ -211,9 +215,30 @@ const ReplyToVoiceMessageInAnotherLanguageRoute =
     path: '/reply-to-voice-message-in-another-language',
     getParentRoute: () => rootRouteImport,
   } as any)
+const ReplylingoVsHearlessRoute = ReplylingoVsHearlessRouteImport.update({
+  id: '/replylingo-vs-hearless',
+  path: '/replylingo-vs-hearless',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ReplylingoVsMicrosoftTranslatorRoute =
+  ReplylingoVsMicrosoftTranslatorRouteImport.update({
+    id: '/replylingo-vs-microsoft-translator',
+    path: '/replylingo-vs-microsoft-translator',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ReplylingoVsNottaRoute = ReplylingoVsNottaRouteImport.update({
+  id: '/replylingo-vs-notta',
+  path: '/replylingo-vs-notta',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ReplylingoVsSayvoRoute = ReplylingoVsSayvoRouteImport.update({
   id: '/replylingo-vs-sayvo',
   path: '/replylingo-vs-sayvo',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ReplylingoVsSpiikRoute = ReplylingoVsSpiikRouteImport.update({
+  id: '/replylingo-vs-spiik',
+  path: '/replylingo-vs-spiik',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ReplylingoVsVocalingoRoute = ReplylingoVsVocalingoRouteImport.update({
@@ -628,7 +653,11 @@ export interface FileRoutesByFullPath {
   '/pricing': typeof PricingRoute
   '/privacy': typeof PrivacyRoute
   '/reply-to-voice-message-in-another-language': typeof ReplyToVoiceMessageInAnotherLanguageRoute
+  '/replylingo-vs-hearless': typeof ReplylingoVsHearlessRoute
+  '/replylingo-vs-microsoft-translator': typeof ReplylingoVsMicrosoftTranslatorRoute
+  '/replylingo-vs-notta': typeof ReplylingoVsNottaRoute
   '/replylingo-vs-sayvo': typeof ReplylingoVsSayvoRoute
+  '/replylingo-vs-spiik': typeof ReplylingoVsSpiikRoute
   '/replylingo-vs-vocalingo': typeof ReplylingoVsVocalingoRoute
   '/replylingo-vs-whatlingo-vs-transcriber-for-whatsapp': typeof ReplylingoVsWhatlingoVsTranscriberForWhatsappRoute
   '/save-voice-message-messenger-instagram-telegram': typeof SaveVoiceMessageMessengerInstagramTelegramRoute
@@ -718,7 +747,11 @@ export interface FileRoutesByTo {
   '/pricing': typeof PricingRoute
   '/privacy': typeof PrivacyRoute
   '/reply-to-voice-message-in-another-language': typeof ReplyToVoiceMessageInAnotherLanguageRoute
+  '/replylingo-vs-hearless': typeof ReplylingoVsHearlessRoute
+  '/replylingo-vs-microsoft-translator': typeof ReplylingoVsMicrosoftTranslatorRoute
+  '/replylingo-vs-notta': typeof ReplylingoVsNottaRoute
   '/replylingo-vs-sayvo': typeof ReplylingoVsSayvoRoute
+  '/replylingo-vs-spiik': typeof ReplylingoVsSpiikRoute
   '/replylingo-vs-vocalingo': typeof ReplylingoVsVocalingoRoute
   '/replylingo-vs-whatlingo-vs-transcriber-for-whatsapp': typeof ReplylingoVsWhatlingoVsTranscriberForWhatsappRoute
   '/save-voice-message-messenger-instagram-telegram': typeof SaveVoiceMessageMessengerInstagramTelegramRoute
@@ -809,7 +842,11 @@ export interface FileRoutesById {
   '/pricing': typeof PricingRoute
   '/privacy': typeof PrivacyRoute
   '/reply-to-voice-message-in-another-language': typeof ReplyToVoiceMessageInAnotherLanguageRoute
+  '/replylingo-vs-hearless': typeof ReplylingoVsHearlessRoute
+  '/replylingo-vs-microsoft-translator': typeof ReplylingoVsMicrosoftTranslatorRoute
+  '/replylingo-vs-notta': typeof ReplylingoVsNottaRoute
   '/replylingo-vs-sayvo': typeof ReplylingoVsSayvoRoute
+  '/replylingo-vs-spiik': typeof ReplylingoVsSpiikRoute
   '/replylingo-vs-vocalingo': typeof ReplylingoVsVocalingoRoute
   '/replylingo-vs-whatlingo-vs-transcriber-for-whatsapp': typeof ReplylingoVsWhatlingoVsTranscriberForWhatsappRoute
   '/save-voice-message-messenger-instagram-telegram': typeof SaveVoiceMessageMessengerInstagramTelegramRoute
@@ -901,7 +938,11 @@ export interface FileRouteTypes {
     | '/pricing'
     | '/privacy'
     | '/reply-to-voice-message-in-another-language'
+    | '/replylingo-vs-hearless'
+    | '/replylingo-vs-microsoft-translator'
+    | '/replylingo-vs-notta'
     | '/replylingo-vs-sayvo'
+    | '/replylingo-vs-spiik'
     | '/replylingo-vs-vocalingo'
     | '/replylingo-vs-whatlingo-vs-transcriber-for-whatsapp'
     | '/save-voice-message-messenger-instagram-telegram'
@@ -991,7 +1032,11 @@ export interface FileRouteTypes {
     | '/pricing'
     | '/privacy'
     | '/reply-to-voice-message-in-another-language'
+    | '/replylingo-vs-hearless'
+    | '/replylingo-vs-microsoft-translator'
+    | '/replylingo-vs-notta'
     | '/replylingo-vs-sayvo'
+    | '/replylingo-vs-spiik'
     | '/replylingo-vs-vocalingo'
     | '/replylingo-vs-whatlingo-vs-transcriber-for-whatsapp'
     | '/save-voice-message-messenger-instagram-telegram'
@@ -1081,7 +1126,11 @@ export interface FileRouteTypes {
     | '/pricing'
     | '/privacy'
     | '/reply-to-voice-message-in-another-language'
+    | '/replylingo-vs-hearless'
+    | '/replylingo-vs-microsoft-translator'
+    | '/replylingo-vs-notta'
     | '/replylingo-vs-sayvo'
+    | '/replylingo-vs-spiik'
     | '/replylingo-vs-vocalingo'
     | '/replylingo-vs-whatlingo-vs-transcriber-for-whatsapp'
     | '/save-voice-message-messenger-instagram-telegram'
@@ -1172,7 +1221,11 @@ export interface RootRouteChildren {
   PricingRoute: typeof PricingRoute
   PrivacyRoute: typeof PrivacyRoute
   ReplyToVoiceMessageInAnotherLanguageRoute: typeof ReplyToVoiceMessageInAnotherLanguageRoute
+  ReplylingoVsHearlessRoute: typeof ReplylingoVsHearlessRoute
+  ReplylingoVsMicrosoftTranslatorRoute: typeof ReplylingoVsMicrosoftTranslatorRoute
+  ReplylingoVsNottaRoute: typeof ReplylingoVsNottaRoute
   ReplylingoVsSayvoRoute: typeof ReplylingoVsSayvoRoute
+  ReplylingoVsSpiikRoute: typeof ReplylingoVsSpiikRoute
   ReplylingoVsVocalingoRoute: typeof ReplylingoVsVocalingoRoute
   ReplylingoVsWhatlingoVsTranscriberForWhatsappRoute: typeof ReplylingoVsWhatlingoVsTranscriberForWhatsappRoute
   SaveVoiceMessageMessengerInstagramTelegramRoute: typeof SaveVoiceMessageMessengerInstagramTelegramRoute
@@ -1384,11 +1437,39 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ReplyToVoiceMessageInAnotherLanguageRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/replylingo-vs-hearless': {
+      id: '/replylingo-vs-hearless'
+      path: '/replylingo-vs-hearless'
+      fullPath: '/replylingo-vs-hearless'
+      preLoaderRoute: typeof ReplylingoVsHearlessRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/replylingo-vs-microsoft-translator': {
+      id: '/replylingo-vs-microsoft-translator'
+      path: '/replylingo-vs-microsoft-translator'
+      fullPath: '/replylingo-vs-microsoft-translator'
+      preLoaderRoute: typeof ReplylingoVsMicrosoftTranslatorRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/replylingo-vs-notta': {
+      id: '/replylingo-vs-notta'
+      path: '/replylingo-vs-notta'
+      fullPath: '/replylingo-vs-notta'
+      preLoaderRoute: typeof ReplylingoVsNottaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/replylingo-vs-sayvo': {
       id: '/replylingo-vs-sayvo'
       path: '/replylingo-vs-sayvo'
       fullPath: '/replylingo-vs-sayvo'
       preLoaderRoute: typeof ReplylingoVsSayvoRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/replylingo-vs-spiik': {
+      id: '/replylingo-vs-spiik'
+      path: '/replylingo-vs-spiik'
+      fullPath: '/replylingo-vs-spiik'
+      preLoaderRoute: typeof ReplylingoVsSpiikRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/replylingo-vs-vocalingo': {
@@ -1892,7 +1973,11 @@ const rootRouteChildren: RootRouteChildren = {
   PrivacyRoute: PrivacyRoute,
   ReplyToVoiceMessageInAnotherLanguageRoute:
     ReplyToVoiceMessageInAnotherLanguageRoute,
+  ReplylingoVsHearlessRoute: ReplylingoVsHearlessRoute,
+  ReplylingoVsMicrosoftTranslatorRoute: ReplylingoVsMicrosoftTranslatorRoute,
+  ReplylingoVsNottaRoute: ReplylingoVsNottaRoute,
   ReplylingoVsSayvoRoute: ReplylingoVsSayvoRoute,
+  ReplylingoVsSpiikRoute: ReplylingoVsSpiikRoute,
   ReplylingoVsVocalingoRoute: ReplylingoVsVocalingoRoute,
   ReplylingoVsWhatlingoVsTranscriberForWhatsappRoute:
     ReplylingoVsWhatlingoVsTranscriberForWhatsappRoute,
