@@ -88,7 +88,9 @@ function PrivacyPage() {
                   cannot be abused. That is all. None of it contains audio, text or what you said.
                   If you delete your account, we remove it and everything tied to it. We keep only the
                   hashed device identifier and its free-usage counter, with no link to you or your
-                  account, and remove it after 12 months without use.
+                  account, and remove it after 12 months without use. If you write to us through
+                  Help &amp; feedback, we also keep the text of that conversation (and your account ID)
+                  for 12 months so we can reply, then delete it automatically.
                 </li>
               </ol>
               <p className="mt-4 text-sm leading-relaxed text-muted-foreground">
@@ -323,6 +325,7 @@ function PrivacyPage() {
               "Anti-abuse device record (a one-way hash of a device identifier, a counter of free translations used on that device, and whether a one-time promotional bonus was already used): used only to enforce free limits and prevent abuse, for app functionality and security only. When you delete your account it is unlinked from the account and no longer tied to you; it is not used for advertising or tracking and is not shared. It is automatically deleted after 12 months without use.",
               "The only audio on ReplyLingo servers is ReplyLingo's own pre-generated sample voices and the short \"Sent with ReplyLingo\" tag, never anyone's recordings.",
               "Account information (name, email, authentication identifier from Apple or Google sign in): retained while your account exists, and deleted when you request account deletion.",
+              "Help & feedback messages (the text you choose to send us from Settings, our replies, your account ID, app version and app language): used only to answer you and fix problems, never for advertising. Each message is deleted automatically 12 months after it was written, and all of them are deleted immediately when you delete your account.",
             ]}
           />
           <p>
@@ -342,8 +345,8 @@ function PrivacyPage() {
           <p>
             Because ReplyLingo does not retain your audio, transcripts or translations on a server,
             there is no server-side conversation data for us to delete. When your account is deleted,
-            the account record, sign-in identifiers, name, email and any feedback you submitted are
-            deleted. The only thing we keep is the anti-abuse device record described in section 6
+            the account record, sign-in identifiers, name, email, your Help & feedback conversation and any
+            other feedback you submitted are deleted. The only thing we keep is the anti-abuse device record described in section 6
             (a one-way hash of a device identifier and a free-usage counter, with no link to you or your
             account), so that deleting and re-creating an account cannot be used to obtain free usage
             again; it is removed automatically after 12 months without use. Data processed by OpenAI,

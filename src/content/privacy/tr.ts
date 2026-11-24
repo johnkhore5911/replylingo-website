@@ -28,7 +28,7 @@ export const tr: PrivacyDoc = {
       },
       {
         lead: "Temel oturum bilgileri dışında, kötüye kullanımı önlemek için yalnızca kullanımı tutarız.",
-        body: "Apple veya Google ile giriş yaparsanız temel giriş bilgilerinizi tutarız; misafirlerin böyle bir bilgisi yoktur. Bunun dışında yalnızca bir sayaç tutarız: hesap kimliğiniz, kaç ücretsiz çeviri kullanıldığı, abonelik durumunuz ve özetlenmiş (hash) bir cihaz kimliği; böylece ücretsiz haklar kötüye kullanılamaz. Hepsi bu. Hiçbiri ses, metin ya da söylediklerinizi içermez. Hesabınızı silerseniz, hesabı ve ona bağlı her şeyi kaldırırız. Yalnızca karma (hash) haline getirilmiş cihaz tanımlayıcısını ve ücretsiz kullanım sayacını, sizinle veya hesabınızla bağlantısı olmadan saklarız ve 12 ay kullanılmazsa sileriz.",
+        body: "Apple veya Google ile giriş yaparsanız temel giriş bilgilerinizi tutarız; misafirlerin böyle bir bilgisi yoktur. Bunun dışında yalnızca bir sayaç tutarız: hesap kimliğiniz, kaç ücretsiz çeviri kullanıldığı, abonelik durumunuz ve özetlenmiş (hash) bir cihaz kimliği; böylece ücretsiz haklar kötüye kullanılamaz. Hepsi bu. Hiçbiri ses, metin ya da söylediklerinizi içermez. Hesabınızı silerseniz, hesabı ve ona bağlı her şeyi kaldırırız. Yalnızca karma (hash) haline getirilmiş cihaz tanımlayıcısını ve ücretsiz kullanım sayacını, sizinle veya hesabınızla bağlantısı olmadan saklarız ve 12 ay kullanılmazsa sileriz. Bize «Yardım ve geri bildirim» üzerinden yazarsanız, yanıtlayabilmek için bu konuşmanın metnini (ve hesap kimliğinizi) 12 ay boyunca saklar, ardından otomatik olarak sileriz.",
       },
     ],
     transparency: {
@@ -72,6 +72,7 @@ export const tr: PrivacyDoc = {
         "Kötüye kullanımı önleme amaçlı cihaz kaydı (cihaz tanımlayıcısının tek yönlü özeti, o cihazda kullanılan ücretsiz çeviri sayacı ve tek seferlik promosyon bonusunun daha önce kullanılıp kullanılmadığı): yalnızca ücretsiz limitleri uygulamak ve kötüye kullanımı önlemek için kullanılır. Hesabınızı sildiğinizde hesapla bağlantısı kesilir ve artık sizinle ilişkilendirilmez; reklam veya takip için kullanılmaz ve paylaşılmaz. 12 ay kullanılmazsa otomatik olarak silinir.",
         "Hesap bilgileri (Apple veya Google ile girişten gelen ad ve e-posta, kullanıyorsanız): hesabınız var olduğu sürece tutulur ve hesabı sildiğinizde silinir.",
         "ReplyLingo sunucularındaki tek ses, önceden ürettiğimiz örnek sesler ve kısa “Sent with ReplyLingo” notudur; kimsenin kaydı asla değildir.",
+        "«Yardım ve geri bildirim» mesajları (Ayarlar'dan bize göndermeyi seçtiğiniz metin, yanıtlarımız, hesap kimliğiniz, uygulama sürümü ve dili): yalnızca size yanıt vermek ve sorunları gidermek için kullanılır, asla reklam için kullanılmaz. Her mesaj yazıldıktan 12 ay sonra otomatik olarak silinir ve hesabınızı sildiğinizde hepsi hemen silinir.",
       ],
     },
     {

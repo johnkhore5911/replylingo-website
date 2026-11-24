@@ -28,7 +28,7 @@ export const pl: PrivacyDoc = {
       },
       {
         lead: "Poza podstawowymi danymi logowania zachowujemy tylko dane o użyciu, aby zapobiegać nadużyciom.",
-        body: "Jeśli logujesz się przez Apple lub Google, zachowujemy twoje podstawowe dane logowania; goście ich nie mają. Poza tym trzymamy tylko licznik: identyfikator konta, ile darmowych tłumaczeń wykorzystano, status subskrypcji i zahaszowany identyfikator urządzenia, aby darmowych kredytów nie dało się nadużywać. To wszystko. Nic z tego nie zawiera nagrań, tekstu ani tego, co powiedziałeś. Jeśli usuniesz konto, usuniemy je wraz ze wszystkim, co jest z nim powiązane. Zachowujemy tylko zahaszowany identyfikator urządzenia i jego licznik bezpłatnego użycia, bez powiązania z Tobą ani Twoim kontem, i usuwamy go po 12 miesiącach bez użycia.",
+        body: "Jeśli logujesz się przez Apple lub Google, zachowujemy twoje podstawowe dane logowania; goście ich nie mają. Poza tym trzymamy tylko licznik: identyfikator konta, ile darmowych tłumaczeń wykorzystano, status subskrypcji i zahaszowany identyfikator urządzenia, aby darmowych kredytów nie dało się nadużywać. To wszystko. Nic z tego nie zawiera nagrań, tekstu ani tego, co powiedziałeś. Jeśli usuniesz konto, usuniemy je wraz ze wszystkim, co jest z nim powiązane. Zachowujemy tylko zahaszowany identyfikator urządzenia i jego licznik bezpłatnego użycia, bez powiązania z Tobą ani Twoim kontem, i usuwamy go po 12 miesiącach bez użycia. Jeśli napiszesz do nas przez «Pomoc i opinie», przechowujemy również treść tej rozmowy (i ID Twojego konta) przez 12 miesięcy, aby móc odpowiedzieć, a następnie usuwamy ją automatycznie.",
       },
     ],
     transparency: {
@@ -72,6 +72,7 @@ export const pl: PrivacyDoc = {
         "Rekord urządzenia chroniący przed nadużyciami (jednokierunkowy skrót identyfikatora urządzenia, licznik bezpłatnych tłumaczeń wykorzystanych na tym urządzeniu oraz informacja, czy jednorazowy bonus promocyjny został już wykorzystany): używany wyłącznie do egzekwowania bezpłatnych limitów i zapobiegania nadużyciom. Po usunięciu konta zostaje odłączony od konta i nie jest już z Tobą powiązany; nie jest używany do reklam ani śledzenia i nie jest udostępniany. Jest automatycznie usuwany po 12 miesiącach bez użycia.",
         "Dane konta (imię i e-mail z logowania przez Apple lub Google, jeśli z niego korzystasz): zachowywane, dopóki istnieje konto, i usuwane po jego usunięciu.",
         "Jedyny dźwięk na serwerach ReplyLingo to nasze wcześniej wygenerowane głosy próbne i krótka zapowiedź „Sent with ReplyLingo”, nigdy czyjeś nagrania.",
+        "Wiadomości z «Pomoc i opinie» (tekst, który wysyłasz nam z Ustawień, nasze odpowiedzi, ID konta, wersja i język aplikacji): wykorzystywane wyłącznie do odpowiedzi i naprawy problemów, nigdy do reklam. Każda wiadomość jest usuwana automatycznie 12 miesięcy po napisaniu, a wszystkie są usuwane natychmiast po usunięciu konta.",
       ],
     },
     {

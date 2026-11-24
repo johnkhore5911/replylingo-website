@@ -311,3 +311,49 @@ export type SendNotificationResult = {
   totalTickets: number;
   totalTicketErrors: number;
 };
+
+// GET /api/admin/support/threads, /thread and POST /reply — Help & feedback inbox.
+export type SupportPlan = "free" | "trial" | "paid" | "deleted";
+
+export type SupportThreadSummary = {
+  uid: string;
+  email: string | null;
+  isGuest: boolean;
+  plan: SupportPlan;
+  appLanguage: string | null;
+  platform: string | null;
+  appVersion: string | null;
+  lastText: string;
+  lastSender: "user" | "admin";
+  lastAt: string;
+  messageCount: number;
+  unread: number;
+  needsReply: boolean;
+};
+
+export type SupportThreadList = {
+  success: boolean;
+  threads: SupportThreadSummary[];
+  needsReplyCount: number;
+};
+
+export type SupportMessageRow = {
+  id: string;
+  sender: "user" | "admin";
+  text: string;
+  createdAt: string;
+  platform?: string | null;
+  appVersion?: string | null;
+};
+
+export type SupportThreadDetail = {
+  success: boolean;
+  user: { email: string | null; isGuest: boolean; plan: SupportPlan; appLanguage: string | null } | null;
+  messages: SupportMessageRow[];
+};
+
+export type SupportReplyResult = {
+  success: boolean;
+  message: SupportMessageRow;
+  pushed: boolean;
+};

@@ -4,6 +4,9 @@ import type {
   NotificationAudience,
   PurchaseSurveyReport,
   SendNotificationResult,
+  SupportReplyResult,
+  SupportThreadDetail,
+  SupportThreadList,
   TrafficReport,
   UserJourneyReport,
 } from "../lib/analytics-types";
@@ -94,4 +97,18 @@ export function postNotification(input: {
   body: string;
 }) {
   return callBackendAdmin<SendNotificationResult>("/api/admin/send-notification", {}, input);
+}
+
+export function fetchSupportThreads(needsReply: boolean) {
+  return callBackendAdmin<SupportThreadList>("/api/admin/support/threads", {
+    needsReply: needsReply ? "1" : undefined,
+  });
+}
+
+export function fetchSupportThread(uid: string) {
+  return callBackendAdmin<SupportThreadDetail>("/api/admin/support/thread", { uid });
+}
+
+export function postSupportReply(input: { uid: string; text: string }) {
+  return callBackendAdmin<SupportReplyResult>("/api/admin/support/reply", {}, input);
 }

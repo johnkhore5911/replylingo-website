@@ -28,7 +28,7 @@ export const es: PrivacyDoc = {
       },
       {
         lead: "Además de los datos básicos de inicio de sesión, lo único que conservamos es el uso, para evitar abusos.",
-        body: "Si inicias sesión con Apple o Google, conservamos tus datos básicos de inicio de sesión; los invitados no tienen ninguno. Aparte de eso, solo guardamos un contador: tu identificador de cuenta, cuántas traducciones gratuitas has usado, el estado de tu suscripción y un identificador de dispositivo cifrado (hash), para que los créditos gratuitos no se puedan abusar. Eso es todo. Nada de ello contiene audio, texto ni lo que dijiste. Si eliminas tu cuenta, la borramos junto con todo lo vinculado a ella. Solo conservamos el identificador de dispositivo con hash y su contador de uso gratuito, sin vínculo contigo ni con tu cuenta, y lo eliminamos tras 12 meses sin uso.",
+        body: "Si inicias sesión con Apple o Google, conservamos tus datos básicos de inicio de sesión; los invitados no tienen ninguno. Aparte de eso, solo guardamos un contador: tu identificador de cuenta, cuántas traducciones gratuitas has usado, el estado de tu suscripción y un identificador de dispositivo cifrado (hash), para que los créditos gratuitos no se puedan abusar. Eso es todo. Nada de ello contiene audio, texto ni lo que dijiste. Si eliminas tu cuenta, la borramos junto con todo lo vinculado a ella. Solo conservamos el identificador de dispositivo con hash y su contador de uso gratuito, sin vínculo contigo ni con tu cuenta, y lo eliminamos tras 12 meses sin uso. Si nos escribes a través de «Ayuda y comentarios», también conservamos el texto de esa conversación (y tu ID de cuenta) durante 12 meses para poder responderte y después lo eliminamos automáticamente.",
       },
     ],
     transparency: {
@@ -72,6 +72,7 @@ export const es: PrivacyDoc = {
         "Registro antiabuso del dispositivo (un hash irreversible de un identificador del dispositivo, un contador de traducciones gratuitas usadas en ese dispositivo y si ya se usó una bonificación promocional única): se usa solo para aplicar los límites gratuitos y prevenir abusos. Cuando eliminas tu cuenta, se desvincula de ella y deja de estar asociado a ti; no se usa para publicidad ni seguimiento y no se comparte. Se elimina automáticamente tras 12 meses sin uso.",
         "Datos de la cuenta (nombre y correo de Apple o Google, si inicias sesión con ellos): se conservan mientras exista tu cuenta y se borran cuando la eliminas.",
         "El único audio en los servidores de ReplyLingo son nuestras voces de muestra generadas de antemano y la breve etiqueta «Sent with ReplyLingo», nunca grabaciones de nadie.",
+        "Mensajes de «Ayuda y comentarios» (el texto que decides enviarnos desde Ajustes, nuestras respuestas, tu ID de cuenta, la versión de la app y su idioma): se usan solo para responderte y resolver problemas, nunca para publicidad. Cada mensaje se elimina automáticamente 12 meses después de escribirse y todos se eliminan de inmediato cuando borras tu cuenta.",
       ],
     },
     {

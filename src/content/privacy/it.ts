@@ -28,7 +28,7 @@ export const it: PrivacyDoc = {
       },
       {
         lead: "Oltre ai dati di accesso di base, conserviamo solo l'utilizzo, per prevenire gli abusi.",
-        body: "Se accedi con Apple o Google conserviamo i tuoi dati di accesso di base; gli ospiti non ne hanno. In più teniamo solo un contatore: il tuo ID account, quante traduzioni gratuite hai usato, lo stato dell'abbonamento e un identificatore del dispositivo in forma di hash, così i crediti gratuiti non possono essere sfruttati abusivamente. Tutto qui. Niente di questo contiene audio, testo o ciò che hai detto. Se elimini il tuo account, lo rimuoviamo insieme a tutto ciò che vi è collegato. Conserviamo solo l'identificativo del dispositivo in forma di hash e il relativo contatore di uso gratuito, senza alcun collegamento a te o al tuo account, e lo eliminiamo dopo 12 mesi senza utilizzo.",
+        body: "Se accedi con Apple o Google conserviamo i tuoi dati di accesso di base; gli ospiti non ne hanno. In più teniamo solo un contatore: il tuo ID account, quante traduzioni gratuite hai usato, lo stato dell'abbonamento e un identificatore del dispositivo in forma di hash, così i crediti gratuiti non possono essere sfruttati abusivamente. Tutto qui. Niente di questo contiene audio, testo o ciò che hai detto. Se elimini il tuo account, lo rimuoviamo insieme a tutto ciò che vi è collegato. Conserviamo solo l'identificativo del dispositivo in forma di hash e il relativo contatore di uso gratuito, senza alcun collegamento a te o al tuo account, e lo eliminiamo dopo 12 mesi senza utilizzo. Se ci scrivi tramite «Aiuto e feedback», conserviamo anche il testo di quella conversazione (e il tuo ID account) per 12 mesi per poterti rispondere, poi lo eliminiamo automaticamente.",
       },
     ],
     transparency: {
@@ -72,6 +72,7 @@ export const it: PrivacyDoc = {
         "Registro antiabuso del dispositivo (un hash irreversibile di un identificativo del dispositivo, un contatore delle traduzioni gratuite usate su quel dispositivo e se un bonus promozionale una tantum è già stato usato): usato solo per applicare i limiti gratuiti e prevenire abusi. Quando elimini il tuo account viene scollegato dall'account e non è più associato a te; non è usato per pubblicità o tracciamento e non viene condiviso. Viene eliminato automaticamente dopo 12 mesi senza utilizzo.",
         "Dati dell'account (nome ed email dall'accesso con Apple o Google, se lo usi): conservati finché esiste il tuo account e cancellati quando lo elimini.",
         "L'unico audio sui server di ReplyLingo sono le nostre voci di esempio pre-generate e la breve dicitura «Sent with ReplyLingo», mai registrazioni di qualcuno.",
+        "Messaggi di «Aiuto e feedback» (il testo che scegli di inviarci dalle Impostazioni, le nostre risposte, il tuo ID account, la versione e la lingua dell'app): usati solo per risponderti e risolvere problemi, mai per la pubblicità. Ogni messaggio viene eliminato automaticamente 12 mesi dopo essere stato scritto e tutti vengono eliminati subito quando elimini il tuo account.",
       ],
     },
     {

@@ -28,7 +28,7 @@ export const nl: PrivacyDoc = {
       },
       {
         lead: "Naast de basisgegevens van het inloggen bewaren we alleen het gebruik, om misbruik te voorkomen.",
-        body: "Als je inlogt met Apple of Google bewaren we je basisinloggegevens; gasten hebben die niet. Daarnaast houden we alleen een teller bij: je account-ID, hoeveel gratis vertalingen zijn gebruikt, je abonnementsstatus en een gehashte apparaat-ID, zodat het gratis tegoed niet kan worden misbruikt. Dat is alles. Niets daarvan bevat audio, tekst of wat je hebt gezegd. Als je je account verwijdert, verwijderen we die samen met alles wat eraan gekoppeld is. We bewaren alleen de gehashte apparaat-ID en de teller voor gratis gebruik, zonder koppeling aan jou of je account, en verwijderen die na 12 maanden zonder gebruik.",
+        body: "Als je inlogt met Apple of Google bewaren we je basisinloggegevens; gasten hebben die niet. Daarnaast houden we alleen een teller bij: je account-ID, hoeveel gratis vertalingen zijn gebruikt, je abonnementsstatus en een gehashte apparaat-ID, zodat het gratis tegoed niet kan worden misbruikt. Dat is alles. Niets daarvan bevat audio, tekst of wat je hebt gezegd. Als je je account verwijdert, verwijderen we die samen met alles wat eraan gekoppeld is. We bewaren alleen de gehashte apparaat-ID en de teller voor gratis gebruik, zonder koppeling aan jou of je account, en verwijderen die na 12 maanden zonder gebruik. Als je ons schrijft via «Hulp en feedback», bewaren we de tekst van dat gesprek (en je account-ID) ook 12 maanden zodat we kunnen antwoorden, en verwijderen we die daarna automatisch.",
       },
     ],
     transparency: {
@@ -72,6 +72,7 @@ export const nl: PrivacyDoc = {
         "Apparaatrecord tegen misbruik (een eenrichtingshash van een apparaat-ID, een teller van de gratis vertalingen die op dat apparaat zijn gebruikt en of een eenmalige promotiebonus al is gebruikt): alleen gebruikt om gratis limieten af te dwingen en misbruik te voorkomen. Wanneer je je account verwijdert, wordt het losgekoppeld van het account en niet langer aan jou gekoppeld; het wordt niet gebruikt voor reclame of tracking en niet gedeeld. Het wordt automatisch verwijderd na 12 maanden zonder gebruik.",
         "Accountgegevens (naam en e-mail van inloggen met Apple of Google, als je dat gebruikt): bewaard zolang je account bestaat en verwijderd wanneer je het verwijdert.",
         "De enige audio op ReplyLingo-servers zijn onze vooraf gemaakte voorbeeldstemmen en de korte melding “Sent with ReplyLingo”, nooit opnamen van wie dan ook.",
+        "Berichten uit «Hulp en feedback» (de tekst die je ons vanuit Instellingen stuurt, onze antwoorden, je account-ID, app-versie en app-taal): alleen gebruikt om je te antwoorden en problemen op te lossen, nooit voor advertenties. Elk bericht wordt 12 maanden na het schrijven automatisch verwijderd, en alle berichten worden meteen verwijderd als je je account verwijdert.",
       ],
     },
     {

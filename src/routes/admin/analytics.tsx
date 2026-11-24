@@ -1,7 +1,7 @@
 import { useState } from "react";
-import { createFileRoute, redirect, useNavigate } from "@tanstack/react-router";
+import { createFileRoute, Link, redirect, useNavigate } from "@tanstack/react-router";
 import { useQuery } from "@tanstack/react-query";
-import { LogOut, RefreshCw, Loader2 } from "lucide-react";
+import { LogOut, RefreshCw, Loader2, MessageSquare } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { checkAdminSession, logoutAdmin } from "@/lib/admin.functions";
 import { getFunnelReport } from "@/lib/analytics.functions";
@@ -113,6 +113,12 @@ function AnalyticsDashboard() {
                   <RefreshCw className="h-4 w-4" />
                 )}
                 Refresh data
+              </Button>
+              <Button asChild variant="outline" size="sm">
+                <Link to="/admin/support">
+                  <MessageSquare className="h-4 w-4" />
+                  Support inbox
+                </Link>
               </Button>
               <ExportReportButton />
               <PaywallExportButton />

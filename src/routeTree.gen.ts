@@ -101,6 +101,7 @@ import { Route as LangSlugRouteImport } from './routes/$lang.$slug'
 import { Route as LangPrivacyRouteImport } from './routes/$lang.privacy'
 import { Route as AdminIndexRouteImport } from './routes/admin/index'
 import { Route as AdminAnalyticsRouteImport } from './routes/admin/analytics'
+import { Route as AdminSupportRouteImport } from './routes/admin/support'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -631,6 +632,11 @@ const AdminAnalyticsRoute = AdminAnalyticsRouteImport.update({
   path: '/admin/analytics',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AdminSupportRoute = AdminSupportRouteImport.update({
+  id: '/admin/support',
+  path: '/admin/support',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
@@ -723,6 +729,7 @@ export interface FileRoutesByFullPath {
   '/$lang/$slug': typeof LangSlugRoute
   '/$lang/privacy': typeof LangPrivacyRoute
   '/admin/analytics': typeof AdminAnalyticsRoute
+  '/admin/support': typeof AdminSupportRoute
   '/$lang/': typeof LangIndexRoute
   '/admin/': typeof AdminIndexRoute
 }
@@ -817,6 +824,7 @@ export interface FileRoutesByTo {
   '/$lang/$slug': typeof LangSlugRoute
   '/$lang/privacy': typeof LangPrivacyRoute
   '/admin/analytics': typeof AdminAnalyticsRoute
+  '/admin/support': typeof AdminSupportRoute
   '/$lang': typeof LangIndexRoute
   '/admin': typeof AdminIndexRoute
 }
@@ -912,6 +920,7 @@ export interface FileRoutesById {
   '/$lang/$slug': typeof LangSlugRoute
   '/$lang/privacy': typeof LangPrivacyRoute
   '/admin/analytics': typeof AdminAnalyticsRoute
+  '/admin/support': typeof AdminSupportRoute
   '/$lang/': typeof LangIndexRoute
   '/admin/': typeof AdminIndexRoute
 }
@@ -1008,6 +1017,7 @@ export interface FileRouteTypes {
     | '/$lang/$slug'
     | '/$lang/privacy'
     | '/admin/analytics'
+    | '/admin/support'
     | '/$lang/'
     | '/admin/'
   fileRoutesByTo: FileRoutesByTo
@@ -1102,6 +1112,7 @@ export interface FileRouteTypes {
     | '/$lang/$slug'
     | '/$lang/privacy'
     | '/admin/analytics'
+    | '/admin/support'
     | '/$lang'
     | '/admin'
   id:
@@ -1196,6 +1207,7 @@ export interface FileRouteTypes {
     | '/$lang/$slug'
     | '/$lang/privacy'
     | '/admin/analytics'
+    | '/admin/support'
     | '/$lang/'
     | '/admin/'
   fileRoutesById: FileRoutesById
@@ -1291,6 +1303,7 @@ export interface RootRouteChildren {
   LangSlugRoute: typeof LangSlugRoute
   LangPrivacyRoute: typeof LangPrivacyRoute
   AdminAnalyticsRoute: typeof AdminAnalyticsRoute
+  AdminSupportRoute: typeof AdminSupportRoute
   LangIndexRoute: typeof LangIndexRoute
   AdminIndexRoute: typeof AdminIndexRoute
 }
@@ -1941,6 +1954,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AdminAnalyticsRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/admin/support': {
+      id: '/admin/support'
+      path: '/admin/support'
+      fullPath: '/admin/support'
+      preLoaderRoute: typeof AdminSupportRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
@@ -2078,6 +2098,7 @@ const rootRouteChildren: RootRouteChildren = {
   LangSlugRoute: LangSlugRoute,
   LangPrivacyRoute: LangPrivacyRoute,
   AdminAnalyticsRoute: AdminAnalyticsRoute,
+  AdminSupportRoute: AdminSupportRoute,
   LangIndexRoute: LangIndexRoute,
   AdminIndexRoute: AdminIndexRoute,
 }

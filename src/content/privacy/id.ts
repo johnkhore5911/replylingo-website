@@ -28,7 +28,7 @@ export const id: PrivacyDoc = {
       },
       {
         lead: "Selain data dasar untuk masuk, satu-satunya yang kami simpan adalah penggunaan, untuk mencegah penyalahgunaan.",
-        body: "Jika Anda masuk dengan Apple atau Google, kami menyimpan data dasar masuk Anda; tamu tidak punya. Selain itu kami hanya menyimpan penghitung: ID akun Anda, berapa terjemahan gratis yang sudah dipakai, status langganan, dan pengenal perangkat yang di-hash, agar kredit gratis tidak bisa disalahgunakan. Hanya itu. Tidak ada yang berisi audio, teks, atau apa yang Anda katakan. Jika Anda menghapus akun, kami menghapusnya beserta semua yang terkait. Kami hanya menyimpan pengenal perangkat yang di-hash dan penghitung penggunaan gratisnya, tanpa kaitan dengan Anda atau akun Anda, dan menghapusnya setelah 12 bulan tanpa penggunaan.",
+        body: "Jika Anda masuk dengan Apple atau Google, kami menyimpan data dasar masuk Anda; tamu tidak punya. Selain itu kami hanya menyimpan penghitung: ID akun Anda, berapa terjemahan gratis yang sudah dipakai, status langganan, dan pengenal perangkat yang di-hash, agar kredit gratis tidak bisa disalahgunakan. Hanya itu. Tidak ada yang berisi audio, teks, atau apa yang Anda katakan. Jika Anda menghapus akun, kami menghapusnya beserta semua yang terkait. Kami hanya menyimpan pengenal perangkat yang di-hash dan penghitung penggunaan gratisnya, tanpa kaitan dengan Anda atau akun Anda, dan menghapusnya setelah 12 bulan tanpa penggunaan. Jika Anda menulis kepada kami melalui «Bantuan & masukan», kami juga menyimpan teks percakapan itu (dan ID akun Anda) selama 12 bulan agar dapat membalas, lalu menghapusnya secara otomatis.",
       },
     ],
     transparency: {
@@ -72,6 +72,7 @@ export const id: PrivacyDoc = {
         "Catatan perangkat antipenyalahgunaan (hash satu arah dari pengenal perangkat, penghitung terjemahan gratis yang digunakan di perangkat itu, dan apakah bonus promosi satu kali sudah dipakai): hanya digunakan untuk menegakkan batas gratis dan mencegah penyalahgunaan. Saat Anda menghapus akun, catatan ini dilepas dari akun dan tidak lagi terkait dengan Anda; tidak digunakan untuk iklan atau pelacakan dan tidak dibagikan. Catatan ini dihapus otomatis setelah 12 bulan tanpa penggunaan.",
         "Data akun (nama dan email dari masuk dengan Apple atau Google, jika Anda menggunakannya): disimpan selama akun Anda ada dan dihapus saat Anda menghapus akun.",
         "Satu-satunya audio di server ReplyLingo adalah suara contoh yang kami buat sebelumnya dan penanda singkat “Sent with ReplyLingo”, tidak pernah rekaman siapa pun.",
+        "Pesan «Bantuan & masukan» (teks yang Anda pilih untuk kirim dari Pengaturan, balasan kami, ID akun, versi aplikasi, dan bahasa aplikasi Anda): hanya digunakan untuk membalas Anda dan memperbaiki masalah, tidak pernah untuk iklan. Setiap pesan dihapus otomatis 12 bulan setelah ditulis, dan semuanya langsung dihapus saat Anda menghapus akun.",
       ],
     },
     {

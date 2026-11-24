@@ -6,9 +6,12 @@ import {
   fetchFunnelReport,
   fetchNotificationAudience,
   fetchPurchaseSurveyReport,
+  fetchSupportThread,
+  fetchSupportThreads,
   fetchTrafficReport,
   fetchUserJourney,
   postNotification,
+  postSupportReply,
 } from "./analyticsApi.server";
 
 export const getFunnelReport = createServerFn({ method: "GET" })
@@ -97,4 +100,40 @@ export const sendNotification = createServerFn({ method: "POST" })
   .handler(async ({ data }) => {
     await requireAdminSession();
     return postNotification(data);
+  });
+
+export const getSupportThreads = createServerFn({ method: "GET" })
+  .validator((data: unknown) => {
+    const input = (data ?? {}) as { needsReply?: unknown };
+    return { needsReply: input.needsReply === true };
+  })
+  .handler(async ({ data }) => {
+    await requireAdminSession();
+    return fetchSupportThreads(data.needsReply);
+  });
+
+export const getSupportThread = createServerFn({ method: "GET" })
+  .validator((data: unknown) => {
+    const input = (data ?? {}) as { uid?: unknown };
+    const uid = typeof input.uid === "string" ? input.uid.trim() : "";
+    if (!uid) throw new Error("uid is required.");
+    return { uid };
+  })
+  .handler(async ({ data }) => {
+    await requireAdminSession();
+    return fetchSupportThread(data.uid);
+  });
+
+export const sendSupportReply = createServerFn({ method: "POST" })
+  .validator((data: unknown) => {
+    const input = (data ?? {}) as { uid?: unknown; text?: unknown };
+    const uid = typeof input.uid === "string" ? input.uid.trim() : "";
+    const text = typeof input.text === "string" ? input.text.trim() : "";
+    if (!uid || !text) throw new Error("Write a reply first.");
+    if (text.length > 2000) throw new Error("Reply must be 2000 characters or fewer.");
+    return { uid, text };
+  })
+  .handler(async ({ data }) => {
+    await requireAdminSession();
+    return postSupportReply(data);
   });

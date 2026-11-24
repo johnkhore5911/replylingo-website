@@ -28,7 +28,7 @@ export const de: PrivacyDoc = {
       },
       {
         lead: "Außer den grundlegenden Anmeldedaten behalten wir nur die Nutzung, um Missbrauch zu verhindern.",
-        body: "Wenn du dich mit Apple oder Google anmeldest, behalten wir deine grundlegenden Anmeldedaten; Gäste haben keine. Darüber hinaus speichern wir nur einen Zähler: deine Konto-ID, wie viele kostenlose Übersetzungen genutzt wurden, deinen Abostatus und eine gehashte Gerätekennung, damit das Gratis-Guthaben nicht missbraucht werden kann. Mehr nicht. Nichts davon enthält Audio, Text oder das, was du gesagt hast. Wenn du dein Konto löschst, entfernen wir es und alles, was damit verbunden ist. Wir behalten nur die gehashte Gerätekennung und ihren Zähler für kostenlose Nutzung, ohne Verbindung zu dir oder deinem Konto, und löschen sie nach 12 Monaten ohne Nutzung.",
+        body: "Wenn du dich mit Apple oder Google anmeldest, behalten wir deine grundlegenden Anmeldedaten; Gäste haben keine. Darüber hinaus speichern wir nur einen Zähler: deine Konto-ID, wie viele kostenlose Übersetzungen genutzt wurden, deinen Abostatus und eine gehashte Gerätekennung, damit das Gratis-Guthaben nicht missbraucht werden kann. Mehr nicht. Nichts davon enthält Audio, Text oder das, was du gesagt hast. Wenn du dein Konto löschst, entfernen wir es und alles, was damit verbunden ist. Wir behalten nur die gehashte Gerätekennung und ihren Zähler für kostenlose Nutzung, ohne Verbindung zu dir oder deinem Konto, und löschen sie nach 12 Monaten ohne Nutzung. Wenn du uns über „Hilfe & Feedback“ schreibst, speichern wir den Text dieser Unterhaltung (und deine Konto-ID) außerdem 12 Monate lang, damit wir antworten können, und löschen ihn dann automatisch.",
       },
     ],
     transparency: {
@@ -72,6 +72,7 @@ export const de: PrivacyDoc = {
         "Geräte-Datensatz gegen Missbrauch (ein Einweg-Hash einer Gerätekennung, ein Zähler der auf diesem Gerät genutzten kostenlosen Übersetzungen und ob ein einmaliger Aktionsbonus bereits genutzt wurde): wird nur verwendet, um Gratis-Limits durchzusetzen und Missbrauch zu verhindern. Wenn du dein Konto löschst, wird er vom Konto getrennt und ist nicht mehr mit dir verbunden; er wird weder für Werbung oder Tracking verwendet noch weitergegeben. Er wird nach 12 Monaten ohne Nutzung automatisch gelöscht.",
         "Kontodaten (Name und E-Mail aus der Apple- oder Google-Anmeldung, falls du sie nutzt): werden gespeichert, solange dein Konto besteht, und gelöscht, wenn du es löschst.",
         "Das einzige Audio auf ReplyLingo-Servern sind unsere vorab erzeugten Beispielstimmen und der kurze Hinweis „Sent with ReplyLingo“, nie Aufnahmen von Nutzern.",
+        "Nachrichten aus „Hilfe & Feedback“ (der Text, den du uns in den Einstellungen sendest, unsere Antworten, deine Konto-ID, App-Version und App-Sprache): werden nur verwendet, um dir zu antworten und Probleme zu beheben, nie für Werbung. Jede Nachricht wird 12 Monate nach dem Verfassen automatisch gelöscht, und alle werden sofort gelöscht, wenn du dein Konto löschst.",
       ],
     },
     {
