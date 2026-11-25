@@ -1,6 +1,8 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { GuideTemplate, guideHead, type GuideConfig } from "../components/site/GuideTemplate";
 import { APP_SCREEN } from "../content/appScreens";
+import { hreflangSet } from "../content/i18n";
+import { absoluteUrl } from "../lib/site";
 
 const config: GuideConfig = {
   path: "/free-voice-message-translator-app",
@@ -166,6 +168,9 @@ const config: GuideConfig = {
 };
 
 export const Route = createFileRoute("/free-voice-message-translator-app")({
-  head: () => guideHead(config),
+  head: () => {
+    const head = guideHead(config);
+    return { ...head, links: [...head.links, ...hreflangSet(absoluteUrl, config.path)] };
+  },
   component: () => <GuideTemplate config={config} />,
 });

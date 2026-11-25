@@ -360,8 +360,8 @@
   "lastmod": "2026-11-22"
  },
  "https://www.replylingo.com/de": {
-  "hash": "07fe174459c9ec87",
-  "lastmod": "2026-11-22"
+  "hash": "4e45d921bfa0c29a",
+  "lastmod": "2026-11-25"
  },
  "https://www.replylingo.com/de/whatsapp-sprachnachricht-uebersetzen": {
   "hash": "2fadb7d23882c08b",
@@ -512,8 +512,8 @@
   "lastmod": "2026-11-20"
  },
  "https://www.replylingo.com/de/chatgpt-sprachnachricht-uebersetzen": {
-  "hash": "88350e9770c1c2ff",
-  "lastmod": "2026-11-22"
+  "hash": "f07ae8ff70ddeb86",
+  "lastmod": "2026-11-25"
  },
  "https://www.replylingo.com/de/lange-sprachnachricht-uebersetzen": {
   "hash": "b338a6c7fc52c4f7",
@@ -522,6 +522,14 @@
  "https://www.replylingo.com/de/wie-genau-ist-sprachnachricht-uebersetzung": {
   "hash": "8f844a53fe795b87",
   "lastmod": "2026-11-22"
+ },
+ "https://www.replylingo.com/de/app-whatsapp-sprachnachrichten-uebersetzen-vergleich": {
+  "hash": "1b1dca055402b2dd",
+  "lastmod": "2026-11-25"
+ },
+ "https://www.replylingo.com/de/kostenlose-app-sprachnachrichten-uebersetzen": {
+  "hash": "6f2781d6f32cc549",
+  "lastmod": "2026-11-25"
  },
  "https://www.replylingo.com/it": {
   "hash": "662029da2ca60350",
@@ -836,8 +844,8 @@
   "lastmod": "2026-11-22"
  },
  "https://www.replylingo.com/pt": {
-  "hash": "2d1f9a50994405ca",
-  "lastmod": "2026-11-22"
+  "hash": "29b1627c9668f855",
+  "lastmod": "2026-11-25"
  },
  "https://www.replylingo.com/pt/traduzir-audio-whatsapp": {
   "hash": "0354e9225e25d551",
@@ -988,8 +996,8 @@
   "lastmod": "2026-11-21"
  },
  "https://www.replylingo.com/pt/chatgpt-traduzir-audio-whatsapp": {
-  "hash": "8f4a2baf0b03f973",
-  "lastmod": "2026-11-22"
+  "hash": "50da0c170f48cb12",
+  "lastmod": "2026-11-25"
  },
  "https://www.replylingo.com/pt/traduzir-audio-longo-whatsapp": {
   "hash": "8112770f50f53ff6",
@@ -999,9 +1007,17 @@
   "hash": "8fa4e2400cf81665",
   "lastmod": "2026-11-22"
  },
+ "https://www.replylingo.com/pt/aplicativo-para-traduzir-audio-do-whatsapp-comparacao": {
+  "hash": "2f5f1c8d50f2b5ca",
+  "lastmod": "2026-11-25"
+ },
+ "https://www.replylingo.com/pt/aplicativo-gratis-para-traduzir-audio": {
+  "hash": "861997a47d04d531",
+  "lastmod": "2026-11-25"
+ },
  "https://www.replylingo.com/tr": {
-  "hash": "de513078ca6a78b5",
-  "lastmod": "2026-11-22"
+  "hash": "adf112be7cb7f9d3",
+  "lastmod": "2026-11-25"
  },
  "https://www.replylingo.com/tr/whatsapp-sesli-mesaj-cevirme": {
   "hash": "57d84459c70d7028",
@@ -1124,8 +1140,8 @@
   "lastmod": "2026-11-20"
  },
  "https://www.replylingo.com/tr/chatgpt-sesli-mesaj-cevirir-mi": {
-  "hash": "f4e76d0857ac5702",
-  "lastmod": "2026-11-22"
+  "hash": "ae0701feb478fd29",
+  "lastmod": "2026-11-25"
  },
  "https://www.replylingo.com/tr/uzun-sesli-mesaj-cevirme": {
   "hash": "cf805a16726afe59",
@@ -1134,6 +1150,14 @@
  "https://www.replylingo.com/tr/sesli-mesaj-cevirisi-ne-kadar-dogru": {
   "hash": "9b350c126d918f55",
   "lastmod": "2026-11-22"
+ },
+ "https://www.replylingo.com/tr/whatsapp-sesli-mesaj-ceviri-uygulamalari-karsilastirma": {
+  "hash": "6f7b9c3dd8f20bb4",
+  "lastmod": "2026-11-25"
+ },
+ "https://www.replylingo.com/tr/ucretsiz-sesli-mesaj-ceviri-uygulamasi": {
+  "hash": "b33069331ae94709",
+  "lastmod": "2026-11-25"
  },
  "https://www.replylingo.com/pl": {
   "hash": "30d26fb7651f9601",
@@ -1904,83 +1928,83 @@
   "lastmod": "2026-11-22"
  },
  "https://www.replylingo.com/ar/privacy": {
-  "hash": "4e220cc96a1c2d4a",
-  "lastmod": "2026-11-18"
+  "hash": "dd11392e758ccbbf",
+  "lastmod": "2026-11-25"
  },
  "https://www.replylingo.com/bn/privacy": {
-  "hash": "f5b063df3497aee6",
-  "lastmod": "2026-11-18"
+  "hash": "4037dcd70d38d349",
+  "lastmod": "2026-11-25"
  },
  "https://www.replylingo.com/de/privacy": {
-  "hash": "449dbe71a147205b",
-  "lastmod": "2026-11-18"
+  "hash": "3fdf67628067abf8",
+  "lastmod": "2026-11-25"
  },
  "https://www.replylingo.com/es/privacy": {
-  "hash": "f1614cbb603e6e65",
-  "lastmod": "2026-11-18"
+  "hash": "5352875ffd034ed6",
+  "lastmod": "2026-11-25"
  },
  "https://www.replylingo.com/fa/privacy": {
-  "hash": "c671f3dd8b1cb42a",
-  "lastmod": "2026-11-18"
+  "hash": "2a5687f3e6743d0f",
+  "lastmod": "2026-11-25"
  },
  "https://www.replylingo.com/fr/privacy": {
-  "hash": "11e6b9efd759a839",
-  "lastmod": "2026-11-18"
+  "hash": "7c86f81322b8341c",
+  "lastmod": "2026-11-25"
  },
  "https://www.replylingo.com/hi/privacy": {
-  "hash": "713e4341bc490302",
-  "lastmod": "2026-11-18"
+  "hash": "f04e4e4301049570",
+  "lastmod": "2026-11-25"
  },
  "https://www.replylingo.com/id/privacy": {
-  "hash": "a6f97cdb3fa1d1bc",
-  "lastmod": "2026-11-18"
+  "hash": "f30fab7ef11e87c5",
+  "lastmod": "2026-11-25"
  },
  "https://www.replylingo.com/it/privacy": {
-  "hash": "f4971700f432c726",
-  "lastmod": "2026-11-18"
+  "hash": "83aebd67032c3bc6",
+  "lastmod": "2026-11-25"
  },
  "https://www.replylingo.com/ja/privacy": {
-  "hash": "82e09c836b37f5d7",
-  "lastmod": "2026-11-18"
+  "hash": "bbf83a3a61ba819b",
+  "lastmod": "2026-11-25"
  },
  "https://www.replylingo.com/ko/privacy": {
-  "hash": "b16faa38e3d5c9ef",
-  "lastmod": "2026-11-18"
+  "hash": "ed91a7fd72dd8da0",
+  "lastmod": "2026-11-25"
  },
  "https://www.replylingo.com/nl/privacy": {
-  "hash": "a77800bad9f545fb",
-  "lastmod": "2026-11-18"
+  "hash": "31b63c26c71e67c0",
+  "lastmod": "2026-11-25"
  },
  "https://www.replylingo.com/pa/privacy": {
-  "hash": "1b12971c1236f022",
-  "lastmod": "2026-11-18"
+  "hash": "61f773ac4e98840f",
+  "lastmod": "2026-11-25"
  },
  "https://www.replylingo.com/pl/privacy": {
-  "hash": "e70b0ee602857e3e",
-  "lastmod": "2026-11-18"
+  "hash": "31ff99adea161319",
+  "lastmod": "2026-11-25"
  },
  "https://www.replylingo.com/pt/privacy": {
-  "hash": "55a0bd3f37b481ce",
-  "lastmod": "2026-11-18"
+  "hash": "f20965249fa8cee3",
+  "lastmod": "2026-11-25"
  },
  "https://www.replylingo.com/ru/privacy": {
-  "hash": "862a3ea8a50725aa",
-  "lastmod": "2026-11-18"
+  "hash": "d145029808ca9e59",
+  "lastmod": "2026-11-25"
  },
  "https://www.replylingo.com/tr/privacy": {
-  "hash": "e65968a5b4c4980f",
-  "lastmod": "2026-11-18"
+  "hash": "a9b8f03a1366972f",
+  "lastmod": "2026-11-25"
  },
  "https://www.replylingo.com/uk/privacy": {
-  "hash": "2370f0c8a44bb8ef",
-  "lastmod": "2026-11-18"
+  "hash": "894a5d429167d1ca",
+  "lastmod": "2026-11-25"
  },
  "https://www.replylingo.com/ur/privacy": {
-  "hash": "2a884f037a894f68",
-  "lastmod": "2026-11-18"
+  "hash": "7ce06cb480fa3f56",
+  "lastmod": "2026-11-25"
  },
  "https://www.replylingo.com/zh/privacy": {
-  "hash": "1d4c6f6ed9b6f2a3",
-  "lastmod": "2026-11-18"
+  "hash": "14b9711ea4f6d94b",
+  "lastmod": "2026-11-25"
  }
 }
