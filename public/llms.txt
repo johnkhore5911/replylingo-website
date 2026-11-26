@@ -168,6 +168,7 @@ The same guides, written natively for each language (English equivalents are lin
 - [¿ChatGPT puede traducir un audio de WhatsApp?](https://www.replylingo.com/es/chatgpt-traducir-audio-whatsapp): ¿Puede ChatGPT traducir un audio de WhatsApp? Qué hace bien, qué es incómodo y una forma más rápida de entender y responder audios con ReplyLingo.
 - [Cómo traducir un audio largo (más de 3 minutos)](https://www.replylingo.com/es/traducir-audio-largo-whatsapp): Cómo traducir un audio largo de WhatsApp: qué pasa a partir de 3 minutos, cómo dividir el audio y cómo traducir el mensaje completo.
 - [¿Qué tan preciso es traducir un audio de voz?](https://www.replylingo.com/es/traductor-de-audios-es-preciso): ¿Qué tan preciso es traducir un audio? Qué lo afecta (acentos, ruido, jerga, nombres), cómo comprobar la traducción y cuándo conviene confirmar.
+- [App gratis para traducir audios de WhatsApp](https://www.replylingo.com/es/app-gratis-para-traducir-audios): ¿Hay una app gratis para traducir audios? ReplyLingo: 3 traducciones gratis a la semana, sin cuenta, en iPhone y Android, en más de 100 idiomas.
 
 ### Français (fr)
 - [ReplyLingo : traducteur de messages vocaux WhatsApp](https://www.replylingo.com/fr): Traduisez un message vocal WhatsApp en quelques secondes : partagez-le avec ReplyLingo, lisez et écoutez la traduction, puis répondez à voix haute.
@@ -215,6 +216,7 @@ The same guides, written natively for each language (English equivalents are lin
 - [ChatGPT peut-il traduire un message vocal WhatsApp ?](https://www.replylingo.com/fr/chatgpt-traduire-message-vocal): ChatGPT peut-il traduire un vocal WhatsApp ? Ce qu'il fait bien, ce qui est pénible et une façon plus rapide de comprendre et répondre avec ReplyLingo.
 - [Comment traduire un long message vocal (plus de 3 min)](https://www.replylingo.com/fr/traduire-long-message-vocal): Comment traduire un long vocal WhatsApp : ce qui se passe après 3 minutes, comment découper l'audio et obtenir toute la traduction.
 - [Quelle est la précision d'un traducteur de vocaux ?](https://www.replylingo.com/fr/traducteur-message-vocal-precision): Quelle précision pour traduire un vocal ? Ce qui l'influence (accents, bruit, argot, noms), comment vérifier la traduction et quand confirmer.
+- [Application gratuite pour traduire un message vocal](https://www.replylingo.com/fr/application-gratuite-traduire-message-vocal): Existe-t-il une application gratuite pour traduire un vocal ? ReplyLingo : 3 traductions gratuites par semaine, sans compte, iPhone et Android.
 
 ### Deutsch (de)
 - [ReplyLingo: WhatsApp-Sprachnachrichten übersetzen](https://www.replylingo.com/de): ReplyLingo übersetzt WhatsApp-Sprachnachrichten per KI auf iPhone und Android. Anhören, verstehen und per Sprache antworten.
@@ -260,6 +262,8 @@ The same guides, written natively for each language (English equivalents are lin
 - [Wie genau ist die Übersetzung von Sprachnachrichten?](https://www.replylingo.com/de/wie-genau-ist-sprachnachricht-uebersetzung): Wie genau ist die Übersetzung von Sprachnachrichten? Was sie beeinflusst (Akzent, Lärm, Slang, Namen), wie du sie prüfst und wann du nachfragen solltest.
 - [App für WhatsApp-Sprachnachrichten übersetzen: 5 im Test](https://www.replylingo.com/de/app-whatsapp-sprachnachrichten-uebersetzen-vergleich): Welche App übersetzt WhatsApp-Sprachnachrichten? ReplyLingo, VocaLingo, Microsoft Übersetzer, Google Übersetzer und Transkriptions-Apps ehrlich verglichen.
 - [Kostenlose App, um Sprachnachrichten zu übersetzen](https://www.replylingo.com/de/kostenlose-app-sprachnachrichten-uebersetzen): Gibt es eine kostenlose App zum Übersetzen von Sprachnachrichten? ReplyLingo: 3 kostenlose Übersetzungen pro Woche, ohne Konto, iPhone und Android.
+- [Arabische Sprachnachricht ins Deutsche übersetzen](https://www.replylingo.com/de/arabische-sprachnachricht-ins-deutsche-uebersetzen): Arabische Sprachnachricht auf Deutsch verstehen: aus WhatsApp mit ReplyLingo teilen, lesen, anhören und per Sprache auf Arabisch antworten.
+- [Polnische Sprachnachricht ins Deutsche übersetzen](https://www.replylingo.com/de/polnische-sprachnachricht-ins-deutsche-uebersetzen): Polnische Sprachnachricht auf Deutsch verstehen: aus WhatsApp mit ReplyLingo teilen, lesen, anhören und per Sprache auf Polnisch antworten.
 
 ### Italiano (it)
 - [ReplyLingo in italiano: traduci i vocali di WhatsApp](https://www.replylingo.com/it): ReplyLingo traduce i vocali di WhatsApp con l’IA su iPhone e Android. Ascolta la traduzione e rispondi a voce nella lingua dell’altra persona.
@@ -300,6 +304,10 @@ The same guides, written natively for each language (English equivalents are lin
 - [ChatGPT può tradurre un vocale di WhatsApp?](https://www.replylingo.com/it/chatgpt-tradurre-messaggio-vocale): ChatGPT può tradurre un messaggio vocale di WhatsApp? Cosa fa bene, cosa è scomodo e un modo più rapido con ReplyLingo per capire e rispondere.
 - [Come tradurre un vocale lungo (oltre 3 minuti)](https://www.replylingo.com/it/tradurre-messaggio-vocale-lungo): Come tradurre un vocale lungo di WhatsApp: cosa succede dopo 3 minuti, come dividere l'audio e come tradurre tutto il messaggio.
 - [Quanto è precisa la traduzione dei messaggi vocali?](https://www.replylingo.com/it/traduttore-messaggi-vocali-precisione): Quanto è precisa la traduzione di un vocale? Cosa la influenza (accenti, rumore, slang, nomi), come controllarla e quando conviene confermare.
+- [App gratis per tradurre messaggi vocali WhatsApp](https://www.replylingo.com/it/app-gratis-per-tradurre-messaggi-vocali): C'è un'app gratis per tradurre i vocali? ReplyLingo: 3 traduzioni gratis a settimana, senza account, per iPhone e Android, in oltre 100 lingue.
+- [Traduttore vocale francese italiano per WhatsApp](https://www.replylingo.com/it/tradurre-vocale-francese-in-italiano): Traduci un vocale dal francese all'italiano: condividilo da WhatsApp con ReplyLingo, leggi e ascolta, poi rispondi a voce in francese.
+- [Traduttore vocale spagnolo italiano per WhatsApp](https://www.replylingo.com/it/tradurre-vocale-spagnolo-in-italiano): Traduci un vocale dallo spagnolo all'italiano: condividilo da WhatsApp con ReplyLingo, leggi e ascolta, poi rispondi a voce in spagnolo.
+- [Tradurre un messaggio vocale arabo in italiano](https://www.replylingo.com/it/tradurre-vocale-arabo-in-italiano): Traduci un vocale dall'arabo all'italiano: condividilo da WhatsApp con ReplyLingo, leggi e ascolta, poi rispondi a voce in arabo.
 
 ### Nederlands (nl)
 - [ReplyLingo: WhatsApp-spraakberichten vertalen](https://www.replylingo.com/nl): ReplyLingo vertaalt WhatsApp-spraakberichten met AI op iPhone en Android. Luister naar de vertaling en antwoord met je stem.
@@ -342,6 +350,7 @@ The same guides, written natively for each language (English equivalents are lin
 - [Kan ChatGPT een WhatsApp-spraakbericht vertalen?](https://www.replylingo.com/nl/chatgpt-spraakbericht-vertalen): Kan ChatGPT een WhatsApp-spraakbericht vertalen? Wat het goed doet, wat lastig is en een snellere manier met ReplyLingo om te begrijpen en te antwoorden.
 - [Een lang spraakbericht vertalen (meer dan 3 minuten)](https://www.replylingo.com/nl/lang-spraakbericht-vertalen): Een lang WhatsApp-spraakbericht vertalen: wat er na 3 minuten gebeurt, hoe je de audio splitst en het hele bericht vertaald krijgt.
 - [Hoe nauwkeurig is het vertalen van spraakberichten?](https://www.replylingo.com/nl/hoe-nauwkeurig-is-spraakbericht-vertalen): Hoe nauwkeurig is een vertaald spraakbericht? Wat het beïnvloedt (accent, ruis, straattaal, namen), hoe je het controleert en wanneer je navraag doet.
+- [Gratis app om spraakberichten te vertalen](https://www.replylingo.com/nl/gratis-app-spraakberichten-vertalen): Is er een gratis app om spraakberichten te vertalen? ReplyLingo: 3 gratis vertalingen per week, zonder account, voor iPhone en Android.
 
 ### Português (pt-BR)
 - [ReplyLingo em português — traduza áudios do WhatsApp](https://www.replylingo.com/pt): O ReplyLingo traduz áudios do WhatsApp com IA no iPhone e no Android. Receba o áudio, ouça a tradução e responda por voz no idioma da outra pessoa.
@@ -462,6 +471,7 @@ The same guides, written natively for each language (English equivalents are lin
 - [Czy ChatGPT przetłumaczy wiadomość głosową z WhatsApp?](https://www.replylingo.com/pl/chatgpt-tlumaczenie-wiadomosci-glosowej): Czy ChatGPT przetłumaczy głosówkę z WhatsApp? Co robi dobrze, co jest uciążliwe i szybszy sposób z ReplyLingo, by zrozumieć i odpowiedzieć.
 - [Jak przetłumaczyć długą głosówkę (ponad 3 minuty)](https://www.replylingo.com/pl/tlumaczenie-dlugiej-wiadomosci-glosowej): Jak przetłumaczyć długą głosówkę z WhatsApp: co dzieje się po 3 minutach, jak podzielić nagranie i przetłumaczyć całą wiadomość.
 - [Jak dokładne jest tłumaczenie wiadomości głosowych?](https://www.replylingo.com/pl/jak-dokladne-jest-tlumaczenie-wiadomosci-glosowych): Jak dokładne jest tłumaczenie głosówek? Co wpływa na wynik (akcent, hałas, slang, imiona), jak sprawdzić tłumaczenie i kiedy dopytać.
+- [Darmowa aplikacja do tłumaczenia wiadomości głosowych](https://www.replylingo.com/pl/darmowa-aplikacja-do-tlumaczenia-wiadomosci-glosowych): Czy jest darmowa aplikacja do tłumaczenia głosówek? ReplyLingo: 3 darmowe tłumaczenia tygodniowo, bez konta, na iPhone'a i Androida.
 
 ### العربية (ar)
 - [ReplyLingo: ترجمة الرسائل الصوتية في واتساب](https://www.replylingo.com/ar): يترجم ReplyLingo الرسائل الصوتية في واتساب وتيليجرام على الآيفون والأندرويد. استمع إلى الترجمة وردّ بصوتك.
@@ -493,6 +503,7 @@ The same guides, written natively for each language (English equivalents are lin
 - [هل يستطيع ChatGPT ترجمة رسالة صوتية في واتساب؟](https://www.replylingo.com/ar/hal-yutarjim-chatgpt-rasael-sawtiya): هل يترجم ChatGPT الرسالة الصوتية في واتساب؟ ما يجيده وما يصعب فيه، وطريقة أسرع لفهم الرسائل الصوتية والرد عليها عبر ReplyLingo.
 - [كيف تترجم رسالة صوتية طويلة (أكثر من 3 دقائق)](https://www.replylingo.com/ar/tarjamat-risala-sawtiya-tawila): كيف تترجم رسالة واتساب صوتية طويلة: ماذا يحدث بعد 3 دقائق، وكيف تقسّم الصوت وتحصل على ترجمة الرسالة كاملة.
 - [ما مدى دقة ترجمة الرسائل الصوتية؟](https://www.replylingo.com/ar/madha-tadaqqat-tarjamat-rasael-sawtiya): ما مدى دقة ترجمة الرسائل الصوتية؟ ما الذي يؤثر فيها (اللهجة، الضجيج، العامية، الأسماء)، وكيف تتحقق منها ومتى تؤكد مع المرسل.
+- [تطبيق مجاني لترجمة الرسائل الصوتية في واتساب](https://www.replylingo.com/ar/tatbiq-majani-li-tarjamat-rasael-sawtiya): هل يوجد تطبيق مجاني لترجمة الرسائل الصوتية؟ ReplyLingo: ثلاث ترجمات مجانية أسبوعيًا، دون حساب، على آيفون وأندرويد، بأكثر من 100 لغة.
 
 ### Русский (ru)
 - [ReplyLingo: переводчик голосовых сообщений WhatsApp](https://www.replylingo.com/ru): Переведите голосовое сообщение WhatsApp за секунды: поделитесь им с ReplyLingo, прочитайте и прослушайте перевод и ответьте голосом. Для iPhone и Android.
@@ -519,6 +530,8 @@ The same guides, written natively for each language (English equivalents are lin
 - [Может ли ChatGPT перевести голосовое из WhatsApp?](https://www.replylingo.com/ru/chatgpt-perevesti-golosovoe-soobshchenie): Может ли ChatGPT перевести голосовое сообщение из WhatsApp? Что он делает хорошо, что неудобно, и быстрый способ с ReplyLingo понять и ответить.
 - [Как перевести длинное голосовое (больше 3 минут)](https://www.replylingo.com/ru/perevesti-dlinnoe-golosovoe-soobshchenie): Как перевести длинное голосовое из WhatsApp: что происходит после 3 минут, как разделить запись и получить перевод всего сообщения.
 - [Насколько точен перевод голосовых сообщений?](https://www.replylingo.com/ru/naskolko-tochen-perevod-golosovyh-soobshcheniy): Насколько точен перевод голосовых? Что на него влияет (акцент, шум, сленг, имена), как проверить перевод и когда лучше уточнить у отправителя.
+- [Голосовой переводчик с немецкого на русский](https://www.replylingo.com/ru/perevod-golosovogo-s-nemetskogo-na-russkiy): Переведите голосовое с немецкого на русский: поделитесь из WhatsApp с ReplyLingo, читайте и слушайте перевод, отвечайте голосом по-немецки.
+- [Голосовой переводчик с английского на русский](https://www.replylingo.com/ru/perevod-golosovogo-s-angliyskogo-na-russkiy): Переведите голосовое с английского на русский: поделитесь из WhatsApp с ReplyLingo, слушайте перевод и отвечайте голосом по-английски.
 
 ### Українська (uk)
 - [ReplyLingo: перекладач голосових повідомлень WhatsApp](https://www.replylingo.com/uk): Перекладіть голосове повідомлення WhatsApp за секунди: поділіться ним із ReplyLingo, прочитайте й послухайте переклад та дайте голосову відповідь. Для iPhone і Android.
@@ -545,6 +558,10 @@ The same guides, written natively for each language (English equivalents are lin
 - [Чи може ChatGPT перекласти голосове з WhatsApp?](https://www.replylingo.com/uk/chatgpt-pereklasty-holosove-povidomlennia): Чи може ChatGPT перекласти голосове повідомлення з WhatsApp? Що він робить добре, що незручно, і швидший спосіб із ReplyLingo зрозуміти та відповісти.
 - [Як перекласти довге голосове (понад 3 хвилини)](https://www.replylingo.com/uk/pereklasty-dovhe-holosove-povidomlennia): Як перекласти довге голосове з WhatsApp: що відбувається після 3 хвилин, як розділити запис і отримати переклад усього повідомлення.
 - [Наскільки точний переклад голосових повідомлень?](https://www.replylingo.com/uk/naskilky-tochnyi-pereklad-holosovykh-povidomlen): Наскільки точний переклад голосових? Що на нього впливає (акцент, шум, сленг, імена), як перевірити переклад і коли краще уточнити у відправника.
+- [Безкоштовний перекладач голосових повідомлень](https://www.replylingo.com/uk/bezkoshtovnyi-dodatok-dlia-perekladu-holosovykh): Чи є безкоштовний застосунок для перекладу голосових? ReplyLingo: 3 безкоштовні переклади на тиждень, без акаунта, для iPhone та Android.
+- [Голосовий перекладач з німецької на українську](https://www.replylingo.com/uk/holosovyi-perekladach-z-nimetskoi-na-ukrainsku): Голосовий перекладач німецька ⇄ українська: поділіться голосовим із WhatsApp, прочитайте й прослухайте переклад, відповідайте голосом німецькою.
+- [Голосовий перекладач з польської на українську](https://www.replylingo.com/uk/holosovyi-perekladach-z-polskoi-na-ukrainsku): Перекладіть голосове з польської на українську: поділіться з WhatsApp у ReplyLingo, читайте й слухайте переклад і відповідайте голосом польською.
+- [Голосовий перекладач з англійської на українську](https://www.replylingo.com/uk/holosovyi-perekladach-z-anhliiskoi-na-ukrainsku): Перекладіть англійське голосове українською: поділіться з WhatsApp у ReplyLingo, слухайте переклад і відповідайте голосом англійською.
 
 ### 日本語 (ja)
 - [ReplyLingo:WhatsAppのボイスメッセージ翻訳アプリ](https://www.replylingo.com/ja): WhatsAppのボイスメッセージをReplyLingoで翻訳。翻訳を読んで聞いて、相手の言語の音声で返信できます。iPhoneとAndroidに対応。
@@ -581,6 +598,7 @@ The same guides, written natively for each language (English equivalents are lin
 - [Bisakah ChatGPT Menerjemahkan Pesan Suara WhatsApp?](https://www.replylingo.com/id/chatgpt-terjemahkan-pesan-suara): Bisakah ChatGPT menerjemahkan pesan suara WhatsApp? Apa yang dikuasainya, apa yang merepotkan, dan cara cepat memahami dan membalas dengan ReplyLingo.
 - [Cara Menerjemahkan Pesan Suara Panjang (Lebih dari 3 Menit)](https://www.replylingo.com/id/terjemahkan-pesan-suara-panjang): Cara menerjemahkan pesan suara WhatsApp yang panjang: apa yang terjadi setelah 3 menit, cara membagi audio, dan cara menerjemahkan seluruh pesan.
 - [Seberapa Akurat Terjemahan Pesan Suara?](https://www.replylingo.com/id/seberapa-akurat-terjemahan-pesan-suara): Seberapa akurat terjemahan pesan suara? Apa yang memengaruhinya (aksen, bising, slang, nama), cara memeriksanya, dan kapan perlu konfirmasi.
+- [Translate Voice Note Inggris ke Indonesia di WhatsApp](https://www.replylingo.com/id/terjemahkan-pesan-suara-inggris-ke-indonesia): Translate voice note Inggris ke Indonesia: bagikan dari WhatsApp ke ReplyLingo, baca dan dengarkan terjemahan, lalu balas dalam bahasa Inggris.
 
 ### हिन्दी (hi)
 - [ReplyLingo: WhatsApp वॉइस मैसेज ट्रांसलेटर](https://www.replylingo.com/hi): ReplyLingo से WhatsApp वॉइस मैसेज का अनुवाद करें: अनुवाद पढ़ें और सुनें, फिर सामने वाले की भाषा में आवाज़ में जवाब दें। iPhone और Android के लिए।

@@ -56,7 +56,7 @@ export type Ui12 = {
   relatedEn: string[];
 };
 
-export function pairs12(ui: Ui12, list: Pair12[]): LocalizedPage[] {
+export function pairs12(ui: Ui12, list: Pair12[], date: string = B12_DATE): LocalizedPage[] {
   return list.map((p) => ({
     slug: p.slug,
     navLabel: p.navLabel,
@@ -65,8 +65,8 @@ export function pairs12(ui: Ui12, list: Pair12[]): LocalizedPage[] {
     h1: p.h1,
     subtitle: p.subtitle,
     lastUpdated: ui.updated,
-    published: B12_DATE,
-    modified: B12_DATE,
+    published: date,
+    modified: date,
     howTo: { name: ui.howTo(p), steps: ui.steps(p) },
     sections: [
       { title: ui.shortTitle, paragraphs: [ui.short(p)] },
