@@ -89,6 +89,46 @@ const guides = [
     body: "A voice recorder for Apple devices versus a translator for voice messages you receive.",
   },
   {
+    to: "/best-app-to-translate-telegram-voice-messages",
+    title: "Best App to Translate Telegram Voice Messages",
+    body: "ReplyLingo, Sayvo, VocaLingo, Voiser and Google Translate compared for Telegram voice messages. ReplyLingo translates and lets you reply by voice; free for 3 translations a week.",
+  },
+  {
+    to: "/best-app-to-translate-viber-voice-messages",
+    title: "Best App to Translate Viber Voice Messages",
+    body: "Which app translates Viber voice messages, and how to get the audio out of Viber.",
+  },
+  {
+    to: "/best-app-to-translate-discord-voice-messages",
+    title: "Best App to Translate Discord Voice Messages",
+    body: "When a Discord bot is better and when a phone app such as ReplyLingo translates a single voice message.",
+  },
+  {
+    to: "/best-app-to-translate-signal-voice-messages",
+    title: "Best App to Translate Signal Voice Messages",
+    body: "Save Signal audio and translate it; apps compared with the privacy trade-off.",
+  },
+  {
+    to: "/best-app-to-translate-messenger-voice-messages",
+    title: "Best App to Translate Messenger Voice Messages",
+    body: "Messenger transcribes but does not translate voice messages; the options and workarounds.",
+  },
+  {
+    to: "/free-app-to-translate-voice-notes",
+    title: "Free App to Translate Voice Notes",
+    body: "Free voice note translation compared: ReplyLingo, Sayvo, Voiser, Google Translate, Hearless and WhatsApp transcripts, with free limits.",
+  },
+  {
+    to: "/best-android-app-to-translate-whatsapp-audio",
+    title: "Best Android App to Translate WhatsApp Audio",
+    body: "Android apps that transcribe and translate WhatsApp audio: ReplyLingo, VocaLingo, Sayvo, Hearless, Google Translate.",
+  },
+  {
+    to: "/replylingo-vs-voiser",
+    title: "ReplyLingo vs Voiser",
+    body: "A fair comparison: ReplyLingo translates chat voice messages and speaks your reply; Voiser transcribes and translates recordings with speaker labels and exports.",
+  },
+  {
     to: "/replylingo-vs-vocalingo",
     title: "ReplyLingo vs VocaLingo",
     body: "A fair side-by-side of two voice message translators: voice replies, voice cloning, free plan, account, price and privacy.",
