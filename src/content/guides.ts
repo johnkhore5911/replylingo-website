@@ -35,6 +35,12 @@ export const GUIDE_LINKS = [
   { to: "/free-app-to-translate-voice-notes", label: "Free App to Translate Voice Notes" },
   { to: "/best-android-app-to-translate-whatsapp-audio", label: "Best Android App to Translate WhatsApp Audio" },
   { to: "/replylingo-vs-voiser", label: "ReplyLingo vs Voiser" },
+  { to: "/can-gemini-translate-voice-messages", label: "Can Gemini Translate Voice Messages?" },
+  { to: "/send-voice-message-in-another-language", label: "Send a Voice Message in Another Language" },
+  { to: "/translate-voice-message-to-english", label: "Translate a Voice Message to English" },
+  { to: "/app-to-transcribe-and-translate-voice-messages", label: "App to Transcribe and Translate Voice Messages" },
+  { to: "/whatsapp-bot-to-translate-voice-messages", label: "WhatsApp Bot to Translate Voice Messages?" },
+  { to: "/translate-voice-messages-without-sign-up", label: "Translate Voice Messages Without Sign-Up" },
   {
     to: "/are-voice-message-translator-apps-safe",
     label: "Are Voice Message Translator Apps Safe?",

@@ -129,6 +129,36 @@ const guides = [
     body: "A fair comparison: ReplyLingo translates chat voice messages and speaks your reply; Voiser transcribes and translates recordings with speaker labels and exports.",
   },
   {
+    to: "/can-gemini-translate-voice-messages",
+    title: "Can Gemini Translate Voice Messages?",
+    body: "What Google's help page says about audio in Gemini, the manual steps, and when a voice message translator app is quicker.",
+  },
+  {
+    to: "/send-voice-message-in-another-language",
+    title: "Send a Voice Message in Another Language",
+    body: "Speak your own language and send the audio in theirs: steps, 55 spoken languages and limits.",
+  },
+  {
+    to: "/translate-voice-message-to-english",
+    title: "Translate a Voice Message to English",
+    body: "Share any voice message to ReplyLingo, read and hear it in English and reply by voice.",
+  },
+  {
+    to: "/app-to-transcribe-and-translate-voice-messages",
+    title: "App to Transcribe and Translate Voice Messages",
+    body: "ReplyLingo, Sayvo, VocaLingo, Voiser and Hearless compared for transcript plus translation.",
+  },
+  {
+    to: "/whatsapp-bot-to-translate-voice-messages",
+    title: "WhatsApp Bot to Translate Voice Messages?",
+    body: "Bot or app: what to check before forwarding audio, and the share sheet route.",
+  },
+  {
+    to: "/translate-voice-messages-without-sign-up",
+    title: "Translate Voice Messages Without Sign-Up",
+    body: "Guest mode on iPhone and Android: 3 free translations a week, no account or payment details.",
+  },
+  {
     to: "/replylingo-vs-vocalingo",
     title: "ReplyLingo vs VocaLingo",
     body: "A fair side-by-side of two voice message translators: voice replies, voice cloning, free plan, account, price and privacy.",

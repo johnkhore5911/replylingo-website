@@ -15,7 +15,7 @@ const UPDATED = "Last updated: 27 November 2026";
 const NOTE =
   "We make ReplyLingo. Facts about other apps come from their own store listings or sites, read between 18 and 27 November 2026. Apps change, so check each listing before you pay.";
 
-const SHOTS = [
+export const SHOTS = [
   {
     ...APP_SCREEN.translate,
     alt: "ReplyLingo showing a translated voice message with the language detected and a Play Translation button",
@@ -28,9 +28,9 @@ const SHOTS = [
   },
 ];
 
-const HEADERS = ["App", "How the voice message gets in", "Translation", "Spoken translated reply", "Free use", "Platforms"];
+export const HEADERS = ["App", "How the voice message gets in", "Translation", "Spoken translated reply", "Free use", "Platforms"];
 
-const ROW = {
+export const ROW = {
   replylingo: [
     "ReplyLingo (ours)",
     "Share sheet, or share a saved audio file",
@@ -81,7 +81,7 @@ const ROW = {
   ],
 };
 
-const SOURCE_LINKS = {
+export const SOURCE_LINKS = {
   sayvo: { href: "https://apps.apple.com/app/id6758563180", label: "Sayvo on the App Store" },
   vocalingo: { href: "https://www.vocalingo.app/", label: "VocaLingo home page" },
   voiser: { href: "https://apps.apple.com/app/id6472647355", label: "Voiser on the App Store" },
