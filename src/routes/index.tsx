@@ -552,7 +552,7 @@ function Index() {
                   {l.ui.languageName}
                 </Link>
                 <ul className="mt-2 space-y-1">
-                  {l.pages.map((p) => (
+                  {l.pages.filter((p) => !p.unlisted).map((p) => (
                     <li key={p.slug}>
                       <Link
                         to="/$lang/$slug"

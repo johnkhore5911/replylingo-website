@@ -111,7 +111,7 @@ type Platform = {
   related: Rel[];
 };
 
-function appPage(p: Platform): GuideConfig {
+export function appPage(p: Platform): GuideConfig {
   return {
     path: p.path,
     title: p.title,

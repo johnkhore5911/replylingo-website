@@ -14,6 +14,7 @@ import { Route as AppToTranscribeAndTranslateVoiceMessagesRouteImport } from './
 import { Route as AreVoiceMessageTranslatorAppsSafeRouteImport } from './routes/are-voice-message-translator-apps-safe'
 import { Route as BestAndroidAppToTranslateWhatsappAudioRouteImport } from './routes/best-android-app-to-translate-whatsapp-audio'
 import { Route as BestAppToTranslateDiscordVoiceMessagesRouteImport } from './routes/best-app-to-translate-discord-voice-messages'
+import { Route as BestAppToTranslateInstagramVoiceMessagesRouteImport } from './routes/best-app-to-translate-instagram-voice-messages'
 import { Route as BestAppToTranslateMessengerVoiceMessagesRouteImport } from './routes/best-app-to-translate-messenger-voice-messages'
 import { Route as BestAppToTranslateSignalVoiceMessagesRouteImport } from './routes/best-app-to-translate-signal-voice-messages'
 import { Route as BestAppToTranslateTelegramVoiceMessagesRouteImport } from './routes/best-app-to-translate-telegram-voice-messages'
@@ -62,6 +63,7 @@ import { Route as TranslateEnglishVoiceMessageToPolishRouteImport } from './rout
 import { Route as TranslateEnglishVoiceMessageToPortugueseRouteImport } from './routes/translate-english-voice-message-to-portuguese'
 import { Route as TranslateEnglishVoiceMessageToSpanishRouteImport } from './routes/translate-english-voice-message-to-spanish'
 import { Route as TranslateEnglishVoiceMessageToTurkishRouteImport } from './routes/translate-english-voice-message-to-turkish'
+import { Route as TranslateEnglishVoiceMessageToUrduRouteImport } from './routes/translate-english-voice-message-to-urdu'
 import { Route as TranslateFrenchVoiceMessageToEnglishRouteImport } from './routes/translate-french-voice-message-to-english'
 import { Route as TranslateGermanVoiceMessageToEnglishRouteImport } from './routes/translate-german-voice-message-to-english'
 import { Route as TranslateHindiPunjabiVoiceMessageToEnglishRouteImport } from './routes/translate-hindi-punjabi-voice-message-to-english'
@@ -144,6 +146,12 @@ const BestAppToTranslateDiscordVoiceMessagesRoute =
   BestAppToTranslateDiscordVoiceMessagesRouteImport.update({
     id: '/best-app-to-translate-discord-voice-messages',
     path: '/best-app-to-translate-discord-voice-messages',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const BestAppToTranslateInstagramVoiceMessagesRoute =
+  BestAppToTranslateInstagramVoiceMessagesRouteImport.update({
+    id: '/best-app-to-translate-instagram-voice-messages',
+    path: '/best-app-to-translate-instagram-voice-messages',
     getParentRoute: () => rootRouteImport,
   } as any)
 const BestAppToTranslateMessengerVoiceMessagesRoute =
@@ -418,6 +426,12 @@ const TranslateEnglishVoiceMessageToTurkishRoute =
   TranslateEnglishVoiceMessageToTurkishRouteImport.update({
     id: '/translate-english-voice-message-to-turkish',
     path: '/translate-english-voice-message-to-turkish',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const TranslateEnglishVoiceMessageToUrduRoute =
+  TranslateEnglishVoiceMessageToUrduRouteImport.update({
+    id: '/translate-english-voice-message-to-urdu',
+    path: '/translate-english-voice-message-to-urdu',
     getParentRoute: () => rootRouteImport,
   } as any)
 const TranslateFrenchVoiceMessageToEnglishRoute =
@@ -741,6 +755,7 @@ export interface FileRoutesByFullPath {
   '/are-voice-message-translator-apps-safe': typeof AreVoiceMessageTranslatorAppsSafeRoute
   '/best-android-app-to-translate-whatsapp-audio': typeof BestAndroidAppToTranslateWhatsappAudioRoute
   '/best-app-to-translate-discord-voice-messages': typeof BestAppToTranslateDiscordVoiceMessagesRoute
+  '/best-app-to-translate-instagram-voice-messages': typeof BestAppToTranslateInstagramVoiceMessagesRoute
   '/best-app-to-translate-messenger-voice-messages': typeof BestAppToTranslateMessengerVoiceMessagesRoute
   '/best-app-to-translate-signal-voice-messages': typeof BestAppToTranslateSignalVoiceMessagesRoute
   '/best-app-to-translate-telegram-voice-messages': typeof BestAppToTranslateTelegramVoiceMessagesRoute
@@ -789,6 +804,7 @@ export interface FileRoutesByFullPath {
   '/translate-english-voice-message-to-portuguese': typeof TranslateEnglishVoiceMessageToPortugueseRoute
   '/translate-english-voice-message-to-spanish': typeof TranslateEnglishVoiceMessageToSpanishRoute
   '/translate-english-voice-message-to-turkish': typeof TranslateEnglishVoiceMessageToTurkishRoute
+  '/translate-english-voice-message-to-urdu': typeof TranslateEnglishVoiceMessageToUrduRoute
   '/translate-french-voice-message-to-english': typeof TranslateFrenchVoiceMessageToEnglishRoute
   '/translate-german-voice-message-to-english': typeof TranslateGermanVoiceMessageToEnglishRoute
   '/translate-hindi-punjabi-voice-message-to-english': typeof TranslateHindiPunjabiVoiceMessageToEnglishRoute
@@ -850,6 +866,7 @@ export interface FileRoutesByTo {
   '/are-voice-message-translator-apps-safe': typeof AreVoiceMessageTranslatorAppsSafeRoute
   '/best-android-app-to-translate-whatsapp-audio': typeof BestAndroidAppToTranslateWhatsappAudioRoute
   '/best-app-to-translate-discord-voice-messages': typeof BestAppToTranslateDiscordVoiceMessagesRoute
+  '/best-app-to-translate-instagram-voice-messages': typeof BestAppToTranslateInstagramVoiceMessagesRoute
   '/best-app-to-translate-messenger-voice-messages': typeof BestAppToTranslateMessengerVoiceMessagesRoute
   '/best-app-to-translate-signal-voice-messages': typeof BestAppToTranslateSignalVoiceMessagesRoute
   '/best-app-to-translate-telegram-voice-messages': typeof BestAppToTranslateTelegramVoiceMessagesRoute
@@ -898,6 +915,7 @@ export interface FileRoutesByTo {
   '/translate-english-voice-message-to-portuguese': typeof TranslateEnglishVoiceMessageToPortugueseRoute
   '/translate-english-voice-message-to-spanish': typeof TranslateEnglishVoiceMessageToSpanishRoute
   '/translate-english-voice-message-to-turkish': typeof TranslateEnglishVoiceMessageToTurkishRoute
+  '/translate-english-voice-message-to-urdu': typeof TranslateEnglishVoiceMessageToUrduRoute
   '/translate-french-voice-message-to-english': typeof TranslateFrenchVoiceMessageToEnglishRoute
   '/translate-german-voice-message-to-english': typeof TranslateGermanVoiceMessageToEnglishRoute
   '/translate-hindi-punjabi-voice-message-to-english': typeof TranslateHindiPunjabiVoiceMessageToEnglishRoute
@@ -960,6 +978,7 @@ export interface FileRoutesById {
   '/are-voice-message-translator-apps-safe': typeof AreVoiceMessageTranslatorAppsSafeRoute
   '/best-android-app-to-translate-whatsapp-audio': typeof BestAndroidAppToTranslateWhatsappAudioRoute
   '/best-app-to-translate-discord-voice-messages': typeof BestAppToTranslateDiscordVoiceMessagesRoute
+  '/best-app-to-translate-instagram-voice-messages': typeof BestAppToTranslateInstagramVoiceMessagesRoute
   '/best-app-to-translate-messenger-voice-messages': typeof BestAppToTranslateMessengerVoiceMessagesRoute
   '/best-app-to-translate-signal-voice-messages': typeof BestAppToTranslateSignalVoiceMessagesRoute
   '/best-app-to-translate-telegram-voice-messages': typeof BestAppToTranslateTelegramVoiceMessagesRoute
@@ -1008,6 +1027,7 @@ export interface FileRoutesById {
   '/translate-english-voice-message-to-portuguese': typeof TranslateEnglishVoiceMessageToPortugueseRoute
   '/translate-english-voice-message-to-spanish': typeof TranslateEnglishVoiceMessageToSpanishRoute
   '/translate-english-voice-message-to-turkish': typeof TranslateEnglishVoiceMessageToTurkishRoute
+  '/translate-english-voice-message-to-urdu': typeof TranslateEnglishVoiceMessageToUrduRoute
   '/translate-french-voice-message-to-english': typeof TranslateFrenchVoiceMessageToEnglishRoute
   '/translate-german-voice-message-to-english': typeof TranslateGermanVoiceMessageToEnglishRoute
   '/translate-hindi-punjabi-voice-message-to-english': typeof TranslateHindiPunjabiVoiceMessageToEnglishRoute
@@ -1071,6 +1091,7 @@ export interface FileRouteTypes {
     | '/are-voice-message-translator-apps-safe'
     | '/best-android-app-to-translate-whatsapp-audio'
     | '/best-app-to-translate-discord-voice-messages'
+    | '/best-app-to-translate-instagram-voice-messages'
     | '/best-app-to-translate-messenger-voice-messages'
     | '/best-app-to-translate-signal-voice-messages'
     | '/best-app-to-translate-telegram-voice-messages'
@@ -1119,6 +1140,7 @@ export interface FileRouteTypes {
     | '/translate-english-voice-message-to-portuguese'
     | '/translate-english-voice-message-to-spanish'
     | '/translate-english-voice-message-to-turkish'
+    | '/translate-english-voice-message-to-urdu'
     | '/translate-french-voice-message-to-english'
     | '/translate-german-voice-message-to-english'
     | '/translate-hindi-punjabi-voice-message-to-english'
@@ -1180,6 +1202,7 @@ export interface FileRouteTypes {
     | '/are-voice-message-translator-apps-safe'
     | '/best-android-app-to-translate-whatsapp-audio'
     | '/best-app-to-translate-discord-voice-messages'
+    | '/best-app-to-translate-instagram-voice-messages'
     | '/best-app-to-translate-messenger-voice-messages'
     | '/best-app-to-translate-signal-voice-messages'
     | '/best-app-to-translate-telegram-voice-messages'
@@ -1228,6 +1251,7 @@ export interface FileRouteTypes {
     | '/translate-english-voice-message-to-portuguese'
     | '/translate-english-voice-message-to-spanish'
     | '/translate-english-voice-message-to-turkish'
+    | '/translate-english-voice-message-to-urdu'
     | '/translate-french-voice-message-to-english'
     | '/translate-german-voice-message-to-english'
     | '/translate-hindi-punjabi-voice-message-to-english'
@@ -1289,6 +1313,7 @@ export interface FileRouteTypes {
     | '/are-voice-message-translator-apps-safe'
     | '/best-android-app-to-translate-whatsapp-audio'
     | '/best-app-to-translate-discord-voice-messages'
+    | '/best-app-to-translate-instagram-voice-messages'
     | '/best-app-to-translate-messenger-voice-messages'
     | '/best-app-to-translate-signal-voice-messages'
     | '/best-app-to-translate-telegram-voice-messages'
@@ -1337,6 +1362,7 @@ export interface FileRouteTypes {
     | '/translate-english-voice-message-to-portuguese'
     | '/translate-english-voice-message-to-spanish'
     | '/translate-english-voice-message-to-turkish'
+    | '/translate-english-voice-message-to-urdu'
     | '/translate-french-voice-message-to-english'
     | '/translate-german-voice-message-to-english'
     | '/translate-hindi-punjabi-voice-message-to-english'
@@ -1399,6 +1425,7 @@ export interface RootRouteChildren {
   AreVoiceMessageTranslatorAppsSafeRoute: typeof AreVoiceMessageTranslatorAppsSafeRoute
   BestAndroidAppToTranslateWhatsappAudioRoute: typeof BestAndroidAppToTranslateWhatsappAudioRoute
   BestAppToTranslateDiscordVoiceMessagesRoute: typeof BestAppToTranslateDiscordVoiceMessagesRoute
+  BestAppToTranslateInstagramVoiceMessagesRoute: typeof BestAppToTranslateInstagramVoiceMessagesRoute
   BestAppToTranslateMessengerVoiceMessagesRoute: typeof BestAppToTranslateMessengerVoiceMessagesRoute
   BestAppToTranslateSignalVoiceMessagesRoute: typeof BestAppToTranslateSignalVoiceMessagesRoute
   BestAppToTranslateTelegramVoiceMessagesRoute: typeof BestAppToTranslateTelegramVoiceMessagesRoute
@@ -1447,6 +1474,7 @@ export interface RootRouteChildren {
   TranslateEnglishVoiceMessageToPortugueseRoute: typeof TranslateEnglishVoiceMessageToPortugueseRoute
   TranslateEnglishVoiceMessageToSpanishRoute: typeof TranslateEnglishVoiceMessageToSpanishRoute
   TranslateEnglishVoiceMessageToTurkishRoute: typeof TranslateEnglishVoiceMessageToTurkishRoute
+  TranslateEnglishVoiceMessageToUrduRoute: typeof TranslateEnglishVoiceMessageToUrduRoute
   TranslateFrenchVoiceMessageToEnglishRoute: typeof TranslateFrenchVoiceMessageToEnglishRoute
   TranslateGermanVoiceMessageToEnglishRoute: typeof TranslateGermanVoiceMessageToEnglishRoute
   TranslateHindiPunjabiVoiceMessageToEnglishRoute: typeof TranslateHindiPunjabiVoiceMessageToEnglishRoute
@@ -1538,6 +1566,13 @@ declare module '@tanstack/react-router' {
       path: '/best-app-to-translate-discord-voice-messages'
       fullPath: '/best-app-to-translate-discord-voice-messages'
       preLoaderRoute: typeof BestAppToTranslateDiscordVoiceMessagesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/best-app-to-translate-instagram-voice-messages': {
+      id: '/best-app-to-translate-instagram-voice-messages'
+      path: '/best-app-to-translate-instagram-voice-messages'
+      fullPath: '/best-app-to-translate-instagram-voice-messages'
+      preLoaderRoute: typeof BestAppToTranslateInstagramVoiceMessagesRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/best-app-to-translate-messenger-voice-messages': {
@@ -1874,6 +1909,13 @@ declare module '@tanstack/react-router' {
       path: '/translate-english-voice-message-to-turkish'
       fullPath: '/translate-english-voice-message-to-turkish'
       preLoaderRoute: typeof TranslateEnglishVoiceMessageToTurkishRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/translate-english-voice-message-to-urdu': {
+      id: '/translate-english-voice-message-to-urdu'
+      path: '/translate-english-voice-message-to-urdu'
+      fullPath: '/translate-english-voice-message-to-urdu'
+      preLoaderRoute: typeof TranslateEnglishVoiceMessageToUrduRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/translate-french-voice-message-to-english': {
@@ -2267,6 +2309,8 @@ const rootRouteChildren: RootRouteChildren = {
     BestAndroidAppToTranslateWhatsappAudioRoute,
   BestAppToTranslateDiscordVoiceMessagesRoute:
     BestAppToTranslateDiscordVoiceMessagesRoute,
+  BestAppToTranslateInstagramVoiceMessagesRoute:
+    BestAppToTranslateInstagramVoiceMessagesRoute,
   BestAppToTranslateMessengerVoiceMessagesRoute:
     BestAppToTranslateMessengerVoiceMessagesRoute,
   BestAppToTranslateSignalVoiceMessagesRoute:
@@ -2339,6 +2383,8 @@ const rootRouteChildren: RootRouteChildren = {
     TranslateEnglishVoiceMessageToSpanishRoute,
   TranslateEnglishVoiceMessageToTurkishRoute:
     TranslateEnglishVoiceMessageToTurkishRoute,
+  TranslateEnglishVoiceMessageToUrduRoute:
+    TranslateEnglishVoiceMessageToUrduRoute,
   TranslateFrenchVoiceMessageToEnglishRoute:
     TranslateFrenchVoiceMessageToEnglishRoute,
   TranslateGermanVoiceMessageToEnglishRoute:

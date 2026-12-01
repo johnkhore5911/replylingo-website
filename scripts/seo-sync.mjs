@@ -62,7 +62,7 @@ const block = urls
   .map(
     (u) => `  <url>
     <loc>${SITE_URL}${u.path}</loc>
-    <lastmod>${lastmodFor(SITE_URL + u.path, u.page ?? { ui: u.lang.ui, pages: u.lang.pages.map((p) => [p.slug, p.title]) })}</lastmod>
+    <lastmod>${lastmodFor(SITE_URL + u.path, u.page ?? { ui: u.lang.ui, pages: u.lang.pages.filter((p) => !p.unlisted).map((p) => [p.slug, p.title]) })}</lastmod>
     <changefreq>monthly</changefreq>
     <priority>${u.page ? "0.7" : "0.8"}</priority>
   </url>

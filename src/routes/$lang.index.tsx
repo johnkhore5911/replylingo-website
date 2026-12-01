@@ -86,7 +86,7 @@ function LanguageHub() {
         <Reveal className="surface-card mb-5 p-6 sm:p-8">
           <h2 className="text-xl font-semibold sm:text-2xl">{ui.hubGuidesHeading}</h2>
           <ul className="mt-4 space-y-3">
-            {language.pages.map((p) => (
+            {language.pages.filter((p) => !p.unlisted).map((p) => (
               <li key={p.slug}>
                 <Link
                   to="/$lang/$slug"

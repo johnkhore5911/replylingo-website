@@ -1,7 +1,7 @@
 import { pairs12, type Pair12, type Ui12 } from "./build";
 
 // Batch 12 (français), 21 novembre 2026. Libellés de l'app repris de ReplyLingo-Mobile/src/locales/fr/common.json.
-const ui: Ui12 = {
+export const uiFr: Ui12 = {
   updated: "Dernière mise à jour : 21 novembre 2026",
   shortTitle: "La réponse courte",
   stepsTitle: "Pas à pas",
@@ -168,4 +168,4 @@ const pairs: Pair12[] = [
   },
 ];
 
-export const frB12 = pairs12(ui, pairs);
+export const frB12 = pairs12(uiFr, pairs);

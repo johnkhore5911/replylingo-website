@@ -33,6 +33,8 @@ export type LocalizedPage = {
   related: string[];
   // English paths whose same-language equivalents are appended to `related` at load time.
   relatedEn?: string[];
+  // Reachable and in the sitemap, but not listed on the language home page.
+  unlisted?: boolean;
   // Label used in the hub list and related links.
   navLabel: string;
   // Optional blog-style extras: "Last updated" line, Article/ItemList JSON-LD.
