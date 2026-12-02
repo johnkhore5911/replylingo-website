@@ -83,7 +83,8 @@ export type PaywallDay = {
 };
 
 const PROVIDERS: Array<[AiProvider, string]> = [
-  ["whisper", "Whisper"],
+  ["groq", "Groq speech-to-text"],
+  ["whisper", "OpenAI Whisper (backup)"],
   ["openai", "OpenAI translation"],
   ["google_tts", "Google TTS"],
   ["elevenlabs", "ElevenLabs"],
@@ -143,7 +144,7 @@ function buildDay(day: PaywallDay, ai: AiUsageReport | null): string {
     out.push(
       "AI usage (calls):\n" +
         table(
-          [PROVIDERS.map(([k]) => num(aiDay.counts[k]))],
+          [PROVIDERS.map(([k]) => num(aiDay.counts[k] ?? 0))],
           PROVIDERS.map(([, label]) => label),
         ),
     );

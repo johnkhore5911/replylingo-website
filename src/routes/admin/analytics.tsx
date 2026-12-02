@@ -182,7 +182,7 @@ function AnalyticsDashboard() {
 
             <AdminSection
               title="AI Usage"
-              description="How many times Whisper, OpenAI translation, Google TTS and ElevenLabs were called."
+              description="How many times Groq, OpenAI Whisper (backup), OpenAI translation, Google TTS and ElevenLabs were called."
               className="scroll-mt-24"
             >
               <div id="ai-usage" />

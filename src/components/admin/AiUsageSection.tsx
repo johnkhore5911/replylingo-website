@@ -5,7 +5,8 @@ import { cn } from "@/lib/utils";
 import { EmptyState, ErrorBanner } from "./AdminPrimitives";
 
 const PROVIDERS: { key: AiProvider; label: string; dot: string }[] = [
-  { key: "whisper", label: "Whisper", dot: "bg-sky-500" },
+  { key: "groq", label: "Groq speech-to-text", dot: "bg-rose-500" },
+  { key: "whisper", label: "OpenAI Whisper (backup)", dot: "bg-sky-500" },
   { key: "openai", label: "OpenAI translation", dot: "bg-emerald-500" },
   { key: "google_tts", label: "Google TTS", dot: "bg-amber-500" },
   { key: "elevenlabs", label: "ElevenLabs", dot: "bg-violet-500" },
@@ -49,7 +50,7 @@ export function AiUsageSection() {
     return <div className="h-40 animate-pulse rounded-2xl bg-muted/60" />;
   }
 
-  const total = (c: AiCounts) => PROVIDERS.reduce((s, p) => s + c[p.key], 0);
+  const total = (c: AiCounts) => PROVIDERS.reduce((s, p) => s + (c[p.key] ?? 0), 0);
   const hasAny = data.daily.some((d) => total(d.counts) > 0);
 
   return (
@@ -73,7 +74,7 @@ export function AiUsageSection() {
                       {p.label}
                     </div>
                     <div className="text-2xl font-bold tracking-tight text-foreground">
-                      {n(counts[p.key])}
+                      {n(counts[p.key] ?? 0)}
                     </div>
                   </div>
                 ))}
@@ -115,8 +116,8 @@ export function AiUsageSection() {
                   </td>
                   {PROVIDERS.map((p) => (
                     <td key={p.key} className="px-4 py-2.5 text-right tabular-nums text-foreground">
-                      {n(d.counts[p.key])}
-                      {d.failed[p.key] > 0 ? (
+                      {n(d.counts[p.key] ?? 0)}
+                      {(d.failed[p.key] ?? 0) > 0 ? (
                         <span className="ml-1 text-xs text-destructive">
                           ({d.failed[p.key]} failed)
                         </span>

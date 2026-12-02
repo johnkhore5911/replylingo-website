@@ -221,7 +221,7 @@ export const RETENTION_DAY_ORDER = ["d1", "d3", "d7", "d14", "d30"] as const;
 export const ONBOARDING_SLIDE_COUNT = 4;
 
 // GET /api/admin/ai-usage — per-day AI provider call counts.
-export type AiProvider = "whisper" | "openai" | "google_tts" | "elevenlabs";
+export type AiProvider = "groq" | "whisper" | "openai" | "google_tts" | "elevenlabs";
 export type AiCounts = Record<AiProvider, number>;
 
 export type AiUsageReport = {
