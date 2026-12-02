@@ -609,7 +609,7 @@ Share the voice message to ReplyLingo: it detects the spoken language automatica
 - How do I cancel Premium? Cancel anytime from your Apple App Store or Google Play subscription settings; stays active until the end of the billing period.
 - How many languages are supported? A wide range of major world languages, with more added each update.
 - Does ReplyLingo work with WhatsApp? Yes — share or import a voice message from WhatsApp or other messaging apps into ReplyLingo.
-- How do I delete my data? Conversation history is stored locally and can be deleted in-app anytime. To delete account information, email johnny90566@gmail.com.
+- How do I delete my data? Conversation history is stored locally and can be deleted in-app anytime. To delete account information, email support@replylingo.com.
 
 ## Other pages
 

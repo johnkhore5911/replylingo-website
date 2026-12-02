@@ -72,13 +72,13 @@ function DeleteAccountPage() {
           <p>
             If signed in with Apple or Google, users may request deletion of account information by
             emailing{" "}
-            <a className="font-medium text-primary underline" href="mailto:johnny90566@gmail.com">
-              johnny90566@gmail.com
+            <a className="font-medium text-primary underline" href="mailto:support@replylingo.com">
+              support@replylingo.com
             </a>
             .
           </p>
           <a
-            href="mailto:johnny90566@gmail.com?subject=ReplyLingo%20Account%20Deletion%20Request"
+            href="mailto:support@replylingo.com?subject=ReplyLingo%20Account%20Deletion%20Request"
             className="bg-gradient-primary inline-flex w-full items-center justify-center rounded-3xl px-8 py-5 text-base font-semibold text-primary-foreground shadow-lift transition-transform duration-300 hover:scale-[1.02] sm:w-auto"
           >
             Request Account Deletion
@@ -127,11 +127,11 @@ function DeleteAccountPage() {
           <p className="font-semibold text-foreground">John Khore</p>
           <div className="grid gap-3 sm:grid-cols-2">
             <a
-              href="mailto:johnny90566@gmail.com"
+              href="mailto:support@replylingo.com"
               className="flex items-center gap-2.5 rounded-3xl bg-secondary px-5 py-4 text-sm font-medium transition-colors hover:bg-accent"
             >
               <Mail className="h-4 w-4 shrink-0 text-primary" aria-hidden="true" />
-              <span className="truncate">johnny90566@gmail.com</span>
+              <span className="truncate">support@replylingo.com</span>
             </a>
             <a
               href="tel:+919056653906"

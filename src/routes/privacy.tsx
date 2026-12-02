@@ -404,7 +404,7 @@ function PrivacyPage() {
           <Bullets
             items={[
               "Conversation history, audio, transcripts and translations: delete your history from inside the ReplyLingo app, or clear the app's data / uninstall the app to remove all locally stored content.",
-              "Account information: email johnny90566@gmail.com to request deletion of your account, authentication data and support correspondence.",
+              "Account information: email support@replylingo.com to request deletion of your account, authentication data and support correspondence.",
             ]}
           />
           <p>
@@ -473,8 +473,8 @@ function PrivacyPage() {
         <Section title="Deleting Your Account" delay={0.04}>
           <p>
             Users may request deletion of their account and associated information by contacting{" "}
-            <a className="font-medium text-primary underline" href="mailto:johnny90566@gmail.com">
-              johnny90566@gmail.com
+            <a className="font-medium text-primary underline" href="mailto:support@replylingo.com">
+              support@replylingo.com
             </a>
             .
           </p>
@@ -488,8 +488,8 @@ function PrivacyPage() {
           <p className="font-semibold text-foreground">John Khore</p>
           <p>
             Email:{" "}
-            <a className="font-medium text-primary underline" href="mailto:johnny90566@gmail.com">
-              johnny90566@gmail.com
+            <a className="font-medium text-primary underline" href="mailto:support@replylingo.com">
+              support@replylingo.com
             </a>
           </p>
           <p>

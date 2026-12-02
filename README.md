@@ -113,7 +113,7 @@ Deleting Your Account
 
 Users may request deletion of their account and associated information by contacting:
 
-johnny90566@gmail.com
+support@replylingo.com
 
 Children's Privacy
 
@@ -124,7 +124,7 @@ Contact
 John Khore
 
 Email:
-johnny90566@gmail.com
+support@replylingo.com
 
 Phone:
 +91 9056653906
@@ -182,7 +182,7 @@ Contact
 
 John Khore
 
-johnny90566@gmail.com
+support@replylingo.com
 
 ------------------------------------------------
 
@@ -228,7 +228,7 @@ John Khore
 
 Email
 
-johnny90566@gmail.com
+support@replylingo.com
 
 Phone
 
@@ -260,7 +260,7 @@ Deleting the app or clearing app data removes locally stored conversation histor
 
 If signed in with Apple or Google, users may request deletion of account information by emailing:
 
-johnny90566@gmail.com
+support@replylingo.com
 
 Include a large warning card.
 

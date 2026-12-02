@@ -76,8 +76,8 @@ function TermsPage() {
         <Section title="Contact" delay={0.04}>
           <p className="font-semibold text-foreground">John Khore</p>
           <p>
-            <a className="font-medium text-primary underline" href="mailto:johnny90566@gmail.com">
-              johnny90566@gmail.com
+            <a className="font-medium text-primary underline" href="mailto:support@replylingo.com">
+              support@replylingo.com
             </a>
           </p>
         </Section>

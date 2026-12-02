@@ -7,7 +7,7 @@ import type { PrivacyDoc } from "../../content/privacy/types";
 
 const OPENAI_URL = "https://developers.openai.com/api/docs/guides/your-data";
 const GOOGLE_URL = "https://docs.cloud.google.com/text-to-speech/docs/data-logging";
-const EMAIL = "johnny90566@gmail.com";
+const EMAIL = "support@replylingo.com";
 const PHONE_DISPLAY = "+91 9056653906";
 
 export function PrivacyDocument({ doc, lang }: { doc: PrivacyDoc; lang: string }) {

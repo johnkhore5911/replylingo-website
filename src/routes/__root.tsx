@@ -128,7 +128,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
           name: "ReplyLingo",
           url: SITE_URL,
           logo: `${SITE_URL}/play_Store_icon.jpg`,
-          email: "johnny90566@gmail.com",
+          email: "support@replylingo.com",
           telephone: "+91 9056653906",
           sameAs: [
             "https://play.google.com/store/apps/details?id=com.johnnykhore.replylingo",
