@@ -45,9 +45,9 @@ function PrivacyPage() {
   return (
     <>
       <PageHero
-        eyebrow="Last updated: November 2026"
+        eyebrow="Last updated: December 2026"
         title="Privacy Policy"
-        subtitle="The short version: ReplyLingo never saves your audio, transcripts or translations on any server. This policy explains exactly what is processed, who receives it, why, and the small amount we keep."
+        subtitle="The short version: ReplyLingo never keeps your audio, transcripts or translations, and nobody listens to your voice messages. This policy explains exactly what is processed, who receives it, why, and the small amount we keep."
       />
 
       <Prose>
@@ -59,22 +59,31 @@ function PrivacyPage() {
               <Sparkles className="h-5 w-5" aria-hidden="true" />
             </span>
             <div className="min-w-0">
-              <h2 className="text-lg font-semibold sm:text-xl">The short version: we never save your voice</h2>
+              <h2 className="text-lg font-semibold sm:text-xl">The short version: we never keep your voice</h2>
               <ol className="mt-4 space-y-4 text-[0.975rem] leading-relaxed text-muted-foreground">
                 <li>
-                  <strong className="text-foreground">1. Your audio is never stored.</strong> When
-                  you share or record a voice message, the audio goes over an encrypted connection to{" "}
-                  <strong className="text-foreground">OpenAI</strong>, which turns it into text and
-                  translates it. ReplyLingo does not save it anywhere: not on a server, not in a
-                  database, not on disk. It exists only in memory while your request is being
-                  processed and is then gone. The same goes for the transcript, the translation and
-                  the generated voice.
+                  <strong className="text-foreground">1. Your audio is used only to translate, then deleted. Nobody listens to it.</strong>{" "}
+                  When you share or record a voice message, the audio goes over an encrypted
+                  connection to{" "}<strong className="text-foreground">Groq</strong>, which turns it
+                  into text (if Groq is unavailable,{" "}
+                  <strong className="text-foreground">OpenAI</strong> does this instead).{" "}
+                  <strong className="text-foreground">OpenAI</strong> then translates the text. No
+                  person at ReplyLingo listens to your audio or reads your messages. Most voice
+                  messages are processed in memory only and never saved. Larger files (over 2 MB) are
+                  uploaded to a private, encrypted storage bucket on{" "}
+                  <strong className="text-foreground">Cloudflare R2</strong> only because they are too
+                  big to send directly; they are deleted as soon as processing finishes, whether it
+                  succeeds or fails, and an automatic cleanup removes anything left over within 1 day.
+                  The transcript, the translation and the generated voice are never stored on our
+                  servers.
                 </li>
                 <li>
                   <strong className="text-foreground">2. The voice is generated from text, not from your recording.</strong>{" "}
                   Only the translated text (never your audio) is sent to{" "}
-                  <strong className="text-foreground">Google Cloud Text-to-Speech</strong> to create
-                  the spoken translation, which goes straight back to your phone.
+                  <strong className="text-foreground">Google Cloud Text-to-Speech</strong> (or, for a
+                  few languages such as Persian, Zulu and Irish,{" "}
+                  <strong className="text-foreground">ElevenLabs</strong>) to create the spoken
+                  translation, which goes straight back to your phone.
                 </li>
                 <li>
                   <strong className="text-foreground">3. Your history stays on your phone.</strong>{" "}
@@ -94,11 +103,22 @@ function PrivacyPage() {
                 </li>
               </ol>
               <p className="mt-4 text-sm leading-relaxed text-muted-foreground">
-                For full transparency, OpenAI and Google process the data to return your result under
-                their own terms. OpenAI states that it does not train its models on API data and
-                does not retain audio sent for transcription; text sent for translation may be held
-                by OpenAI for up to 30 days for abuse monitoring under its standard terms, and Google
-                states that it does not log the text sent to Cloud Text-to-Speech. See{" "}
+                For full transparency, Groq, OpenAI, Google and ElevenLabs process the data to return
+                your result under their own terms. Groq states that by default it does not retain
+                customer data for inference requests. OpenAI states that it does not train its models
+                on API data and does not retain audio sent for transcription; text sent for
+                translation may be held by OpenAI for up to 30 days for abuse monitoring under its
+                standard terms. Google states that it does not log the text sent to Cloud
+                Text-to-Speech. See{" "}
+                <a
+                  className="font-medium text-primary underline"
+                  href="https://console.groq.com/docs/your-data"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Groq's data policy
+                </a>
+                ,{" "}
                 <a
                   className="font-medium text-primary underline"
                   href="https://developers.openai.com/api/docs/guides/your-data"
@@ -116,7 +136,7 @@ function PrivacyPage() {
                 >
                   Google's data logging policy
                 </a>
-                . Their practices are as published by them in November 2026 and may change.
+                . Their practices are as published by them in December 2026 and may change.
               </p>
             </div>
           </div>
@@ -129,9 +149,13 @@ function PrivacyPage() {
             security a priority.
           </p>
           <p>
-            ReplyLingo relies on third-party AI providers — <strong className="text-foreground">OpenAI</strong> and{" "}
-            <strong className="text-foreground">Google Cloud</strong> — to deliver its core translation
-            features. For languages without a spoken voice, ReplyLingo returns the translated text
+            ReplyLingo relies on third-party AI providers —{" "}
+            <strong className="text-foreground">Groq</strong>,{" "}
+            <strong className="text-foreground">OpenAI</strong>,{" "}
+            <strong className="text-foreground">Google Cloud</strong> and{" "}
+            <strong className="text-foreground">ElevenLabs</strong> — to deliver its core translation
+            features, and on <strong className="text-foreground">Cloudflare R2</strong> for
+            short-lived storage of large audio files while they are processed. For languages without a spoken voice, ReplyLingo returns the translated text
             only and sends nothing to a text-to-speech provider. The sections below describe that
             processing in detail.
           </p>
@@ -226,13 +250,17 @@ function PrivacyPage() {
             ReplyLingo uses third-party AI services to provide its voice translation functionality.
             The providers are named explicitly below.
           </p>
+          <p className="font-semibold text-foreground">Groq</p>
+          <p>
+            ReplyLingo sends your voice recording to Groq to convert speech into text
+            (speech-to-text). Groq is used first for every voice message.
+          </p>
           <p className="font-semibold text-foreground">OpenAI</p>
           <p>
-            ReplyLingo sends voice recordings and/or their transcripts to OpenAI when necessary to
-            provide speech-to-text and AI-powered translation. This processing allows ReplyLingo to
-            convert spoken messages into text and translate them into the language you selected.
-            Data is sent only when you trigger a translation or transcription; no data is sent to
-            OpenAI when the app is idle.
+            ReplyLingo sends the transcript to OpenAI to detect its language and translate it into
+            the language you selected. If Groq cannot process a voice message, the recording is sent
+            to OpenAI for speech-to-text instead. Data is sent only when you trigger a translation
+            or transcription; no data is sent to any AI provider when the app is idle.
           </p>
           <p className="font-semibold text-foreground">Google Cloud</p>
           <p>
@@ -240,6 +268,21 @@ function PrivacyPage() {
             request an audio translation or spoken reply. Google Cloud receives the text needed to
             synthesise that speech; it is not used for any other purpose. For languages without a
             spoken voice, no text is sent to Google Cloud: you receive the translated text only.
+          </p>
+          <p className="font-semibold text-foreground">ElevenLabs</p>
+          <p>
+            For a few languages that Google Cloud has no voice for (such as Persian, Zulu and
+            Irish), the translated text is sent to ElevenLabs to generate the spoken translation.
+            ElevenLabs receives text only, never your recording.
+          </p>
+          <p className="font-semibold text-foreground">Cloudflare R2 (temporary storage)</p>
+          <p>
+            Voice messages larger than 2 MB are too big to send to our server directly, so the app
+            uploads them to a private, encrypted Cloudflare R2 storage bucket that only ReplyLingo's
+            server can access. Our server reads the file, processes it as described above, and
+            deletes it as soon as processing finishes, whether it succeeds or fails. As a safety net,
+            an automatic rule deletes any file still left in the bucket after 1 day. Smaller voice
+            messages are never uploaded to storage at all.
           </p>
           <p>
             Each provider processes the data only to return the result of your request. Their own
@@ -260,18 +303,36 @@ function PrivacyPage() {
               </thead>
               <tbody>
                 <tr className="border-b border-border align-top">
+                  <td className="px-3 py-4 font-semibold text-primary">Groq</td>
+                  <td className="px-3 py-4">Speech-to-text (used first)</td>
+                  <td className="px-3 py-4">Voice recordings</td>
+                </tr>
+                <tr className="border-b border-border align-top">
                   <td className="px-3 py-4 font-semibold text-primary">OpenAI</td>
-                  <td className="px-3 py-4">Speech-to-text and AI translation</td>
                   <td className="px-3 py-4">
-                    Voice recordings and/or transcripts and translation text, as required for the
-                    requested feature
+                    Language detection and AI translation; speech-to-text backup if Groq is unavailable
+                  </td>
+                  <td className="px-3 py-4">
+                    Transcripts and translation text; voice recordings only when used as the backup
                   </td>
                 </tr>
-                <tr className="align-top">
+                <tr className="border-b border-border align-top">
                   <td className="px-3 py-4 font-semibold text-primary">Google Cloud</td>
                   <td className="px-3 py-4">Text-to-speech</td>
                   <td className="px-3 py-4">
                     Translated text used to generate spoken audio
+                  </td>
+                </tr>
+                <tr className="border-b border-border align-top">
+                  <td className="px-3 py-4 font-semibold text-primary">ElevenLabs</td>
+                  <td className="px-3 py-4">Text-to-speech for a few languages (e.g. Persian, Zulu, Irish)</td>
+                  <td className="px-3 py-4">Translated text used to generate spoken audio</td>
+                </tr>
+                <tr className="align-top">
+                  <td className="px-3 py-4 font-semibold text-primary">Cloudflare R2</td>
+                  <td className="px-3 py-4">Temporary storage for voice messages over 2 MB</td>
+                  <td className="px-3 py-4">
+                    The audio file only, deleted right after processing (automatic cleanup within 1 day)
                   </td>
                 </tr>
               </tbody>
@@ -283,9 +344,11 @@ function PrivacyPage() {
           <ol className="space-y-3">
             {[
               "You record audio with the microphone, share audio into ReplyLingo, or type text.",
-              "The audio is prepared for speech recognition and sent to OpenAI for transcription.",
-              "The resulting text may be sent to OpenAI for translation into your selected language.",
-              "When spoken output is requested, the translated text may be sent to Google Cloud to generate audio (languages without a spoken voice receive text only).",
+              "If the file is larger than 2 MB, it is first uploaded to a private Cloudflare R2 storage bucket so our server can receive it; smaller files go straight to our server.",
+              "The audio is sent to Groq for transcription (OpenAI is used instead if Groq is unavailable).",
+              "The resulting text is sent to OpenAI to detect its language and translate it into your selected language.",
+              "When spoken output is requested, the translated text is sent to Google Cloud (or ElevenLabs for a few languages) to generate audio; languages without a spoken voice receive text only.",
+              "Any temporary copy of a large file in Cloudflare R2 is deleted as soon as processing finishes, whether it succeeded or failed.",
               "ReplyLingo returns the translated text and/or generated audio to you in the app.",
               "The result, along with your conversation entry, is stored locally on your device. ReplyLingo does not keep a server-side copy of the audio, transcript, translation or generated audio.",
             ].map((step, i) => (
@@ -320,7 +383,8 @@ function PrivacyPage() {
             items={[
               "Original voice recordings and shared audio: kept on your device as part of your conversation history; not retained on a ReplyLingo server.",
               "Transcripts, translations and generated audio: kept on your device as part of your conversation history; not retained on a ReplyLingo server.",
-              "Data sent to OpenAI or Google Cloud: ReplyLingo does not retain it. Audio, transcripts, translations and generated voice are held in memory only while your request is processed and are never written to disk or to a database.",
+              "Data sent to Groq, OpenAI, Google Cloud or ElevenLabs: ReplyLingo does not retain it. Transcripts, translations and generated voice are held in memory only while your request is processed and are never written to disk or to a database. Nobody at ReplyLingo listens to your audio or reads your messages.",
+              "Large voice messages (over 2 MB): kept in a private Cloudflare R2 storage bucket only while they are processed, then deleted immediately, whether processing succeeds or fails. An automatic rule deletes anything left over after 1 day. Smaller voice messages are never stored.",
               "Usage records (account ID, translation counters, subscription status, a hashed device identifier, and technical call logs that contain only the provider name, timing and success): kept to enforce free limits and prevent abuse. They contain no audio and no text.",
               "Anti-abuse device record (a one-way hash of a device identifier, a counter of free translations used on that device, and whether a one-time promotional bonus was already used): used only to enforce free limits and prevent abuse, for app functionality and security only. When you delete your account it is unlinked from the account and no longer tied to you; it is not used for advertising or tracking and is not shared. It is automatically deleted after 12 months without use.",
               "The only audio on ReplyLingo servers is ReplyLingo's own pre-generated sample voices and the short \"Sent with ReplyLingo\" tag, never anyone's recordings.",
@@ -349,10 +413,12 @@ function PrivacyPage() {
             other feedback you submitted are deleted. The only thing we keep is the anti-abuse device record described in section 6
             (a one-way hash of a device identifier and a free-usage counter, with no link to you or your
             account), so that deleting and re-creating an account cannot be used to obtain free usage
-            again; it is removed automatically after 12 months without use. Data processed by OpenAI,
-            or Google Cloud as part of fulfilling a request is handled under their own
+            again; it is removed automatically after 12 months without use. Data processed by Groq,
+            OpenAI, Google Cloud or ElevenLabs as part of fulfilling a request is handled under their own
             policies and is outside ReplyLingo's direct control; we cannot promise deletion of
-            information we do not hold.
+            information we do not hold. Large voice messages temporarily held in Cloudflare R2 are
+            already deleted right after processing (and within 1 day at the latest), so there is
+            nothing left there to delete.
           </p>
         </Section>
 
@@ -360,7 +426,7 @@ function PrivacyPage() {
           <p>
             ReplyLingo's translation features cannot work without AI processing. By using the
             recording, sharing or translation features you are informed that your voice, audio and
-            text may be sent to OpenAI and Google Cloud,
+            text may be sent to Groq, OpenAI, Google Cloud and ElevenLabs,
             as described above, for the sole purpose of producing the translation or spoken output you
             requested.
           </p>
@@ -395,8 +461,11 @@ function PrivacyPage() {
         <Section title="Data Security" delay={0.04}>
           <p>
             We use industry standard security practices. Data transmitted to AI providers is sent
-            over encrypted connections. Audio is processed in memory and is never written to disk or
-            to a database, so there is no stored recording that could be leaked.
+            over encrypted connections. Most audio is processed in memory only. Large voice messages
+            (over 2 MB) are held briefly in a private, encrypted Cloudflare R2 bucket that only our
+            server can access, and are deleted as soon as processing finishes (within 1 day at the
+            latest). Nothing is written to a database, so there is no stored recording that could be
+            leaked.
           </p>
         </Section>
 
