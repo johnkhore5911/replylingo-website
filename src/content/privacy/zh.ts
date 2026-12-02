@@ -30,7 +30,7 @@ export const zh: PrivacyDoc = {
       }
     ],
     "transparency": {
-      "before": "为了完全透明：Groq、OpenAI、Google 和 ElevenLabs 依据各自条款处理数据，以便将结果返回给你。Groq 表示默认不保留请求数据。OpenAI 表示不会使用 API 数据训练模型，也不保留发送用于转写的音频；发送用于翻译的文字可能根据其标准条款保留最长 30 天，用于滥用监控。Google 表示不会记录发送到 Cloud Text-to-Speech 的文字。请参阅 ",
+      "before": "为了完全透明：Groq、OpenAI、Google 和 ElevenLabs 依据各自条款处理数据，以便将结果返回给你。ReplyLingo 已开启 Groq 的零数据保留（Zero Data Retention），因此 Groq 不会存储你的音频及其转写文本。OpenAI 表示不会使用 API 数据训练模型，也不保留发送用于转写的音频；发送用于翻译的文字可能根据其标准条款保留最长 30 天，用于滥用监控。Google 表示不会记录发送到 Cloud Text-to-Speech 的文字。请参阅 ",
       "openaiLink": "OpenAI 的数据控制说明",
       "between": "和",
       "googleLink": "Google 的数据日志政策",

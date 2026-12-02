@@ -30,7 +30,7 @@ export const tr: PrivacyDoc = {
       }
     ],
     "transparency": {
-      "before": "Tam şeffaflık için: Groq, OpenAI, Google ve ElevenLabs sonucu size döndürmek için verileri kendi koşullarına göre işler. Groq, varsayılan olarak isteklere ait verileri saklamadığını belirtir. OpenAI, modellerini API verileriyle eğitmediğini ve döküm için gönderilen sesi saklamadığını belirtir; çeviri için gönderilen metin, standart koşullarına göre kötüye kullanım takibi için 30 güne kadar tutulabilir. Google, Cloud Text-to-Speech'e gönderilen metni kaydetmediğini belirtir. Bkz. ",
+      "before": "Tam şeffaflık için: Groq, OpenAI, Google ve ElevenLabs sonucu size döndürmek için verileri kendi koşullarına göre işler. ReplyLingo, Groq'ta Sıfır Veri Saklama'yı (Zero Data Retention) açtı; bu yüzden Groq sesini ve dökümünü saklamaz. OpenAI, modellerini API verileriyle eğitmediğini ve döküm için gönderilen sesi saklamadığını belirtir; çeviri için gönderilen metin, standart koşullarına göre kötüye kullanım takibi için 30 güne kadar tutulabilir. Google, Cloud Text-to-Speech'e gönderilen metni kaydetmediğini belirtir. Bkz. ",
       "openaiLink": "OpenAI veri denetimleri",
       "between": " ve ",
       "googleLink": "Google veri günlüğü politikası",

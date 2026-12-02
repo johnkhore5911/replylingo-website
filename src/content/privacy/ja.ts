@@ -30,7 +30,7 @@ export const ja: PrivacyDoc = {
       }
     ],
     "transparency": {
-      "before": "透明性のために：Groq、OpenAI、Google、ElevenLabsは、結果を返すために各社の規約に基づいてデータを処理します。Groqは、デフォルトではリクエストのデータを保持しないとしています。OpenAIは、APIデータでモデルを学習させず、文字起こし用に送られた音声を保持しないとしています。翻訳用に送られたテキストは、標準の規約に基づき不正利用監視のため最大30日間保持される場合があります。Googleは、Cloud Text-to-Speechに送られたテキストを記録しないとしています。詳しくは ",
+      "before": "透明性のために：Groq、OpenAI、Google、ElevenLabsは、結果を返すために各社の規約に基づいてデータを処理します。ReplyLingoはGroqのゼロデータ保持（Zero Data Retention）を有効にしているため、Groqは音声もその文字起こしも保存しません。OpenAIは、APIデータでモデルを学習させず、文字起こし用に送られた音声を保持しないとしています。翻訳用に送られたテキストは、標準の規約に基づき不正利用監視のため最大30日間保持される場合があります。Googleは、Cloud Text-to-Speechに送られたテキストを記録しないとしています。詳しくは ",
       "openaiLink": "OpenAIのデータ管理",
       "between": "と",
       "googleLink": "Googleのデータログ方針",
