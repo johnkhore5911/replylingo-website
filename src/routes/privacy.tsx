@@ -104,8 +104,8 @@ function PrivacyPage() {
               </ol>
               <p className="mt-4 text-sm leading-relaxed text-muted-foreground">
                 For full transparency, Groq, OpenAI, Google and ElevenLabs process the data to return
-                your result under their own terms. Groq states that by default it does not retain
-                customer data for inference requests. OpenAI states that it does not train its models
+                your result under their own terms. ReplyLingo has turned on Groq's Zero Data
+                Retention, so Groq does not store your audio or its transcript. OpenAI states that it does not train its models
                 on API data and does not retain audio sent for transcription; text sent for
                 translation may be held by OpenAI for up to 30 days for abuse monitoring under its
                 standard terms. Google states that it does not log the text sent to Cloud
@@ -253,7 +253,8 @@ function PrivacyPage() {
           <p className="font-semibold text-foreground">Groq</p>
           <p>
             ReplyLingo sends your voice recording to Groq to convert speech into text
-            (speech-to-text). Groq is used first for every voice message.
+            (speech-to-text). Groq is used first for every voice message. ReplyLingo has turned on
+            Groq's Zero Data Retention, so Groq does not store your audio or its transcript.
           </p>
           <p className="font-semibold text-foreground">OpenAI</p>
           <p>

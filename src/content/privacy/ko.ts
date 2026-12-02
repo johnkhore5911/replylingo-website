@@ -30,7 +30,7 @@ export const ko: PrivacyDoc = {
       }
     ],
     "transparency": {
-      "before": "투명성을 위해: Groq, OpenAI, Google, ElevenLabs는 결과를 돌려드리기 위해 각 사의 약관에 따라 데이터를 처리합니다. Groq는 기본적으로 요청 데이터를 보관하지 않는다고 밝힙니다. OpenAI는 API 데이터로 모델을 학습하지 않고 텍스트 변환용으로 보낸 음성을 보관하지 않는다고 밝히며, 번역용으로 보낸 텍스트는 표준 약관에 따라 악용 모니터링을 위해 최대 30일간 보관될 수 있습니다. Google은 Cloud Text-to-Speech로 보낸 텍스트를 기록하지 않는다고 밝힙니다. 자세히 보기: ",
+      "before": "투명성을 위해: Groq, OpenAI, Google, ElevenLabs는 결과를 돌려드리기 위해 각 사의 약관에 따라 데이터를 처리합니다. ReplyLingo는 Groq의 데이터 미보관(Zero Data Retention) 설정을 켜 두었으므로, Groq는 음성이나 텍스트 변환본을 저장하지 않습니다. OpenAI는 API 데이터로 모델을 학습하지 않고 텍스트 변환용으로 보낸 음성을 보관하지 않는다고 밝히며, 번역용으로 보낸 텍스트는 표준 약관에 따라 악용 모니터링을 위해 최대 30일간 보관될 수 있습니다. Google은 Cloud Text-to-Speech로 보낸 텍스트를 기록하지 않는다고 밝힙니다. 자세히 보기: ",
       "openaiLink": "OpenAI의 데이터 제어",
       "between": "와 ",
       "googleLink": "Google의 데이터 로깅 정책",

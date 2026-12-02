@@ -30,7 +30,7 @@ export const id: PrivacyDoc = {
       }
     ],
     "transparency": {
-      "before": "Demi transparansi penuh: Groq, OpenAI, Google, dan ElevenLabs memproses data untuk mengembalikan hasil Anda berdasarkan ketentuan mereka sendiri. Groq menyatakan bahwa secara default tidak menyimpan data dari permintaan. OpenAI menyatakan tidak melatih modelnya dengan data API dan tidak menyimpan audio yang dikirim untuk transkripsi; teks yang dikirim untuk diterjemahkan dapat disimpan hingga 30 hari untuk pemantauan penyalahgunaan sesuai ketentuan standarnya. Google menyatakan tidak mencatat teks yang dikirim ke Cloud Text-to-Speech. Lihat ",
+      "before": "Demi transparansi penuh: Groq, OpenAI, Google, dan ElevenLabs memproses data untuk mengembalikan hasil Anda berdasarkan ketentuan mereka sendiri. ReplyLingo telah mengaktifkan Zero Data Retention di Groq, sehingga Groq tidak menyimpan audio Anda maupun transkripnya. OpenAI menyatakan tidak melatih modelnya dengan data API dan tidak menyimpan audio yang dikirim untuk transkripsi; teks yang dikirim untuk diterjemahkan dapat disimpan hingga 30 hari untuk pemantauan penyalahgunaan sesuai ketentuan standarnya. Google menyatakan tidak mencatat teks yang dikirim ke Cloud Text-to-Speech. Lihat ",
       "openaiLink": "kontrol data OpenAI",
       "between": " dan ",
       "googleLink": "kebijakan pencatatan data Google",
