@@ -7,7 +7,7 @@
 
 import { isLocalizedPrefix } from "../content/i18n/codes";
 
-const PRODUCTION_API_BASE_URL = "https://replylingo.vercel.app";
+const PRODUCTION_API_BASE_URL = "https://replylingo-proxy.vercel.app";
 
 // A dev tunnel (ngrok) or localhost URL committed in .env once silently sent
 // every production visit to a dead address and tracking stopped. Never let a
