@@ -13,6 +13,7 @@ import { Route as IndexRouteImport } from './routes/index'
 import { Route as AppToTranscribeAndTranslateVoiceMessagesRouteImport } from './routes/app-to-transcribe-and-translate-voice-messages'
 import { Route as AreVoiceMessageTranslatorAppsSafeRouteImport } from './routes/are-voice-message-translator-apps-safe'
 import { Route as BestAndroidAppToTranslateWhatsappAudioRouteImport } from './routes/best-android-app-to-translate-whatsapp-audio'
+import { Route as BestAppToTranscribeWhatsappVoiceMessagesRouteImport } from './routes/best-app-to-transcribe-whatsapp-voice-messages'
 import { Route as BestAppToTranslateDiscordVoiceMessagesRouteImport } from './routes/best-app-to-translate-discord-voice-messages'
 import { Route as BestAppToTranslateInstagramVoiceMessagesRouteImport } from './routes/best-app-to-translate-instagram-voice-messages'
 import { Route as BestAppToTranslateMessengerVoiceMessagesRouteImport } from './routes/best-app-to-translate-messenger-voice-messages'
@@ -38,6 +39,7 @@ import { Route as LanguagesRouteImport } from './routes/languages'
 import { Route as MultilingualVoicemailGreetingRouteImport } from './routes/multilingual-voicemail-greeting'
 import { Route as PricingRouteImport } from './routes/pricing'
 import { Route as PrivacyRouteImport } from './routes/privacy'
+import { Route as RealTimeVoiceTranslatorVsVoiceMessageTranslatorRouteImport } from './routes/real-time-voice-translator-vs-voice-message-translator'
 import { Route as ReplyToVoiceMessageInAnotherLanguageRouteImport } from './routes/reply-to-voice-message-in-another-language'
 import { Route as ReplylingoVsHearlessRouteImport } from './routes/replylingo-vs-hearless'
 import { Route as ReplylingoVsMicrosoftTranslatorRouteImport } from './routes/replylingo-vs-microsoft-translator'
@@ -48,6 +50,7 @@ import { Route as ReplylingoVsVocalingoRouteImport } from './routes/replylingo-v
 import { Route as ReplylingoVsVoiserRouteImport } from './routes/replylingo-vs-voiser'
 import { Route as ReplylingoVsWhatlingoVsTranscriberForWhatsappRouteImport } from './routes/replylingo-vs-whatlingo-vs-transcriber-for-whatsapp'
 import { Route as SaveVoiceMessageMessengerInstagramTelegramRouteImport } from './routes/save-voice-message-messenger-instagram-telegram'
+import { Route as SaveWhatsappVoiceMessageRouteImport } from './routes/save-whatsapp-voice-message'
 import { Route as SendVoiceMessageInAnotherLanguageRouteImport } from './routes/send-voice-message-in-another-language'
 import { Route as SupportRouteImport } from './routes/support'
 import { Route as TermsRouteImport } from './routes/terms'
@@ -140,6 +143,12 @@ const BestAndroidAppToTranslateWhatsappAudioRoute =
   BestAndroidAppToTranslateWhatsappAudioRouteImport.update({
     id: '/best-android-app-to-translate-whatsapp-audio',
     path: '/best-android-app-to-translate-whatsapp-audio',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const BestAppToTranscribeWhatsappVoiceMessagesRoute =
+  BestAppToTranscribeWhatsappVoiceMessagesRouteImport.update({
+    id: '/best-app-to-transcribe-whatsapp-voice-messages',
+    path: '/best-app-to-transcribe-whatsapp-voice-messages',
     getParentRoute: () => rootRouteImport,
   } as any)
 const BestAppToTranslateDiscordVoiceMessagesRoute =
@@ -286,6 +295,12 @@ const PrivacyRoute = PrivacyRouteImport.update({
   path: '/privacy',
   getParentRoute: () => rootRouteImport,
 } as any)
+const RealTimeVoiceTranslatorVsVoiceMessageTranslatorRoute =
+  RealTimeVoiceTranslatorVsVoiceMessageTranslatorRouteImport.update({
+    id: '/real-time-voice-translator-vs-voice-message-translator',
+    path: '/real-time-voice-translator-vs-voice-message-translator',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const ReplyToVoiceMessageInAnotherLanguageRoute =
   ReplyToVoiceMessageInAnotherLanguageRouteImport.update({
     id: '/reply-to-voice-message-in-another-language',
@@ -338,6 +353,12 @@ const SaveVoiceMessageMessengerInstagramTelegramRoute =
   SaveVoiceMessageMessengerInstagramTelegramRouteImport.update({
     id: '/save-voice-message-messenger-instagram-telegram',
     path: '/save-voice-message-messenger-instagram-telegram',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const SaveWhatsappVoiceMessageRoute =
+  SaveWhatsappVoiceMessageRouteImport.update({
+    id: '/save-whatsapp-voice-message',
+    path: '/save-whatsapp-voice-message',
     getParentRoute: () => rootRouteImport,
   } as any)
 const SendVoiceMessageInAnotherLanguageRoute =
@@ -754,6 +775,7 @@ export interface FileRoutesByFullPath {
   '/app-to-transcribe-and-translate-voice-messages': typeof AppToTranscribeAndTranslateVoiceMessagesRoute
   '/are-voice-message-translator-apps-safe': typeof AreVoiceMessageTranslatorAppsSafeRoute
   '/best-android-app-to-translate-whatsapp-audio': typeof BestAndroidAppToTranslateWhatsappAudioRoute
+  '/best-app-to-transcribe-whatsapp-voice-messages': typeof BestAppToTranscribeWhatsappVoiceMessagesRoute
   '/best-app-to-translate-discord-voice-messages': typeof BestAppToTranslateDiscordVoiceMessagesRoute
   '/best-app-to-translate-instagram-voice-messages': typeof BestAppToTranslateInstagramVoiceMessagesRoute
   '/best-app-to-translate-messenger-voice-messages': typeof BestAppToTranslateMessengerVoiceMessagesRoute
@@ -779,6 +801,7 @@ export interface FileRoutesByFullPath {
   '/multilingual-voicemail-greeting': typeof MultilingualVoicemailGreetingRoute
   '/pricing': typeof PricingRoute
   '/privacy': typeof PrivacyRoute
+  '/real-time-voice-translator-vs-voice-message-translator': typeof RealTimeVoiceTranslatorVsVoiceMessageTranslatorRoute
   '/reply-to-voice-message-in-another-language': typeof ReplyToVoiceMessageInAnotherLanguageRoute
   '/replylingo-vs-hearless': typeof ReplylingoVsHearlessRoute
   '/replylingo-vs-microsoft-translator': typeof ReplylingoVsMicrosoftTranslatorRoute
@@ -789,6 +812,7 @@ export interface FileRoutesByFullPath {
   '/replylingo-vs-voiser': typeof ReplylingoVsVoiserRoute
   '/replylingo-vs-whatlingo-vs-transcriber-for-whatsapp': typeof ReplylingoVsWhatlingoVsTranscriberForWhatsappRoute
   '/save-voice-message-messenger-instagram-telegram': typeof SaveVoiceMessageMessengerInstagramTelegramRoute
+  '/save-whatsapp-voice-message': typeof SaveWhatsappVoiceMessageRoute
   '/send-voice-message-in-another-language': typeof SendVoiceMessageInAnotherLanguageRoute
   '/support': typeof SupportRoute
   '/terms': typeof TermsRoute
@@ -865,6 +889,7 @@ export interface FileRoutesByTo {
   '/app-to-transcribe-and-translate-voice-messages': typeof AppToTranscribeAndTranslateVoiceMessagesRoute
   '/are-voice-message-translator-apps-safe': typeof AreVoiceMessageTranslatorAppsSafeRoute
   '/best-android-app-to-translate-whatsapp-audio': typeof BestAndroidAppToTranslateWhatsappAudioRoute
+  '/best-app-to-transcribe-whatsapp-voice-messages': typeof BestAppToTranscribeWhatsappVoiceMessagesRoute
   '/best-app-to-translate-discord-voice-messages': typeof BestAppToTranslateDiscordVoiceMessagesRoute
   '/best-app-to-translate-instagram-voice-messages': typeof BestAppToTranslateInstagramVoiceMessagesRoute
   '/best-app-to-translate-messenger-voice-messages': typeof BestAppToTranslateMessengerVoiceMessagesRoute
@@ -890,6 +915,7 @@ export interface FileRoutesByTo {
   '/multilingual-voicemail-greeting': typeof MultilingualVoicemailGreetingRoute
   '/pricing': typeof PricingRoute
   '/privacy': typeof PrivacyRoute
+  '/real-time-voice-translator-vs-voice-message-translator': typeof RealTimeVoiceTranslatorVsVoiceMessageTranslatorRoute
   '/reply-to-voice-message-in-another-language': typeof ReplyToVoiceMessageInAnotherLanguageRoute
   '/replylingo-vs-hearless': typeof ReplylingoVsHearlessRoute
   '/replylingo-vs-microsoft-translator': typeof ReplylingoVsMicrosoftTranslatorRoute
@@ -900,6 +926,7 @@ export interface FileRoutesByTo {
   '/replylingo-vs-voiser': typeof ReplylingoVsVoiserRoute
   '/replylingo-vs-whatlingo-vs-transcriber-for-whatsapp': typeof ReplylingoVsWhatlingoVsTranscriberForWhatsappRoute
   '/save-voice-message-messenger-instagram-telegram': typeof SaveVoiceMessageMessengerInstagramTelegramRoute
+  '/save-whatsapp-voice-message': typeof SaveWhatsappVoiceMessageRoute
   '/send-voice-message-in-another-language': typeof SendVoiceMessageInAnotherLanguageRoute
   '/support': typeof SupportRoute
   '/terms': typeof TermsRoute
@@ -977,6 +1004,7 @@ export interface FileRoutesById {
   '/app-to-transcribe-and-translate-voice-messages': typeof AppToTranscribeAndTranslateVoiceMessagesRoute
   '/are-voice-message-translator-apps-safe': typeof AreVoiceMessageTranslatorAppsSafeRoute
   '/best-android-app-to-translate-whatsapp-audio': typeof BestAndroidAppToTranslateWhatsappAudioRoute
+  '/best-app-to-transcribe-whatsapp-voice-messages': typeof BestAppToTranscribeWhatsappVoiceMessagesRoute
   '/best-app-to-translate-discord-voice-messages': typeof BestAppToTranslateDiscordVoiceMessagesRoute
   '/best-app-to-translate-instagram-voice-messages': typeof BestAppToTranslateInstagramVoiceMessagesRoute
   '/best-app-to-translate-messenger-voice-messages': typeof BestAppToTranslateMessengerVoiceMessagesRoute
@@ -1002,6 +1030,7 @@ export interface FileRoutesById {
   '/multilingual-voicemail-greeting': typeof MultilingualVoicemailGreetingRoute
   '/pricing': typeof PricingRoute
   '/privacy': typeof PrivacyRoute
+  '/real-time-voice-translator-vs-voice-message-translator': typeof RealTimeVoiceTranslatorVsVoiceMessageTranslatorRoute
   '/reply-to-voice-message-in-another-language': typeof ReplyToVoiceMessageInAnotherLanguageRoute
   '/replylingo-vs-hearless': typeof ReplylingoVsHearlessRoute
   '/replylingo-vs-microsoft-translator': typeof ReplylingoVsMicrosoftTranslatorRoute
@@ -1012,6 +1041,7 @@ export interface FileRoutesById {
   '/replylingo-vs-voiser': typeof ReplylingoVsVoiserRoute
   '/replylingo-vs-whatlingo-vs-transcriber-for-whatsapp': typeof ReplylingoVsWhatlingoVsTranscriberForWhatsappRoute
   '/save-voice-message-messenger-instagram-telegram': typeof SaveVoiceMessageMessengerInstagramTelegramRoute
+  '/save-whatsapp-voice-message': typeof SaveWhatsappVoiceMessageRoute
   '/send-voice-message-in-another-language': typeof SendVoiceMessageInAnotherLanguageRoute
   '/support': typeof SupportRoute
   '/terms': typeof TermsRoute
@@ -1090,6 +1120,7 @@ export interface FileRouteTypes {
     | '/app-to-transcribe-and-translate-voice-messages'
     | '/are-voice-message-translator-apps-safe'
     | '/best-android-app-to-translate-whatsapp-audio'
+    | '/best-app-to-transcribe-whatsapp-voice-messages'
     | '/best-app-to-translate-discord-voice-messages'
     | '/best-app-to-translate-instagram-voice-messages'
     | '/best-app-to-translate-messenger-voice-messages'
@@ -1115,6 +1146,7 @@ export interface FileRouteTypes {
     | '/multilingual-voicemail-greeting'
     | '/pricing'
     | '/privacy'
+    | '/real-time-voice-translator-vs-voice-message-translator'
     | '/reply-to-voice-message-in-another-language'
     | '/replylingo-vs-hearless'
     | '/replylingo-vs-microsoft-translator'
@@ -1125,6 +1157,7 @@ export interface FileRouteTypes {
     | '/replylingo-vs-voiser'
     | '/replylingo-vs-whatlingo-vs-transcriber-for-whatsapp'
     | '/save-voice-message-messenger-instagram-telegram'
+    | '/save-whatsapp-voice-message'
     | '/send-voice-message-in-another-language'
     | '/support'
     | '/terms'
@@ -1201,6 +1234,7 @@ export interface FileRouteTypes {
     | '/app-to-transcribe-and-translate-voice-messages'
     | '/are-voice-message-translator-apps-safe'
     | '/best-android-app-to-translate-whatsapp-audio'
+    | '/best-app-to-transcribe-whatsapp-voice-messages'
     | '/best-app-to-translate-discord-voice-messages'
     | '/best-app-to-translate-instagram-voice-messages'
     | '/best-app-to-translate-messenger-voice-messages'
@@ -1226,6 +1260,7 @@ export interface FileRouteTypes {
     | '/multilingual-voicemail-greeting'
     | '/pricing'
     | '/privacy'
+    | '/real-time-voice-translator-vs-voice-message-translator'
     | '/reply-to-voice-message-in-another-language'
     | '/replylingo-vs-hearless'
     | '/replylingo-vs-microsoft-translator'
@@ -1236,6 +1271,7 @@ export interface FileRouteTypes {
     | '/replylingo-vs-voiser'
     | '/replylingo-vs-whatlingo-vs-transcriber-for-whatsapp'
     | '/save-voice-message-messenger-instagram-telegram'
+    | '/save-whatsapp-voice-message'
     | '/send-voice-message-in-another-language'
     | '/support'
     | '/terms'
@@ -1312,6 +1348,7 @@ export interface FileRouteTypes {
     | '/app-to-transcribe-and-translate-voice-messages'
     | '/are-voice-message-translator-apps-safe'
     | '/best-android-app-to-translate-whatsapp-audio'
+    | '/best-app-to-transcribe-whatsapp-voice-messages'
     | '/best-app-to-translate-discord-voice-messages'
     | '/best-app-to-translate-instagram-voice-messages'
     | '/best-app-to-translate-messenger-voice-messages'
@@ -1337,6 +1374,7 @@ export interface FileRouteTypes {
     | '/multilingual-voicemail-greeting'
     | '/pricing'
     | '/privacy'
+    | '/real-time-voice-translator-vs-voice-message-translator'
     | '/reply-to-voice-message-in-another-language'
     | '/replylingo-vs-hearless'
     | '/replylingo-vs-microsoft-translator'
@@ -1347,6 +1385,7 @@ export interface FileRouteTypes {
     | '/replylingo-vs-voiser'
     | '/replylingo-vs-whatlingo-vs-transcriber-for-whatsapp'
     | '/save-voice-message-messenger-instagram-telegram'
+    | '/save-whatsapp-voice-message'
     | '/send-voice-message-in-another-language'
     | '/support'
     | '/terms'
@@ -1424,6 +1463,7 @@ export interface RootRouteChildren {
   AppToTranscribeAndTranslateVoiceMessagesRoute: typeof AppToTranscribeAndTranslateVoiceMessagesRoute
   AreVoiceMessageTranslatorAppsSafeRoute: typeof AreVoiceMessageTranslatorAppsSafeRoute
   BestAndroidAppToTranslateWhatsappAudioRoute: typeof BestAndroidAppToTranslateWhatsappAudioRoute
+  BestAppToTranscribeWhatsappVoiceMessagesRoute: typeof BestAppToTranscribeWhatsappVoiceMessagesRoute
   BestAppToTranslateDiscordVoiceMessagesRoute: typeof BestAppToTranslateDiscordVoiceMessagesRoute
   BestAppToTranslateInstagramVoiceMessagesRoute: typeof BestAppToTranslateInstagramVoiceMessagesRoute
   BestAppToTranslateMessengerVoiceMessagesRoute: typeof BestAppToTranslateMessengerVoiceMessagesRoute
@@ -1449,6 +1489,7 @@ export interface RootRouteChildren {
   MultilingualVoicemailGreetingRoute: typeof MultilingualVoicemailGreetingRoute
   PricingRoute: typeof PricingRoute
   PrivacyRoute: typeof PrivacyRoute
+  RealTimeVoiceTranslatorVsVoiceMessageTranslatorRoute: typeof RealTimeVoiceTranslatorVsVoiceMessageTranslatorRoute
   ReplyToVoiceMessageInAnotherLanguageRoute: typeof ReplyToVoiceMessageInAnotherLanguageRoute
   ReplylingoVsHearlessRoute: typeof ReplylingoVsHearlessRoute
   ReplylingoVsMicrosoftTranslatorRoute: typeof ReplylingoVsMicrosoftTranslatorRoute
@@ -1459,6 +1500,7 @@ export interface RootRouteChildren {
   ReplylingoVsVoiserRoute: typeof ReplylingoVsVoiserRoute
   ReplylingoVsWhatlingoVsTranscriberForWhatsappRoute: typeof ReplylingoVsWhatlingoVsTranscriberForWhatsappRoute
   SaveVoiceMessageMessengerInstagramTelegramRoute: typeof SaveVoiceMessageMessengerInstagramTelegramRoute
+  SaveWhatsappVoiceMessageRoute: typeof SaveWhatsappVoiceMessageRoute
   SendVoiceMessageInAnotherLanguageRoute: typeof SendVoiceMessageInAnotherLanguageRoute
   SupportRoute: typeof SupportRoute
   TermsRoute: typeof TermsRoute
@@ -1559,6 +1601,13 @@ declare module '@tanstack/react-router' {
       path: '/best-android-app-to-translate-whatsapp-audio'
       fullPath: '/best-android-app-to-translate-whatsapp-audio'
       preLoaderRoute: typeof BestAndroidAppToTranslateWhatsappAudioRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/best-app-to-transcribe-whatsapp-voice-messages': {
+      id: '/best-app-to-transcribe-whatsapp-voice-messages'
+      path: '/best-app-to-transcribe-whatsapp-voice-messages'
+      fullPath: '/best-app-to-transcribe-whatsapp-voice-messages'
+      preLoaderRoute: typeof BestAppToTranscribeWhatsappVoiceMessagesRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/best-app-to-translate-discord-voice-messages': {
@@ -1736,6 +1785,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof PrivacyRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/real-time-voice-translator-vs-voice-message-translator': {
+      id: '/real-time-voice-translator-vs-voice-message-translator'
+      path: '/real-time-voice-translator-vs-voice-message-translator'
+      fullPath: '/real-time-voice-translator-vs-voice-message-translator'
+      preLoaderRoute: typeof RealTimeVoiceTranslatorVsVoiceMessageTranslatorRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/reply-to-voice-message-in-another-language': {
       id: '/reply-to-voice-message-in-another-language'
       path: '/reply-to-voice-message-in-another-language'
@@ -1804,6 +1860,13 @@ declare module '@tanstack/react-router' {
       path: '/save-voice-message-messenger-instagram-telegram'
       fullPath: '/save-voice-message-messenger-instagram-telegram'
       preLoaderRoute: typeof SaveVoiceMessageMessengerInstagramTelegramRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/save-whatsapp-voice-message': {
+      id: '/save-whatsapp-voice-message'
+      path: '/save-whatsapp-voice-message'
+      fullPath: '/save-whatsapp-voice-message'
+      preLoaderRoute: typeof SaveWhatsappVoiceMessageRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/send-voice-message-in-another-language': {
@@ -2307,6 +2370,8 @@ const rootRouteChildren: RootRouteChildren = {
     AreVoiceMessageTranslatorAppsSafeRoute,
   BestAndroidAppToTranslateWhatsappAudioRoute:
     BestAndroidAppToTranslateWhatsappAudioRoute,
+  BestAppToTranscribeWhatsappVoiceMessagesRoute:
+    BestAppToTranscribeWhatsappVoiceMessagesRoute,
   BestAppToTranslateDiscordVoiceMessagesRoute:
     BestAppToTranslateDiscordVoiceMessagesRoute,
   BestAppToTranslateInstagramVoiceMessagesRoute:
@@ -2344,6 +2409,8 @@ const rootRouteChildren: RootRouteChildren = {
   MultilingualVoicemailGreetingRoute: MultilingualVoicemailGreetingRoute,
   PricingRoute: PricingRoute,
   PrivacyRoute: PrivacyRoute,
+  RealTimeVoiceTranslatorVsVoiceMessageTranslatorRoute:
+    RealTimeVoiceTranslatorVsVoiceMessageTranslatorRoute,
   ReplyToVoiceMessageInAnotherLanguageRoute:
     ReplyToVoiceMessageInAnotherLanguageRoute,
   ReplylingoVsHearlessRoute: ReplylingoVsHearlessRoute,
@@ -2357,6 +2424,7 @@ const rootRouteChildren: RootRouteChildren = {
     ReplylingoVsWhatlingoVsTranscriberForWhatsappRoute,
   SaveVoiceMessageMessengerInstagramTelegramRoute:
     SaveVoiceMessageMessengerInstagramTelegramRoute,
+  SaveWhatsappVoiceMessageRoute: SaveWhatsappVoiceMessageRoute,
   SendVoiceMessageInAnotherLanguageRoute:
     SendVoiceMessageInAnotherLanguageRoute,
   SupportRoute: SupportRoute,

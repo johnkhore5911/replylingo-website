@@ -30,6 +30,7 @@ import { BATCH20 } from "./batch20";
 import { BATCH21 } from "./batch21";
 import { BATCH22 } from "./batch22";
 import { BATCH23 } from "./batch23";
+import { BATCH24 } from "./batch24";
 import type { LocalizedLanguage, LocalizedPage } from "./types";
 
 export type { LocalizedLanguage, LocalizedPage } from "./types";
@@ -58,6 +59,7 @@ export const LANGUAGES: LocalizedLanguage[] = BASE_LANGUAGES.map((l) => ({
     ...(BATCH21[l.lang] ?? []),
     ...(BATCH22[l.lang] ?? []),
     ...(BATCH23[l.lang] ?? []),
+    ...(BATCH24[l.lang] ?? []),
   ],
 }));
 

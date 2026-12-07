@@ -57,6 +57,9 @@
 - [Free App to Translate Voice Notes](https://www.replylingo.com/free-app-to-translate-voice-notes): Free voice note translation compared: ReplyLingo, Sayvo, Voiser, Google Translate, Hearless and WhatsApp transcripts, with free limits.
 - [Best Android App to Translate WhatsApp Audio](https://www.replylingo.com/best-android-app-to-translate-whatsapp-audio): Android apps that transcribe and translate WhatsApp audio: ReplyLingo, VocaLingo, Sayvo, Hearless, Google Translate.
 - [Can Gemini Translate Voice Messages?](https://www.replylingo.com/can-gemini-translate-voice-messages): What Google's help page says about audio in Gemini, the manual steps, and when a voice message translator app is quicker.
+- [How to Save a WhatsApp Voice Message](https://www.replylingo.com/save-whatsapp-voice-message): What WhatsApp's help pages offer for keeping a voice message as a file (forward by email, export the chat with media), and the faster route: share it straight into ReplyLingo.
+- [Real-Time Voice Translator or Voice Message Translator?](https://www.replylingo.com/real-time-voice-translator-vs-voice-message-translator): Free real-time translators are for live conversation; a voice message someone already sent needs a different tool. A fair comparison of Google Translate, Microsoft Translator, Apple Translate and ReplyLingo.
+- [Best App to Transcribe WhatsApp Voice Messages](https://www.replylingo.com/best-app-to-transcribe-whatsapp-voice-messages): WhatsApp's own transcripts, ReplyLingo, Hearless, Notta and ChatGPT compared, with and without translation.
 - [Send a Voice Message in Another Language](https://www.replylingo.com/send-voice-message-in-another-language): Speak your own language and send the audio in theirs: steps, 55 spoken languages and limits.
 - [Translate a Voice Message to English](https://www.replylingo.com/translate-voice-message-to-english): Share any voice message to ReplyLingo, read and hear it in English and reply by voice.
 - [App to Transcribe and Translate Voice Messages](https://www.replylingo.com/app-to-transcribe-and-translate-voice-messages): ReplyLingo, Sayvo, VocaLingo, Voiser and Hearless compared for transcript plus translation.
@@ -191,6 +194,9 @@ The same guides, written natively for each language (English equivalents are lin
 - [Mejor app para traducir audios de Messenger](https://www.replylingo.com/es/mejor-app-traducir-audios-de-messenger): ¿Qué app traduce audios de Messenger? Qué hace Messenger por sí mismo, cómo sacar el audio del chat y cinco opciones comparadas.
 - [Mejor app para traducir audios de Viber](https://www.replylingo.com/es/mejor-app-traducir-audios-de-viber): ¿Qué app traduce audios de Viber? Qué hace Viber por sí mismo, cómo sacar el audio del chat y cuatro opciones comparadas.
 - [Apps para traducir audios de WhatsApp: comparativa de 5](https://www.replylingo.com/es/comparativa-apps-traducir-audios-whatsapp): ¿Qué app traduce audios de WhatsApp? ReplyLingo, VocaLingo, Microsoft Traductor, Google Traductor y apps de transcripción, comparadas con honestidad.
+- [Cómo guardar un audio de WhatsApp (o no hace falta)](https://www.replylingo.com/es/guardar-audio-de-whatsapp): Cómo conservar un audio de WhatsApp como archivo, qué ofrece la ayuda de WhatsApp y la vía rápida para entenderlo: compartirlo con una app de traducción.
+- [Mejor app para transcribir audios de WhatsApp (2026)](https://www.replylingo.com/es/mejor-app-transcribir-audios-de-whatsapp): ¿Qué app convierte audios de WhatsApp en texto? Las transcripciones de WhatsApp, ReplyLingo, Hearless, Notta y ChatGPT comparados, con y sin traducción.
+- [Traductor en tiempo real o de audios: ¿cuál necesitas?](https://www.replylingo.com/es/traductor-en-tiempo-real-o-traductor-de-audios): ¿Hay un traductor de voz en tiempo real gratis? Sí, para conversar en directo. Para un audio que ya te enviaron necesitas otra herramienta. Cuál usar.
 
 ### Français (fr)
 - [ReplyLingo : traducteur de messages vocaux WhatsApp](https://www.replylingo.com/fr): Traduisez un message vocal WhatsApp en quelques secondes : partagez-le avec ReplyLingo, lisez et écoutez la traduction, puis répondez à voix haute.
@@ -246,6 +252,7 @@ The same guides, written natively for each language (English equivalents are lin
 - [Meilleure appli pour traduire un message vocal Telegram](https://www.replylingo.com/fr/meilleure-appli-traduire-message-vocal-telegram): Quelle appli traduit les vocaux Telegram ? ReplyLingo, Sayvo, VocaLingo, Voiser et Google Traduction comparés honnêtement.
 - [Meilleure appli pour traduire un message vocal Messenger](https://www.replylingo.com/fr/meilleure-appli-traduire-message-vocal-messenger): Quelle appli traduit les vocaux Messenger ? Ce que Messenger fait lui-même, comment sortir l'audio et cinq options comparées.
 - [Applis pour traduire un vocal WhatsApp : comparatif de 5](https://www.replylingo.com/fr/comparatif-apps-traduire-message-vocal-whatsapp): Quelle appli traduit les vocaux WhatsApp ? ReplyLingo, VocaLingo, Microsoft Translator, Google Traduction et applis de transcription, comparés honnêtement.
+- [Enregistrer un message vocal WhatsApp (ou s’en passer)](https://www.replylingo.com/fr/enregistrer-message-vocal-whatsapp): Comment garder un vocal WhatsApp en fichier, ce que propose l’aide de WhatsApp et la voie rapide pour le comprendre : le partager avec une appli.
 
 ### Deutsch (de)
 - [ReplyLingo: WhatsApp-Sprachnachrichten übersetzen](https://www.replylingo.com/de): ReplyLingo übersetzt WhatsApp-Sprachnachrichten per KI auf iPhone und Android. Anhören, verstehen und per Sprache antworten.
@@ -298,6 +305,7 @@ The same guides, written natively for each language (English equivalents are lin
 - [Beste App zum Signal-Sprachnachrichten übersetzen](https://www.replylingo.com/de/beste-app-signal-sprachnachrichten-uebersetzen): Welche App übersetzt Signal-Sprachnachrichten? So speicherst du das Audio, vier Optionen im Vergleich und was dabei privat bleibt.
 - [Beste App zum Telegram-Sprachnachrichten übersetzen](https://www.replylingo.com/de/beste-app-telegram-sprachnachrichten-uebersetzen): Welche App übersetzt Telegram-Sprachnachrichten? ReplyLingo, Sayvo, VocaLingo, Voiser und Google Übersetzer ehrlich verglichen.
 - [Beste App zum Instagram-Sprachnachrichten übersetzen](https://www.replylingo.com/de/beste-app-instagram-sprachnachrichten-uebersetzen): Welche App übersetzt Instagram-Sprachnachrichten? So nimmst du den Bildschirm auf, holst das Audio heraus und übersetzt es.
+- [WhatsApp-Sprachnachricht speichern (oder darauf verzichten)](https://www.replylingo.com/de/whatsapp-sprachnachricht-speichern): So behältst du eine WhatsApp-Sprachnachricht als Datei, was die WhatsApp-Hilfe anbietet und der schnellere Weg, sie zu verstehen: an eine App teilen.
 
 ### Italiano (it)
 - [ReplyLingo in italiano: traduci i vocali di WhatsApp](https://www.replylingo.com/it): ReplyLingo traduce i vocali di WhatsApp con l’IA su iPhone e Android. Ascolta la traduzione e rispondi a voce nella lingua dell’altra persona.
@@ -442,6 +450,8 @@ The same guides, written natively for each language (English equivalents are lin
 - [Melhor app Android para traduzir áudio do WhatsApp](https://www.replylingo.com/pt/melhor-app-android-traduzir-audios): Qual é o melhor app Android para traduzir áudios? ReplyLingo, VocaLingo, Sayvo, Hearless e Google Tradutor comparados com honestidade.
 - [Melhor app para traduzir áudio do Instagram (2026)](https://www.replylingo.com/pt/melhor-app-traduzir-audios-do-instagram): Qual app traduz áudio do Instagram? O que o Instagram faz sozinho, como tirar o áudio do direct e cinco opções comparadas.
 - [Melhor app para traduzir áudios do Messenger](https://www.replylingo.com/pt/melhor-app-traduzir-audios-do-messenger): Qual app traduz áudios do Messenger? O que o Messenger faz sozinho, como tirar o áudio da conversa e cinco opções comparadas.
+- [Como salvar um áudio do WhatsApp (ou nem precisa)](https://www.replylingo.com/pt/salvar-audio-do-whatsapp): Como guardar um áudio do WhatsApp como arquivo, o que a ajuda do WhatsApp oferece e o caminho mais rápido para entendê-lo: compartilhar com um app.
+- [Melhor app para transcrever áudios do WhatsApp (2026)](https://www.replylingo.com/pt/melhor-app-transcrever-audios-do-whatsapp): Qual app transforma áudios do WhatsApp em texto? Transcrições do WhatsApp, ReplyLingo, Hearless, Notta e ChatGPT comparados, com e sem tradução.
 
 ### Türkçe (tr)
 - [ReplyLingo Türkçe: WhatsApp sesli mesajlarını çevirin](https://www.replylingo.com/tr): ReplyLingo, WhatsApp sesli mesajlarını yapay zekayla iPhone ve Android’de çevirir. Çeviriyi dinleyin, karşınızdakinin dilinde sesli yanıt verin.
