@@ -114,6 +114,18 @@ Free real-time translators are for live conversation; a voice message someone al
 
 WhatsApp's own transcripts, ReplyLingo, Hearless, Notta and ChatGPT compared, with and without translation.
 
+## Voice Message Translator for Caregivers and Families — https://www.replylingo.com/voice-message-translator-for-caregivers
+
+When a home or live-in caregiver sends voice messages in Polish, Ukrainian, Romanian, Spanish or another language, share each one to ReplyLingo: read and hear it in your language and reply with a voice message in the caregiver's language. The caregiver needs no app. For face-to-face talk, a live translator is the better tool.
+
+## ReplyLingo vs VOCARA — https://www.replylingo.com/replylingo-vs-vocara
+
+Both take a WhatsApp voice message from the share sheet. ReplyLingo (iPhone and Android) adds a spoken reply in the other person's language; VOCARA (Android) adds camera translation, live conversation and offline use in 38 languages.
+
+## ReplyLingo vs iTranslate Voice — https://www.replylingo.com/replylingo-vs-itranslate
+
+iTranslate Voice is a live speech translator for iPhone and other Apple devices; its listing does not mention WhatsApp voice messages. ReplyLingo translates voice messages someone already sent and lets you reply by voice.
+
 ## Send a Voice Message in Another Language — https://www.replylingo.com/send-voice-message-in-another-language
 
 Speak your own language and send the audio in theirs: steps, 55 spoken languages and limits.

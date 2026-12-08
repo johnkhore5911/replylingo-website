@@ -42,11 +42,13 @@ import { Route as PrivacyRouteImport } from './routes/privacy'
 import { Route as RealTimeVoiceTranslatorVsVoiceMessageTranslatorRouteImport } from './routes/real-time-voice-translator-vs-voice-message-translator'
 import { Route as ReplyToVoiceMessageInAnotherLanguageRouteImport } from './routes/reply-to-voice-message-in-another-language'
 import { Route as ReplylingoVsHearlessRouteImport } from './routes/replylingo-vs-hearless'
+import { Route as ReplylingoVsItranslateRouteImport } from './routes/replylingo-vs-itranslate'
 import { Route as ReplylingoVsMicrosoftTranslatorRouteImport } from './routes/replylingo-vs-microsoft-translator'
 import { Route as ReplylingoVsNottaRouteImport } from './routes/replylingo-vs-notta'
 import { Route as ReplylingoVsSayvoRouteImport } from './routes/replylingo-vs-sayvo'
 import { Route as ReplylingoVsSpiikRouteImport } from './routes/replylingo-vs-spiik'
 import { Route as ReplylingoVsVocalingoRouteImport } from './routes/replylingo-vs-vocalingo'
+import { Route as ReplylingoVsVocaraRouteImport } from './routes/replylingo-vs-vocara'
 import { Route as ReplylingoVsVoiserRouteImport } from './routes/replylingo-vs-voiser'
 import { Route as ReplylingoVsWhatlingoVsTranscriberForWhatsappRouteImport } from './routes/replylingo-vs-whatlingo-vs-transcriber-for-whatsapp'
 import { Route as SaveVoiceMessageMessengerInstagramTelegramRouteImport } from './routes/save-voice-message-messenger-instagram-telegram'
@@ -106,6 +108,7 @@ import { Route as TranslatorForLongDistanceRelationshipRouteImport } from './rou
 import { Route as UnderstandVoiceMessageInAnotherLanguageRouteImport } from './routes/understand-voice-message-in-another-language'
 import { Route as VoiceMessageTranslatorAppIphoneAndroidRouteImport } from './routes/voice-message-translator-app-iphone-android'
 import { Route as VoiceMessageTranslatorForBusinessRouteImport } from './routes/voice-message-translator-for-business'
+import { Route as VoiceMessageTranslatorForCaregiversRouteImport } from './routes/voice-message-translator-for-caregivers'
 import { Route as VoiceMessageTranslatorForCouplesRouteImport } from './routes/voice-message-translator-for-couples'
 import { Route as VoiceMessageTranslatorForFamilyRouteImport } from './routes/voice-message-translator-for-family'
 import { Route as VoiceTranslatorAppRouteImport } from './routes/voice-translator-app'
@@ -312,6 +315,11 @@ const ReplylingoVsHearlessRoute = ReplylingoVsHearlessRouteImport.update({
   path: '/replylingo-vs-hearless',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ReplylingoVsItranslateRoute = ReplylingoVsItranslateRouteImport.update({
+  id: '/replylingo-vs-itranslate',
+  path: '/replylingo-vs-itranslate',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ReplylingoVsMicrosoftTranslatorRoute =
   ReplylingoVsMicrosoftTranslatorRouteImport.update({
     id: '/replylingo-vs-microsoft-translator',
@@ -336,6 +344,11 @@ const ReplylingoVsSpiikRoute = ReplylingoVsSpiikRouteImport.update({
 const ReplylingoVsVocalingoRoute = ReplylingoVsVocalingoRouteImport.update({
   id: '/replylingo-vs-vocalingo',
   path: '/replylingo-vs-vocalingo',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ReplylingoVsVocaraRoute = ReplylingoVsVocaraRouteImport.update({
+  id: '/replylingo-vs-vocara',
+  path: '/replylingo-vs-vocara',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ReplylingoVsVoiserRoute = ReplylingoVsVoiserRouteImport.update({
@@ -688,6 +701,12 @@ const VoiceMessageTranslatorForBusinessRoute =
     path: '/voice-message-translator-for-business',
     getParentRoute: () => rootRouteImport,
   } as any)
+const VoiceMessageTranslatorForCaregiversRoute =
+  VoiceMessageTranslatorForCaregiversRouteImport.update({
+    id: '/voice-message-translator-for-caregivers',
+    path: '/voice-message-translator-for-caregivers',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const VoiceMessageTranslatorForCouplesRoute =
   VoiceMessageTranslatorForCouplesRouteImport.update({
     id: '/voice-message-translator-for-couples',
@@ -804,11 +823,13 @@ export interface FileRoutesByFullPath {
   '/real-time-voice-translator-vs-voice-message-translator': typeof RealTimeVoiceTranslatorVsVoiceMessageTranslatorRoute
   '/reply-to-voice-message-in-another-language': typeof ReplyToVoiceMessageInAnotherLanguageRoute
   '/replylingo-vs-hearless': typeof ReplylingoVsHearlessRoute
+  '/replylingo-vs-itranslate': typeof ReplylingoVsItranslateRoute
   '/replylingo-vs-microsoft-translator': typeof ReplylingoVsMicrosoftTranslatorRoute
   '/replylingo-vs-notta': typeof ReplylingoVsNottaRoute
   '/replylingo-vs-sayvo': typeof ReplylingoVsSayvoRoute
   '/replylingo-vs-spiik': typeof ReplylingoVsSpiikRoute
   '/replylingo-vs-vocalingo': typeof ReplylingoVsVocalingoRoute
+  '/replylingo-vs-vocara': typeof ReplylingoVsVocaraRoute
   '/replylingo-vs-voiser': typeof ReplylingoVsVoiserRoute
   '/replylingo-vs-whatlingo-vs-transcriber-for-whatsapp': typeof ReplylingoVsWhatlingoVsTranscriberForWhatsappRoute
   '/save-voice-message-messenger-instagram-telegram': typeof SaveVoiceMessageMessengerInstagramTelegramRoute
@@ -868,6 +889,7 @@ export interface FileRoutesByFullPath {
   '/understand-voice-message-in-another-language': typeof UnderstandVoiceMessageInAnotherLanguageRoute
   '/voice-message-translator-app-iphone-android': typeof VoiceMessageTranslatorAppIphoneAndroidRoute
   '/voice-message-translator-for-business': typeof VoiceMessageTranslatorForBusinessRoute
+  '/voice-message-translator-for-caregivers': typeof VoiceMessageTranslatorForCaregiversRoute
   '/voice-message-translator-for-couples': typeof VoiceMessageTranslatorForCouplesRoute
   '/voice-message-translator-for-family': typeof VoiceMessageTranslatorForFamilyRoute
   '/voice-translator-app': typeof VoiceTranslatorAppRoute
@@ -918,11 +940,13 @@ export interface FileRoutesByTo {
   '/real-time-voice-translator-vs-voice-message-translator': typeof RealTimeVoiceTranslatorVsVoiceMessageTranslatorRoute
   '/reply-to-voice-message-in-another-language': typeof ReplyToVoiceMessageInAnotherLanguageRoute
   '/replylingo-vs-hearless': typeof ReplylingoVsHearlessRoute
+  '/replylingo-vs-itranslate': typeof ReplylingoVsItranslateRoute
   '/replylingo-vs-microsoft-translator': typeof ReplylingoVsMicrosoftTranslatorRoute
   '/replylingo-vs-notta': typeof ReplylingoVsNottaRoute
   '/replylingo-vs-sayvo': typeof ReplylingoVsSayvoRoute
   '/replylingo-vs-spiik': typeof ReplylingoVsSpiikRoute
   '/replylingo-vs-vocalingo': typeof ReplylingoVsVocalingoRoute
+  '/replylingo-vs-vocara': typeof ReplylingoVsVocaraRoute
   '/replylingo-vs-voiser': typeof ReplylingoVsVoiserRoute
   '/replylingo-vs-whatlingo-vs-transcriber-for-whatsapp': typeof ReplylingoVsWhatlingoVsTranscriberForWhatsappRoute
   '/save-voice-message-messenger-instagram-telegram': typeof SaveVoiceMessageMessengerInstagramTelegramRoute
@@ -982,6 +1006,7 @@ export interface FileRoutesByTo {
   '/understand-voice-message-in-another-language': typeof UnderstandVoiceMessageInAnotherLanguageRoute
   '/voice-message-translator-app-iphone-android': typeof VoiceMessageTranslatorAppIphoneAndroidRoute
   '/voice-message-translator-for-business': typeof VoiceMessageTranslatorForBusinessRoute
+  '/voice-message-translator-for-caregivers': typeof VoiceMessageTranslatorForCaregiversRoute
   '/voice-message-translator-for-couples': typeof VoiceMessageTranslatorForCouplesRoute
   '/voice-message-translator-for-family': typeof VoiceMessageTranslatorForFamilyRoute
   '/voice-translator-app': typeof VoiceTranslatorAppRoute
@@ -1033,11 +1058,13 @@ export interface FileRoutesById {
   '/real-time-voice-translator-vs-voice-message-translator': typeof RealTimeVoiceTranslatorVsVoiceMessageTranslatorRoute
   '/reply-to-voice-message-in-another-language': typeof ReplyToVoiceMessageInAnotherLanguageRoute
   '/replylingo-vs-hearless': typeof ReplylingoVsHearlessRoute
+  '/replylingo-vs-itranslate': typeof ReplylingoVsItranslateRoute
   '/replylingo-vs-microsoft-translator': typeof ReplylingoVsMicrosoftTranslatorRoute
   '/replylingo-vs-notta': typeof ReplylingoVsNottaRoute
   '/replylingo-vs-sayvo': typeof ReplylingoVsSayvoRoute
   '/replylingo-vs-spiik': typeof ReplylingoVsSpiikRoute
   '/replylingo-vs-vocalingo': typeof ReplylingoVsVocalingoRoute
+  '/replylingo-vs-vocara': typeof ReplylingoVsVocaraRoute
   '/replylingo-vs-voiser': typeof ReplylingoVsVoiserRoute
   '/replylingo-vs-whatlingo-vs-transcriber-for-whatsapp': typeof ReplylingoVsWhatlingoVsTranscriberForWhatsappRoute
   '/save-voice-message-messenger-instagram-telegram': typeof SaveVoiceMessageMessengerInstagramTelegramRoute
@@ -1097,6 +1124,7 @@ export interface FileRoutesById {
   '/understand-voice-message-in-another-language': typeof UnderstandVoiceMessageInAnotherLanguageRoute
   '/voice-message-translator-app-iphone-android': typeof VoiceMessageTranslatorAppIphoneAndroidRoute
   '/voice-message-translator-for-business': typeof VoiceMessageTranslatorForBusinessRoute
+  '/voice-message-translator-for-caregivers': typeof VoiceMessageTranslatorForCaregiversRoute
   '/voice-message-translator-for-couples': typeof VoiceMessageTranslatorForCouplesRoute
   '/voice-message-translator-for-family': typeof VoiceMessageTranslatorForFamilyRoute
   '/voice-translator-app': typeof VoiceTranslatorAppRoute
@@ -1149,11 +1177,13 @@ export interface FileRouteTypes {
     | '/real-time-voice-translator-vs-voice-message-translator'
     | '/reply-to-voice-message-in-another-language'
     | '/replylingo-vs-hearless'
+    | '/replylingo-vs-itranslate'
     | '/replylingo-vs-microsoft-translator'
     | '/replylingo-vs-notta'
     | '/replylingo-vs-sayvo'
     | '/replylingo-vs-spiik'
     | '/replylingo-vs-vocalingo'
+    | '/replylingo-vs-vocara'
     | '/replylingo-vs-voiser'
     | '/replylingo-vs-whatlingo-vs-transcriber-for-whatsapp'
     | '/save-voice-message-messenger-instagram-telegram'
@@ -1213,6 +1243,7 @@ export interface FileRouteTypes {
     | '/understand-voice-message-in-another-language'
     | '/voice-message-translator-app-iphone-android'
     | '/voice-message-translator-for-business'
+    | '/voice-message-translator-for-caregivers'
     | '/voice-message-translator-for-couples'
     | '/voice-message-translator-for-family'
     | '/voice-translator-app'
@@ -1263,11 +1294,13 @@ export interface FileRouteTypes {
     | '/real-time-voice-translator-vs-voice-message-translator'
     | '/reply-to-voice-message-in-another-language'
     | '/replylingo-vs-hearless'
+    | '/replylingo-vs-itranslate'
     | '/replylingo-vs-microsoft-translator'
     | '/replylingo-vs-notta'
     | '/replylingo-vs-sayvo'
     | '/replylingo-vs-spiik'
     | '/replylingo-vs-vocalingo'
+    | '/replylingo-vs-vocara'
     | '/replylingo-vs-voiser'
     | '/replylingo-vs-whatlingo-vs-transcriber-for-whatsapp'
     | '/save-voice-message-messenger-instagram-telegram'
@@ -1327,6 +1360,7 @@ export interface FileRouteTypes {
     | '/understand-voice-message-in-another-language'
     | '/voice-message-translator-app-iphone-android'
     | '/voice-message-translator-for-business'
+    | '/voice-message-translator-for-caregivers'
     | '/voice-message-translator-for-couples'
     | '/voice-message-translator-for-family'
     | '/voice-translator-app'
@@ -1377,11 +1411,13 @@ export interface FileRouteTypes {
     | '/real-time-voice-translator-vs-voice-message-translator'
     | '/reply-to-voice-message-in-another-language'
     | '/replylingo-vs-hearless'
+    | '/replylingo-vs-itranslate'
     | '/replylingo-vs-microsoft-translator'
     | '/replylingo-vs-notta'
     | '/replylingo-vs-sayvo'
     | '/replylingo-vs-spiik'
     | '/replylingo-vs-vocalingo'
+    | '/replylingo-vs-vocara'
     | '/replylingo-vs-voiser'
     | '/replylingo-vs-whatlingo-vs-transcriber-for-whatsapp'
     | '/save-voice-message-messenger-instagram-telegram'
@@ -1441,6 +1477,7 @@ export interface FileRouteTypes {
     | '/understand-voice-message-in-another-language'
     | '/voice-message-translator-app-iphone-android'
     | '/voice-message-translator-for-business'
+    | '/voice-message-translator-for-caregivers'
     | '/voice-message-translator-for-couples'
     | '/voice-message-translator-for-family'
     | '/voice-translator-app'
@@ -1492,11 +1529,13 @@ export interface RootRouteChildren {
   RealTimeVoiceTranslatorVsVoiceMessageTranslatorRoute: typeof RealTimeVoiceTranslatorVsVoiceMessageTranslatorRoute
   ReplyToVoiceMessageInAnotherLanguageRoute: typeof ReplyToVoiceMessageInAnotherLanguageRoute
   ReplylingoVsHearlessRoute: typeof ReplylingoVsHearlessRoute
+  ReplylingoVsItranslateRoute: typeof ReplylingoVsItranslateRoute
   ReplylingoVsMicrosoftTranslatorRoute: typeof ReplylingoVsMicrosoftTranslatorRoute
   ReplylingoVsNottaRoute: typeof ReplylingoVsNottaRoute
   ReplylingoVsSayvoRoute: typeof ReplylingoVsSayvoRoute
   ReplylingoVsSpiikRoute: typeof ReplylingoVsSpiikRoute
   ReplylingoVsVocalingoRoute: typeof ReplylingoVsVocalingoRoute
+  ReplylingoVsVocaraRoute: typeof ReplylingoVsVocaraRoute
   ReplylingoVsVoiserRoute: typeof ReplylingoVsVoiserRoute
   ReplylingoVsWhatlingoVsTranscriberForWhatsappRoute: typeof ReplylingoVsWhatlingoVsTranscriberForWhatsappRoute
   SaveVoiceMessageMessengerInstagramTelegramRoute: typeof SaveVoiceMessageMessengerInstagramTelegramRoute
@@ -1556,6 +1595,7 @@ export interface RootRouteChildren {
   UnderstandVoiceMessageInAnotherLanguageRoute: typeof UnderstandVoiceMessageInAnotherLanguageRoute
   VoiceMessageTranslatorAppIphoneAndroidRoute: typeof VoiceMessageTranslatorAppIphoneAndroidRoute
   VoiceMessageTranslatorForBusinessRoute: typeof VoiceMessageTranslatorForBusinessRoute
+  VoiceMessageTranslatorForCaregiversRoute: typeof VoiceMessageTranslatorForCaregiversRoute
   VoiceMessageTranslatorForCouplesRoute: typeof VoiceMessageTranslatorForCouplesRoute
   VoiceMessageTranslatorForFamilyRoute: typeof VoiceMessageTranslatorForFamilyRoute
   VoiceTranslatorAppRoute: typeof VoiceTranslatorAppRoute
@@ -1806,6 +1846,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ReplylingoVsHearlessRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/replylingo-vs-itranslate': {
+      id: '/replylingo-vs-itranslate'
+      path: '/replylingo-vs-itranslate'
+      fullPath: '/replylingo-vs-itranslate'
+      preLoaderRoute: typeof ReplylingoVsItranslateRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/replylingo-vs-microsoft-translator': {
       id: '/replylingo-vs-microsoft-translator'
       path: '/replylingo-vs-microsoft-translator'
@@ -1839,6 +1886,13 @@ declare module '@tanstack/react-router' {
       path: '/replylingo-vs-vocalingo'
       fullPath: '/replylingo-vs-vocalingo'
       preLoaderRoute: typeof ReplylingoVsVocalingoRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/replylingo-vs-vocara': {
+      id: '/replylingo-vs-vocara'
+      path: '/replylingo-vs-vocara'
+      fullPath: '/replylingo-vs-vocara'
+      preLoaderRoute: typeof ReplylingoVsVocaraRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/replylingo-vs-voiser': {
@@ -2254,6 +2308,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof VoiceMessageTranslatorForBusinessRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/voice-message-translator-for-caregivers': {
+      id: '/voice-message-translator-for-caregivers'
+      path: '/voice-message-translator-for-caregivers'
+      fullPath: '/voice-message-translator-for-caregivers'
+      preLoaderRoute: typeof VoiceMessageTranslatorForCaregiversRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/voice-message-translator-for-couples': {
       id: '/voice-message-translator-for-couples'
       path: '/voice-message-translator-for-couples'
@@ -2414,11 +2475,13 @@ const rootRouteChildren: RootRouteChildren = {
   ReplyToVoiceMessageInAnotherLanguageRoute:
     ReplyToVoiceMessageInAnotherLanguageRoute,
   ReplylingoVsHearlessRoute: ReplylingoVsHearlessRoute,
+  ReplylingoVsItranslateRoute: ReplylingoVsItranslateRoute,
   ReplylingoVsMicrosoftTranslatorRoute: ReplylingoVsMicrosoftTranslatorRoute,
   ReplylingoVsNottaRoute: ReplylingoVsNottaRoute,
   ReplylingoVsSayvoRoute: ReplylingoVsSayvoRoute,
   ReplylingoVsSpiikRoute: ReplylingoVsSpiikRoute,
   ReplylingoVsVocalingoRoute: ReplylingoVsVocalingoRoute,
+  ReplylingoVsVocaraRoute: ReplylingoVsVocaraRoute,
   ReplylingoVsVoiserRoute: ReplylingoVsVoiserRoute,
   ReplylingoVsWhatlingoVsTranscriberForWhatsappRoute:
     ReplylingoVsWhatlingoVsTranscriberForWhatsappRoute,
@@ -2515,6 +2578,8 @@ const rootRouteChildren: RootRouteChildren = {
     VoiceMessageTranslatorAppIphoneAndroidRoute,
   VoiceMessageTranslatorForBusinessRoute:
     VoiceMessageTranslatorForBusinessRoute,
+  VoiceMessageTranslatorForCaregiversRoute:
+    VoiceMessageTranslatorForCaregiversRoute,
   VoiceMessageTranslatorForCouplesRoute: VoiceMessageTranslatorForCouplesRoute,
   VoiceMessageTranslatorForFamilyRoute: VoiceMessageTranslatorForFamilyRoute,
   VoiceTranslatorAppRoute: VoiceTranslatorAppRoute,
