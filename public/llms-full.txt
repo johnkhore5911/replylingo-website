@@ -126,6 +126,18 @@ Both take a WhatsApp voice message from the share sheet. ReplyLingo (iPhone and 
 
 iTranslate Voice is a live speech translator for iPhone and other Apple devices; its listing does not mention WhatsApp voice messages. ReplyLingo translates voice messages someone already sent and lets you reply by voice.
 
+## ReplyLingo vs Voxenti — https://www.replylingo.com/replylingo-vs-voxenti
+
+Both translate a WhatsApp voice message shared to them. ReplyLingo (iPhone and Android, 100+ languages) turns your spoken answer into a voice message in the other person's language. Voxenti (iPhone only, iOS 26 or later, 19 languages) offers free offline on-device translation and writes text replies with Claude (10 free, then paid).
+
+## ReplyLingo vs ChatTune — https://www.replylingo.com/replylingo-vs-chattune
+
+ChatTune is an Android app for WhatsApp that reads the screen through Accessibility access, overlays translations, may show ads and works offline with language packs (33 languages). ReplyLingo works on iPhone and Android with any chat app through the share sheet, translates 100+ languages and replies by voice.
+
+## Romantic Message Translator — https://www.replylingo.com/romantic-message-translator
+
+For couples who don't share a language: share your partner's voice note to ReplyLingo, hear it in your language and answer by voice in theirs. Keep sentences simple; nicknames, slang and idioms translate badly.
+
 ## Send a Voice Message in Another Language — https://www.replylingo.com/send-voice-message-in-another-language
 
 Speak your own language and send the audio in theirs: steps, 55 spoken languages and limits.
