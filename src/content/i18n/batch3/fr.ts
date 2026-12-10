@@ -6,9 +6,9 @@ export const frBatch3: LocalizedPage[] = [
     slug: "traduire-message-vocal-anglais-en-francais",
     enPath: "/translate-english-voice-message-to-french",
     navLabel: "Traduire un message vocal anglais en français",
-    title: "Traduction anglais français vocale : traduire un vocal anglais",
+    title: "Traduction anglais français vocale : traduire un vocal",
     description:
-      "Traducteur vocal anglais-français : partagez un vocal anglais (WhatsApp, Telegram) avec ReplyLingo, lisez et écoutez-le en français, répondez à la voix. Gratuit.",
+      "Traducteur vocal anglais-français : partagez un vocal anglais (WhatsApp, Telegram) avec ReplyLingo, écoutez-le en français, répondez à la voix. Gratuit.",
     h1: "Comment traduire un message vocal anglais en français",
     subtitle:
       "Un collègue, un professeur, un propriétaire ou un ami vous envoie un vocal en anglais et vous perdez le fil. Voici comment le comprendre en français et répondre sans écrire en anglais.",
