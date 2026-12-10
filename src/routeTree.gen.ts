@@ -53,6 +53,16 @@ import { Route as ReplylingoVsVocaraRouteImport } from './routes/replylingo-vs-v
 import { Route as ReplylingoVsVoiserRouteImport } from './routes/replylingo-vs-voiser'
 import { Route as ReplylingoVsVoxentiRouteImport } from './routes/replylingo-vs-voxenti'
 import { Route as ReplylingoVsWhatlingoVsTranscriberForWhatsappRouteImport } from './routes/replylingo-vs-whatlingo-vs-transcriber-for-whatsapp'
+import { Route as TranslateJapaneseVoiceMessageToEnglishRouteImport } from './routes/translate-japanese-voice-message-to-english'
+import { Route as TranslateKoreanVoiceMessageToEnglishRouteImport } from './routes/translate-korean-voice-message-to-english'
+import { Route as TranslateThaiVoiceMessageToEnglishRouteImport } from './routes/translate-thai-voice-message-to-english'
+import { Route as TranslateIndonesianVoiceMessageToEnglishRouteImport } from './routes/translate-indonesian-voice-message-to-english'
+import { Route as TranslateBengaliVoiceMessageToEnglishRouteImport } from './routes/translate-bengali-voice-message-to-english'
+import { Route as TranslateTamilVoiceMessageToEnglishRouteImport } from './routes/translate-tamil-voice-message-to-english'
+import { Route as TranslateTeluguVoiceMessageToEnglishRouteImport } from './routes/translate-telugu-voice-message-to-english'
+import { Route as TranslateMalayalamVoiceMessageToEnglishRouteImport } from './routes/translate-malayalam-voice-message-to-english'
+import { Route as TranslateEnglishVoiceMessageToHindiRouteImport } from './routes/translate-english-voice-message-to-hindi'
+import { Route as TranslateSongSentOnWhatsappRouteImport } from './routes/translate-song-sent-on-whatsapp'
 import { Route as RomanticMessageTranslatorRouteImport } from './routes/romantic-message-translator'
 import { Route as SaveVoiceMessageMessengerInstagramTelegramRouteImport } from './routes/save-voice-message-messenger-instagram-telegram'
 import { Route as SaveWhatsappVoiceMessageRouteImport } from './routes/save-whatsapp-voice-message'
@@ -373,6 +383,66 @@ const ReplylingoVsWhatlingoVsTranscriberForWhatsappRoute =
   ReplylingoVsWhatlingoVsTranscriberForWhatsappRouteImport.update({
     id: '/replylingo-vs-whatlingo-vs-transcriber-for-whatsapp',
     path: '/replylingo-vs-whatlingo-vs-transcriber-for-whatsapp',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const TranslateJapaneseVoiceMessageToEnglishRoute =
+  TranslateJapaneseVoiceMessageToEnglishRouteImport.update({
+    id: '/translate-japanese-voice-message-to-english',
+    path: '/translate-japanese-voice-message-to-english',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const TranslateKoreanVoiceMessageToEnglishRoute =
+  TranslateKoreanVoiceMessageToEnglishRouteImport.update({
+    id: '/translate-korean-voice-message-to-english',
+    path: '/translate-korean-voice-message-to-english',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const TranslateThaiVoiceMessageToEnglishRoute =
+  TranslateThaiVoiceMessageToEnglishRouteImport.update({
+    id: '/translate-thai-voice-message-to-english',
+    path: '/translate-thai-voice-message-to-english',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const TranslateIndonesianVoiceMessageToEnglishRoute =
+  TranslateIndonesianVoiceMessageToEnglishRouteImport.update({
+    id: '/translate-indonesian-voice-message-to-english',
+    path: '/translate-indonesian-voice-message-to-english',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const TranslateBengaliVoiceMessageToEnglishRoute =
+  TranslateBengaliVoiceMessageToEnglishRouteImport.update({
+    id: '/translate-bengali-voice-message-to-english',
+    path: '/translate-bengali-voice-message-to-english',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const TranslateTamilVoiceMessageToEnglishRoute =
+  TranslateTamilVoiceMessageToEnglishRouteImport.update({
+    id: '/translate-tamil-voice-message-to-english',
+    path: '/translate-tamil-voice-message-to-english',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const TranslateTeluguVoiceMessageToEnglishRoute =
+  TranslateTeluguVoiceMessageToEnglishRouteImport.update({
+    id: '/translate-telugu-voice-message-to-english',
+    path: '/translate-telugu-voice-message-to-english',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const TranslateMalayalamVoiceMessageToEnglishRoute =
+  TranslateMalayalamVoiceMessageToEnglishRouteImport.update({
+    id: '/translate-malayalam-voice-message-to-english',
+    path: '/translate-malayalam-voice-message-to-english',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const TranslateEnglishVoiceMessageToHindiRoute =
+  TranslateEnglishVoiceMessageToHindiRouteImport.update({
+    id: '/translate-english-voice-message-to-hindi',
+    path: '/translate-english-voice-message-to-hindi',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const TranslateSongSentOnWhatsappRoute =
+  TranslateSongSentOnWhatsappRouteImport.update({
+    id: '/translate-song-sent-on-whatsapp',
+    path: '/translate-song-sent-on-whatsapp',
     getParentRoute: () => rootRouteImport,
   } as any)
 const RomanticMessageTranslatorRoute =
@@ -853,6 +923,16 @@ export interface FileRoutesByFullPath {
   '/replylingo-vs-voiser': typeof ReplylingoVsVoiserRoute
   '/replylingo-vs-voxenti': typeof ReplylingoVsVoxentiRoute
   '/replylingo-vs-whatlingo-vs-transcriber-for-whatsapp': typeof ReplylingoVsWhatlingoVsTranscriberForWhatsappRoute
+  '/translate-japanese-voice-message-to-english': typeof TranslateJapaneseVoiceMessageToEnglishRoute
+  '/translate-korean-voice-message-to-english': typeof TranslateKoreanVoiceMessageToEnglishRoute
+  '/translate-thai-voice-message-to-english': typeof TranslateThaiVoiceMessageToEnglishRoute
+  '/translate-indonesian-voice-message-to-english': typeof TranslateIndonesianVoiceMessageToEnglishRoute
+  '/translate-bengali-voice-message-to-english': typeof TranslateBengaliVoiceMessageToEnglishRoute
+  '/translate-tamil-voice-message-to-english': typeof TranslateTamilVoiceMessageToEnglishRoute
+  '/translate-telugu-voice-message-to-english': typeof TranslateTeluguVoiceMessageToEnglishRoute
+  '/translate-malayalam-voice-message-to-english': typeof TranslateMalayalamVoiceMessageToEnglishRoute
+  '/translate-english-voice-message-to-hindi': typeof TranslateEnglishVoiceMessageToHindiRoute
+  '/translate-song-sent-on-whatsapp': typeof TranslateSongSentOnWhatsappRoute
   '/romantic-message-translator': typeof RomanticMessageTranslatorRoute
   '/save-voice-message-messenger-instagram-telegram': typeof SaveVoiceMessageMessengerInstagramTelegramRoute
   '/save-whatsapp-voice-message': typeof SaveWhatsappVoiceMessageRoute
@@ -973,6 +1053,16 @@ export interface FileRoutesByTo {
   '/replylingo-vs-voiser': typeof ReplylingoVsVoiserRoute
   '/replylingo-vs-voxenti': typeof ReplylingoVsVoxentiRoute
   '/replylingo-vs-whatlingo-vs-transcriber-for-whatsapp': typeof ReplylingoVsWhatlingoVsTranscriberForWhatsappRoute
+  '/translate-japanese-voice-message-to-english': typeof TranslateJapaneseVoiceMessageToEnglishRoute
+  '/translate-korean-voice-message-to-english': typeof TranslateKoreanVoiceMessageToEnglishRoute
+  '/translate-thai-voice-message-to-english': typeof TranslateThaiVoiceMessageToEnglishRoute
+  '/translate-indonesian-voice-message-to-english': typeof TranslateIndonesianVoiceMessageToEnglishRoute
+  '/translate-bengali-voice-message-to-english': typeof TranslateBengaliVoiceMessageToEnglishRoute
+  '/translate-tamil-voice-message-to-english': typeof TranslateTamilVoiceMessageToEnglishRoute
+  '/translate-telugu-voice-message-to-english': typeof TranslateTeluguVoiceMessageToEnglishRoute
+  '/translate-malayalam-voice-message-to-english': typeof TranslateMalayalamVoiceMessageToEnglishRoute
+  '/translate-english-voice-message-to-hindi': typeof TranslateEnglishVoiceMessageToHindiRoute
+  '/translate-song-sent-on-whatsapp': typeof TranslateSongSentOnWhatsappRoute
   '/romantic-message-translator': typeof RomanticMessageTranslatorRoute
   '/save-voice-message-messenger-instagram-telegram': typeof SaveVoiceMessageMessengerInstagramTelegramRoute
   '/save-whatsapp-voice-message': typeof SaveWhatsappVoiceMessageRoute
@@ -1094,6 +1184,16 @@ export interface FileRoutesById {
   '/replylingo-vs-voiser': typeof ReplylingoVsVoiserRoute
   '/replylingo-vs-voxenti': typeof ReplylingoVsVoxentiRoute
   '/replylingo-vs-whatlingo-vs-transcriber-for-whatsapp': typeof ReplylingoVsWhatlingoVsTranscriberForWhatsappRoute
+  '/translate-japanese-voice-message-to-english': typeof TranslateJapaneseVoiceMessageToEnglishRoute
+  '/translate-korean-voice-message-to-english': typeof TranslateKoreanVoiceMessageToEnglishRoute
+  '/translate-thai-voice-message-to-english': typeof TranslateThaiVoiceMessageToEnglishRoute
+  '/translate-indonesian-voice-message-to-english': typeof TranslateIndonesianVoiceMessageToEnglishRoute
+  '/translate-bengali-voice-message-to-english': typeof TranslateBengaliVoiceMessageToEnglishRoute
+  '/translate-tamil-voice-message-to-english': typeof TranslateTamilVoiceMessageToEnglishRoute
+  '/translate-telugu-voice-message-to-english': typeof TranslateTeluguVoiceMessageToEnglishRoute
+  '/translate-malayalam-voice-message-to-english': typeof TranslateMalayalamVoiceMessageToEnglishRoute
+  '/translate-english-voice-message-to-hindi': typeof TranslateEnglishVoiceMessageToHindiRoute
+  '/translate-song-sent-on-whatsapp': typeof TranslateSongSentOnWhatsappRoute
   '/romantic-message-translator': typeof RomanticMessageTranslatorRoute
   '/save-voice-message-messenger-instagram-telegram': typeof SaveVoiceMessageMessengerInstagramTelegramRoute
   '/save-whatsapp-voice-message': typeof SaveWhatsappVoiceMessageRoute
@@ -1216,6 +1316,16 @@ export interface FileRouteTypes {
     | '/replylingo-vs-voiser'
     | '/replylingo-vs-voxenti'
     | '/replylingo-vs-whatlingo-vs-transcriber-for-whatsapp'
+    | '/translate-japanese-voice-message-to-english'
+    | '/translate-korean-voice-message-to-english'
+    | '/translate-thai-voice-message-to-english'
+    | '/translate-indonesian-voice-message-to-english'
+    | '/translate-bengali-voice-message-to-english'
+    | '/translate-tamil-voice-message-to-english'
+    | '/translate-telugu-voice-message-to-english'
+    | '/translate-malayalam-voice-message-to-english'
+    | '/translate-english-voice-message-to-hindi'
+    | '/translate-song-sent-on-whatsapp'
     | '/romantic-message-translator'
     | '/save-voice-message-messenger-instagram-telegram'
     | '/save-whatsapp-voice-message'
@@ -1336,6 +1446,16 @@ export interface FileRouteTypes {
     | '/replylingo-vs-voiser'
     | '/replylingo-vs-voxenti'
     | '/replylingo-vs-whatlingo-vs-transcriber-for-whatsapp'
+    | '/translate-japanese-voice-message-to-english'
+    | '/translate-korean-voice-message-to-english'
+    | '/translate-thai-voice-message-to-english'
+    | '/translate-indonesian-voice-message-to-english'
+    | '/translate-bengali-voice-message-to-english'
+    | '/translate-tamil-voice-message-to-english'
+    | '/translate-telugu-voice-message-to-english'
+    | '/translate-malayalam-voice-message-to-english'
+    | '/translate-english-voice-message-to-hindi'
+    | '/translate-song-sent-on-whatsapp'
     | '/romantic-message-translator'
     | '/save-voice-message-messenger-instagram-telegram'
     | '/save-whatsapp-voice-message'
@@ -1456,6 +1576,16 @@ export interface FileRouteTypes {
     | '/replylingo-vs-voiser'
     | '/replylingo-vs-voxenti'
     | '/replylingo-vs-whatlingo-vs-transcriber-for-whatsapp'
+    | '/translate-japanese-voice-message-to-english'
+    | '/translate-korean-voice-message-to-english'
+    | '/translate-thai-voice-message-to-english'
+    | '/translate-indonesian-voice-message-to-english'
+    | '/translate-bengali-voice-message-to-english'
+    | '/translate-tamil-voice-message-to-english'
+    | '/translate-telugu-voice-message-to-english'
+    | '/translate-malayalam-voice-message-to-english'
+    | '/translate-english-voice-message-to-hindi'
+    | '/translate-song-sent-on-whatsapp'
     | '/romantic-message-translator'
     | '/save-voice-message-messenger-instagram-telegram'
     | '/save-whatsapp-voice-message'
@@ -1577,6 +1707,16 @@ export interface RootRouteChildren {
   ReplylingoVsVoiserRoute: typeof ReplylingoVsVoiserRoute
   ReplylingoVsVoxentiRoute: typeof ReplylingoVsVoxentiRoute
   ReplylingoVsWhatlingoVsTranscriberForWhatsappRoute: typeof ReplylingoVsWhatlingoVsTranscriberForWhatsappRoute
+  TranslateJapaneseVoiceMessageToEnglishRoute: typeof TranslateJapaneseVoiceMessageToEnglishRoute
+  TranslateKoreanVoiceMessageToEnglishRoute: typeof TranslateKoreanVoiceMessageToEnglishRoute
+  TranslateThaiVoiceMessageToEnglishRoute: typeof TranslateThaiVoiceMessageToEnglishRoute
+  TranslateIndonesianVoiceMessageToEnglishRoute: typeof TranslateIndonesianVoiceMessageToEnglishRoute
+  TranslateBengaliVoiceMessageToEnglishRoute: typeof TranslateBengaliVoiceMessageToEnglishRoute
+  TranslateTamilVoiceMessageToEnglishRoute: typeof TranslateTamilVoiceMessageToEnglishRoute
+  TranslateTeluguVoiceMessageToEnglishRoute: typeof TranslateTeluguVoiceMessageToEnglishRoute
+  TranslateMalayalamVoiceMessageToEnglishRoute: typeof TranslateMalayalamVoiceMessageToEnglishRoute
+  TranslateEnglishVoiceMessageToHindiRoute: typeof TranslateEnglishVoiceMessageToHindiRoute
+  TranslateSongSentOnWhatsappRoute: typeof TranslateSongSentOnWhatsappRoute
   RomanticMessageTranslatorRoute: typeof RomanticMessageTranslatorRoute
   SaveVoiceMessageMessengerInstagramTelegramRoute: typeof SaveVoiceMessageMessengerInstagramTelegramRoute
   SaveWhatsappVoiceMessageRoute: typeof SaveWhatsappVoiceMessageRoute
@@ -1961,6 +2101,76 @@ declare module '@tanstack/react-router' {
       path: '/replylingo-vs-whatlingo-vs-transcriber-for-whatsapp'
       fullPath: '/replylingo-vs-whatlingo-vs-transcriber-for-whatsapp'
       preLoaderRoute: typeof ReplylingoVsWhatlingoVsTranscriberForWhatsappRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/translate-japanese-voice-message-to-english': {
+      id: '/translate-japanese-voice-message-to-english'
+      path: '/translate-japanese-voice-message-to-english'
+      fullPath: '/translate-japanese-voice-message-to-english'
+      preLoaderRoute: typeof TranslateJapaneseVoiceMessageToEnglishRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/translate-korean-voice-message-to-english': {
+      id: '/translate-korean-voice-message-to-english'
+      path: '/translate-korean-voice-message-to-english'
+      fullPath: '/translate-korean-voice-message-to-english'
+      preLoaderRoute: typeof TranslateKoreanVoiceMessageToEnglishRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/translate-thai-voice-message-to-english': {
+      id: '/translate-thai-voice-message-to-english'
+      path: '/translate-thai-voice-message-to-english'
+      fullPath: '/translate-thai-voice-message-to-english'
+      preLoaderRoute: typeof TranslateThaiVoiceMessageToEnglishRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/translate-indonesian-voice-message-to-english': {
+      id: '/translate-indonesian-voice-message-to-english'
+      path: '/translate-indonesian-voice-message-to-english'
+      fullPath: '/translate-indonesian-voice-message-to-english'
+      preLoaderRoute: typeof TranslateIndonesianVoiceMessageToEnglishRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/translate-bengali-voice-message-to-english': {
+      id: '/translate-bengali-voice-message-to-english'
+      path: '/translate-bengali-voice-message-to-english'
+      fullPath: '/translate-bengali-voice-message-to-english'
+      preLoaderRoute: typeof TranslateBengaliVoiceMessageToEnglishRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/translate-tamil-voice-message-to-english': {
+      id: '/translate-tamil-voice-message-to-english'
+      path: '/translate-tamil-voice-message-to-english'
+      fullPath: '/translate-tamil-voice-message-to-english'
+      preLoaderRoute: typeof TranslateTamilVoiceMessageToEnglishRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/translate-telugu-voice-message-to-english': {
+      id: '/translate-telugu-voice-message-to-english'
+      path: '/translate-telugu-voice-message-to-english'
+      fullPath: '/translate-telugu-voice-message-to-english'
+      preLoaderRoute: typeof TranslateTeluguVoiceMessageToEnglishRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/translate-malayalam-voice-message-to-english': {
+      id: '/translate-malayalam-voice-message-to-english'
+      path: '/translate-malayalam-voice-message-to-english'
+      fullPath: '/translate-malayalam-voice-message-to-english'
+      preLoaderRoute: typeof TranslateMalayalamVoiceMessageToEnglishRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/translate-english-voice-message-to-hindi': {
+      id: '/translate-english-voice-message-to-hindi'
+      path: '/translate-english-voice-message-to-hindi'
+      fullPath: '/translate-english-voice-message-to-hindi'
+      preLoaderRoute: typeof TranslateEnglishVoiceMessageToHindiRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/translate-song-sent-on-whatsapp': {
+      id: '/translate-song-sent-on-whatsapp'
+      path: '/translate-song-sent-on-whatsapp'
+      fullPath: '/translate-song-sent-on-whatsapp'
+      preLoaderRoute: typeof TranslateSongSentOnWhatsappRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/romantic-message-translator': {
@@ -2548,6 +2758,16 @@ const rootRouteChildren: RootRouteChildren = {
   ReplylingoVsVoxentiRoute: ReplylingoVsVoxentiRoute,
   ReplylingoVsWhatlingoVsTranscriberForWhatsappRoute:
     ReplylingoVsWhatlingoVsTranscriberForWhatsappRoute,
+  TranslateJapaneseVoiceMessageToEnglishRoute: TranslateJapaneseVoiceMessageToEnglishRoute,
+  TranslateKoreanVoiceMessageToEnglishRoute: TranslateKoreanVoiceMessageToEnglishRoute,
+  TranslateThaiVoiceMessageToEnglishRoute: TranslateThaiVoiceMessageToEnglishRoute,
+  TranslateIndonesianVoiceMessageToEnglishRoute: TranslateIndonesianVoiceMessageToEnglishRoute,
+  TranslateBengaliVoiceMessageToEnglishRoute: TranslateBengaliVoiceMessageToEnglishRoute,
+  TranslateTamilVoiceMessageToEnglishRoute: TranslateTamilVoiceMessageToEnglishRoute,
+  TranslateTeluguVoiceMessageToEnglishRoute: TranslateTeluguVoiceMessageToEnglishRoute,
+  TranslateMalayalamVoiceMessageToEnglishRoute: TranslateMalayalamVoiceMessageToEnglishRoute,
+  TranslateEnglishVoiceMessageToHindiRoute: TranslateEnglishVoiceMessageToHindiRoute,
+  TranslateSongSentOnWhatsappRoute: TranslateSongSentOnWhatsappRoute,
   RomanticMessageTranslatorRoute: RomanticMessageTranslatorRoute,
   SaveVoiceMessageMessengerInstagramTelegramRoute:
     SaveVoiceMessageMessengerInstagramTelegramRoute,
