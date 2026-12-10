@@ -319,9 +319,9 @@ export const frB11: LocalizedPage[] = [
     {
       slug: "traducteur-vocal-anglais-francais",
       navLabel: "Traducteur vocal anglais-français",
-      title: "Traduction anglais français vocale : traduire un vocal",
+      title: "Traducteur vocal anglais-français : traduire un vocal",
       description:
-        "Traduire un vocal anglais en français (ou l'inverse) : lisez et écoutez la traduction, puis répondez à la voix dans l'autre langue. Gratuit pour commencer.",
+        "Traducteur vocal anglais-français dans les deux sens : comprenez un vocal anglais ou français, puis répondez à la voix dans l'autre langue. Gratuit.",
       h1: "Traducteur vocal anglais-français : traduire et répondre à un message vocal",
       subtitle:
         "Un vocal en anglais à comprendre en français, ou un vocal en français à faire comprendre en anglais : dans les deux sens, avec une réponse à la voix. Voici comment faire et ce que l'outil ne fait pas.",
