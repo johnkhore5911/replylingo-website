@@ -43,7 +43,7 @@ type Page = {
 
 const COMPARE_NOTE = "Based on each tool's own pages, checked 13 December 2026.";
 
-function page30(p: Page): GuideConfig {
+export function page30(p: Page): GuideConfig {
   return {
     path: p.path,
     title: p.title,
@@ -83,7 +83,7 @@ function page30(p: Page): GuideConfig {
   };
 }
 
-const shareSteps = (from: string, to: string, apps: string) => [
+export const shareSteps = (from: string, to: string, apps: string) => [
   "Install ReplyLingo from the App Store or Google Play and continue as a guest.",
   `In ${apps}, press and hold the ${from} voice message and tap Share (on iPhone in WhatsApp: Forward, then Share).`,
   "Choose ReplyLingo in the share sheet. It detects the language by itself.",
@@ -91,7 +91,7 @@ const shareSteps = (from: string, to: string, apps: string) => [
   `Record your answer in ${to}, preview it, and share the translated ${from} voice message back to the chat.`,
 ];
 
-const sendSteps = (from: string, to: string) => [
+export const sendSteps = (from: string, to: string) => [
   "Install ReplyLingo from the App Store or Google Play and continue as a guest.",
   `Open a translation and record what you want to say in ${from}.`,
   `Choose ${to} as the language to reply in.`,
@@ -99,7 +99,7 @@ const sendSteps = (from: string, to: string) => [
   `Share the ${to} voice message to WhatsApp, Telegram, Messenger or any chat.`,
 ];
 
-const compareTable = (from: string, to: string): Section => ({
+export const compareTable = (from: string, to: string): Section => ({
   title: `${from} to ${to} voice translators compared`,
   paragraphs: [COMPARE_NOTE],
   table: {
@@ -114,12 +114,12 @@ const compareTable = (from: string, to: string): Section => ({
   },
 });
 
-const ownVoiceFaq = (lang: string): Faq => ({
+export const ownVoiceFaq = (lang: string): Faq => ({
   q: `Will the ${lang} voice message sound like my own voice?`,
   a: `No. ReplyLingo speaks your message in ${lang} with a natural synthetic voice, not a clone of your voice. You hear the preview before you send it.`,
 });
 
-const notLiveFaq: Faq = {
+export const notLiveFaq: Faq = {
   q: "Does it work for live phone calls?",
   a: "No. ReplyLingo translates voice messages and recordings, not live calls. For a live face-to-face conversation, use a conversation mode such as Google Translate's.",
 };
@@ -207,7 +207,7 @@ type ToEnglish = {
   related: Rel[];
 };
 
-function voiceToEnglish(l: ToEnglish): GuideConfig {
+export function voiceToEnglish(l: ToEnglish): GuideConfig {
   return page30({
     path: `/${l.slug}-to-english-voice-translator`,
     title: `${l.name} to English Voice Translator for Voice Messages`,
@@ -401,7 +401,7 @@ type Pair = {
   related: Rel[];
 };
 
-function pairPage(p: Pair): GuideConfig {
+export function pairPage(p: Pair): GuideConfig {
   const slug = `${p.from.toLowerCase()}-to-${p.to.toLowerCase()}-voice-translator`;
   return page30({
     path: `/${slug}`,

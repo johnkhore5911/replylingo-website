@@ -11,6 +11,8 @@
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as AppToTranscribeAndTranslateVoiceMessagesRouteImport } from './routes/app-to-transcribe-and-translate-voice-messages'
+import { Route as ArabicToEnglishVoiceTranslatorRouteImport } from './routes/arabic-to-english-voice-translator'
+import { Route as ArabicToFrenchVoiceTranslatorRouteImport } from './routes/arabic-to-french-voice-translator'
 import { Route as AreVoiceMessageTranslatorAppsSafeRouteImport } from './routes/are-voice-message-translator-apps-safe'
 import { Route as BestAndroidAppToTranslateWhatsappAudioRouteImport } from './routes/best-android-app-to-translate-whatsapp-audio'
 import { Route as BestAppToTranscribeWhatsappVoiceMessagesRouteImport } from './routes/best-app-to-transcribe-whatsapp-voice-messages'
@@ -26,9 +28,14 @@ import { Route as BestWhatsappVoiceMessageTranslatorRouteImport } from './routes
 import { Route as CanChatgptTranslateVoiceMessagesRouteImport } from './routes/can-chatgpt-translate-voice-messages'
 import { Route as CanGeminiTranslateVoiceMessagesRouteImport } from './routes/can-gemini-translate-voice-messages'
 import { Route as CanWhatsappTranslateVoiceMessagesRouteImport } from './routes/can-whatsapp-translate-voice-messages'
+import { Route as ChineseToEnglishVoiceTranslatorRouteImport } from './routes/chinese-to-english-voice-translator'
 import { Route as DeleteAccountRouteImport } from './routes/delete-account'
+import { Route as EnglishToArabicVoiceTranslatorRouteImport } from './routes/english-to-arabic-voice-translator'
 import { Route as EnglishToFrenchVoiceTranslatorRouteImport } from './routes/english-to-french-voice-translator'
+import { Route as EnglishToGermanVoiceTranslatorRouteImport } from './routes/english-to-german-voice-translator'
 import { Route as EnglishToItalianVoiceTranslatorRouteImport } from './routes/english-to-italian-voice-translator'
+import { Route as EnglishToPortugueseVoiceTranslatorRouteImport } from './routes/english-to-portuguese-voice-translator'
+import { Route as EnglishToRussianVoiceTranslatorRouteImport } from './routes/english-to-russian-voice-translator'
 import { Route as EnglishToSpanishVoiceTranslatorRouteImport } from './routes/english-to-spanish-voice-translator'
 import { Route as FaqRouteImport } from './routes/faq'
 import { Route as FreeAppToTranslateVoiceNotesRouteImport } from './routes/free-app-to-translate-voice-notes'
@@ -40,11 +47,13 @@ import { Route as GermanToRussianVoiceTranslatorRouteImport } from './routes/ger
 import { Route as GoogleTranslateVsReplylingoVoiceMessagesRouteImport } from './routes/google-translate-vs-replylingo-voice-messages'
 import { Route as GuidesRouteImport } from './routes/guides'
 import { Route as HearHowYourMessageSoundsBeforeSendingRouteImport } from './routes/hear-how-your-message-sounds-before-sending'
+import { Route as HindiToEnglishVoiceTranslatorRouteImport } from './routes/hindi-to-english-voice-translator'
 import { Route as HowAccurateIsVoiceMessageTranslationRouteImport } from './routes/how-accurate-is-voice-message-translation'
 import { Route as HowToTranslateAVoiceMessageRouteImport } from './routes/how-to-translate-a-voice-message'
 import { Route as IdentifyLanguageOfAVoiceMessageRouteImport } from './routes/identify-language-of-a-voice-message'
 import { Route as LanguagesRouteImport } from './routes/languages'
 import { Route as MultilingualVoicemailGreetingRouteImport } from './routes/multilingual-voicemail-greeting'
+import { Route as PortugueseToEnglishVoiceTranslatorRouteImport } from './routes/portuguese-to-english-voice-translator'
 import { Route as PortugueseToSpanishVoiceTranslatorRouteImport } from './routes/portuguese-to-spanish-voice-translator'
 import { Route as PricingRouteImport } from './routes/pricing'
 import { Route as PrivacyRouteImport } from './routes/privacy'
@@ -131,6 +140,7 @@ import { Route as TranslateWhatsappVoiceMessageRouteImport } from './routes/tran
 import { Route as TranslateWhatsappVoiceMessageAndroidRouteImport } from './routes/translate-whatsapp-voice-message-android'
 import { Route as TranslateWhatsappVoiceMessageToEnglishRouteImport } from './routes/translate-whatsapp-voice-message-to-english'
 import { Route as TranslatorForLongDistanceRelationshipRouteImport } from './routes/translator-for-long-distance-relationship'
+import { Route as TurkishToEnglishVoiceTranslatorRouteImport } from './routes/turkish-to-english-voice-translator'
 import { Route as UnderstandVoiceMessageInAnotherLanguageRouteImport } from './routes/understand-voice-message-in-another-language'
 import { Route as UrduToEnglishVoiceTranslatorRouteImport } from './routes/urdu-to-english-voice-translator'
 import { Route as VoiceMessageTranslatorAppIphoneAndroidRouteImport } from './routes/voice-message-translator-app-iphone-android'
@@ -162,6 +172,18 @@ const AppToTranscribeAndTranslateVoiceMessagesRoute =
   AppToTranscribeAndTranslateVoiceMessagesRouteImport.update({
     id: '/app-to-transcribe-and-translate-voice-messages',
     path: '/app-to-transcribe-and-translate-voice-messages',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ArabicToEnglishVoiceTranslatorRoute =
+  ArabicToEnglishVoiceTranslatorRouteImport.update({
+    id: '/arabic-to-english-voice-translator',
+    path: '/arabic-to-english-voice-translator',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ArabicToFrenchVoiceTranslatorRoute =
+  ArabicToFrenchVoiceTranslatorRouteImport.update({
+    id: '/arabic-to-french-voice-translator',
+    path: '/arabic-to-french-voice-translator',
     getParentRoute: () => rootRouteImport,
   } as any)
 const AreVoiceMessageTranslatorAppsSafeRoute =
@@ -254,21 +276,51 @@ const CanWhatsappTranslateVoiceMessagesRoute =
     path: '/can-whatsapp-translate-voice-messages',
     getParentRoute: () => rootRouteImport,
   } as any)
+const ChineseToEnglishVoiceTranslatorRoute =
+  ChineseToEnglishVoiceTranslatorRouteImport.update({
+    id: '/chinese-to-english-voice-translator',
+    path: '/chinese-to-english-voice-translator',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const DeleteAccountRoute = DeleteAccountRouteImport.update({
   id: '/delete-account',
   path: '/delete-account',
   getParentRoute: () => rootRouteImport,
 } as any)
+const EnglishToArabicVoiceTranslatorRoute =
+  EnglishToArabicVoiceTranslatorRouteImport.update({
+    id: '/english-to-arabic-voice-translator',
+    path: '/english-to-arabic-voice-translator',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const EnglishToFrenchVoiceTranslatorRoute =
   EnglishToFrenchVoiceTranslatorRouteImport.update({
     id: '/english-to-french-voice-translator',
     path: '/english-to-french-voice-translator',
     getParentRoute: () => rootRouteImport,
   } as any)
+const EnglishToGermanVoiceTranslatorRoute =
+  EnglishToGermanVoiceTranslatorRouteImport.update({
+    id: '/english-to-german-voice-translator',
+    path: '/english-to-german-voice-translator',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const EnglishToItalianVoiceTranslatorRoute =
   EnglishToItalianVoiceTranslatorRouteImport.update({
     id: '/english-to-italian-voice-translator',
     path: '/english-to-italian-voice-translator',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const EnglishToPortugueseVoiceTranslatorRoute =
+  EnglishToPortugueseVoiceTranslatorRouteImport.update({
+    id: '/english-to-portuguese-voice-translator',
+    path: '/english-to-portuguese-voice-translator',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const EnglishToRussianVoiceTranslatorRoute =
+  EnglishToRussianVoiceTranslatorRouteImport.update({
+    id: '/english-to-russian-voice-translator',
+    path: '/english-to-russian-voice-translator',
     getParentRoute: () => rootRouteImport,
   } as any)
 const EnglishToSpanishVoiceTranslatorRoute =
@@ -335,6 +387,12 @@ const HearHowYourMessageSoundsBeforeSendingRoute =
     path: '/hear-how-your-message-sounds-before-sending',
     getParentRoute: () => rootRouteImport,
   } as any)
+const HindiToEnglishVoiceTranslatorRoute =
+  HindiToEnglishVoiceTranslatorRouteImport.update({
+    id: '/hindi-to-english-voice-translator',
+    path: '/hindi-to-english-voice-translator',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const HowAccurateIsVoiceMessageTranslationRoute =
   HowAccurateIsVoiceMessageTranslationRouteImport.update({
     id: '/how-accurate-is-voice-message-translation',
@@ -362,6 +420,12 @@ const MultilingualVoicemailGreetingRoute =
   MultilingualVoicemailGreetingRouteImport.update({
     id: '/multilingual-voicemail-greeting',
     path: '/multilingual-voicemail-greeting',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const PortugueseToEnglishVoiceTranslatorRoute =
+  PortugueseToEnglishVoiceTranslatorRouteImport.update({
+    id: '/portuguese-to-english-voice-translator',
+    path: '/portuguese-to-english-voice-translator',
     getParentRoute: () => rootRouteImport,
   } as any)
 const PortugueseToSpanishVoiceTranslatorRoute =
@@ -865,6 +929,12 @@ const TranslatorForLongDistanceRelationshipRoute =
     path: '/translator-for-long-distance-relationship',
     getParentRoute: () => rootRouteImport,
   } as any)
+const TurkishToEnglishVoiceTranslatorRoute =
+  TurkishToEnglishVoiceTranslatorRouteImport.update({
+    id: '/turkish-to-english-voice-translator',
+    path: '/turkish-to-english-voice-translator',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const UnderstandVoiceMessageInAnotherLanguageRoute =
   UnderstandVoiceMessageInAnotherLanguageRouteImport.update({
     id: '/understand-voice-message-in-another-language',
@@ -986,6 +1056,8 @@ const AdminSupportRoute = AdminSupportRouteImport.update({
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/app-to-transcribe-and-translate-voice-messages': typeof AppToTranscribeAndTranslateVoiceMessagesRoute
+  '/arabic-to-english-voice-translator': typeof ArabicToEnglishVoiceTranslatorRoute
+  '/arabic-to-french-voice-translator': typeof ArabicToFrenchVoiceTranslatorRoute
   '/are-voice-message-translator-apps-safe': typeof AreVoiceMessageTranslatorAppsSafeRoute
   '/best-android-app-to-translate-whatsapp-audio': typeof BestAndroidAppToTranslateWhatsappAudioRoute
   '/best-app-to-transcribe-whatsapp-voice-messages': typeof BestAppToTranscribeWhatsappVoiceMessagesRoute
@@ -1001,9 +1073,14 @@ export interface FileRoutesByFullPath {
   '/can-chatgpt-translate-voice-messages': typeof CanChatgptTranslateVoiceMessagesRoute
   '/can-gemini-translate-voice-messages': typeof CanGeminiTranslateVoiceMessagesRoute
   '/can-whatsapp-translate-voice-messages': typeof CanWhatsappTranslateVoiceMessagesRoute
+  '/chinese-to-english-voice-translator': typeof ChineseToEnglishVoiceTranslatorRoute
   '/delete-account': typeof DeleteAccountRoute
+  '/english-to-arabic-voice-translator': typeof EnglishToArabicVoiceTranslatorRoute
   '/english-to-french-voice-translator': typeof EnglishToFrenchVoiceTranslatorRoute
+  '/english-to-german-voice-translator': typeof EnglishToGermanVoiceTranslatorRoute
   '/english-to-italian-voice-translator': typeof EnglishToItalianVoiceTranslatorRoute
+  '/english-to-portuguese-voice-translator': typeof EnglishToPortugueseVoiceTranslatorRoute
+  '/english-to-russian-voice-translator': typeof EnglishToRussianVoiceTranslatorRoute
   '/english-to-spanish-voice-translator': typeof EnglishToSpanishVoiceTranslatorRoute
   '/faq': typeof FaqRoute
   '/free-app-to-translate-voice-notes': typeof FreeAppToTranslateVoiceNotesRoute
@@ -1015,11 +1092,13 @@ export interface FileRoutesByFullPath {
   '/google-translate-vs-replylingo-voice-messages': typeof GoogleTranslateVsReplylingoVoiceMessagesRoute
   '/guides': typeof GuidesRoute
   '/hear-how-your-message-sounds-before-sending': typeof HearHowYourMessageSoundsBeforeSendingRoute
+  '/hindi-to-english-voice-translator': typeof HindiToEnglishVoiceTranslatorRoute
   '/how-accurate-is-voice-message-translation': typeof HowAccurateIsVoiceMessageTranslationRoute
   '/how-to-translate-a-voice-message': typeof HowToTranslateAVoiceMessageRoute
   '/identify-language-of-a-voice-message': typeof IdentifyLanguageOfAVoiceMessageRoute
   '/languages': typeof LanguagesRoute
   '/multilingual-voicemail-greeting': typeof MultilingualVoicemailGreetingRoute
+  '/portuguese-to-english-voice-translator': typeof PortugueseToEnglishVoiceTranslatorRoute
   '/portuguese-to-spanish-voice-translator': typeof PortugueseToSpanishVoiceTranslatorRoute
   '/pricing': typeof PricingRoute
   '/privacy': typeof PrivacyRoute
@@ -1106,6 +1185,7 @@ export interface FileRoutesByFullPath {
   '/translate-whatsapp-voice-message-android': typeof TranslateWhatsappVoiceMessageAndroidRoute
   '/translate-whatsapp-voice-message-to-english': typeof TranslateWhatsappVoiceMessageToEnglishRoute
   '/translator-for-long-distance-relationship': typeof TranslatorForLongDistanceRelationshipRoute
+  '/turkish-to-english-voice-translator': typeof TurkishToEnglishVoiceTranslatorRoute
   '/understand-voice-message-in-another-language': typeof UnderstandVoiceMessageInAnotherLanguageRoute
   '/urdu-to-english-voice-translator': typeof UrduToEnglishVoiceTranslatorRoute
   '/voice-message-translator-app-iphone-android': typeof VoiceMessageTranslatorAppIphoneAndroidRoute
@@ -1131,6 +1211,8 @@ export interface FileRoutesByFullPath {
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/app-to-transcribe-and-translate-voice-messages': typeof AppToTranscribeAndTranslateVoiceMessagesRoute
+  '/arabic-to-english-voice-translator': typeof ArabicToEnglishVoiceTranslatorRoute
+  '/arabic-to-french-voice-translator': typeof ArabicToFrenchVoiceTranslatorRoute
   '/are-voice-message-translator-apps-safe': typeof AreVoiceMessageTranslatorAppsSafeRoute
   '/best-android-app-to-translate-whatsapp-audio': typeof BestAndroidAppToTranslateWhatsappAudioRoute
   '/best-app-to-transcribe-whatsapp-voice-messages': typeof BestAppToTranscribeWhatsappVoiceMessagesRoute
@@ -1146,9 +1228,14 @@ export interface FileRoutesByTo {
   '/can-chatgpt-translate-voice-messages': typeof CanChatgptTranslateVoiceMessagesRoute
   '/can-gemini-translate-voice-messages': typeof CanGeminiTranslateVoiceMessagesRoute
   '/can-whatsapp-translate-voice-messages': typeof CanWhatsappTranslateVoiceMessagesRoute
+  '/chinese-to-english-voice-translator': typeof ChineseToEnglishVoiceTranslatorRoute
   '/delete-account': typeof DeleteAccountRoute
+  '/english-to-arabic-voice-translator': typeof EnglishToArabicVoiceTranslatorRoute
   '/english-to-french-voice-translator': typeof EnglishToFrenchVoiceTranslatorRoute
+  '/english-to-german-voice-translator': typeof EnglishToGermanVoiceTranslatorRoute
   '/english-to-italian-voice-translator': typeof EnglishToItalianVoiceTranslatorRoute
+  '/english-to-portuguese-voice-translator': typeof EnglishToPortugueseVoiceTranslatorRoute
+  '/english-to-russian-voice-translator': typeof EnglishToRussianVoiceTranslatorRoute
   '/english-to-spanish-voice-translator': typeof EnglishToSpanishVoiceTranslatorRoute
   '/faq': typeof FaqRoute
   '/free-app-to-translate-voice-notes': typeof FreeAppToTranslateVoiceNotesRoute
@@ -1160,11 +1247,13 @@ export interface FileRoutesByTo {
   '/google-translate-vs-replylingo-voice-messages': typeof GoogleTranslateVsReplylingoVoiceMessagesRoute
   '/guides': typeof GuidesRoute
   '/hear-how-your-message-sounds-before-sending': typeof HearHowYourMessageSoundsBeforeSendingRoute
+  '/hindi-to-english-voice-translator': typeof HindiToEnglishVoiceTranslatorRoute
   '/how-accurate-is-voice-message-translation': typeof HowAccurateIsVoiceMessageTranslationRoute
   '/how-to-translate-a-voice-message': typeof HowToTranslateAVoiceMessageRoute
   '/identify-language-of-a-voice-message': typeof IdentifyLanguageOfAVoiceMessageRoute
   '/languages': typeof LanguagesRoute
   '/multilingual-voicemail-greeting': typeof MultilingualVoicemailGreetingRoute
+  '/portuguese-to-english-voice-translator': typeof PortugueseToEnglishVoiceTranslatorRoute
   '/portuguese-to-spanish-voice-translator': typeof PortugueseToSpanishVoiceTranslatorRoute
   '/pricing': typeof PricingRoute
   '/privacy': typeof PrivacyRoute
@@ -1251,6 +1340,7 @@ export interface FileRoutesByTo {
   '/translate-whatsapp-voice-message-android': typeof TranslateWhatsappVoiceMessageAndroidRoute
   '/translate-whatsapp-voice-message-to-english': typeof TranslateWhatsappVoiceMessageToEnglishRoute
   '/translator-for-long-distance-relationship': typeof TranslatorForLongDistanceRelationshipRoute
+  '/turkish-to-english-voice-translator': typeof TurkishToEnglishVoiceTranslatorRoute
   '/understand-voice-message-in-another-language': typeof UnderstandVoiceMessageInAnotherLanguageRoute
   '/urdu-to-english-voice-translator': typeof UrduToEnglishVoiceTranslatorRoute
   '/voice-message-translator-app-iphone-android': typeof VoiceMessageTranslatorAppIphoneAndroidRoute
@@ -1277,6 +1367,8 @@ export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
   '/app-to-transcribe-and-translate-voice-messages': typeof AppToTranscribeAndTranslateVoiceMessagesRoute
+  '/arabic-to-english-voice-translator': typeof ArabicToEnglishVoiceTranslatorRoute
+  '/arabic-to-french-voice-translator': typeof ArabicToFrenchVoiceTranslatorRoute
   '/are-voice-message-translator-apps-safe': typeof AreVoiceMessageTranslatorAppsSafeRoute
   '/best-android-app-to-translate-whatsapp-audio': typeof BestAndroidAppToTranslateWhatsappAudioRoute
   '/best-app-to-transcribe-whatsapp-voice-messages': typeof BestAppToTranscribeWhatsappVoiceMessagesRoute
@@ -1292,9 +1384,14 @@ export interface FileRoutesById {
   '/can-chatgpt-translate-voice-messages': typeof CanChatgptTranslateVoiceMessagesRoute
   '/can-gemini-translate-voice-messages': typeof CanGeminiTranslateVoiceMessagesRoute
   '/can-whatsapp-translate-voice-messages': typeof CanWhatsappTranslateVoiceMessagesRoute
+  '/chinese-to-english-voice-translator': typeof ChineseToEnglishVoiceTranslatorRoute
   '/delete-account': typeof DeleteAccountRoute
+  '/english-to-arabic-voice-translator': typeof EnglishToArabicVoiceTranslatorRoute
   '/english-to-french-voice-translator': typeof EnglishToFrenchVoiceTranslatorRoute
+  '/english-to-german-voice-translator': typeof EnglishToGermanVoiceTranslatorRoute
   '/english-to-italian-voice-translator': typeof EnglishToItalianVoiceTranslatorRoute
+  '/english-to-portuguese-voice-translator': typeof EnglishToPortugueseVoiceTranslatorRoute
+  '/english-to-russian-voice-translator': typeof EnglishToRussianVoiceTranslatorRoute
   '/english-to-spanish-voice-translator': typeof EnglishToSpanishVoiceTranslatorRoute
   '/faq': typeof FaqRoute
   '/free-app-to-translate-voice-notes': typeof FreeAppToTranslateVoiceNotesRoute
@@ -1306,11 +1403,13 @@ export interface FileRoutesById {
   '/google-translate-vs-replylingo-voice-messages': typeof GoogleTranslateVsReplylingoVoiceMessagesRoute
   '/guides': typeof GuidesRoute
   '/hear-how-your-message-sounds-before-sending': typeof HearHowYourMessageSoundsBeforeSendingRoute
+  '/hindi-to-english-voice-translator': typeof HindiToEnglishVoiceTranslatorRoute
   '/how-accurate-is-voice-message-translation': typeof HowAccurateIsVoiceMessageTranslationRoute
   '/how-to-translate-a-voice-message': typeof HowToTranslateAVoiceMessageRoute
   '/identify-language-of-a-voice-message': typeof IdentifyLanguageOfAVoiceMessageRoute
   '/languages': typeof LanguagesRoute
   '/multilingual-voicemail-greeting': typeof MultilingualVoicemailGreetingRoute
+  '/portuguese-to-english-voice-translator': typeof PortugueseToEnglishVoiceTranslatorRoute
   '/portuguese-to-spanish-voice-translator': typeof PortugueseToSpanishVoiceTranslatorRoute
   '/pricing': typeof PricingRoute
   '/privacy': typeof PrivacyRoute
@@ -1397,6 +1496,7 @@ export interface FileRoutesById {
   '/translate-whatsapp-voice-message-android': typeof TranslateWhatsappVoiceMessageAndroidRoute
   '/translate-whatsapp-voice-message-to-english': typeof TranslateWhatsappVoiceMessageToEnglishRoute
   '/translator-for-long-distance-relationship': typeof TranslatorForLongDistanceRelationshipRoute
+  '/turkish-to-english-voice-translator': typeof TurkishToEnglishVoiceTranslatorRoute
   '/understand-voice-message-in-another-language': typeof UnderstandVoiceMessageInAnotherLanguageRoute
   '/urdu-to-english-voice-translator': typeof UrduToEnglishVoiceTranslatorRoute
   '/voice-message-translator-app-iphone-android': typeof VoiceMessageTranslatorAppIphoneAndroidRoute
@@ -1424,6 +1524,8 @@ export interface FileRouteTypes {
   fullPaths:
     | '/'
     | '/app-to-transcribe-and-translate-voice-messages'
+    | '/arabic-to-english-voice-translator'
+    | '/arabic-to-french-voice-translator'
     | '/are-voice-message-translator-apps-safe'
     | '/best-android-app-to-translate-whatsapp-audio'
     | '/best-app-to-transcribe-whatsapp-voice-messages'
@@ -1439,9 +1541,14 @@ export interface FileRouteTypes {
     | '/can-chatgpt-translate-voice-messages'
     | '/can-gemini-translate-voice-messages'
     | '/can-whatsapp-translate-voice-messages'
+    | '/chinese-to-english-voice-translator'
     | '/delete-account'
+    | '/english-to-arabic-voice-translator'
     | '/english-to-french-voice-translator'
+    | '/english-to-german-voice-translator'
     | '/english-to-italian-voice-translator'
+    | '/english-to-portuguese-voice-translator'
+    | '/english-to-russian-voice-translator'
     | '/english-to-spanish-voice-translator'
     | '/faq'
     | '/free-app-to-translate-voice-notes'
@@ -1453,11 +1560,13 @@ export interface FileRouteTypes {
     | '/google-translate-vs-replylingo-voice-messages'
     | '/guides'
     | '/hear-how-your-message-sounds-before-sending'
+    | '/hindi-to-english-voice-translator'
     | '/how-accurate-is-voice-message-translation'
     | '/how-to-translate-a-voice-message'
     | '/identify-language-of-a-voice-message'
     | '/languages'
     | '/multilingual-voicemail-greeting'
+    | '/portuguese-to-english-voice-translator'
     | '/portuguese-to-spanish-voice-translator'
     | '/pricing'
     | '/privacy'
@@ -1544,6 +1653,7 @@ export interface FileRouteTypes {
     | '/translate-whatsapp-voice-message-android'
     | '/translate-whatsapp-voice-message-to-english'
     | '/translator-for-long-distance-relationship'
+    | '/turkish-to-english-voice-translator'
     | '/understand-voice-message-in-another-language'
     | '/urdu-to-english-voice-translator'
     | '/voice-message-translator-app-iphone-android'
@@ -1569,6 +1679,8 @@ export interface FileRouteTypes {
   to:
     | '/'
     | '/app-to-transcribe-and-translate-voice-messages'
+    | '/arabic-to-english-voice-translator'
+    | '/arabic-to-french-voice-translator'
     | '/are-voice-message-translator-apps-safe'
     | '/best-android-app-to-translate-whatsapp-audio'
     | '/best-app-to-transcribe-whatsapp-voice-messages'
@@ -1584,9 +1696,14 @@ export interface FileRouteTypes {
     | '/can-chatgpt-translate-voice-messages'
     | '/can-gemini-translate-voice-messages'
     | '/can-whatsapp-translate-voice-messages'
+    | '/chinese-to-english-voice-translator'
     | '/delete-account'
+    | '/english-to-arabic-voice-translator'
     | '/english-to-french-voice-translator'
+    | '/english-to-german-voice-translator'
     | '/english-to-italian-voice-translator'
+    | '/english-to-portuguese-voice-translator'
+    | '/english-to-russian-voice-translator'
     | '/english-to-spanish-voice-translator'
     | '/faq'
     | '/free-app-to-translate-voice-notes'
@@ -1598,11 +1715,13 @@ export interface FileRouteTypes {
     | '/google-translate-vs-replylingo-voice-messages'
     | '/guides'
     | '/hear-how-your-message-sounds-before-sending'
+    | '/hindi-to-english-voice-translator'
     | '/how-accurate-is-voice-message-translation'
     | '/how-to-translate-a-voice-message'
     | '/identify-language-of-a-voice-message'
     | '/languages'
     | '/multilingual-voicemail-greeting'
+    | '/portuguese-to-english-voice-translator'
     | '/portuguese-to-spanish-voice-translator'
     | '/pricing'
     | '/privacy'
@@ -1689,6 +1808,7 @@ export interface FileRouteTypes {
     | '/translate-whatsapp-voice-message-android'
     | '/translate-whatsapp-voice-message-to-english'
     | '/translator-for-long-distance-relationship'
+    | '/turkish-to-english-voice-translator'
     | '/understand-voice-message-in-another-language'
     | '/urdu-to-english-voice-translator'
     | '/voice-message-translator-app-iphone-android'
@@ -1714,6 +1834,8 @@ export interface FileRouteTypes {
     | '__root__'
     | '/'
     | '/app-to-transcribe-and-translate-voice-messages'
+    | '/arabic-to-english-voice-translator'
+    | '/arabic-to-french-voice-translator'
     | '/are-voice-message-translator-apps-safe'
     | '/best-android-app-to-translate-whatsapp-audio'
     | '/best-app-to-transcribe-whatsapp-voice-messages'
@@ -1729,9 +1851,14 @@ export interface FileRouteTypes {
     | '/can-chatgpt-translate-voice-messages'
     | '/can-gemini-translate-voice-messages'
     | '/can-whatsapp-translate-voice-messages'
+    | '/chinese-to-english-voice-translator'
     | '/delete-account'
+    | '/english-to-arabic-voice-translator'
     | '/english-to-french-voice-translator'
+    | '/english-to-german-voice-translator'
     | '/english-to-italian-voice-translator'
+    | '/english-to-portuguese-voice-translator'
+    | '/english-to-russian-voice-translator'
     | '/english-to-spanish-voice-translator'
     | '/faq'
     | '/free-app-to-translate-voice-notes'
@@ -1743,11 +1870,13 @@ export interface FileRouteTypes {
     | '/google-translate-vs-replylingo-voice-messages'
     | '/guides'
     | '/hear-how-your-message-sounds-before-sending'
+    | '/hindi-to-english-voice-translator'
     | '/how-accurate-is-voice-message-translation'
     | '/how-to-translate-a-voice-message'
     | '/identify-language-of-a-voice-message'
     | '/languages'
     | '/multilingual-voicemail-greeting'
+    | '/portuguese-to-english-voice-translator'
     | '/portuguese-to-spanish-voice-translator'
     | '/pricing'
     | '/privacy'
@@ -1834,6 +1963,7 @@ export interface FileRouteTypes {
     | '/translate-whatsapp-voice-message-android'
     | '/translate-whatsapp-voice-message-to-english'
     | '/translator-for-long-distance-relationship'
+    | '/turkish-to-english-voice-translator'
     | '/understand-voice-message-in-another-language'
     | '/urdu-to-english-voice-translator'
     | '/voice-message-translator-app-iphone-android'
@@ -1860,6 +1990,8 @@ export interface FileRouteTypes {
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   AppToTranscribeAndTranslateVoiceMessagesRoute: typeof AppToTranscribeAndTranslateVoiceMessagesRoute
+  ArabicToEnglishVoiceTranslatorRoute: typeof ArabicToEnglishVoiceTranslatorRoute
+  ArabicToFrenchVoiceTranslatorRoute: typeof ArabicToFrenchVoiceTranslatorRoute
   AreVoiceMessageTranslatorAppsSafeRoute: typeof AreVoiceMessageTranslatorAppsSafeRoute
   BestAndroidAppToTranslateWhatsappAudioRoute: typeof BestAndroidAppToTranslateWhatsappAudioRoute
   BestAppToTranscribeWhatsappVoiceMessagesRoute: typeof BestAppToTranscribeWhatsappVoiceMessagesRoute
@@ -1875,9 +2007,14 @@ export interface RootRouteChildren {
   CanChatgptTranslateVoiceMessagesRoute: typeof CanChatgptTranslateVoiceMessagesRoute
   CanGeminiTranslateVoiceMessagesRoute: typeof CanGeminiTranslateVoiceMessagesRoute
   CanWhatsappTranslateVoiceMessagesRoute: typeof CanWhatsappTranslateVoiceMessagesRoute
+  ChineseToEnglishVoiceTranslatorRoute: typeof ChineseToEnglishVoiceTranslatorRoute
   DeleteAccountRoute: typeof DeleteAccountRoute
+  EnglishToArabicVoiceTranslatorRoute: typeof EnglishToArabicVoiceTranslatorRoute
   EnglishToFrenchVoiceTranslatorRoute: typeof EnglishToFrenchVoiceTranslatorRoute
+  EnglishToGermanVoiceTranslatorRoute: typeof EnglishToGermanVoiceTranslatorRoute
   EnglishToItalianVoiceTranslatorRoute: typeof EnglishToItalianVoiceTranslatorRoute
+  EnglishToPortugueseVoiceTranslatorRoute: typeof EnglishToPortugueseVoiceTranslatorRoute
+  EnglishToRussianVoiceTranslatorRoute: typeof EnglishToRussianVoiceTranslatorRoute
   EnglishToSpanishVoiceTranslatorRoute: typeof EnglishToSpanishVoiceTranslatorRoute
   FaqRoute: typeof FaqRoute
   FreeAppToTranslateVoiceNotesRoute: typeof FreeAppToTranslateVoiceNotesRoute
@@ -1889,11 +2026,13 @@ export interface RootRouteChildren {
   GoogleTranslateVsReplylingoVoiceMessagesRoute: typeof GoogleTranslateVsReplylingoVoiceMessagesRoute
   GuidesRoute: typeof GuidesRoute
   HearHowYourMessageSoundsBeforeSendingRoute: typeof HearHowYourMessageSoundsBeforeSendingRoute
+  HindiToEnglishVoiceTranslatorRoute: typeof HindiToEnglishVoiceTranslatorRoute
   HowAccurateIsVoiceMessageTranslationRoute: typeof HowAccurateIsVoiceMessageTranslationRoute
   HowToTranslateAVoiceMessageRoute: typeof HowToTranslateAVoiceMessageRoute
   IdentifyLanguageOfAVoiceMessageRoute: typeof IdentifyLanguageOfAVoiceMessageRoute
   LanguagesRoute: typeof LanguagesRoute
   MultilingualVoicemailGreetingRoute: typeof MultilingualVoicemailGreetingRoute
+  PortugueseToEnglishVoiceTranslatorRoute: typeof PortugueseToEnglishVoiceTranslatorRoute
   PortugueseToSpanishVoiceTranslatorRoute: typeof PortugueseToSpanishVoiceTranslatorRoute
   PricingRoute: typeof PricingRoute
   PrivacyRoute: typeof PrivacyRoute
@@ -1980,6 +2119,7 @@ export interface RootRouteChildren {
   TranslateWhatsappVoiceMessageAndroidRoute: typeof TranslateWhatsappVoiceMessageAndroidRoute
   TranslateWhatsappVoiceMessageToEnglishRoute: typeof TranslateWhatsappVoiceMessageToEnglishRoute
   TranslatorForLongDistanceRelationshipRoute: typeof TranslatorForLongDistanceRelationshipRoute
+  TurkishToEnglishVoiceTranslatorRoute: typeof TurkishToEnglishVoiceTranslatorRoute
   UnderstandVoiceMessageInAnotherLanguageRoute: typeof UnderstandVoiceMessageInAnotherLanguageRoute
   UrduToEnglishVoiceTranslatorRoute: typeof UrduToEnglishVoiceTranslatorRoute
   VoiceMessageTranslatorAppIphoneAndroidRoute: typeof VoiceMessageTranslatorAppIphoneAndroidRoute
@@ -2017,6 +2157,20 @@ declare module '@tanstack/react-router' {
       path: '/app-to-transcribe-and-translate-voice-messages'
       fullPath: '/app-to-transcribe-and-translate-voice-messages'
       preLoaderRoute: typeof AppToTranscribeAndTranslateVoiceMessagesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/arabic-to-english-voice-translator': {
+      id: '/arabic-to-english-voice-translator'
+      path: '/arabic-to-english-voice-translator'
+      fullPath: '/arabic-to-english-voice-translator'
+      preLoaderRoute: typeof ArabicToEnglishVoiceTranslatorRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/arabic-to-french-voice-translator': {
+      id: '/arabic-to-french-voice-translator'
+      path: '/arabic-to-french-voice-translator'
+      fullPath: '/arabic-to-french-voice-translator'
+      preLoaderRoute: typeof ArabicToFrenchVoiceTranslatorRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/are-voice-message-translator-apps-safe': {
@@ -2124,11 +2278,25 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof CanWhatsappTranslateVoiceMessagesRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/chinese-to-english-voice-translator': {
+      id: '/chinese-to-english-voice-translator'
+      path: '/chinese-to-english-voice-translator'
+      fullPath: '/chinese-to-english-voice-translator'
+      preLoaderRoute: typeof ChineseToEnglishVoiceTranslatorRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/delete-account': {
       id: '/delete-account'
       path: '/delete-account'
       fullPath: '/delete-account'
       preLoaderRoute: typeof DeleteAccountRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/english-to-arabic-voice-translator': {
+      id: '/english-to-arabic-voice-translator'
+      path: '/english-to-arabic-voice-translator'
+      fullPath: '/english-to-arabic-voice-translator'
+      preLoaderRoute: typeof EnglishToArabicVoiceTranslatorRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/english-to-french-voice-translator': {
@@ -2138,11 +2306,32 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof EnglishToFrenchVoiceTranslatorRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/english-to-german-voice-translator': {
+      id: '/english-to-german-voice-translator'
+      path: '/english-to-german-voice-translator'
+      fullPath: '/english-to-german-voice-translator'
+      preLoaderRoute: typeof EnglishToGermanVoiceTranslatorRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/english-to-italian-voice-translator': {
       id: '/english-to-italian-voice-translator'
       path: '/english-to-italian-voice-translator'
       fullPath: '/english-to-italian-voice-translator'
       preLoaderRoute: typeof EnglishToItalianVoiceTranslatorRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/english-to-portuguese-voice-translator': {
+      id: '/english-to-portuguese-voice-translator'
+      path: '/english-to-portuguese-voice-translator'
+      fullPath: '/english-to-portuguese-voice-translator'
+      preLoaderRoute: typeof EnglishToPortugueseVoiceTranslatorRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/english-to-russian-voice-translator': {
+      id: '/english-to-russian-voice-translator'
+      path: '/english-to-russian-voice-translator'
+      fullPath: '/english-to-russian-voice-translator'
+      preLoaderRoute: typeof EnglishToRussianVoiceTranslatorRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/english-to-spanish-voice-translator': {
@@ -2222,6 +2411,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof HearHowYourMessageSoundsBeforeSendingRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/hindi-to-english-voice-translator': {
+      id: '/hindi-to-english-voice-translator'
+      path: '/hindi-to-english-voice-translator'
+      fullPath: '/hindi-to-english-voice-translator'
+      preLoaderRoute: typeof HindiToEnglishVoiceTranslatorRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/how-accurate-is-voice-message-translation': {
       id: '/how-accurate-is-voice-message-translation'
       path: '/how-accurate-is-voice-message-translation'
@@ -2255,6 +2451,13 @@ declare module '@tanstack/react-router' {
       path: '/multilingual-voicemail-greeting'
       fullPath: '/multilingual-voicemail-greeting'
       preLoaderRoute: typeof MultilingualVoicemailGreetingRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/portuguese-to-english-voice-translator': {
+      id: '/portuguese-to-english-voice-translator'
+      path: '/portuguese-to-english-voice-translator'
+      fullPath: '/portuguese-to-english-voice-translator'
+      preLoaderRoute: typeof PortugueseToEnglishVoiceTranslatorRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/portuguese-to-spanish-voice-translator': {
@@ -2859,6 +3062,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof TranslatorForLongDistanceRelationshipRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/turkish-to-english-voice-translator': {
+      id: '/turkish-to-english-voice-translator'
+      path: '/turkish-to-english-voice-translator'
+      fullPath: '/turkish-to-english-voice-translator'
+      preLoaderRoute: typeof TurkishToEnglishVoiceTranslatorRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/understand-voice-message-in-another-language': {
       id: '/understand-voice-message-in-another-language'
       path: '/understand-voice-message-in-another-language'
@@ -3013,6 +3223,8 @@ const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   AppToTranscribeAndTranslateVoiceMessagesRoute:
     AppToTranscribeAndTranslateVoiceMessagesRoute,
+  ArabicToEnglishVoiceTranslatorRoute: ArabicToEnglishVoiceTranslatorRoute,
+  ArabicToFrenchVoiceTranslatorRoute: ArabicToFrenchVoiceTranslatorRoute,
   AreVoiceMessageTranslatorAppsSafeRoute:
     AreVoiceMessageTranslatorAppsSafeRoute,
   BestAndroidAppToTranslateWhatsappAudioRoute:
@@ -3041,9 +3253,15 @@ const rootRouteChildren: RootRouteChildren = {
   CanGeminiTranslateVoiceMessagesRoute: CanGeminiTranslateVoiceMessagesRoute,
   CanWhatsappTranslateVoiceMessagesRoute:
     CanWhatsappTranslateVoiceMessagesRoute,
+  ChineseToEnglishVoiceTranslatorRoute: ChineseToEnglishVoiceTranslatorRoute,
   DeleteAccountRoute: DeleteAccountRoute,
+  EnglishToArabicVoiceTranslatorRoute: EnglishToArabicVoiceTranslatorRoute,
   EnglishToFrenchVoiceTranslatorRoute: EnglishToFrenchVoiceTranslatorRoute,
+  EnglishToGermanVoiceTranslatorRoute: EnglishToGermanVoiceTranslatorRoute,
   EnglishToItalianVoiceTranslatorRoute: EnglishToItalianVoiceTranslatorRoute,
+  EnglishToPortugueseVoiceTranslatorRoute:
+    EnglishToPortugueseVoiceTranslatorRoute,
+  EnglishToRussianVoiceTranslatorRoute: EnglishToRussianVoiceTranslatorRoute,
   EnglishToSpanishVoiceTranslatorRoute: EnglishToSpanishVoiceTranslatorRoute,
   FaqRoute: FaqRoute,
   FreeAppToTranslateVoiceNotesRoute: FreeAppToTranslateVoiceNotesRoute,
@@ -3057,12 +3275,15 @@ const rootRouteChildren: RootRouteChildren = {
   GuidesRoute: GuidesRoute,
   HearHowYourMessageSoundsBeforeSendingRoute:
     HearHowYourMessageSoundsBeforeSendingRoute,
+  HindiToEnglishVoiceTranslatorRoute: HindiToEnglishVoiceTranslatorRoute,
   HowAccurateIsVoiceMessageTranslationRoute:
     HowAccurateIsVoiceMessageTranslationRoute,
   HowToTranslateAVoiceMessageRoute: HowToTranslateAVoiceMessageRoute,
   IdentifyLanguageOfAVoiceMessageRoute: IdentifyLanguageOfAVoiceMessageRoute,
   LanguagesRoute: LanguagesRoute,
   MultilingualVoicemailGreetingRoute: MultilingualVoicemailGreetingRoute,
+  PortugueseToEnglishVoiceTranslatorRoute:
+    PortugueseToEnglishVoiceTranslatorRoute,
   PortugueseToSpanishVoiceTranslatorRoute:
     PortugueseToSpanishVoiceTranslatorRoute,
   PricingRoute: PricingRoute,
@@ -3195,6 +3416,7 @@ const rootRouteChildren: RootRouteChildren = {
     TranslateWhatsappVoiceMessageToEnglishRoute,
   TranslatorForLongDistanceRelationshipRoute:
     TranslatorForLongDistanceRelationshipRoute,
+  TurkishToEnglishVoiceTranslatorRoute: TurkishToEnglishVoiceTranslatorRoute,
   UnderstandVoiceMessageInAnotherLanguageRoute:
     UnderstandVoiceMessageInAnotherLanguageRoute,
   UrduToEnglishVoiceTranslatorRoute: UrduToEnglishVoiceTranslatorRoute,
