@@ -85,6 +85,7 @@ import { Route as TranslateAudioFileOrVoiceMemoRouteImport } from './routes/tran
 import { Route as TranslateBengaliVoiceMessageToEnglishRouteImport } from './routes/translate-bengali-voice-message-to-english'
 import { Route as TranslateChineseVoiceMessageToEnglishRouteImport } from './routes/translate-chinese-voice-message-to-english'
 import { Route as TranslateDiscordVoiceMessageRouteImport } from './routes/translate-discord-voice-message'
+import { Route as TranslateEgyptianArabicVoiceMessageToEnglishRouteImport } from './routes/translate-egyptian-arabic-voice-message-to-english'
 import { Route as TranslateEnglishVoiceMessageToDutchRouteImport } from './routes/translate-english-voice-message-to-dutch'
 import { Route as TranslateEnglishVoiceMessageToFrenchRouteImport } from './routes/translate-english-voice-message-to-french'
 import { Route as TranslateEnglishVoiceMessageToGermanRouteImport } from './routes/translate-english-voice-message-to-german'
@@ -106,10 +107,12 @@ import { Route as TranslateInstagramVoiceMessageRouteImport } from './routes/tra
 import { Route as TranslateItalianVoiceMessageToEnglishRouteImport } from './routes/translate-italian-voice-message-to-english'
 import { Route as TranslateJapaneseVoiceMessageToEnglishRouteImport } from './routes/translate-japanese-voice-message-to-english'
 import { Route as TranslateKoreanVoiceMessageToEnglishRouteImport } from './routes/translate-korean-voice-message-to-english'
+import { Route as TranslateLevantineArabicVoiceMessageToEnglishRouteImport } from './routes/translate-levantine-arabic-voice-message-to-english'
 import { Route as TranslateLineVoiceMessageRouteImport } from './routes/translate-line-voice-message'
 import { Route as TranslateLongVoiceMessageRouteImport } from './routes/translate-long-voice-message'
 import { Route as TranslateMalayalamVoiceMessageToEnglishRouteImport } from './routes/translate-malayalam-voice-message-to-english'
 import { Route as TranslateMessengerVoiceMessageRouteImport } from './routes/translate-messenger-voice-message'
+import { Route as TranslateMoroccanDarijaVoiceMessageToEnglishRouteImport } from './routes/translate-moroccan-darija-voice-message-to-english'
 import { Route as TranslatePolishVoiceMessageToEnglishRouteImport } from './routes/translate-polish-voice-message-to-english'
 import { Route as TranslatePortugueseVoiceMessageToEnglishRouteImport } from './routes/translate-portuguese-voice-message-to-english'
 import { Route as TranslatePunjabiVoiceMessageToEnglishRouteImport } from './routes/translate-punjabi-voice-message-to-english'
@@ -600,6 +603,12 @@ const TranslateDiscordVoiceMessageRoute =
     path: '/translate-discord-voice-message',
     getParentRoute: () => rootRouteImport,
   } as any)
+const TranslateEgyptianArabicVoiceMessageToEnglishRoute =
+  TranslateEgyptianArabicVoiceMessageToEnglishRouteImport.update({
+    id: '/translate-egyptian-arabic-voice-message-to-english',
+    path: '/translate-egyptian-arabic-voice-message-to-english',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const TranslateEnglishVoiceMessageToDutchRoute =
   TranslateEnglishVoiceMessageToDutchRouteImport.update({
     id: '/translate-english-voice-message-to-dutch',
@@ -726,6 +735,12 @@ const TranslateKoreanVoiceMessageToEnglishRoute =
     path: '/translate-korean-voice-message-to-english',
     getParentRoute: () => rootRouteImport,
   } as any)
+const TranslateLevantineArabicVoiceMessageToEnglishRoute =
+  TranslateLevantineArabicVoiceMessageToEnglishRouteImport.update({
+    id: '/translate-levantine-arabic-voice-message-to-english',
+    path: '/translate-levantine-arabic-voice-message-to-english',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const TranslateLineVoiceMessageRoute =
   TranslateLineVoiceMessageRouteImport.update({
     id: '/translate-line-voice-message',
@@ -748,6 +763,12 @@ const TranslateMessengerVoiceMessageRoute =
   TranslateMessengerVoiceMessageRouteImport.update({
     id: '/translate-messenger-voice-message',
     path: '/translate-messenger-voice-message',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const TranslateMoroccanDarijaVoiceMessageToEnglishRoute =
+  TranslateMoroccanDarijaVoiceMessageToEnglishRouteImport.update({
+    id: '/translate-moroccan-darija-voice-message-to-english',
+    path: '/translate-moroccan-darija-voice-message-to-english',
     getParentRoute: () => rootRouteImport,
   } as any)
 const TranslatePolishVoiceMessageToEnglishRoute =
@@ -1130,6 +1151,7 @@ export interface FileRoutesByFullPath {
   '/translate-bengali-voice-message-to-english': typeof TranslateBengaliVoiceMessageToEnglishRoute
   '/translate-chinese-voice-message-to-english': typeof TranslateChineseVoiceMessageToEnglishRoute
   '/translate-discord-voice-message': typeof TranslateDiscordVoiceMessageRoute
+  '/translate-egyptian-arabic-voice-message-to-english': typeof TranslateEgyptianArabicVoiceMessageToEnglishRoute
   '/translate-english-voice-message-to-dutch': typeof TranslateEnglishVoiceMessageToDutchRoute
   '/translate-english-voice-message-to-french': typeof TranslateEnglishVoiceMessageToFrenchRoute
   '/translate-english-voice-message-to-german': typeof TranslateEnglishVoiceMessageToGermanRoute
@@ -1151,10 +1173,12 @@ export interface FileRoutesByFullPath {
   '/translate-italian-voice-message-to-english': typeof TranslateItalianVoiceMessageToEnglishRoute
   '/translate-japanese-voice-message-to-english': typeof TranslateJapaneseVoiceMessageToEnglishRoute
   '/translate-korean-voice-message-to-english': typeof TranslateKoreanVoiceMessageToEnglishRoute
+  '/translate-levantine-arabic-voice-message-to-english': typeof TranslateLevantineArabicVoiceMessageToEnglishRoute
   '/translate-line-voice-message': typeof TranslateLineVoiceMessageRoute
   '/translate-long-voice-message': typeof TranslateLongVoiceMessageRoute
   '/translate-malayalam-voice-message-to-english': typeof TranslateMalayalamVoiceMessageToEnglishRoute
   '/translate-messenger-voice-message': typeof TranslateMessengerVoiceMessageRoute
+  '/translate-moroccan-darija-voice-message-to-english': typeof TranslateMoroccanDarijaVoiceMessageToEnglishRoute
   '/translate-polish-voice-message-to-english': typeof TranslatePolishVoiceMessageToEnglishRoute
   '/translate-portuguese-voice-message-to-english': typeof TranslatePortugueseVoiceMessageToEnglishRoute
   '/translate-punjabi-voice-message-to-english': typeof TranslatePunjabiVoiceMessageToEnglishRoute
@@ -1285,6 +1309,7 @@ export interface FileRoutesByTo {
   '/translate-bengali-voice-message-to-english': typeof TranslateBengaliVoiceMessageToEnglishRoute
   '/translate-chinese-voice-message-to-english': typeof TranslateChineseVoiceMessageToEnglishRoute
   '/translate-discord-voice-message': typeof TranslateDiscordVoiceMessageRoute
+  '/translate-egyptian-arabic-voice-message-to-english': typeof TranslateEgyptianArabicVoiceMessageToEnglishRoute
   '/translate-english-voice-message-to-dutch': typeof TranslateEnglishVoiceMessageToDutchRoute
   '/translate-english-voice-message-to-french': typeof TranslateEnglishVoiceMessageToFrenchRoute
   '/translate-english-voice-message-to-german': typeof TranslateEnglishVoiceMessageToGermanRoute
@@ -1306,10 +1331,12 @@ export interface FileRoutesByTo {
   '/translate-italian-voice-message-to-english': typeof TranslateItalianVoiceMessageToEnglishRoute
   '/translate-japanese-voice-message-to-english': typeof TranslateJapaneseVoiceMessageToEnglishRoute
   '/translate-korean-voice-message-to-english': typeof TranslateKoreanVoiceMessageToEnglishRoute
+  '/translate-levantine-arabic-voice-message-to-english': typeof TranslateLevantineArabicVoiceMessageToEnglishRoute
   '/translate-line-voice-message': typeof TranslateLineVoiceMessageRoute
   '/translate-long-voice-message': typeof TranslateLongVoiceMessageRoute
   '/translate-malayalam-voice-message-to-english': typeof TranslateMalayalamVoiceMessageToEnglishRoute
   '/translate-messenger-voice-message': typeof TranslateMessengerVoiceMessageRoute
+  '/translate-moroccan-darija-voice-message-to-english': typeof TranslateMoroccanDarijaVoiceMessageToEnglishRoute
   '/translate-polish-voice-message-to-english': typeof TranslatePolishVoiceMessageToEnglishRoute
   '/translate-portuguese-voice-message-to-english': typeof TranslatePortugueseVoiceMessageToEnglishRoute
   '/translate-punjabi-voice-message-to-english': typeof TranslatePunjabiVoiceMessageToEnglishRoute
@@ -1441,6 +1468,7 @@ export interface FileRoutesById {
   '/translate-bengali-voice-message-to-english': typeof TranslateBengaliVoiceMessageToEnglishRoute
   '/translate-chinese-voice-message-to-english': typeof TranslateChineseVoiceMessageToEnglishRoute
   '/translate-discord-voice-message': typeof TranslateDiscordVoiceMessageRoute
+  '/translate-egyptian-arabic-voice-message-to-english': typeof TranslateEgyptianArabicVoiceMessageToEnglishRoute
   '/translate-english-voice-message-to-dutch': typeof TranslateEnglishVoiceMessageToDutchRoute
   '/translate-english-voice-message-to-french': typeof TranslateEnglishVoiceMessageToFrenchRoute
   '/translate-english-voice-message-to-german': typeof TranslateEnglishVoiceMessageToGermanRoute
@@ -1462,10 +1490,12 @@ export interface FileRoutesById {
   '/translate-italian-voice-message-to-english': typeof TranslateItalianVoiceMessageToEnglishRoute
   '/translate-japanese-voice-message-to-english': typeof TranslateJapaneseVoiceMessageToEnglishRoute
   '/translate-korean-voice-message-to-english': typeof TranslateKoreanVoiceMessageToEnglishRoute
+  '/translate-levantine-arabic-voice-message-to-english': typeof TranslateLevantineArabicVoiceMessageToEnglishRoute
   '/translate-line-voice-message': typeof TranslateLineVoiceMessageRoute
   '/translate-long-voice-message': typeof TranslateLongVoiceMessageRoute
   '/translate-malayalam-voice-message-to-english': typeof TranslateMalayalamVoiceMessageToEnglishRoute
   '/translate-messenger-voice-message': typeof TranslateMessengerVoiceMessageRoute
+  '/translate-moroccan-darija-voice-message-to-english': typeof TranslateMoroccanDarijaVoiceMessageToEnglishRoute
   '/translate-polish-voice-message-to-english': typeof TranslatePolishVoiceMessageToEnglishRoute
   '/translate-portuguese-voice-message-to-english': typeof TranslatePortugueseVoiceMessageToEnglishRoute
   '/translate-punjabi-voice-message-to-english': typeof TranslatePunjabiVoiceMessageToEnglishRoute
@@ -1598,6 +1628,7 @@ export interface FileRouteTypes {
     | '/translate-bengali-voice-message-to-english'
     | '/translate-chinese-voice-message-to-english'
     | '/translate-discord-voice-message'
+    | '/translate-egyptian-arabic-voice-message-to-english'
     | '/translate-english-voice-message-to-dutch'
     | '/translate-english-voice-message-to-french'
     | '/translate-english-voice-message-to-german'
@@ -1619,10 +1650,12 @@ export interface FileRouteTypes {
     | '/translate-italian-voice-message-to-english'
     | '/translate-japanese-voice-message-to-english'
     | '/translate-korean-voice-message-to-english'
+    | '/translate-levantine-arabic-voice-message-to-english'
     | '/translate-line-voice-message'
     | '/translate-long-voice-message'
     | '/translate-malayalam-voice-message-to-english'
     | '/translate-messenger-voice-message'
+    | '/translate-moroccan-darija-voice-message-to-english'
     | '/translate-polish-voice-message-to-english'
     | '/translate-portuguese-voice-message-to-english'
     | '/translate-punjabi-voice-message-to-english'
@@ -1753,6 +1786,7 @@ export interface FileRouteTypes {
     | '/translate-bengali-voice-message-to-english'
     | '/translate-chinese-voice-message-to-english'
     | '/translate-discord-voice-message'
+    | '/translate-egyptian-arabic-voice-message-to-english'
     | '/translate-english-voice-message-to-dutch'
     | '/translate-english-voice-message-to-french'
     | '/translate-english-voice-message-to-german'
@@ -1774,10 +1808,12 @@ export interface FileRouteTypes {
     | '/translate-italian-voice-message-to-english'
     | '/translate-japanese-voice-message-to-english'
     | '/translate-korean-voice-message-to-english'
+    | '/translate-levantine-arabic-voice-message-to-english'
     | '/translate-line-voice-message'
     | '/translate-long-voice-message'
     | '/translate-malayalam-voice-message-to-english'
     | '/translate-messenger-voice-message'
+    | '/translate-moroccan-darija-voice-message-to-english'
     | '/translate-polish-voice-message-to-english'
     | '/translate-portuguese-voice-message-to-english'
     | '/translate-punjabi-voice-message-to-english'
@@ -1908,6 +1944,7 @@ export interface FileRouteTypes {
     | '/translate-bengali-voice-message-to-english'
     | '/translate-chinese-voice-message-to-english'
     | '/translate-discord-voice-message'
+    | '/translate-egyptian-arabic-voice-message-to-english'
     | '/translate-english-voice-message-to-dutch'
     | '/translate-english-voice-message-to-french'
     | '/translate-english-voice-message-to-german'
@@ -1929,10 +1966,12 @@ export interface FileRouteTypes {
     | '/translate-italian-voice-message-to-english'
     | '/translate-japanese-voice-message-to-english'
     | '/translate-korean-voice-message-to-english'
+    | '/translate-levantine-arabic-voice-message-to-english'
     | '/translate-line-voice-message'
     | '/translate-long-voice-message'
     | '/translate-malayalam-voice-message-to-english'
     | '/translate-messenger-voice-message'
+    | '/translate-moroccan-darija-voice-message-to-english'
     | '/translate-polish-voice-message-to-english'
     | '/translate-portuguese-voice-message-to-english'
     | '/translate-punjabi-voice-message-to-english'
@@ -2064,6 +2103,7 @@ export interface RootRouteChildren {
   TranslateBengaliVoiceMessageToEnglishRoute: typeof TranslateBengaliVoiceMessageToEnglishRoute
   TranslateChineseVoiceMessageToEnglishRoute: typeof TranslateChineseVoiceMessageToEnglishRoute
   TranslateDiscordVoiceMessageRoute: typeof TranslateDiscordVoiceMessageRoute
+  TranslateEgyptianArabicVoiceMessageToEnglishRoute: typeof TranslateEgyptianArabicVoiceMessageToEnglishRoute
   TranslateEnglishVoiceMessageToDutchRoute: typeof TranslateEnglishVoiceMessageToDutchRoute
   TranslateEnglishVoiceMessageToFrenchRoute: typeof TranslateEnglishVoiceMessageToFrenchRoute
   TranslateEnglishVoiceMessageToGermanRoute: typeof TranslateEnglishVoiceMessageToGermanRoute
@@ -2085,10 +2125,12 @@ export interface RootRouteChildren {
   TranslateItalianVoiceMessageToEnglishRoute: typeof TranslateItalianVoiceMessageToEnglishRoute
   TranslateJapaneseVoiceMessageToEnglishRoute: typeof TranslateJapaneseVoiceMessageToEnglishRoute
   TranslateKoreanVoiceMessageToEnglishRoute: typeof TranslateKoreanVoiceMessageToEnglishRoute
+  TranslateLevantineArabicVoiceMessageToEnglishRoute: typeof TranslateLevantineArabicVoiceMessageToEnglishRoute
   TranslateLineVoiceMessageRoute: typeof TranslateLineVoiceMessageRoute
   TranslateLongVoiceMessageRoute: typeof TranslateLongVoiceMessageRoute
   TranslateMalayalamVoiceMessageToEnglishRoute: typeof TranslateMalayalamVoiceMessageToEnglishRoute
   TranslateMessengerVoiceMessageRoute: typeof TranslateMessengerVoiceMessageRoute
+  TranslateMoroccanDarijaVoiceMessageToEnglishRoute: typeof TranslateMoroccanDarijaVoiceMessageToEnglishRoute
   TranslatePolishVoiceMessageToEnglishRoute: typeof TranslatePolishVoiceMessageToEnglishRoute
   TranslatePortugueseVoiceMessageToEnglishRoute: typeof TranslatePortugueseVoiceMessageToEnglishRoute
   TranslatePunjabiVoiceMessageToEnglishRoute: typeof TranslatePunjabiVoiceMessageToEnglishRoute
@@ -2677,6 +2719,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof TranslateDiscordVoiceMessageRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/translate-egyptian-arabic-voice-message-to-english': {
+      id: '/translate-egyptian-arabic-voice-message-to-english'
+      path: '/translate-egyptian-arabic-voice-message-to-english'
+      fullPath: '/translate-egyptian-arabic-voice-message-to-english'
+      preLoaderRoute: typeof TranslateEgyptianArabicVoiceMessageToEnglishRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/translate-english-voice-message-to-dutch': {
       id: '/translate-english-voice-message-to-dutch'
       path: '/translate-english-voice-message-to-dutch'
@@ -2824,6 +2873,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof TranslateKoreanVoiceMessageToEnglishRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/translate-levantine-arabic-voice-message-to-english': {
+      id: '/translate-levantine-arabic-voice-message-to-english'
+      path: '/translate-levantine-arabic-voice-message-to-english'
+      fullPath: '/translate-levantine-arabic-voice-message-to-english'
+      preLoaderRoute: typeof TranslateLevantineArabicVoiceMessageToEnglishRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/translate-line-voice-message': {
       id: '/translate-line-voice-message'
       path: '/translate-line-voice-message'
@@ -2850,6 +2906,13 @@ declare module '@tanstack/react-router' {
       path: '/translate-messenger-voice-message'
       fullPath: '/translate-messenger-voice-message'
       preLoaderRoute: typeof TranslateMessengerVoiceMessageRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/translate-moroccan-darija-voice-message-to-english': {
+      id: '/translate-moroccan-darija-voice-message-to-english'
+      path: '/translate-moroccan-darija-voice-message-to-english'
+      fullPath: '/translate-moroccan-darija-voice-message-to-english'
+      preLoaderRoute: typeof TranslateMoroccanDarijaVoiceMessageToEnglishRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/translate-polish-voice-message-to-english': {
@@ -3324,6 +3387,8 @@ const rootRouteChildren: RootRouteChildren = {
   TranslateChineseVoiceMessageToEnglishRoute:
     TranslateChineseVoiceMessageToEnglishRoute,
   TranslateDiscordVoiceMessageRoute: TranslateDiscordVoiceMessageRoute,
+  TranslateEgyptianArabicVoiceMessageToEnglishRoute:
+    TranslateEgyptianArabicVoiceMessageToEnglishRoute,
   TranslateEnglishVoiceMessageToDutchRoute:
     TranslateEnglishVoiceMessageToDutchRoute,
   TranslateEnglishVoiceMessageToFrenchRoute:
@@ -3364,11 +3429,15 @@ const rootRouteChildren: RootRouteChildren = {
     TranslateJapaneseVoiceMessageToEnglishRoute,
   TranslateKoreanVoiceMessageToEnglishRoute:
     TranslateKoreanVoiceMessageToEnglishRoute,
+  TranslateLevantineArabicVoiceMessageToEnglishRoute:
+    TranslateLevantineArabicVoiceMessageToEnglishRoute,
   TranslateLineVoiceMessageRoute: TranslateLineVoiceMessageRoute,
   TranslateLongVoiceMessageRoute: TranslateLongVoiceMessageRoute,
   TranslateMalayalamVoiceMessageToEnglishRoute:
     TranslateMalayalamVoiceMessageToEnglishRoute,
   TranslateMessengerVoiceMessageRoute: TranslateMessengerVoiceMessageRoute,
+  TranslateMoroccanDarijaVoiceMessageToEnglishRoute:
+    TranslateMoroccanDarijaVoiceMessageToEnglishRoute,
   TranslatePolishVoiceMessageToEnglishRoute:
     TranslatePolishVoiceMessageToEnglishRoute,
   TranslatePortugueseVoiceMessageToEnglishRoute:

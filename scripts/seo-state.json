@@ -244,8 +244,12 @@
   "lastmod": "2026-12-11"
  },
  "https://www.replylingo.com/es/traductor-de-audio-ingles-espanol": {
-  "hash": "f344528b2128fa24",
-  "lastmod": "2026-12-12"
+  "hash": "0ff9c9dba42b92ce",
+  "lastmod": "2026-12-17"
+ },
+ "https://www.replylingo.com/es/traducir-audio-de-darija-a-espanol": {
+  "hash": "8a84a13dda558780",
+  "lastmod": "2026-12-17"
  },
  "https://www.replylingo.com/fr": {
   "hash": "9c032db9408732b1",
@@ -478,6 +482,10 @@
  "https://www.replylingo.com/fr/traducteur-message-vocal-pour-couple": {
   "hash": "a60a02b7452f85c3",
   "lastmod": "2026-12-11"
+ },
+ "https://www.replylingo.com/fr/traduire-message-vocal-darija-en-francais": {
+  "hash": "86864e8c2c738ca0",
+  "lastmod": "2026-12-17"
  },
  "https://www.replylingo.com/de": {
   "hash": "e24095b1b1093ccb",
@@ -1612,8 +1620,8 @@
   "lastmod": "2026-12-08"
  },
  "https://www.replylingo.com/pl/tlumaczenie-wiadomosci-glosowych": {
-  "hash": "2d814402e389f765",
-  "lastmod": "2026-12-12"
+  "hash": "9995c51161657f23",
+  "lastmod": "2026-12-17"
  },
  "https://www.replylingo.com/ar": {
   "hash": "8351394146da85a1",
@@ -1758,6 +1766,14 @@
  "https://www.replylingo.com/ar/mutarjim-rasael-sawtiya-lil-aamal": {
   "hash": "a68bf66c2e5cea62",
   "lastmod": "2026-12-11"
+ },
+ "https://www.replylingo.com/ar/tarjamat-rasala-sawtiya-bil-darija-al-maghribiya": {
+  "hash": "db5c3b13a7915d51",
+  "lastmod": "2026-12-17"
+ },
+ "https://www.replylingo.com/ar/tarjamat-rasala-sawtiya-almania-ila-arabia": {
+  "hash": "c04f7b13f339cf04",
+  "lastmod": "2026-12-17"
  },
  "https://www.replylingo.com/ru": {
   "hash": "89d275f0f3905bbb",
@@ -2147,6 +2163,10 @@
   "hash": "f8b10c7d6264a0dd",
   "lastmod": "2026-12-01"
  },
+ "https://www.replylingo.com/id/terjemahkan-vn-bahasa-arab-ke-indonesia": {
+  "hash": "565484681eb089ba",
+  "lastmod": "2026-12-17"
+ },
  "https://www.replylingo.com/hi": {
   "hash": "b1f3e3fde3c7a639",
   "lastmod": "2026-11-22"
@@ -2190,6 +2210,10 @@
  "https://www.replylingo.com/hi/voice-message-translate-karne-wala-free-app": {
   "hash": "4b3796ff0fceeb02",
   "lastmod": "2026-12-02"
+ },
+ "https://www.replylingo.com/hi/english-voice-message-ka-hindi-anuvad": {
+  "hash": "c9152f6bc65bc497",
+  "lastmod": "2026-12-17"
  },
  "https://www.replylingo.com/zh": {
   "hash": "efd051acef601b0a",
@@ -2354,6 +2378,10 @@
  "https://www.replylingo.com/ur/voice-message-translate-karne-wali-free-app": {
   "hash": "48edd4c3c4095709",
   "lastmod": "2026-12-02"
+ },
+ "https://www.replylingo.com/ur/english-voice-message-ka-urdu-tarjuma": {
+  "hash": "947cc7a40cad8165",
+  "lastmod": "2026-12-17"
  },
  "https://www.replylingo.com/ar/privacy": {
   "hash": "fa8ea776dd3773b3",
