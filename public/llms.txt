@@ -179,6 +179,13 @@
 - [Translate Egyptian Arabic Voice Messages to English](https://www.replylingo.com/translate-egyptian-arabic-voice-message-to-english): Hear Egyptian Arabic (Masri) WhatsApp voice notes in English text and audio with ReplyLingo, then reply by voice in standard Arabic; common Egyptian words and what to check.
 - [Translate Moroccan Darija Voice Messages to English](https://www.replylingo.com/translate-moroccan-darija-voice-message-to-english): Translate Moroccan Darija voice notes to English with ReplyLingo; why Darija is harder than other Arabic dialects for speech recognition, and tips for better results.
 - [Translate Levantine Arabic Voice Messages to English](https://www.replylingo.com/translate-levantine-arabic-voice-message-to-english): Hear Syrian, Lebanese, Palestinian and Jordanian Arabic voice notes in English with ReplyLingo, including Lebanese voice notes that mix in French or English.
+- [Translate Persian (Farsi) Voice Messages to English](https://www.replylingo.com/translate-persian-voice-message-to-english): Hear Persian (Farsi) WhatsApp and Telegram voice notes in English text and audio with ReplyLingo; everyday spoken Farsi, Dari, and why Persian replies are text only.
+- [Translate Swahili Voice Messages to English](https://www.replylingo.com/translate-swahili-voice-message-to-english): Hear Swahili voice notes from Kenya, Tanzania or Uganda in English with ReplyLingo, then reply with a Swahili voice message; common Swahili words and Sheng.
+- [Translate Greek Voice Messages to English](https://www.replylingo.com/translate-greek-voice-message-to-english): Hear Greek and Cypriot voice notes in English with ReplyLingo and reply by voice in Greek; what to do with Viber voice messages.
+- [Translate Hebrew Voice Messages to English](https://www.replylingo.com/translate-hebrew-voice-message-to-english): Hear Hebrew WhatsApp voice notes in English text and audio with ReplyLingo, then reply by voice in Hebrew; common Israeli slang and what to check.
+- [Translate Gujarati Voice Messages to English](https://www.replylingo.com/translate-gujarati-voice-message-to-english): Hear Gujarati WhatsApp voice notes from family or suppliers in English with ReplyLingo, then reply by voice in Gujarati.
+- [Translate Marathi Voice Messages to English](https://www.replylingo.com/translate-marathi-voice-message-to-english): Hear Marathi WhatsApp voice notes in English (or Hindi) with ReplyLingo, then reply by voice in Marathi.
+- [Translate Dutch Voice Messages to English](https://www.replylingo.com/translate-dutch-voice-message-to-english): Hear Dutch and Flemish voice notes (spraakberichten) in English with ReplyLingo, then reply by voice in Dutch.
 
 ## Guides in other languages
 
@@ -310,6 +317,9 @@ The same guides, written natively for each language (English equivalents are lin
 - [Traducteur de messages vocaux pour entreprise et clients](https://www.replylingo.com/fr/traducteur-message-vocal-pour-entreprise): Comprenez les vocaux de vos clients et fournisseurs dans une autre langue et répondez par un vocal dans leur langue. ReplyLingo, iPhone et Android.
 - [Traducteur de messages vocaux pour couple bilingue](https://www.replylingo.com/fr/traducteur-message-vocal-pour-couple): Votre partenaire vous envoie des vocaux dans une autre langue ? Écoutez-les en français et répondez par un vocal dans sa langue avec ReplyLingo.
 - [Traduire un message vocal en darija en français](https://www.replylingo.com/fr/traduire-message-vocal-darija-en-francais): Vous recevez des vocaux WhatsApp en darija marocaine ? Lisez-les et écoutez-les en français, puis répondez par la voix. ReplyLingo, iPhone et Android.
+- [Traduire un message vocal du français en russe](https://www.replylingo.com/fr/traduire-message-vocal-francais-en-russe): Parlez français, envoyez un vocal WhatsApp en russe, et comprenez les vocaux russes en français. Pour la belle-famille ou le travail. iPhone et Android.
+- [Traduire un message vocal du français en chinois](https://www.replylingo.com/fr/traduire-message-vocal-francais-en-chinois): Parlez français, envoyez un vocal en chinois mandarin sur WhatsApp ou WeChat, et comprenez les vocaux chinois en français. iPhone et Android.
+- [Traduire un message vocal du français en portugais](https://www.replylingo.com/fr/traduire-message-vocal-francais-en-portugais): Parlez français, envoyez un vocal WhatsApp en portugais, et comprenez les vocaux portugais ou brésiliens en français. Gratuit, iPhone et Android.
 
 ### Deutsch (de)
 - [ReplyLingo: WhatsApp-Sprachnachrichten übersetzen](https://www.replylingo.com/de): ReplyLingo übersetzt WhatsApp-Sprachnachrichten per KI auf iPhone und Android. Anhören, verstehen und per Sprache antworten.
