@@ -80,6 +80,7 @@ import { Route as SpanishToEnglishVoiceTranslatorRouteImport } from './routes/sp
 import { Route as SpanishVoicemailGreetingRouteImport } from './routes/spanish-voicemail-greeting'
 import { Route as SupportRouteImport } from './routes/support'
 import { Route as TermsRouteImport } from './routes/terms'
+import { Route as TranslateAmharicVoiceMessageToEnglishRouteImport } from './routes/translate-amharic-voice-message-to-english'
 import { Route as TranslateArabicVoiceMessageToEnglishRouteImport } from './routes/translate-arabic-voice-message-to-english'
 import { Route as TranslateAudioFileOrVoiceMemoRouteImport } from './routes/translate-audio-file-or-voice-memo'
 import { Route as TranslateBengaliVoiceMessageToEnglishRouteImport } from './routes/translate-bengali-voice-message-to-english'
@@ -118,6 +119,7 @@ import { Route as TranslateMalayalamVoiceMessageToEnglishRouteImport } from './r
 import { Route as TranslateMarathiVoiceMessageToEnglishRouteImport } from './routes/translate-marathi-voice-message-to-english'
 import { Route as TranslateMessengerVoiceMessageRouteImport } from './routes/translate-messenger-voice-message'
 import { Route as TranslateMoroccanDarijaVoiceMessageToEnglishRouteImport } from './routes/translate-moroccan-darija-voice-message-to-english'
+import { Route as TranslateNepaliVoiceMessageToEnglishRouteImport } from './routes/translate-nepali-voice-message-to-english'
 import { Route as TranslatePersianVoiceMessageToEnglishRouteImport } from './routes/translate-persian-voice-message-to-english'
 import { Route as TranslatePolishVoiceMessageToEnglishRouteImport } from './routes/translate-polish-voice-message-to-english'
 import { Route as TranslatePortugueseVoiceMessageToEnglishRouteImport } from './routes/translate-portuguese-voice-message-to-english'
@@ -149,6 +151,7 @@ import { Route as TranslateWechatVoiceMessageRouteImport } from './routes/transl
 import { Route as TranslateWhatsappVoiceMessageRouteImport } from './routes/translate-whatsapp-voice-message'
 import { Route as TranslateWhatsappVoiceMessageAndroidRouteImport } from './routes/translate-whatsapp-voice-message-android'
 import { Route as TranslateWhatsappVoiceMessageToEnglishRouteImport } from './routes/translate-whatsapp-voice-message-to-english'
+import { Route as TranslateXTwitterVoiceMessageRouteImport } from './routes/translate-x-twitter-voice-message'
 import { Route as TranslatorForLongDistanceRelationshipRouteImport } from './routes/translator-for-long-distance-relationship'
 import { Route as TurkishToEnglishVoiceTranslatorRouteImport } from './routes/turkish-to-english-voice-translator'
 import { Route as UnderstandVoiceMessageInAnotherLanguageRouteImport } from './routes/understand-voice-message-in-another-language'
@@ -580,6 +583,12 @@ const TermsRoute = TermsRouteImport.update({
   path: '/terms',
   getParentRoute: () => rootRouteImport,
 } as any)
+const TranslateAmharicVoiceMessageToEnglishRoute =
+  TranslateAmharicVoiceMessageToEnglishRouteImport.update({
+    id: '/translate-amharic-voice-message-to-english',
+    path: '/translate-amharic-voice-message-to-english',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const TranslateArabicVoiceMessageToEnglishRoute =
   TranslateArabicVoiceMessageToEnglishRouteImport.update({
     id: '/translate-arabic-voice-message-to-english',
@@ -808,6 +817,12 @@ const TranslateMoroccanDarijaVoiceMessageToEnglishRoute =
     path: '/translate-moroccan-darija-voice-message-to-english',
     getParentRoute: () => rootRouteImport,
   } as any)
+const TranslateNepaliVoiceMessageToEnglishRoute =
+  TranslateNepaliVoiceMessageToEnglishRouteImport.update({
+    id: '/translate-nepali-voice-message-to-english',
+    path: '/translate-nepali-voice-message-to-english',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const TranslatePersianVoiceMessageToEnglishRoute =
   TranslatePersianVoiceMessageToEnglishRouteImport.update({
     id: '/translate-persian-voice-message-to-english',
@@ -991,6 +1006,12 @@ const TranslateWhatsappVoiceMessageToEnglishRoute =
   TranslateWhatsappVoiceMessageToEnglishRouteImport.update({
     id: '/translate-whatsapp-voice-message-to-english',
     path: '/translate-whatsapp-voice-message-to-english',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const TranslateXTwitterVoiceMessageRoute =
+  TranslateXTwitterVoiceMessageRouteImport.update({
+    id: '/translate-x-twitter-voice-message',
+    path: '/translate-x-twitter-voice-message',
     getParentRoute: () => rootRouteImport,
   } as any)
 const TranslatorForLongDistanceRelationshipRoute =
@@ -1195,6 +1216,7 @@ export interface FileRoutesByFullPath {
   '/spanish-voicemail-greeting': typeof SpanishVoicemailGreetingRoute
   '/support': typeof SupportRoute
   '/terms': typeof TermsRoute
+  '/translate-amharic-voice-message-to-english': typeof TranslateAmharicVoiceMessageToEnglishRoute
   '/translate-arabic-voice-message-to-english': typeof TranslateArabicVoiceMessageToEnglishRoute
   '/translate-audio-file-or-voice-memo': typeof TranslateAudioFileOrVoiceMemoRoute
   '/translate-bengali-voice-message-to-english': typeof TranslateBengaliVoiceMessageToEnglishRoute
@@ -1233,6 +1255,7 @@ export interface FileRoutesByFullPath {
   '/translate-marathi-voice-message-to-english': typeof TranslateMarathiVoiceMessageToEnglishRoute
   '/translate-messenger-voice-message': typeof TranslateMessengerVoiceMessageRoute
   '/translate-moroccan-darija-voice-message-to-english': typeof TranslateMoroccanDarijaVoiceMessageToEnglishRoute
+  '/translate-nepali-voice-message-to-english': typeof TranslateNepaliVoiceMessageToEnglishRoute
   '/translate-persian-voice-message-to-english': typeof TranslatePersianVoiceMessageToEnglishRoute
   '/translate-polish-voice-message-to-english': typeof TranslatePolishVoiceMessageToEnglishRoute
   '/translate-portuguese-voice-message-to-english': typeof TranslatePortugueseVoiceMessageToEnglishRoute
@@ -1264,6 +1287,7 @@ export interface FileRoutesByFullPath {
   '/translate-whatsapp-voice-message': typeof TranslateWhatsappVoiceMessageRoute
   '/translate-whatsapp-voice-message-android': typeof TranslateWhatsappVoiceMessageAndroidRoute
   '/translate-whatsapp-voice-message-to-english': typeof TranslateWhatsappVoiceMessageToEnglishRoute
+  '/translate-x-twitter-voice-message': typeof TranslateXTwitterVoiceMessageRoute
   '/translator-for-long-distance-relationship': typeof TranslatorForLongDistanceRelationshipRoute
   '/turkish-to-english-voice-translator': typeof TurkishToEnglishVoiceTranslatorRoute
   '/understand-voice-message-in-another-language': typeof UnderstandVoiceMessageInAnotherLanguageRoute
@@ -1360,6 +1384,7 @@ export interface FileRoutesByTo {
   '/spanish-voicemail-greeting': typeof SpanishVoicemailGreetingRoute
   '/support': typeof SupportRoute
   '/terms': typeof TermsRoute
+  '/translate-amharic-voice-message-to-english': typeof TranslateAmharicVoiceMessageToEnglishRoute
   '/translate-arabic-voice-message-to-english': typeof TranslateArabicVoiceMessageToEnglishRoute
   '/translate-audio-file-or-voice-memo': typeof TranslateAudioFileOrVoiceMemoRoute
   '/translate-bengali-voice-message-to-english': typeof TranslateBengaliVoiceMessageToEnglishRoute
@@ -1398,6 +1423,7 @@ export interface FileRoutesByTo {
   '/translate-marathi-voice-message-to-english': typeof TranslateMarathiVoiceMessageToEnglishRoute
   '/translate-messenger-voice-message': typeof TranslateMessengerVoiceMessageRoute
   '/translate-moroccan-darija-voice-message-to-english': typeof TranslateMoroccanDarijaVoiceMessageToEnglishRoute
+  '/translate-nepali-voice-message-to-english': typeof TranslateNepaliVoiceMessageToEnglishRoute
   '/translate-persian-voice-message-to-english': typeof TranslatePersianVoiceMessageToEnglishRoute
   '/translate-polish-voice-message-to-english': typeof TranslatePolishVoiceMessageToEnglishRoute
   '/translate-portuguese-voice-message-to-english': typeof TranslatePortugueseVoiceMessageToEnglishRoute
@@ -1429,6 +1455,7 @@ export interface FileRoutesByTo {
   '/translate-whatsapp-voice-message': typeof TranslateWhatsappVoiceMessageRoute
   '/translate-whatsapp-voice-message-android': typeof TranslateWhatsappVoiceMessageAndroidRoute
   '/translate-whatsapp-voice-message-to-english': typeof TranslateWhatsappVoiceMessageToEnglishRoute
+  '/translate-x-twitter-voice-message': typeof TranslateXTwitterVoiceMessageRoute
   '/translator-for-long-distance-relationship': typeof TranslatorForLongDistanceRelationshipRoute
   '/turkish-to-english-voice-translator': typeof TurkishToEnglishVoiceTranslatorRoute
   '/understand-voice-message-in-another-language': typeof UnderstandVoiceMessageInAnotherLanguageRoute
@@ -1526,6 +1553,7 @@ export interface FileRoutesById {
   '/spanish-voicemail-greeting': typeof SpanishVoicemailGreetingRoute
   '/support': typeof SupportRoute
   '/terms': typeof TermsRoute
+  '/translate-amharic-voice-message-to-english': typeof TranslateAmharicVoiceMessageToEnglishRoute
   '/translate-arabic-voice-message-to-english': typeof TranslateArabicVoiceMessageToEnglishRoute
   '/translate-audio-file-or-voice-memo': typeof TranslateAudioFileOrVoiceMemoRoute
   '/translate-bengali-voice-message-to-english': typeof TranslateBengaliVoiceMessageToEnglishRoute
@@ -1564,6 +1592,7 @@ export interface FileRoutesById {
   '/translate-marathi-voice-message-to-english': typeof TranslateMarathiVoiceMessageToEnglishRoute
   '/translate-messenger-voice-message': typeof TranslateMessengerVoiceMessageRoute
   '/translate-moroccan-darija-voice-message-to-english': typeof TranslateMoroccanDarijaVoiceMessageToEnglishRoute
+  '/translate-nepali-voice-message-to-english': typeof TranslateNepaliVoiceMessageToEnglishRoute
   '/translate-persian-voice-message-to-english': typeof TranslatePersianVoiceMessageToEnglishRoute
   '/translate-polish-voice-message-to-english': typeof TranslatePolishVoiceMessageToEnglishRoute
   '/translate-portuguese-voice-message-to-english': typeof TranslatePortugueseVoiceMessageToEnglishRoute
@@ -1595,6 +1624,7 @@ export interface FileRoutesById {
   '/translate-whatsapp-voice-message': typeof TranslateWhatsappVoiceMessageRoute
   '/translate-whatsapp-voice-message-android': typeof TranslateWhatsappVoiceMessageAndroidRoute
   '/translate-whatsapp-voice-message-to-english': typeof TranslateWhatsappVoiceMessageToEnglishRoute
+  '/translate-x-twitter-voice-message': typeof TranslateXTwitterVoiceMessageRoute
   '/translator-for-long-distance-relationship': typeof TranslatorForLongDistanceRelationshipRoute
   '/turkish-to-english-voice-translator': typeof TurkishToEnglishVoiceTranslatorRoute
   '/understand-voice-message-in-another-language': typeof UnderstandVoiceMessageInAnotherLanguageRoute
@@ -1693,6 +1723,7 @@ export interface FileRouteTypes {
     | '/spanish-voicemail-greeting'
     | '/support'
     | '/terms'
+    | '/translate-amharic-voice-message-to-english'
     | '/translate-arabic-voice-message-to-english'
     | '/translate-audio-file-or-voice-memo'
     | '/translate-bengali-voice-message-to-english'
@@ -1731,6 +1762,7 @@ export interface FileRouteTypes {
     | '/translate-marathi-voice-message-to-english'
     | '/translate-messenger-voice-message'
     | '/translate-moroccan-darija-voice-message-to-english'
+    | '/translate-nepali-voice-message-to-english'
     | '/translate-persian-voice-message-to-english'
     | '/translate-polish-voice-message-to-english'
     | '/translate-portuguese-voice-message-to-english'
@@ -1762,6 +1794,7 @@ export interface FileRouteTypes {
     | '/translate-whatsapp-voice-message'
     | '/translate-whatsapp-voice-message-android'
     | '/translate-whatsapp-voice-message-to-english'
+    | '/translate-x-twitter-voice-message'
     | '/translator-for-long-distance-relationship'
     | '/turkish-to-english-voice-translator'
     | '/understand-voice-message-in-another-language'
@@ -1858,6 +1891,7 @@ export interface FileRouteTypes {
     | '/spanish-voicemail-greeting'
     | '/support'
     | '/terms'
+    | '/translate-amharic-voice-message-to-english'
     | '/translate-arabic-voice-message-to-english'
     | '/translate-audio-file-or-voice-memo'
     | '/translate-bengali-voice-message-to-english'
@@ -1896,6 +1930,7 @@ export interface FileRouteTypes {
     | '/translate-marathi-voice-message-to-english'
     | '/translate-messenger-voice-message'
     | '/translate-moroccan-darija-voice-message-to-english'
+    | '/translate-nepali-voice-message-to-english'
     | '/translate-persian-voice-message-to-english'
     | '/translate-polish-voice-message-to-english'
     | '/translate-portuguese-voice-message-to-english'
@@ -1927,6 +1962,7 @@ export interface FileRouteTypes {
     | '/translate-whatsapp-voice-message'
     | '/translate-whatsapp-voice-message-android'
     | '/translate-whatsapp-voice-message-to-english'
+    | '/translate-x-twitter-voice-message'
     | '/translator-for-long-distance-relationship'
     | '/turkish-to-english-voice-translator'
     | '/understand-voice-message-in-another-language'
@@ -2023,6 +2059,7 @@ export interface FileRouteTypes {
     | '/spanish-voicemail-greeting'
     | '/support'
     | '/terms'
+    | '/translate-amharic-voice-message-to-english'
     | '/translate-arabic-voice-message-to-english'
     | '/translate-audio-file-or-voice-memo'
     | '/translate-bengali-voice-message-to-english'
@@ -2061,6 +2098,7 @@ export interface FileRouteTypes {
     | '/translate-marathi-voice-message-to-english'
     | '/translate-messenger-voice-message'
     | '/translate-moroccan-darija-voice-message-to-english'
+    | '/translate-nepali-voice-message-to-english'
     | '/translate-persian-voice-message-to-english'
     | '/translate-polish-voice-message-to-english'
     | '/translate-portuguese-voice-message-to-english'
@@ -2092,6 +2130,7 @@ export interface FileRouteTypes {
     | '/translate-whatsapp-voice-message'
     | '/translate-whatsapp-voice-message-android'
     | '/translate-whatsapp-voice-message-to-english'
+    | '/translate-x-twitter-voice-message'
     | '/translator-for-long-distance-relationship'
     | '/turkish-to-english-voice-translator'
     | '/understand-voice-message-in-another-language'
@@ -2189,6 +2228,7 @@ export interface RootRouteChildren {
   SpanishVoicemailGreetingRoute: typeof SpanishVoicemailGreetingRoute
   SupportRoute: typeof SupportRoute
   TermsRoute: typeof TermsRoute
+  TranslateAmharicVoiceMessageToEnglishRoute: typeof TranslateAmharicVoiceMessageToEnglishRoute
   TranslateArabicVoiceMessageToEnglishRoute: typeof TranslateArabicVoiceMessageToEnglishRoute
   TranslateAudioFileOrVoiceMemoRoute: typeof TranslateAudioFileOrVoiceMemoRoute
   TranslateBengaliVoiceMessageToEnglishRoute: typeof TranslateBengaliVoiceMessageToEnglishRoute
@@ -2227,6 +2267,7 @@ export interface RootRouteChildren {
   TranslateMarathiVoiceMessageToEnglishRoute: typeof TranslateMarathiVoiceMessageToEnglishRoute
   TranslateMessengerVoiceMessageRoute: typeof TranslateMessengerVoiceMessageRoute
   TranslateMoroccanDarijaVoiceMessageToEnglishRoute: typeof TranslateMoroccanDarijaVoiceMessageToEnglishRoute
+  TranslateNepaliVoiceMessageToEnglishRoute: typeof TranslateNepaliVoiceMessageToEnglishRoute
   TranslatePersianVoiceMessageToEnglishRoute: typeof TranslatePersianVoiceMessageToEnglishRoute
   TranslatePolishVoiceMessageToEnglishRoute: typeof TranslatePolishVoiceMessageToEnglishRoute
   TranslatePortugueseVoiceMessageToEnglishRoute: typeof TranslatePortugueseVoiceMessageToEnglishRoute
@@ -2258,6 +2299,7 @@ export interface RootRouteChildren {
   TranslateWhatsappVoiceMessageRoute: typeof TranslateWhatsappVoiceMessageRoute
   TranslateWhatsappVoiceMessageAndroidRoute: typeof TranslateWhatsappVoiceMessageAndroidRoute
   TranslateWhatsappVoiceMessageToEnglishRoute: typeof TranslateWhatsappVoiceMessageToEnglishRoute
+  TranslateXTwitterVoiceMessageRoute: typeof TranslateXTwitterVoiceMessageRoute
   TranslatorForLongDistanceRelationshipRoute: typeof TranslatorForLongDistanceRelationshipRoute
   TurkishToEnglishVoiceTranslatorRoute: typeof TurkishToEnglishVoiceTranslatorRoute
   UnderstandVoiceMessageInAnotherLanguageRoute: typeof UnderstandVoiceMessageInAnotherLanguageRoute
@@ -2782,6 +2824,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof TermsRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/translate-amharic-voice-message-to-english': {
+      id: '/translate-amharic-voice-message-to-english'
+      path: '/translate-amharic-voice-message-to-english'
+      fullPath: '/translate-amharic-voice-message-to-english'
+      preLoaderRoute: typeof TranslateAmharicVoiceMessageToEnglishRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/translate-arabic-voice-message-to-english': {
       id: '/translate-arabic-voice-message-to-english'
       path: '/translate-arabic-voice-message-to-english'
@@ -3048,6 +3097,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof TranslateMoroccanDarijaVoiceMessageToEnglishRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/translate-nepali-voice-message-to-english': {
+      id: '/translate-nepali-voice-message-to-english'
+      path: '/translate-nepali-voice-message-to-english'
+      fullPath: '/translate-nepali-voice-message-to-english'
+      preLoaderRoute: typeof TranslateNepaliVoiceMessageToEnglishRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/translate-persian-voice-message-to-english': {
       id: '/translate-persian-voice-message-to-english'
       path: '/translate-persian-voice-message-to-english'
@@ -3263,6 +3319,13 @@ declare module '@tanstack/react-router' {
       path: '/translate-whatsapp-voice-message-to-english'
       fullPath: '/translate-whatsapp-voice-message-to-english'
       preLoaderRoute: typeof TranslateWhatsappVoiceMessageToEnglishRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/translate-x-twitter-voice-message': {
+      id: '/translate-x-twitter-voice-message'
+      path: '/translate-x-twitter-voice-message'
+      fullPath: '/translate-x-twitter-voice-message'
+      preLoaderRoute: typeof TranslateXTwitterVoiceMessageRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/translator-for-long-distance-relationship': {
@@ -3526,6 +3589,8 @@ const rootRouteChildren: RootRouteChildren = {
   SpanishVoicemailGreetingRoute: SpanishVoicemailGreetingRoute,
   SupportRoute: SupportRoute,
   TermsRoute: TermsRoute,
+  TranslateAmharicVoiceMessageToEnglishRoute:
+    TranslateAmharicVoiceMessageToEnglishRoute,
   TranslateArabicVoiceMessageToEnglishRoute:
     TranslateArabicVoiceMessageToEnglishRoute,
   TranslateAudioFileOrVoiceMemoRoute: TranslateAudioFileOrVoiceMemoRoute,
@@ -3595,6 +3660,8 @@ const rootRouteChildren: RootRouteChildren = {
   TranslateMessengerVoiceMessageRoute: TranslateMessengerVoiceMessageRoute,
   TranslateMoroccanDarijaVoiceMessageToEnglishRoute:
     TranslateMoroccanDarijaVoiceMessageToEnglishRoute,
+  TranslateNepaliVoiceMessageToEnglishRoute:
+    TranslateNepaliVoiceMessageToEnglishRoute,
   TranslatePersianVoiceMessageToEnglishRoute:
     TranslatePersianVoiceMessageToEnglishRoute,
   TranslatePolishVoiceMessageToEnglishRoute:
@@ -3644,6 +3711,7 @@ const rootRouteChildren: RootRouteChildren = {
     TranslateWhatsappVoiceMessageAndroidRoute,
   TranslateWhatsappVoiceMessageToEnglishRoute:
     TranslateWhatsappVoiceMessageToEnglishRoute,
+  TranslateXTwitterVoiceMessageRoute: TranslateXTwitterVoiceMessageRoute,
   TranslatorForLongDistanceRelationshipRoute:
     TranslatorForLongDistanceRelationshipRoute,
   TurkishToEnglishVoiceTranslatorRoute: TurkishToEnglishVoiceTranslatorRoute,

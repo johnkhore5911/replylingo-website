@@ -186,6 +186,9 @@
 - [Translate Gujarati Voice Messages to English](https://www.replylingo.com/translate-gujarati-voice-message-to-english): Hear Gujarati WhatsApp voice notes from family or suppliers in English with ReplyLingo, then reply by voice in Gujarati.
 - [Translate Marathi Voice Messages to English](https://www.replylingo.com/translate-marathi-voice-message-to-english): Hear Marathi WhatsApp voice notes in English (or Hindi) with ReplyLingo, then reply by voice in Marathi.
 - [Translate Dutch Voice Messages to English](https://www.replylingo.com/translate-dutch-voice-message-to-english): Hear Dutch and Flemish voice notes (spraakberichten) in English with ReplyLingo, then reply by voice in Dutch.
+- [Translate Nepali Voice Messages to English](https://www.replylingo.com/translate-nepali-voice-message-to-english): Hear Nepali voice notes in English text and audio with ReplyLingo; Nepali calendar dates, common phrases, and why Nepali replies are text only.
+- [Translate Amharic Voice Messages to English](https://www.replylingo.com/translate-amharic-voice-message-to-english): Hear Amharic Telegram and WhatsApp voice notes in English with ReplyLingo (beta language); Ethiopian time explained, and how to reply in Amharic.
+- [Translate a Voice Message in X (Twitter) DMs](https://www.replylingo.com/translate-x-twitter-voice-message): X has no documented translate or save option for voice notes in DMs (X Chat); how to get the audio into ReplyLingo and read it in your language.
 
 ## Guides in other languages
 
@@ -376,6 +379,7 @@ The same guides, written natively for each language (English equivalents are lin
 - [Polnische Pflegekraft: Sprachnachrichten übersetzen (App)](https://www.replylingo.com/de/sprachnachrichten-polnische-pflegekraft-uebersetzen): Ihre Pflegekraft schickt Sprachnachrichten auf Polnisch? So verstehen Sie sie auf Deutsch und antworten per Sprache, die sie auf Polnisch hört.
 - [Sprachübersetzer Englisch Deutsch für Sprachnachrichten](https://www.replylingo.com/de/sprachuebersetzer-englisch-deutsch): Englische Sprachnachrichten auf Deutsch hören und auf Deutsch antworten: Ihr Gegenüber hört Sie auf Englisch. Funktioniert auch von Deutsch nach Englisch.
 - [Sprachnachrichten-Übersetzer für Unternehmen und Kunden](https://www.replylingo.com/de/sprachnachrichten-uebersetzer-fuer-unternehmen): Sprachnachrichten von Kunden und Lieferanten in einer anderen Sprache verstehen und per Sprachnachricht in ihrer Sprache antworten. ReplyLingo.
+- [Rumänische Sprachnachricht ins Deutsche übersetzen](https://www.replylingo.com/de/rumaenische-sprachnachricht-ins-deutsche-uebersetzen): Rumänische WhatsApp-Sprachnachricht auf Deutsch lesen und hören und per Sprache auf Rumänisch antworten. Für iPhone und Android, kostenloser Einstieg.
 
 ### Italiano (it)
 - [ReplyLingo in italiano: traduci i vocali di WhatsApp](https://www.replylingo.com/it): ReplyLingo traduce i vocali di WhatsApp con l’IA su iPhone e Android. Ascolta la traduzione e rispondi a voce nella lingua dell’altra persona.
@@ -429,6 +433,7 @@ The same guides, written natively for each language (English equivalents are lin
 - [Tradurre i vocali della badante (ucraino, rumeno e altre)](https://www.replylingo.com/it/tradurre-vocali-badante): La badante ti manda vocali WhatsApp in ucraino, rumeno o un'altra lingua? Ascoltali in italiano e rispondi con un vocale nella sua lingua.
 - [Traduttore vocale inglese italiano: vocali e risposte](https://www.replylingo.com/it/traduttore-vocale-inglese-italiano): Traduci i vocali in inglese in italiano e rispondi parlando italiano: l'altra persona ti sente in inglese. Funziona anche da italiano a inglese.
 - [Traduzione vocale dei messaggi vocali: come funziona](https://www.replylingo.com/it/traduzione-vocale): Traduzione vocale per i vocali di WhatsApp, Telegram e Instagram: ascolta il messaggio in italiano e rispondi con un vocale nella lingua di chi scrive.
+- [Tradurre un vocale dal rumeno all'italiano](https://www.replylingo.com/it/tradurre-vocale-rumeno-in-italiano): Un vocale WhatsApp in rumeno? Leggilo e ascoltalo in italiano, poi rispondi con un vocale in rumeno. App per iPhone e Android, si inizia gratis.
 
 ### Nederlands (nl)
 - [ReplyLingo: WhatsApp-spraakberichten vertalen](https://www.replylingo.com/nl): ReplyLingo vertaalt WhatsApp-spraakberichten met AI op iPhone en Android. Luister naar de vertaling en antwoord met je stem.
