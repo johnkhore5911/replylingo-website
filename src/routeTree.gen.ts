@@ -126,6 +126,7 @@ import { Route as TranslatePortugueseVoiceMessageToEnglishRouteImport } from './
 import { Route as TranslatePunjabiVoiceMessageToEnglishRouteImport } from './routes/translate-punjabi-voice-message-to-english'
 import { Route as TranslateRomanianVoiceMessageToEnglishRouteImport } from './routes/translate-romanian-voice-message-to-english'
 import { Route as TranslateRussianVoiceMessageToEnglishRouteImport } from './routes/translate-russian-voice-message-to-english'
+import { Route as TranslateSerbianCroatianVoiceMessageToEnglishRouteImport } from './routes/translate-serbian-croatian-voice-message-to-english'
 import { Route as TranslateSignalVoiceMessageRouteImport } from './routes/translate-signal-voice-message'
 import { Route as TranslateSnapchatVoiceMessageRouteImport } from './routes/translate-snapchat-voice-message'
 import { Route as TranslateSongSentOnWhatsappRouteImport } from './routes/translate-song-sent-on-whatsapp'
@@ -859,6 +860,12 @@ const TranslateRussianVoiceMessageToEnglishRoute =
     path: '/translate-russian-voice-message-to-english',
     getParentRoute: () => rootRouteImport,
   } as any)
+const TranslateSerbianCroatianVoiceMessageToEnglishRoute =
+  TranslateSerbianCroatianVoiceMessageToEnglishRouteImport.update({
+    id: '/translate-serbian-croatian-voice-message-to-english',
+    path: '/translate-serbian-croatian-voice-message-to-english',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const TranslateSignalVoiceMessageRoute =
   TranslateSignalVoiceMessageRouteImport.update({
     id: '/translate-signal-voice-message',
@@ -1262,6 +1269,7 @@ export interface FileRoutesByFullPath {
   '/translate-punjabi-voice-message-to-english': typeof TranslatePunjabiVoiceMessageToEnglishRoute
   '/translate-romanian-voice-message-to-english': typeof TranslateRomanianVoiceMessageToEnglishRoute
   '/translate-russian-voice-message-to-english': typeof TranslateRussianVoiceMessageToEnglishRoute
+  '/translate-serbian-croatian-voice-message-to-english': typeof TranslateSerbianCroatianVoiceMessageToEnglishRoute
   '/translate-signal-voice-message': typeof TranslateSignalVoiceMessageRoute
   '/translate-snapchat-voice-message': typeof TranslateSnapchatVoiceMessageRoute
   '/translate-song-sent-on-whatsapp': typeof TranslateSongSentOnWhatsappRoute
@@ -1430,6 +1438,7 @@ export interface FileRoutesByTo {
   '/translate-punjabi-voice-message-to-english': typeof TranslatePunjabiVoiceMessageToEnglishRoute
   '/translate-romanian-voice-message-to-english': typeof TranslateRomanianVoiceMessageToEnglishRoute
   '/translate-russian-voice-message-to-english': typeof TranslateRussianVoiceMessageToEnglishRoute
+  '/translate-serbian-croatian-voice-message-to-english': typeof TranslateSerbianCroatianVoiceMessageToEnglishRoute
   '/translate-signal-voice-message': typeof TranslateSignalVoiceMessageRoute
   '/translate-snapchat-voice-message': typeof TranslateSnapchatVoiceMessageRoute
   '/translate-song-sent-on-whatsapp': typeof TranslateSongSentOnWhatsappRoute
@@ -1599,6 +1608,7 @@ export interface FileRoutesById {
   '/translate-punjabi-voice-message-to-english': typeof TranslatePunjabiVoiceMessageToEnglishRoute
   '/translate-romanian-voice-message-to-english': typeof TranslateRomanianVoiceMessageToEnglishRoute
   '/translate-russian-voice-message-to-english': typeof TranslateRussianVoiceMessageToEnglishRoute
+  '/translate-serbian-croatian-voice-message-to-english': typeof TranslateSerbianCroatianVoiceMessageToEnglishRoute
   '/translate-signal-voice-message': typeof TranslateSignalVoiceMessageRoute
   '/translate-snapchat-voice-message': typeof TranslateSnapchatVoiceMessageRoute
   '/translate-song-sent-on-whatsapp': typeof TranslateSongSentOnWhatsappRoute
@@ -1769,6 +1779,7 @@ export interface FileRouteTypes {
     | '/translate-punjabi-voice-message-to-english'
     | '/translate-romanian-voice-message-to-english'
     | '/translate-russian-voice-message-to-english'
+    | '/translate-serbian-croatian-voice-message-to-english'
     | '/translate-signal-voice-message'
     | '/translate-snapchat-voice-message'
     | '/translate-song-sent-on-whatsapp'
@@ -1937,6 +1948,7 @@ export interface FileRouteTypes {
     | '/translate-punjabi-voice-message-to-english'
     | '/translate-romanian-voice-message-to-english'
     | '/translate-russian-voice-message-to-english'
+    | '/translate-serbian-croatian-voice-message-to-english'
     | '/translate-signal-voice-message'
     | '/translate-snapchat-voice-message'
     | '/translate-song-sent-on-whatsapp'
@@ -2105,6 +2117,7 @@ export interface FileRouteTypes {
     | '/translate-punjabi-voice-message-to-english'
     | '/translate-romanian-voice-message-to-english'
     | '/translate-russian-voice-message-to-english'
+    | '/translate-serbian-croatian-voice-message-to-english'
     | '/translate-signal-voice-message'
     | '/translate-snapchat-voice-message'
     | '/translate-song-sent-on-whatsapp'
@@ -2274,6 +2287,7 @@ export interface RootRouteChildren {
   TranslatePunjabiVoiceMessageToEnglishRoute: typeof TranslatePunjabiVoiceMessageToEnglishRoute
   TranslateRomanianVoiceMessageToEnglishRoute: typeof TranslateRomanianVoiceMessageToEnglishRoute
   TranslateRussianVoiceMessageToEnglishRoute: typeof TranslateRussianVoiceMessageToEnglishRoute
+  TranslateSerbianCroatianVoiceMessageToEnglishRoute: typeof TranslateSerbianCroatianVoiceMessageToEnglishRoute
   TranslateSignalVoiceMessageRoute: typeof TranslateSignalVoiceMessageRoute
   TranslateSnapchatVoiceMessageRoute: typeof TranslateSnapchatVoiceMessageRoute
   TranslateSongSentOnWhatsappRoute: typeof TranslateSongSentOnWhatsappRoute
@@ -3146,6 +3160,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof TranslateRussianVoiceMessageToEnglishRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/translate-serbian-croatian-voice-message-to-english': {
+      id: '/translate-serbian-croatian-voice-message-to-english'
+      path: '/translate-serbian-croatian-voice-message-to-english'
+      fullPath: '/translate-serbian-croatian-voice-message-to-english'
+      preLoaderRoute: typeof TranslateSerbianCroatianVoiceMessageToEnglishRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/translate-signal-voice-message': {
       id: '/translate-signal-voice-message'
       path: '/translate-signal-voice-message'
@@ -3674,6 +3695,8 @@ const rootRouteChildren: RootRouteChildren = {
     TranslateRomanianVoiceMessageToEnglishRoute,
   TranslateRussianVoiceMessageToEnglishRoute:
     TranslateRussianVoiceMessageToEnglishRoute,
+  TranslateSerbianCroatianVoiceMessageToEnglishRoute:
+    TranslateSerbianCroatianVoiceMessageToEnglishRoute,
   TranslateSignalVoiceMessageRoute: TranslateSignalVoiceMessageRoute,
   TranslateSnapchatVoiceMessageRoute: TranslateSnapchatVoiceMessageRoute,
   TranslateSongSentOnWhatsappRoute: TranslateSongSentOnWhatsappRoute,
