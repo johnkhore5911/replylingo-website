@@ -1724,6 +1724,24 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://www.replylingo.com/fr/traduire-message-vocal-francais-en-italien</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.replylingo.com/fr/traduire-message-vocal-francais-en-espagnol</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.replylingo.com/fr/message-repondeur-en-chinois</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://www.replylingo.com/de</loc>
     <lastmod>2026-11-26</lastmod>
     <changefreq>monthly</changefreq>
@@ -2368,6 +2386,12 @@
   <url>
     <loc>https://www.replylingo.com/it/riconoscere-lingua-di-un-vocale</loc>
     <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.replylingo.com/it/tradurre-vocale-italiano-in-francese</loc>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -3460,6 +3484,12 @@
   <url>
     <loc>https://www.replylingo.com/pl/tlumaczenie-wiadomosci-glosowych</loc>
     <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.replylingo.com/pl/tlumaczenie-glosowki-z-polskiego-na-niemiecki</loc>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>

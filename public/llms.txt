@@ -325,6 +325,9 @@ The same guides, written natively for each language (English equivalents are lin
 - [Traduire un message vocal du français en russe](https://www.replylingo.com/fr/traduire-message-vocal-francais-en-russe): Parlez français, envoyez un vocal WhatsApp en russe, et comprenez les vocaux russes en français. Pour la belle-famille ou le travail. iPhone et Android.
 - [Traduire un message vocal du français en chinois](https://www.replylingo.com/fr/traduire-message-vocal-francais-en-chinois): Parlez français, envoyez un vocal en chinois mandarin sur WhatsApp ou WeChat, et comprenez les vocaux chinois en français. iPhone et Android.
 - [Traduire un message vocal du français en portugais](https://www.replylingo.com/fr/traduire-message-vocal-francais-en-portugais): Parlez français, envoyez un vocal WhatsApp en portugais, et comprenez les vocaux portugais ou brésiliens en français. Gratuit, iPhone et Android.
+- [Traduire un message vocal du français en italien](https://www.replylingo.com/fr/traduire-message-vocal-francais-en-italien): Parlez français et envoyez un vocal WhatsApp en italien : étapes sur iPhone et Android, « tu » ou « Lei », et les faux amis à surveiller.
+- [Traduire un audio du français en espagnol pour WhatsApp](https://www.replylingo.com/fr/traduire-message-vocal-francais-en-espagnol): Parlez français, envoyez un audio en espagnol. Ce qui change entre l'Espagne et l'Amérique latine, et les mots à éviter selon le pays.
+- [Message de répondeur en chinois : exemples avec pinyin](https://www.replylingo.com/fr/message-repondeur-en-chinois): Des annonces de répondeur en chinois mandarin à copier, avec pinyin et traduction, et comment obtenir l'audio sans parler chinois.
 
 ### Deutsch (de)
 - [ReplyLingo: WhatsApp-Sprachnachrichten übersetzen](https://www.replylingo.com/de): ReplyLingo übersetzt WhatsApp-Sprachnachrichten per KI auf iPhone und Android. Anhören, verstehen und per Sprache antworten.
@@ -437,6 +440,7 @@ The same guides, written natively for each language (English equivalents are lin
 - [Traduzione vocale dei messaggi vocali: come funziona](https://www.replylingo.com/it/traduzione-vocale): Traduzione vocale per i vocali di WhatsApp, Telegram e Instagram: ascolta il messaggio in italiano e rispondi con un vocale nella lingua di chi scrive.
 - [Tradurre un vocale dal rumeno all'italiano](https://www.replylingo.com/it/tradurre-vocale-rumeno-in-italiano): Un vocale WhatsApp in rumeno? Leggilo e ascoltalo in italiano, poi rispondi con un vocale in rumeno. App per iPhone e Android, si inizia gratis.
 - [Riconoscere la lingua di un vocale e capire cosa dice](https://www.replylingo.com/it/riconoscere-lingua-di-un-vocale): Un vocale in una lingua che non riconosci? Scopri che lingua è con un'app o con qualche indizio, poi leggilo e ascoltalo in italiano.
+- [Tradurre un vocale dall'italiano al francese con la voce](https://www.replylingo.com/it/tradurre-vocale-italiano-in-francese): Parli solo italiano e devi mandare un vocale in francese? Ecco come farlo su WhatsApp, quando usare «vous» e quali parole ingannano.
 
 ### Nederlands (nl)
 - [ReplyLingo: WhatsApp-spraakberichten vertalen](https://www.replylingo.com/nl): ReplyLingo vertaalt WhatsApp-spraakberichten met AI op iPhone en Android. Luister naar de vertaling en antwoord met je stem.
@@ -627,6 +631,7 @@ The same guides, written natively for each language (English equivalents are lin
 - [Aplikacje do tłumaczenia głosówek WhatsApp: porównanie 5](https://www.replylingo.com/pl/porownanie-aplikacji-tlumaczenie-glosowek-whatsapp): Która aplikacja tłumaczy głosówki WhatsApp? ReplyLingo, VocaLingo, Microsoft Translator, Tłumacz Google i aplikacje do transkrypcji — uczciwe porównanie.
 - [Tłumaczenie niemieckiej głosówki na polski (aplikacja)](https://www.replylingo.com/pl/tlumaczenie-niemieckiej-wiadomosci-glosowej): Dostajesz głosówki po niemiecku od rodziny podopiecznego lub pracodawcy? Odsłuchaj je po polsku i odpowiedz głosem, który usłyszą po niemiecku.
 - [Tłumaczenie wiadomości głosowych z WhatsAppa i Messengera](https://www.replylingo.com/pl/tlumaczenie-wiadomosci-glosowych): Tłumaczenie wiadomości głosowych z dowolnego języka na polski i odpowiedź głosem w języku nadawcy. iPhone i Android, za darmo na start.
+- [Tłumaczenie głosówki z polskiego na niemiecki (WhatsApp)](https://www.replylingo.com/pl/tlumaczenie-glosowki-z-polskiego-na-niemiecki): Mówisz po polsku, wysyłasz głosówkę po niemiecku. Kroki na iPhonie i Androidzie, zwroty do szefa i wynajmującego oraz pułapka „halb acht”.
 
 ### العربية (ar)
 - [ReplyLingo: ترجمة الرسائل الصوتية في واتساب](https://www.replylingo.com/ar): يترجم ReplyLingo الرسائل الصوتية في واتساب وتيليجرام على الآيفون والأندرويد. استمع إلى الترجمة وردّ بصوتك.
