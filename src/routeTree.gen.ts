@@ -106,6 +106,7 @@ import { Route as TranslateHebrewVoiceMessageToEnglishRouteImport } from './rout
 import { Route as TranslateHindiPunjabiVoiceMessageToEnglishRouteImport } from './routes/translate-hindi-punjabi-voice-message-to-english'
 import { Route as TranslateHindiVoiceMessageToEnglishRouteImport } from './routes/translate-hindi-voice-message-to-english'
 import { Route as TranslateHindiVoiceMessageToPunjabiRouteImport } from './routes/translate-hindi-voice-message-to-punjabi'
+import { Route as TranslateHungarianVoiceMessageToEnglishRouteImport } from './routes/translate-hungarian-voice-message-to-english'
 import { Route as TranslateImessageAudioMessageRouteImport } from './routes/translate-imessage-audio-message'
 import { Route as TranslateIndonesianVoiceMessageToEnglishRouteImport } from './routes/translate-indonesian-voice-message-to-english'
 import { Route as TranslateInstagramVoiceMessageRouteImport } from './routes/translate-instagram-voice-message'
@@ -740,6 +741,12 @@ const TranslateHindiVoiceMessageToPunjabiRoute =
     path: '/translate-hindi-voice-message-to-punjabi',
     getParentRoute: () => rootRouteImport,
   } as any)
+const TranslateHungarianVoiceMessageToEnglishRoute =
+  TranslateHungarianVoiceMessageToEnglishRouteImport.update({
+    id: '/translate-hungarian-voice-message-to-english',
+    path: '/translate-hungarian-voice-message-to-english',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const TranslateImessageAudioMessageRoute =
   TranslateImessageAudioMessageRouteImport.update({
     id: '/translate-imessage-audio-message',
@@ -1249,6 +1256,7 @@ export interface FileRoutesByFullPath {
   '/translate-hindi-punjabi-voice-message-to-english': typeof TranslateHindiPunjabiVoiceMessageToEnglishRoute
   '/translate-hindi-voice-message-to-english': typeof TranslateHindiVoiceMessageToEnglishRoute
   '/translate-hindi-voice-message-to-punjabi': typeof TranslateHindiVoiceMessageToPunjabiRoute
+  '/translate-hungarian-voice-message-to-english': typeof TranslateHungarianVoiceMessageToEnglishRoute
   '/translate-imessage-audio-message': typeof TranslateImessageAudioMessageRoute
   '/translate-indonesian-voice-message-to-english': typeof TranslateIndonesianVoiceMessageToEnglishRoute
   '/translate-instagram-voice-message': typeof TranslateInstagramVoiceMessageRoute
@@ -1418,6 +1426,7 @@ export interface FileRoutesByTo {
   '/translate-hindi-punjabi-voice-message-to-english': typeof TranslateHindiPunjabiVoiceMessageToEnglishRoute
   '/translate-hindi-voice-message-to-english': typeof TranslateHindiVoiceMessageToEnglishRoute
   '/translate-hindi-voice-message-to-punjabi': typeof TranslateHindiVoiceMessageToPunjabiRoute
+  '/translate-hungarian-voice-message-to-english': typeof TranslateHungarianVoiceMessageToEnglishRoute
   '/translate-imessage-audio-message': typeof TranslateImessageAudioMessageRoute
   '/translate-indonesian-voice-message-to-english': typeof TranslateIndonesianVoiceMessageToEnglishRoute
   '/translate-instagram-voice-message': typeof TranslateInstagramVoiceMessageRoute
@@ -1588,6 +1597,7 @@ export interface FileRoutesById {
   '/translate-hindi-punjabi-voice-message-to-english': typeof TranslateHindiPunjabiVoiceMessageToEnglishRoute
   '/translate-hindi-voice-message-to-english': typeof TranslateHindiVoiceMessageToEnglishRoute
   '/translate-hindi-voice-message-to-punjabi': typeof TranslateHindiVoiceMessageToPunjabiRoute
+  '/translate-hungarian-voice-message-to-english': typeof TranslateHungarianVoiceMessageToEnglishRoute
   '/translate-imessage-audio-message': typeof TranslateImessageAudioMessageRoute
   '/translate-indonesian-voice-message-to-english': typeof TranslateIndonesianVoiceMessageToEnglishRoute
   '/translate-instagram-voice-message': typeof TranslateInstagramVoiceMessageRoute
@@ -1759,6 +1769,7 @@ export interface FileRouteTypes {
     | '/translate-hindi-punjabi-voice-message-to-english'
     | '/translate-hindi-voice-message-to-english'
     | '/translate-hindi-voice-message-to-punjabi'
+    | '/translate-hungarian-voice-message-to-english'
     | '/translate-imessage-audio-message'
     | '/translate-indonesian-voice-message-to-english'
     | '/translate-instagram-voice-message'
@@ -1928,6 +1939,7 @@ export interface FileRouteTypes {
     | '/translate-hindi-punjabi-voice-message-to-english'
     | '/translate-hindi-voice-message-to-english'
     | '/translate-hindi-voice-message-to-punjabi'
+    | '/translate-hungarian-voice-message-to-english'
     | '/translate-imessage-audio-message'
     | '/translate-indonesian-voice-message-to-english'
     | '/translate-instagram-voice-message'
@@ -2097,6 +2109,7 @@ export interface FileRouteTypes {
     | '/translate-hindi-punjabi-voice-message-to-english'
     | '/translate-hindi-voice-message-to-english'
     | '/translate-hindi-voice-message-to-punjabi'
+    | '/translate-hungarian-voice-message-to-english'
     | '/translate-imessage-audio-message'
     | '/translate-indonesian-voice-message-to-english'
     | '/translate-instagram-voice-message'
@@ -2267,6 +2280,7 @@ export interface RootRouteChildren {
   TranslateHindiPunjabiVoiceMessageToEnglishRoute: typeof TranslateHindiPunjabiVoiceMessageToEnglishRoute
   TranslateHindiVoiceMessageToEnglishRoute: typeof TranslateHindiVoiceMessageToEnglishRoute
   TranslateHindiVoiceMessageToPunjabiRoute: typeof TranslateHindiVoiceMessageToPunjabiRoute
+  TranslateHungarianVoiceMessageToEnglishRoute: typeof TranslateHungarianVoiceMessageToEnglishRoute
   TranslateImessageAudioMessageRoute: typeof TranslateImessageAudioMessageRoute
   TranslateIndonesianVoiceMessageToEnglishRoute: typeof TranslateIndonesianVoiceMessageToEnglishRoute
   TranslateInstagramVoiceMessageRoute: typeof TranslateInstagramVoiceMessageRoute
@@ -3020,6 +3034,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof TranslateHindiVoiceMessageToPunjabiRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/translate-hungarian-voice-message-to-english': {
+      id: '/translate-hungarian-voice-message-to-english'
+      path: '/translate-hungarian-voice-message-to-english'
+      fullPath: '/translate-hungarian-voice-message-to-english'
+      preLoaderRoute: typeof TranslateHungarianVoiceMessageToEnglishRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/translate-imessage-audio-message': {
       id: '/translate-imessage-audio-message'
       path: '/translate-imessage-audio-message'
@@ -3660,6 +3681,8 @@ const rootRouteChildren: RootRouteChildren = {
     TranslateHindiVoiceMessageToEnglishRoute,
   TranslateHindiVoiceMessageToPunjabiRoute:
     TranslateHindiVoiceMessageToPunjabiRoute,
+  TranslateHungarianVoiceMessageToEnglishRoute:
+    TranslateHungarianVoiceMessageToEnglishRoute,
   TranslateImessageAudioMessageRoute: TranslateImessageAudioMessageRoute,
   TranslateIndonesianVoiceMessageToEnglishRoute:
     TranslateIndonesianVoiceMessageToEnglishRoute,

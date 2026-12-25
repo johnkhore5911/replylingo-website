@@ -190,6 +190,7 @@
 - [Translate Amharic Voice Messages to English](https://www.replylingo.com/translate-amharic-voice-message-to-english): Hear Amharic Telegram and WhatsApp voice notes in English with ReplyLingo (beta language); Ethiopian time explained, and how to reply in Amharic.
 - [Translate a Voice Message in X (Twitter) DMs](https://www.replylingo.com/translate-x-twitter-voice-message): X has no documented translate or save option for voice notes in DMs (X Chat); how to get the audio into ReplyLingo and read it in your language.
 - [Translate Serbian or Croatian Voice Messages to English](https://www.replylingo.com/translate-serbian-croatian-voice-message-to-english): Hear Serbian, Croatian or Bosnian voice notes in English with ReplyLingo; how to get the audio out of Viber, and the "pola osam" (7:30) time trap.
+- [Translate Hungarian Voice Messages to English](https://www.replylingo.com/translate-hungarian-voice-message-to-english): Hear Hungarian voice notes in English and reply in spoken Hungarian with ReplyLingo; includes the "fél nyolc" (7:30) clock-time trap and "hét" (seven or week).
 
 ## Guides in other languages
 
@@ -261,6 +262,7 @@ The same guides, written natively for each language (English equivalents are lin
 - [Traductor de audio inglés español para audios de WhatsApp](https://www.replylingo.com/es/traductor-de-audio-ingles-espanol): Traduce audios de inglés a español: comparte el audio, léelo y escúchalo en español y responde con un audio en inglés. iPhone y Android, gratis.
 - [Traducir un audio en darija marroquí al español](https://www.replylingo.com/es/traducir-audio-de-darija-a-espanol): ¿Te mandan audios de WhatsApp en darija marroquí? Léelos y escúchalos en español y responde con un audio. ReplyLingo para iPhone y Android.
 - [Detectar el idioma de un audio de WhatsApp y traducirlo](https://www.replylingo.com/es/detectar-idioma-de-un-audio): ¿Te mandaron un audio y no sabes en qué idioma está? Cómo averiguarlo con una app, por el prefijo o de oído, y cómo leerlo en español.
+- [Traducir un audio de español a chino para un proveedor](https://www.replylingo.com/es/traducir-audio-de-espanol-a-chino): Habla en español y envía un audio en chino mandarín a tu proveedor. Pasos, qué ocurre en WeChat, y cómo no equivocarte con las cantidades.
 
 ### Français (fr)
 - [ReplyLingo : traducteur de messages vocaux WhatsApp](https://www.replylingo.com/fr): Traduisez un message vocal WhatsApp en quelques secondes : partagez-le avec ReplyLingo, lisez et écoutez la traduction, puis répondez à voix haute.
@@ -328,6 +330,8 @@ The same guides, written natively for each language (English equivalents are lin
 - [Traduire un message vocal du français en italien](https://www.replylingo.com/fr/traduire-message-vocal-francais-en-italien): Parlez français et envoyez un vocal WhatsApp en italien : étapes sur iPhone et Android, « tu » ou « Lei », et les faux amis à surveiller.
 - [Traduire un audio du français en espagnol pour WhatsApp](https://www.replylingo.com/fr/traduire-message-vocal-francais-en-espagnol): Parlez français, envoyez un audio en espagnol. Ce qui change entre l'Espagne et l'Amérique latine, et les mots à éviter selon le pays.
 - [Message de répondeur en chinois : exemples avec pinyin](https://www.replylingo.com/fr/message-repondeur-en-chinois): Des annonces de répondeur en chinois mandarin à copier, avec pinyin et traduction, et comment obtenir l'audio sans parler chinois.
+- [Traduire un message vocal allemand en français](https://www.replylingo.com/fr/traduire-message-vocal-allemand-en-francais): Un vocal WhatsApp en allemand ? Lisez-le et écoutez-le en français, répondez à la voix, et ne vous trompez plus sur « halb acht ».
+- [Envoyer un vocal WhatsApp en turc sans parler turc](https://www.replylingo.com/fr/traduire-message-vocal-francais-en-turc): Parlez français, envoyez un message vocal en turc. Étapes sur iPhone et Android, « sen » ou « siz », et les mots français qui trompent en turc.
 
 ### Deutsch (de)
 - [ReplyLingo: WhatsApp-Sprachnachrichten übersetzen](https://www.replylingo.com/de): ReplyLingo übersetzt WhatsApp-Sprachnachrichten per KI auf iPhone und Android. Anhören, verstehen und per Sprache antworten.
@@ -707,6 +711,7 @@ The same guides, written natively for each language (English equivalents are lin
 - [Лучшее приложение для перевода голосовых на Android](https://www.replylingo.com/ru/luchshee-prilozhenie-android-perevod-golosovyh-soobshcheniy): Какое приложение на Android переводит голосовые сообщения? Честное сравнение ReplyLingo, VocaLingo, Sayvo, Hearless и Google Переводчика.
 - [Приложения для перевода голосовых WhatsApp: сравнение 5](https://www.replylingo.com/ru/sravnenie-prilozhenij-perevod-golosovyh-whatsapp): Какое приложение переводит голосовые WhatsApp? ReplyLingo, VocaLingo, Microsoft и Google Переводчик, приложения для расшифровки: честное сравнение.
 - [Лучшее приложение для перевода голосовых WhatsApp на iPhone](https://www.replylingo.com/ru/luchshee-prilozhenie-iphone-perevod-golosovyh-whatsapp): Какое приложение на iPhone переводит голосовые сообщения WhatsApp? ReplyLingo, Переводчик Apple, Google, DeepL, WhatLingo и Sayvo — честное сравнение.
+- [Перевод голосового с русского на английский](https://www.replylingo.com/ru/perevod-golosovogo-s-russkogo-na-angliyskiy): Говорите по-русски, а собеседник получает голосовое на английском. Шаги для iPhone и Android, примеры сообщений и слова-ловушки.
 
 ### Українська (uk)
 - [ReplyLingo: перекладач голосових повідомлень WhatsApp](https://www.replylingo.com/uk): Перекладіть голосове повідомлення WhatsApp за секунди: поділіться ним із ReplyLingo, прочитайте й послухайте переклад та дайте голосову відповідь. Для iPhone і Android.
