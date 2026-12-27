@@ -84,6 +84,7 @@ import { Route as TranslateAmharicVoiceMessageToEnglishRouteImport } from './rou
 import { Route as TranslateArabicVoiceMessageToEnglishRouteImport } from './routes/translate-arabic-voice-message-to-english'
 import { Route as TranslateAudioFileOrVoiceMemoRouteImport } from './routes/translate-audio-file-or-voice-memo'
 import { Route as TranslateBengaliVoiceMessageToEnglishRouteImport } from './routes/translate-bengali-voice-message-to-english'
+import { Route as TranslateBulgarianVoiceMessageToEnglishRouteImport } from './routes/translate-bulgarian-voice-message-to-english'
 import { Route as TranslateChineseVoiceMessageToEnglishRouteImport } from './routes/translate-chinese-voice-message-to-english'
 import { Route as TranslateDiscordVoiceMessageRouteImport } from './routes/translate-discord-voice-message'
 import { Route as TranslateDutchVoiceMessageToEnglishRouteImport } from './routes/translate-dutch-voice-message-to-english'
@@ -607,6 +608,12 @@ const TranslateBengaliVoiceMessageToEnglishRoute =
   TranslateBengaliVoiceMessageToEnglishRouteImport.update({
     id: '/translate-bengali-voice-message-to-english',
     path: '/translate-bengali-voice-message-to-english',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const TranslateBulgarianVoiceMessageToEnglishRoute =
+  TranslateBulgarianVoiceMessageToEnglishRouteImport.update({
+    id: '/translate-bulgarian-voice-message-to-english',
+    path: '/translate-bulgarian-voice-message-to-english',
     getParentRoute: () => rootRouteImport,
   } as any)
 const TranslateChineseVoiceMessageToEnglishRoute =
@@ -1234,6 +1241,7 @@ export interface FileRoutesByFullPath {
   '/translate-arabic-voice-message-to-english': typeof TranslateArabicVoiceMessageToEnglishRoute
   '/translate-audio-file-or-voice-memo': typeof TranslateAudioFileOrVoiceMemoRoute
   '/translate-bengali-voice-message-to-english': typeof TranslateBengaliVoiceMessageToEnglishRoute
+  '/translate-bulgarian-voice-message-to-english': typeof TranslateBulgarianVoiceMessageToEnglishRoute
   '/translate-chinese-voice-message-to-english': typeof TranslateChineseVoiceMessageToEnglishRoute
   '/translate-discord-voice-message': typeof TranslateDiscordVoiceMessageRoute
   '/translate-dutch-voice-message-to-english': typeof TranslateDutchVoiceMessageToEnglishRoute
@@ -1404,6 +1412,7 @@ export interface FileRoutesByTo {
   '/translate-arabic-voice-message-to-english': typeof TranslateArabicVoiceMessageToEnglishRoute
   '/translate-audio-file-or-voice-memo': typeof TranslateAudioFileOrVoiceMemoRoute
   '/translate-bengali-voice-message-to-english': typeof TranslateBengaliVoiceMessageToEnglishRoute
+  '/translate-bulgarian-voice-message-to-english': typeof TranslateBulgarianVoiceMessageToEnglishRoute
   '/translate-chinese-voice-message-to-english': typeof TranslateChineseVoiceMessageToEnglishRoute
   '/translate-discord-voice-message': typeof TranslateDiscordVoiceMessageRoute
   '/translate-dutch-voice-message-to-english': typeof TranslateDutchVoiceMessageToEnglishRoute
@@ -1575,6 +1584,7 @@ export interface FileRoutesById {
   '/translate-arabic-voice-message-to-english': typeof TranslateArabicVoiceMessageToEnglishRoute
   '/translate-audio-file-or-voice-memo': typeof TranslateAudioFileOrVoiceMemoRoute
   '/translate-bengali-voice-message-to-english': typeof TranslateBengaliVoiceMessageToEnglishRoute
+  '/translate-bulgarian-voice-message-to-english': typeof TranslateBulgarianVoiceMessageToEnglishRoute
   '/translate-chinese-voice-message-to-english': typeof TranslateChineseVoiceMessageToEnglishRoute
   '/translate-discord-voice-message': typeof TranslateDiscordVoiceMessageRoute
   '/translate-dutch-voice-message-to-english': typeof TranslateDutchVoiceMessageToEnglishRoute
@@ -1747,6 +1757,7 @@ export interface FileRouteTypes {
     | '/translate-arabic-voice-message-to-english'
     | '/translate-audio-file-or-voice-memo'
     | '/translate-bengali-voice-message-to-english'
+    | '/translate-bulgarian-voice-message-to-english'
     | '/translate-chinese-voice-message-to-english'
     | '/translate-discord-voice-message'
     | '/translate-dutch-voice-message-to-english'
@@ -1917,6 +1928,7 @@ export interface FileRouteTypes {
     | '/translate-arabic-voice-message-to-english'
     | '/translate-audio-file-or-voice-memo'
     | '/translate-bengali-voice-message-to-english'
+    | '/translate-bulgarian-voice-message-to-english'
     | '/translate-chinese-voice-message-to-english'
     | '/translate-discord-voice-message'
     | '/translate-dutch-voice-message-to-english'
@@ -2087,6 +2099,7 @@ export interface FileRouteTypes {
     | '/translate-arabic-voice-message-to-english'
     | '/translate-audio-file-or-voice-memo'
     | '/translate-bengali-voice-message-to-english'
+    | '/translate-bulgarian-voice-message-to-english'
     | '/translate-chinese-voice-message-to-english'
     | '/translate-discord-voice-message'
     | '/translate-dutch-voice-message-to-english'
@@ -2258,6 +2271,7 @@ export interface RootRouteChildren {
   TranslateArabicVoiceMessageToEnglishRoute: typeof TranslateArabicVoiceMessageToEnglishRoute
   TranslateAudioFileOrVoiceMemoRoute: typeof TranslateAudioFileOrVoiceMemoRoute
   TranslateBengaliVoiceMessageToEnglishRoute: typeof TranslateBengaliVoiceMessageToEnglishRoute
+  TranslateBulgarianVoiceMessageToEnglishRoute: typeof TranslateBulgarianVoiceMessageToEnglishRoute
   TranslateChineseVoiceMessageToEnglishRoute: typeof TranslateChineseVoiceMessageToEnglishRoute
   TranslateDiscordVoiceMessageRoute: typeof TranslateDiscordVoiceMessageRoute
   TranslateDutchVoiceMessageToEnglishRoute: typeof TranslateDutchVoiceMessageToEnglishRoute
@@ -2878,6 +2892,13 @@ declare module '@tanstack/react-router' {
       path: '/translate-bengali-voice-message-to-english'
       fullPath: '/translate-bengali-voice-message-to-english'
       preLoaderRoute: typeof TranslateBengaliVoiceMessageToEnglishRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/translate-bulgarian-voice-message-to-english': {
+      id: '/translate-bulgarian-voice-message-to-english'
+      path: '/translate-bulgarian-voice-message-to-english'
+      fullPath: '/translate-bulgarian-voice-message-to-english'
+      preLoaderRoute: typeof TranslateBulgarianVoiceMessageToEnglishRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/translate-chinese-voice-message-to-english': {
@@ -3638,6 +3659,8 @@ const rootRouteChildren: RootRouteChildren = {
   TranslateAudioFileOrVoiceMemoRoute: TranslateAudioFileOrVoiceMemoRoute,
   TranslateBengaliVoiceMessageToEnglishRoute:
     TranslateBengaliVoiceMessageToEnglishRoute,
+  TranslateBulgarianVoiceMessageToEnglishRoute:
+    TranslateBulgarianVoiceMessageToEnglishRoute,
   TranslateChineseVoiceMessageToEnglishRoute:
     TranslateChineseVoiceMessageToEnglishRoute,
   TranslateDiscordVoiceMessageRoute: TranslateDiscordVoiceMessageRoute,
