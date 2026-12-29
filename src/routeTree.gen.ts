@@ -164,6 +164,7 @@ import { Route as VoiceMessageTranslatorForBusinessRouteImport } from './routes/
 import { Route as VoiceMessageTranslatorForCaregiversRouteImport } from './routes/voice-message-translator-for-caregivers'
 import { Route as VoiceMessageTranslatorForCouplesRouteImport } from './routes/voice-message-translator-for-couples'
 import { Route as VoiceMessageTranslatorForFamilyRouteImport } from './routes/voice-message-translator-for-family'
+import { Route as VoiceMessageTranslatorForTeachersRouteImport } from './routes/voice-message-translator-for-teachers'
 import { Route as VoiceTranslatorAppRouteImport } from './routes/voice-translator-app'
 import { Route as WhatIsReplylingoRouteImport } from './routes/what-is-replylingo'
 import { Route as WhatlingoAlternativeRouteImport } from './routes/whatlingo-alternative'
@@ -1089,6 +1090,12 @@ const VoiceMessageTranslatorForFamilyRoute =
     path: '/voice-message-translator-for-family',
     getParentRoute: () => rootRouteImport,
   } as any)
+const VoiceMessageTranslatorForTeachersRoute =
+  VoiceMessageTranslatorForTeachersRouteImport.update({
+    id: '/voice-message-translator-for-teachers',
+    path: '/voice-message-translator-for-teachers',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const VoiceTranslatorAppRoute = VoiceTranslatorAppRouteImport.update({
   id: '/voice-translator-app',
   path: '/voice-translator-app',
@@ -1321,6 +1328,7 @@ export interface FileRoutesByFullPath {
   '/voice-message-translator-for-caregivers': typeof VoiceMessageTranslatorForCaregiversRoute
   '/voice-message-translator-for-couples': typeof VoiceMessageTranslatorForCouplesRoute
   '/voice-message-translator-for-family': typeof VoiceMessageTranslatorForFamilyRoute
+  '/voice-message-translator-for-teachers': typeof VoiceMessageTranslatorForTeachersRoute
   '/voice-translator-app': typeof VoiceTranslatorAppRoute
   '/what-is-replylingo': typeof WhatIsReplylingoRoute
   '/whatlingo-alternative': typeof WhatlingoAlternativeRoute
@@ -1492,6 +1500,7 @@ export interface FileRoutesByTo {
   '/voice-message-translator-for-caregivers': typeof VoiceMessageTranslatorForCaregiversRoute
   '/voice-message-translator-for-couples': typeof VoiceMessageTranslatorForCouplesRoute
   '/voice-message-translator-for-family': typeof VoiceMessageTranslatorForFamilyRoute
+  '/voice-message-translator-for-teachers': typeof VoiceMessageTranslatorForTeachersRoute
   '/voice-translator-app': typeof VoiceTranslatorAppRoute
   '/what-is-replylingo': typeof WhatIsReplylingoRoute
   '/whatlingo-alternative': typeof WhatlingoAlternativeRoute
@@ -1664,6 +1673,7 @@ export interface FileRoutesById {
   '/voice-message-translator-for-caregivers': typeof VoiceMessageTranslatorForCaregiversRoute
   '/voice-message-translator-for-couples': typeof VoiceMessageTranslatorForCouplesRoute
   '/voice-message-translator-for-family': typeof VoiceMessageTranslatorForFamilyRoute
+  '/voice-message-translator-for-teachers': typeof VoiceMessageTranslatorForTeachersRoute
   '/voice-translator-app': typeof VoiceTranslatorAppRoute
   '/what-is-replylingo': typeof WhatIsReplylingoRoute
   '/whatlingo-alternative': typeof WhatlingoAlternativeRoute
@@ -1837,6 +1847,7 @@ export interface FileRouteTypes {
     | '/voice-message-translator-for-caregivers'
     | '/voice-message-translator-for-couples'
     | '/voice-message-translator-for-family'
+    | '/voice-message-translator-for-teachers'
     | '/voice-translator-app'
     | '/what-is-replylingo'
     | '/whatlingo-alternative'
@@ -2008,6 +2019,7 @@ export interface FileRouteTypes {
     | '/voice-message-translator-for-caregivers'
     | '/voice-message-translator-for-couples'
     | '/voice-message-translator-for-family'
+    | '/voice-message-translator-for-teachers'
     | '/voice-translator-app'
     | '/what-is-replylingo'
     | '/whatlingo-alternative'
@@ -2179,6 +2191,7 @@ export interface FileRouteTypes {
     | '/voice-message-translator-for-caregivers'
     | '/voice-message-translator-for-couples'
     | '/voice-message-translator-for-family'
+    | '/voice-message-translator-for-teachers'
     | '/voice-translator-app'
     | '/what-is-replylingo'
     | '/whatlingo-alternative'
@@ -2351,6 +2364,7 @@ export interface RootRouteChildren {
   VoiceMessageTranslatorForCaregiversRoute: typeof VoiceMessageTranslatorForCaregiversRoute
   VoiceMessageTranslatorForCouplesRoute: typeof VoiceMessageTranslatorForCouplesRoute
   VoiceMessageTranslatorForFamilyRoute: typeof VoiceMessageTranslatorForFamilyRoute
+  VoiceMessageTranslatorForTeachersRoute: typeof VoiceMessageTranslatorForTeachersRoute
   VoiceTranslatorAppRoute: typeof VoiceTranslatorAppRoute
   WhatIsReplylingoRoute: typeof WhatIsReplylingoRoute
   WhatlingoAlternativeRoute: typeof WhatlingoAlternativeRoute
@@ -3454,6 +3468,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof VoiceMessageTranslatorForFamilyRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/voice-message-translator-for-teachers': {
+      id: '/voice-message-translator-for-teachers'
+      path: '/voice-message-translator-for-teachers'
+      fullPath: '/voice-message-translator-for-teachers'
+      preLoaderRoute: typeof VoiceMessageTranslatorForTeachersRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/voice-translator-app': {
       id: '/voice-translator-app'
       path: '/voice-translator-app'
@@ -3795,6 +3816,8 @@ const rootRouteChildren: RootRouteChildren = {
     VoiceMessageTranslatorForCaregiversRoute,
   VoiceMessageTranslatorForCouplesRoute: VoiceMessageTranslatorForCouplesRoute,
   VoiceMessageTranslatorForFamilyRoute: VoiceMessageTranslatorForFamilyRoute,
+  VoiceMessageTranslatorForTeachersRoute:
+    VoiceMessageTranslatorForTeachersRoute,
   VoiceTranslatorAppRoute: VoiceTranslatorAppRoute,
   WhatIsReplylingoRoute: WhatIsReplylingoRoute,
   WhatlingoAlternativeRoute: WhatlingoAlternativeRoute,
