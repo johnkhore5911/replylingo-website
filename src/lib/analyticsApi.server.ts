@@ -1,6 +1,7 @@
 import type {
   AiUsageReport,
   FunnelReport,
+  HalfOfferReport,
   NotificationAudience,
   PurchaseSurveyReport,
   SendNotificationResult,
@@ -85,6 +86,10 @@ export function fetchTrafficReport(from: string | undefined, to: string | undefi
 
 export function fetchPurchaseSurveyReport(from: string | undefined, to: string | undefined) {
   return callBackendAdmin<PurchaseSurveyReport>("/api/admin/purchase-survey", { from, to });
+}
+
+export function fetchHalfOfferReport(from: string | undefined, to: string | undefined) {
+  return callBackendAdmin<HalfOfferReport>("/api/admin/half-offer", { from, to });
 }
 
 export function fetchNotificationAudience() {

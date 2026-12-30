@@ -293,6 +293,39 @@ export type PurchaseSurveyReport = {
   }[];
 };
 
+// GET /api/admin/half-offer — the 50% off offer shown after a cancelled checkout.
+export type HalfOfferPlatformStats = {
+  mode: "off" | "review" | "live";
+  unlocked: number;
+  shown: number;
+  checkout: number;
+  buyers: number;
+  renewals: number;
+  conversion: number;
+  revenueUsd: number;
+};
+
+export type HalfOfferPayment = {
+  at: string;
+  uid: string;
+  email: string | null;
+  platform: string | null;
+  plan: string | null;
+  productId: string | null;
+  type: "first" | "renewal";
+  revenueUsd: number;
+  status: "active" | "cancelled" | "changed_plan" | "ended" | "deleted";
+  expiresAt: string | null;
+};
+
+export type HalfOfferReport = {
+  success: boolean;
+  range: { from: string; to: string };
+  byPlatform: { android: HalfOfferPlatformStats; ios: HalfOfferPlatformStats };
+  newFullPriceSubscribers: number;
+  payments: HalfOfferPayment[];
+};
+
 // POST /api/admin/send-notification and GET /api/admin/notification-audience.
 export type NotificationPlatform = "android" | "ios" | "all";
 

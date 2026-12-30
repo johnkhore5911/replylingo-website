@@ -4,6 +4,7 @@ import { requireAdminSession } from "./adminAuth.server";
 import {
   fetchAiUsage,
   fetchFunnelReport,
+  fetchHalfOfferReport,
   fetchNotificationAudience,
   fetchPurchaseSurveyReport,
   fetchSupportThread,
@@ -76,6 +77,19 @@ export const getPurchaseSurveyReport = createServerFn({ method: "GET" })
   .handler(async ({ data }) => {
     await requireAdminSession();
     return fetchPurchaseSurveyReport(data.from, data.to);
+  });
+
+export const getHalfOfferReport = createServerFn({ method: "GET" })
+  .validator((data: unknown) => {
+    const input = (data ?? {}) as { from?: unknown; to?: unknown };
+    return {
+      from: typeof input.from === "string" ? input.from : undefined,
+      to: typeof input.to === "string" ? input.to : undefined,
+    };
+  })
+  .handler(async ({ data }) => {
+    await requireAdminSession();
+    return fetchHalfOfferReport(data.from, data.to);
   });
 
 export const getNotificationAudience = createServerFn({ method: "GET" }).handler(async () => {

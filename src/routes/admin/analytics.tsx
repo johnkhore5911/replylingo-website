@@ -33,6 +33,7 @@ import { AiUsageSection } from "@/components/admin/AiUsageSection";
 import { NotificationSender } from "@/components/admin/NotificationSender";
 import { TrafficSourcesSection } from "@/components/admin/TrafficSourcesSection";
 import { PurchaseSurveySection } from "@/components/admin/PurchaseSurveySection";
+import { HalfOfferSection } from "@/components/admin/HalfOfferSection";
 
 export const Route = createFileRoute("/admin/analytics")({
   head: () => ({
@@ -63,6 +64,7 @@ const SECTIONS = [
   { id: "core-product", label: "Core Product" },
   { id: "monetization", label: "Monetization" },
   { id: "subscriptions", label: "Trials & Subs" },
+  { id: "half-offer", label: "50% Offer" },
   { id: "checkout-survey", label: "Checkout Survey" },
   { id: "failures", label: "Failures" },
   { id: "devices", label: "Platform & Version" },
@@ -348,6 +350,15 @@ function AnalyticsDashboard() {
             >
               <div id="subscriptions" />
               <SubscriptionsSection subscriptions={data.subscriptions} />
+            </AdminSection>
+
+            <AdminSection
+              title="50% off offer"
+              description="Shown after someone cancels the payment sheet. Who saw it, who paid, and what they pay."
+              className="scroll-mt-24"
+            >
+              <div id="half-offer" />
+              <HalfOfferSection dateRange={dateRange} />
             </AdminSection>
 
             <AdminSection
