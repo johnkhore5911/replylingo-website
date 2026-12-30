@@ -1,6 +1,7 @@
 import type {
   AiUsageReport,
   FunnelReport,
+  HalfOfferMode,
   HalfOfferReport,
   NotificationAudience,
   PurchaseSurveyReport,
@@ -90,6 +91,10 @@ export function fetchPurchaseSurveyReport(from: string | undefined, to: string |
 
 export function fetchHalfOfferReport(from: string | undefined, to: string | undefined) {
   return callBackendAdmin<HalfOfferReport>("/api/admin/half-offer", { from, to });
+}
+
+export function postHalfOfferMode(input: { platform: "android" | "ios"; mode: HalfOfferMode }) {
+  return callBackendAdmin<{ success: boolean }>("/api/admin/half-offer/mode", {}, input);
 }
 
 export function fetchNotificationAudience() {

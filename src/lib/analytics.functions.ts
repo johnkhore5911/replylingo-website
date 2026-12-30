@@ -1,5 +1,5 @@
 import { createServerFn } from "@tanstack/react-start";
-import type { NotificationPlatform } from "./analytics-types";
+import type { HalfOfferMode, NotificationPlatform } from "./analytics-types";
 import { requireAdminSession } from "./adminAuth.server";
 import {
   fetchAiUsage,
@@ -11,6 +11,7 @@ import {
   fetchSupportThreads,
   fetchTrafficReport,
   fetchUserJourney,
+  postHalfOfferMode,
   postNotification,
   postSupportReply,
 } from "./analyticsApi.server";
@@ -90,6 +91,22 @@ export const getHalfOfferReport = createServerFn({ method: "GET" })
   .handler(async ({ data }) => {
     await requireAdminSession();
     return fetchHalfOfferReport(data.from, data.to);
+  });
+
+export const setHalfOfferMode = createServerFn({ method: "POST" })
+  .validator((data: unknown) => {
+    const input = (data ?? {}) as { platform?: unknown; mode?: unknown };
+    if (input.platform !== "android" && input.platform !== "ios") throw new Error("Unknown platform.");
+    if (input.mode !== "off" && input.mode !== "review" && input.mode !== "live") {
+      throw new Error("Unknown mode.");
+    }
+    const platform: "android" | "ios" = input.platform;
+    const mode: HalfOfferMode = input.mode;
+    return { platform, mode };
+  })
+  .handler(async ({ data }) => {
+    await requireAdminSession();
+    return postHalfOfferMode(data);
   });
 
 export const getNotificationAudience = createServerFn({ method: "GET" }).handler(async () => {

@@ -294,8 +294,10 @@ export type PurchaseSurveyReport = {
 };
 
 // GET /api/admin/half-offer — the 50% off offer shown after a cancelled checkout.
+export type HalfOfferMode = "off" | "review" | "live";
+
 export type HalfOfferPlatformStats = {
-  mode: "off" | "review" | "live";
+  mode: HalfOfferMode;
   unlocked: number;
   shown: number;
   checkout: number;
