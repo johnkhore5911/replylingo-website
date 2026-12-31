@@ -56,13 +56,6 @@ export function buildMonetizationFunnel(report: FunnelReport): FunnelStage[] {
   ]);
 }
 
-export function onboardingSlideNumbers(report: FunnelReport): number[] {
-  return Object.keys(report.onboardingDropOff)
-    .map((key) => Number(key.replace("slide_", "")))
-    .filter((n) => Number.isFinite(n))
-    .sort((a, b) => a - b);
-}
-
 export const KNOWN_FAILURE_LABELS: Record<string, string> = {
   invalid_audio: "Invalid audio",
   audio_too_long: "Audio too long",

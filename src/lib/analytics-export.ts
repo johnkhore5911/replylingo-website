@@ -1,6 +1,6 @@
 import type { FunnelReport } from "./analytics-types";
 import { RETENTION_DAY_ORDER } from "./analytics-types";
-import { failureLabel, onboardingSlideNumbers } from "./analytics-derive";
+import { failureLabel } from "./analytics-derive";
 import { formatDateShort } from "./date-ranges";
 
 function pct(n: number): string {
@@ -167,14 +167,9 @@ export function buildAnalyticsTextReport(
   // Activation funnel
   {
     const total = report.totals.appOpened;
-    const slide = (n: number) => report.onboardingDropOff[`slide_${n}`]?.completed ?? 0;
     const steps: Array<{ label: string; count: number }> = [
       { label: "App opened", count: report.totals.appOpened },
       { label: "Onboarding started", count: report.totals.onboardingStarted },
-      ...onboardingSlideNumbers(report).map((n) => ({
-        label: `Onboarding screen ${n} completed`,
-        count: slide(n),
-      })),
       { label: "Onboarding completed", count: report.totals.onboardingCompleted },
       { label: "Signup page reached", count: report.signup.reached },
       { label: "Signed up", count: report.signup.completed },
@@ -203,28 +198,6 @@ export function buildAnalyticsTextReport(
     );
   }
 
-  // Onboarding breakdown
-  {
-    const rows = onboardingSlideNumbers(report).map((n) => {
-      const s = report.onboardingDropOff[`slide_${n}`];
-      if (!s) return [`Screen ${n}`, "-", "-", "-", "-"];
-      const skipped = Math.max(0, s.reached - s.completed);
-      return [
-        `Screen ${n}`,
-        num(s.reached),
-        num(s.completed),
-        pct(s.completedPct),
-        `${num(skipped)} (${ratio(skipped, s.reached)})`,
-      ];
-    });
-    sections.push(
-      [
-        heading("ONBOARDING BREAKDOWN"),
-        table(rows, ["Screen", "Viewed", "Completed", "Completed %", "Skipped"]),
-      ].join("\n\n"),
-    );
-  }
-
   // Signup breakdown
   {
     const rows = sortByCountDesc(Object.entries(report.signup.byMethod)).map(([method, s]) => [
@@ -240,24 +213,6 @@ export function buildAnalyticsTextReport(
           ? "\nBy method:\n" + table(rows, ["Method", "Count", "%"])
           : "No signup method data.",
       ].join("\n"),
-    );
-  }
-
-  // Permissions
-  {
-    const rows = Object.entries(report.permissions).map(([name, p]) => [
-      name,
-      num(p.shown),
-      `${num(p.granted)} (${pct(p.grantedPct)})`,
-      `${num(p.denied)} (${pct(p.deniedPct)})`,
-    ]);
-    sections.push(
-      [
-        heading("PERMISSIONS"),
-        rows.length > 0
-          ? table(rows, ["Permission", "Shown", "Granted", "Denied"])
-          : "No permission prompt data.",
-      ].join("\n\n"),
     );
   }
 
@@ -348,8 +303,17 @@ export function buildAnalyticsTextReport(
           table(
             [
               ["Trials started", num(sub.totals["sub_trial_started"]?.users ?? 0)],
-              ["Active trials now", num(sub.activeTrials) + " (" + num(sub.activeTrialsWillConvert) + " will convert)"],
-              ["Trial -> paid", pct(sub.rates.trialToPaid) + " (" + pct(sub.rates.trialToPaidResolved) + " of finished trials)"],
+              [
+                "Active trials now",
+                num(sub.activeTrials) + " (" + num(sub.activeTrialsWillConvert) + " will convert)",
+              ],
+              [
+                "Trial -> paid",
+                pct(sub.rates.trialToPaid) +
+                  " (" +
+                  pct(sub.rates.trialToPaidResolved) +
+                  " of finished trials)",
+              ],
               ["Revenue (paid only, USD)", "$" + sub.revenueUsd.toFixed(2)],
             ],
             ["Metric", "Value"],

@@ -1,6 +1,8 @@
 import type {
   AiUsageReport,
+  BonusReport,
   CreditsReport,
+  FailuresReport,
   FunnelReport,
   HalfOfferMode,
   HalfOfferReport,
@@ -96,8 +98,16 @@ export function fetchTrafficTrend(tz: string | undefined) {
   return callBackendAdmin<TrafficTrendReport>("/api/admin/traffic-trend", { tz });
 }
 
-export function fetchCreditsReport(from: string | undefined, to: string | undefined) {
-  return callBackendAdmin<CreditsReport>("/api/admin/credits", { from, to });
+export function fetchCreditsReport(tz: string | undefined) {
+  return callBackendAdmin<CreditsReport>("/api/admin/credits", { tz });
+}
+
+export function fetchBonusReport(from: string | undefined, to: string | undefined) {
+  return callBackendAdmin<BonusReport>("/api/admin/bonus", { from, to });
+}
+
+export function fetchFailuresReport(from: string | undefined, to: string | undefined) {
+  return callBackendAdmin<FailuresReport>("/api/admin/failures", { from, to });
 }
 
 export function fetchPurchaseSurveyReport(from: string | undefined, to: string | undefined) {

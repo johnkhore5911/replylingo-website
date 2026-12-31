@@ -21,6 +21,7 @@ import { MonetizationSection } from "@/components/admin/MonetizationSection";
 import { MonetizationByPlatformSection } from "@/components/admin/MonetizationByPlatformSection";
 import { SubscriptionsSection } from "@/components/admin/SubscriptionsSection";
 import { FailureBreakdown } from "@/components/admin/FailureBreakdown";
+import { FailureDetails } from "@/components/admin/FailureDetails";
 import { PlatformVersionBreakdown } from "@/components/admin/PlatformVersionBreakdown";
 import { RetentionChart } from "@/components/admin/RetentionChart";
 import { UserJourneyExplorer } from "@/components/admin/UserJourneyExplorer";
@@ -231,12 +232,12 @@ function AnalyticsDashboard() {
 
             <AdminSection
               title="Credits used"
-              description="People who joined in this date range: how many free credits they used, and who paid."
+              description="New people, by the day they joined: how many free credits they used, and who paid."
               className="scroll-mt-24"
             >
               <div id="credits" className="scroll-mt-40" />
               <LoadWhenNear>
-                <CreditsSection dateRange={dateRange} />
+                <CreditsSection />
               </LoadWhenNear>
             </AdminSection>
 
@@ -265,6 +266,11 @@ function AnalyticsDashboard() {
             >
               <div id="failures" className="scroll-mt-40" />
               <FailureBreakdown report={data} />
+              <div className="mt-8">
+                <LoadWhenNear>
+                  <FailureDetails dateRange={dateRange} />
+                </LoadWhenNear>
+              </div>
             </AdminSection>
 
             <AdminSection

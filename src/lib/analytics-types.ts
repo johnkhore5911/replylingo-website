@@ -282,10 +282,19 @@ export type TrafficTrendReport = {
   month: TrafficTrendPoint[];
 };
 
-// GET /api/admin/credits — free credits used by accounts created in the range,
-// and the "I wanted to try it more first" bonus.
+// GET /api/admin/credits — accounts created in the last 30 days, by the day
+// they joined and the free credits they used.
 export type CreditGroupKey = "zero" | "upTo1" | "upTo2" | "almost" | "all" | "bonus" | "blocked";
 export type AccountStatus = "paid" | "trial" | "ended" | "free" | "gone" | "deleted";
+export type CreditDay = {
+  day: string; // YYYY-MM-DD
+  total: number;
+  paid: number;
+  onTrial: number;
+  gone: number;
+  groups: Record<CreditGroupKey, number>;
+  paidByGroup: Record<CreditGroupKey, number>;
+};
 export type CreditUser = {
   uid: string;
   email: string | null;
@@ -293,9 +302,18 @@ export type CreditUser = {
   limit: number;
   group: CreditGroupKey;
   status: AccountStatus;
+  day: string;
   joinedAt: string;
   lastActiveAt: string;
 };
+export type CreditsReport = {
+  success: boolean;
+  today: string;
+  days: CreditDay[];
+  users: CreditUser[];
+};
+
+// GET /api/admin/bonus — the "I wanted to try it more first" bonus.
 export type BonusUser = {
   uid: string;
   email: string | null;
@@ -305,35 +323,49 @@ export type BonusUser = {
   paidAfter: boolean;
   status: AccountStatus;
 };
-export type CreditsReport = {
+export type BonusReport = {
   success: boolean;
   range: { from: string; to: string };
-  credits: {
-    total: number;
-    paid: number;
-    paidPct: number;
-    onTrial: number;
-    gone: number;
-    groups: {
-      key: CreditGroupKey;
-      count: number;
-      pct: number;
-      paid: number;
-      paidPct: number;
-      gone: number;
-    }[];
-    users: CreditUser[];
-  };
-  bonus: {
-    wanted: number;
-    shown: number;
-    closed: number;
-    claimed: number;
-    usedSome: number;
-    usedAll: number;
-    paid: number;
-    users: BonusUser[];
-  };
+  wanted: number;
+  shown: number;
+  closed: number;
+  claimed: number;
+  usedSome: number;
+  usedAll: number;
+  paid: number;
+  users: BonusUser[];
+};
+
+// GET /api/admin/failures — every failed translation, why, and on which phone.
+export type FailureTally = { key: string; count: number; people: number };
+export type FailureRow = {
+  distinctId: string;
+  uid: string | null;
+  at: string;
+  error: string;
+  reason: string;
+  device: string | null; // null = app older than 2.8.1
+  osVersion: string | null;
+  platform: string | null;
+  appVersion: string | null;
+  fileType: string | null;
+  fileSize: string | null;
+  seconds: number | null;
+  attempts: number | null;
+  leftApp: boolean;
+};
+export type FailureType = FailureTally & {
+  leftApp: number;
+  withDevice: number;
+  reasons: FailureTally[];
+  devices: FailureTally[];
+  rows: FailureRow[];
+};
+export type FailuresReport = {
+  success: boolean;
+  range: { from: string; to: string };
+  total: number;
+  types: FailureType[];
 };
 
 // GET /api/admin/purchase-survey — answers to the post-purchase-abandonment

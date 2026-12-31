@@ -3,7 +3,9 @@ import type { HalfOfferMode, NotificationPlatform } from "./analytics-types";
 import { requireAdminSession } from "./adminAuth.server";
 import {
   fetchAiUsage,
+  fetchBonusReport,
   fetchCreditsReport,
+  fetchFailuresReport,
   fetchFunnelReport,
   fetchHalfOfferReport,
   fetchNotificationAudience,
@@ -83,6 +85,16 @@ export const getTrafficTrend = createServerFn({ method: "GET" })
 
 export const getCreditsReport = createServerFn({ method: "GET" })
   .validator((data: unknown) => {
+    const input = (data ?? {}) as { tz?: unknown };
+    return { tz: typeof input.tz === "string" ? input.tz : undefined };
+  })
+  .handler(async ({ data }) => {
+    await requireAdminSession();
+    return fetchCreditsReport(data.tz);
+  });
+
+export const getBonusReport = createServerFn({ method: "GET" })
+  .validator((data: unknown) => {
     const input = (data ?? {}) as { from?: unknown; to?: unknown };
     return {
       from: typeof input.from === "string" ? input.from : undefined,
@@ -91,7 +103,20 @@ export const getCreditsReport = createServerFn({ method: "GET" })
   })
   .handler(async ({ data }) => {
     await requireAdminSession();
-    return fetchCreditsReport(data.from, data.to);
+    return fetchBonusReport(data.from, data.to);
+  });
+
+export const getFailuresReport = createServerFn({ method: "GET" })
+  .validator((data: unknown) => {
+    const input = (data ?? {}) as { from?: unknown; to?: unknown };
+    return {
+      from: typeof input.from === "string" ? input.from : undefined,
+      to: typeof input.to === "string" ? input.to : undefined,
+    };
+  })
+  .handler(async ({ data }) => {
+    await requireAdminSession();
+    return fetchFailuresReport(data.from, data.to);
   });
 
 export const getPurchaseSurveyReport = createServerFn({ method: "GET" })
