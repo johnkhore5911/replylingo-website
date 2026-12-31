@@ -12,8 +12,9 @@ function eventLabel(name: string): string {
   return name.replace(/_/g, " ").replace(/\b\w/g, (c) => c.toUpperCase());
 }
 
-function metadataSummary(params: JourneyEventParams): string | null {
-  const entries = Object.entries(params).filter(
+// Events without any details arrive without params at all.
+function metadataSummary(params: JourneyEventParams | undefined): string | null {
+  const entries = Object.entries(params ?? {}).filter(
     ([, v]) => v !== null && v !== undefined && v !== "",
   );
   if (entries.length === 0) return null;

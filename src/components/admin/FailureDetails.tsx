@@ -121,7 +121,7 @@ export function FailureDetails({ dateRange }: { dateRange: DateRange }) {
                 <th className={th}>App</th>
                 <th className={th}>Reason</th>
                 <th className={th}>File</th>
-                <th className={`${th} text-right`}>Took</th>
+                <th className={`${th} text-right`}>Tried for</th>
                 <th className={th}>User id</th>
               </tr>
             </thead>
