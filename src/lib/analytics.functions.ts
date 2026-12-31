@@ -3,6 +3,7 @@ import type { HalfOfferMode, NotificationPlatform } from "./analytics-types";
 import { requireAdminSession } from "./adminAuth.server";
 import {
   fetchAiUsage,
+  fetchCreditsReport,
   fetchFunnelReport,
   fetchHalfOfferReport,
   fetchNotificationAudience,
@@ -10,6 +11,7 @@ import {
   fetchSupportThread,
   fetchSupportThreads,
   fetchTrafficReport,
+  fetchTrafficTrend,
   fetchUserJourney,
   postHalfOfferMode,
   postNotification,
@@ -18,15 +20,17 @@ import {
 
 export const getFunnelReport = createServerFn({ method: "GET" })
   .validator((data: unknown) => {
-    const input = (data ?? {}) as { from?: unknown; to?: unknown };
+    const input = (data ?? {}) as { from?: unknown; to?: unknown; view?: unknown };
+    const view: "page" | undefined = input.view === "page" ? "page" : undefined;
     return {
       from: typeof input.from === "string" ? input.from : undefined,
       to: typeof input.to === "string" ? input.to : undefined,
+      view,
     };
   })
   .handler(async ({ data }) => {
     await requireAdminSession();
-    return fetchFunnelReport(data.from, data.to);
+    return fetchFunnelReport(data.from, data.to, data.view);
   });
 
 export const getUserJourney = createServerFn({ method: "GET" })
@@ -65,6 +69,29 @@ export const getTrafficReport = createServerFn({ method: "GET" })
   .handler(async ({ data }) => {
     await requireAdminSession();
     return fetchTrafficReport(data.from, data.to);
+  });
+
+export const getTrafficTrend = createServerFn({ method: "GET" })
+  .validator((data: unknown) => {
+    const input = (data ?? {}) as { tz?: unknown };
+    return { tz: typeof input.tz === "string" ? input.tz : undefined };
+  })
+  .handler(async ({ data }) => {
+    await requireAdminSession();
+    return fetchTrafficTrend(data.tz);
+  });
+
+export const getCreditsReport = createServerFn({ method: "GET" })
+  .validator((data: unknown) => {
+    const input = (data ?? {}) as { from?: unknown; to?: unknown };
+    return {
+      from: typeof input.from === "string" ? input.from : undefined,
+      to: typeof input.to === "string" ? input.to : undefined,
+    };
+  })
+  .handler(async ({ data }) => {
+    await requireAdminSession();
+    return fetchCreditsReport(data.from, data.to);
   });
 
 export const getPurchaseSurveyReport = createServerFn({ method: "GET" })

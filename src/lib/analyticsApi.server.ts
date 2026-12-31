@@ -1,5 +1,6 @@
 import type {
   AiUsageReport,
+  CreditsReport,
   FunnelReport,
   HalfOfferMode,
   HalfOfferReport,
@@ -10,6 +11,7 @@ import type {
   SupportThreadDetail,
   SupportThreadList,
   TrafficReport,
+  TrafficTrendReport,
   UserJourneyReport,
 } from "../lib/analytics-types";
 
@@ -69,8 +71,13 @@ async function callBackendAdmin<T>(
   return body as T;
 }
 
-export function fetchFunnelReport(from: string | undefined, to: string | undefined) {
-  return callBackendAdmin<FunnelReport>("/api/admin/funnel", { from, to });
+// view "page" skips the parts only the text exports need.
+export function fetchFunnelReport(
+  from: string | undefined,
+  to: string | undefined,
+  view: "page" | undefined,
+) {
+  return callBackendAdmin<FunnelReport>("/api/admin/funnel", { from, to, view });
 }
 
 export function fetchUserJourney(distinctId: string) {
@@ -83,6 +90,14 @@ export function fetchAiUsage(tz: string | undefined, days: string | undefined) {
 
 export function fetchTrafficReport(from: string | undefined, to: string | undefined) {
   return callBackendAdmin<TrafficReport>("/api/admin/traffic", { from, to });
+}
+
+export function fetchTrafficTrend(tz: string | undefined) {
+  return callBackendAdmin<TrafficTrendReport>("/api/admin/traffic-trend", { tz });
+}
+
+export function fetchCreditsReport(from: string | undefined, to: string | undefined) {
+  return callBackendAdmin<CreditsReport>("/api/admin/credits", { from, to });
 }
 
 export function fetchPurchaseSurveyReport(from: string | undefined, to: string | undefined) {

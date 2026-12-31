@@ -1,7 +1,9 @@
 import { useQuery } from "@tanstack/react-query";
+import { ADMIN_REPORT_QUERY } from "@/lib/admin-query";
 import { getTrafficReport } from "@/lib/analytics.functions";
 import type { DateRange } from "@/lib/date-ranges";
 import { EmptyState, ErrorBanner, KpiCard, StatBar } from "./AdminPrimitives";
+import { TrafficTrendChart } from "./TrafficTrendChart";
 
 const CHANNEL_LABELS: Record<string, string> = {
   chatgpt: "ChatGPT",
@@ -21,10 +23,19 @@ const CHANNEL_LABELS: Record<string, string> = {
 const AI_CHANNELS = new Set(["chatgpt", "perplexity", "gemini", "claude", "copilot", "other_ai"]);
 
 export function TrafficSourcesSection({ dateRange }: { dateRange: DateRange }) {
+  return (
+    <div className="flex flex-col gap-8">
+      <TrafficTrendChart />
+      <TrafficTables dateRange={dateRange} />
+    </div>
+  );
+}
+
+function TrafficTables({ dateRange }: { dateRange: DateRange }) {
   const { data, isLoading, isError, error } = useQuery({
     queryKey: ["admin-traffic", dateRange.from, dateRange.to],
     queryFn: () => getTrafficReport({ data: { from: dateRange.from, to: dateRange.to } }),
-    staleTime: 60_000,
+    ...ADMIN_REPORT_QUERY,
   });
 
   if (isError) {

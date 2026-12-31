@@ -69,7 +69,7 @@ export function SignupBreakdown({ report }: { report: FunnelReport }) {
             <span className="flex items-center gap-2 font-medium text-foreground">
               <span
                 className="h-2.5 w-2.5 shrink-0 rounded-full"
-                style={{ backgroundColor: `var(--color-${entry.method})` }}
+                style={{ backgroundColor: chartConfig[entry.method]?.color }}
               />
               {entry.label}
             </span>
@@ -79,14 +79,15 @@ export function SignupBreakdown({ report }: { report: FunnelReport }) {
             </span>
           </div>
         ))}
-        <div className="mt-2 border-t border-border pt-3 text-sm">
+        <p className="mt-2 border-t border-border pt-3 text-sm text-muted-foreground">
+          Of {report.signup.reached.toLocaleString()} people who reached the signup page:{" "}
           <span className="font-semibold text-foreground">
-            {report.signup.completionRate.toFixed(1)}%
-          </span>{" "}
-          <span className="text-muted-foreground">
-            of people who reached the signup page actually signed up
+            {report.signup.signedUpFromPage.toLocaleString()} signed up (
+            {report.signup.completionRate.toFixed(1)}%)
           </span>
-        </div>
+          , {report.signup.loggedInFromPage.toLocaleString()} logged back in,{" "}
+          {report.signup.leftFromPage.toLocaleString()} left.
+        </p>
       </div>
     </div>
   );

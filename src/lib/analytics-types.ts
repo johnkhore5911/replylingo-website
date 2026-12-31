@@ -130,6 +130,10 @@ export type FunnelReport = {
     reached: number;
     completed: number;
     completionRate: number;
+    // Of the people who reached the signup page.
+    signedUpFromPage: number;
+    loggedInFromPage: number;
+    leftFromPage: number;
     byMethod: Record<string, CountPct>;
   };
   permissions: Record<string, PermissionStats>;
@@ -258,6 +262,78 @@ export type TrafficReport = {
   landingPages: Record<string, CountPct>;
   sources: Record<string, number>;
   storeClicksByStore: Record<string, number>;
+};
+
+// GET /api/admin/traffic-trend — one response holds every range of the graph.
+// null = before tracking started (unknown, not zero).
+export type TrafficTrendGroup = "chatgpt" | "google" | "direct" | "other";
+export type TrafficTrendPoint = {
+  start: string; // YYYY-MM-DD: the day, the Monday or the 1st of the month
+  visitors: Record<TrafficTrendGroup, number | null>;
+  clicks: Record<TrafficTrendGroup, number | null>;
+};
+export type TrafficTrendReport = {
+  success: boolean;
+  timezone: string;
+  since: string | null;
+  today: string;
+  day: TrafficTrendPoint[];
+  week: TrafficTrendPoint[];
+  month: TrafficTrendPoint[];
+};
+
+// GET /api/admin/credits — free credits used by accounts created in the range,
+// and the "I wanted to try it more first" bonus.
+export type CreditGroupKey = "zero" | "upTo1" | "upTo2" | "almost" | "all" | "bonus" | "blocked";
+export type AccountStatus = "paid" | "trial" | "ended" | "free" | "gone" | "deleted";
+export type CreditUser = {
+  uid: string;
+  email: string | null;
+  used: number;
+  limit: number;
+  group: CreditGroupKey;
+  status: AccountStatus;
+  joinedAt: string;
+  lastActiveAt: string;
+};
+export type BonusUser = {
+  uid: string;
+  email: string | null;
+  claimedAt: string;
+  used: number;
+  limit: number;
+  paidAfter: boolean;
+  status: AccountStatus;
+};
+export type CreditsReport = {
+  success: boolean;
+  range: { from: string; to: string };
+  credits: {
+    total: number;
+    paid: number;
+    paidPct: number;
+    onTrial: number;
+    gone: number;
+    groups: {
+      key: CreditGroupKey;
+      count: number;
+      pct: number;
+      paid: number;
+      paidPct: number;
+      gone: number;
+    }[];
+    users: CreditUser[];
+  };
+  bonus: {
+    wanted: number;
+    shown: number;
+    closed: number;
+    claimed: number;
+    usedSome: number;
+    usedAll: number;
+    paid: number;
+    users: BonusUser[];
+  };
 };
 
 // GET /api/admin/purchase-survey — answers to the post-purchase-abandonment

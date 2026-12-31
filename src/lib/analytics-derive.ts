@@ -38,69 +38,6 @@ function toStages(
   return stages;
 }
 
-/** Section 2: the full activation funnel, app open through first successful
- * translation — including the individual onboarding screens, which the
- * backend's coreSuccessFunnel collapses into one "onboarding started/completed"
- * pair. All numbers here come straight from the funnel report; nothing is
- * invented. */
-export function buildActivationFunnel(report: FunnelReport): FunnelStage[] {
-  const total = report.totals.appOpened;
-  const slide = (n: number) => report.onboardingDropOff[`slide_${n}`]?.completed ?? 0;
-
-  return toStages(total, [
-    { key: "app_opened", label: "App opened", count: report.totals.appOpened },
-    {
-      key: "onboarding_started",
-      label: "Onboarding started",
-      count: report.totals.onboardingStarted,
-    },
-    { key: "onboarding_slide_1", label: "Onboarding screen 1 completed", count: slide(1) },
-    { key: "onboarding_slide_2", label: "Onboarding screen 2 completed", count: slide(2) },
-    { key: "onboarding_slide_3", label: "Onboarding screen 3 completed", count: slide(3) },
-    {
-      key: "onboarding_completed",
-      label: "Onboarding completed",
-      count: report.totals.onboardingCompleted,
-    },
-    { key: "signup_page", label: "Signup page reached", count: report.signup.reached },
-    { key: "signup_completed", label: "Signed up", count: report.signup.completed },
-    {
-      key: "translate_reached",
-      label: "Translate/Record used",
-      count: report.coreProduct.translateScreenReached,
-    },
-    { key: "audio_selected", label: "Audio selected", count: report.coreProduct.audioSelected },
-    {
-      key: "translation_started",
-      label: "Translation started",
-      count: report.coreProduct.translationAttempted,
-    },
-    {
-      key: "translation_succeeded",
-      label: "Translation succeeded",
-      count: report.coreProduct.translationSucceeded,
-    },
-  ]);
-}
-
-/** Section 6: the core-product usage funnel from the report's own
- * coreSuccessFunnel array (already computed server-side against the same
- * app-opened denominator). Whisper/Translation/Google Cloud TTS are NOT shown as
- * funnel steps here because the backend only records those as failure
- * error_types, not as separate success counts — see FailureBreakdown for
- * where the pipeline is actually breaking. */
-export function buildCoreProductFunnel(report: FunnelReport): FunnelStage[] {
-  const total = report.totals.appOpened;
-  return toStages(
-    total,
-    report.coreSuccessFunnel.map((step) => ({
-      key: step.key,
-      label: step.label,
-      count: step.count,
-    })),
-  );
-}
-
 /** Paywall funnel: viewed -> tapped into a purchase -> actually bought.
  * Denominator is paywall views, not app opens, since the interesting
  * question here is "of people who saw the paywall, how many converted." */

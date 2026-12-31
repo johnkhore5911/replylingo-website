@@ -1,4 +1,5 @@
 import { useQuery } from "@tanstack/react-query";
+import { ADMIN_REPORT_QUERY } from "@/lib/admin-query";
 import { getAiUsage } from "@/lib/analytics.functions";
 import type { AiCounts, AiProvider } from "@/lib/analytics-types";
 import { cn } from "@/lib/utils";
@@ -36,7 +37,7 @@ export function AiUsageSection() {
   const { data, isLoading, isError, error } = useQuery({
     queryKey: ["admin-ai-usage", tz],
     queryFn: () => getAiUsage({ data: { tz } }),
-    staleTime: 60_000,
+    ...ADMIN_REPORT_QUERY,
   });
 
   if (isError) {

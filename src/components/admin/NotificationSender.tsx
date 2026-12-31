@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
+import { ADMIN_REPORT_QUERY } from "@/lib/admin-query";
 import { Loader2, Send } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { getNotificationAudience, sendNotification } from "@/lib/analytics.functions";
@@ -30,7 +31,7 @@ export function NotificationSender() {
   const audience = useQuery({
     queryKey: ["admin-notification-audience"],
     queryFn: () => getNotificationAudience(),
-    staleTime: 30_000,
+    ...ADMIN_REPORT_QUERY,
   });
 
   const send = useMutation({

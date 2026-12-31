@@ -1,4 +1,5 @@
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
+import { ADMIN_REPORT_QUERY } from "@/lib/admin-query";
 import { Button } from "@/components/ui/button";
 import { getHalfOfferReport, setHalfOfferMode } from "@/lib/analytics.functions";
 import type { DateRange } from "@/lib/date-ranges";
@@ -63,7 +64,7 @@ export function HalfOfferSection({ dateRange }: { dateRange: DateRange }) {
   const { data, isLoading, isError, error } = useQuery({
     queryKey: ["admin-half-offer", dateRange.from, dateRange.to],
     queryFn: () => getHalfOfferReport({ data: { from: dateRange.from, to: dateRange.to } }),
-    staleTime: 60_000,
+    ...ADMIN_REPORT_QUERY,
   });
 
   if (isError) {
